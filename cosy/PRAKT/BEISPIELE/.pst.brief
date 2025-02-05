@@ -1,0 +1,11 @@
+
+
+                   *        PAIR_STRATEGY       *
+
+
+                   COMMANDS :      PS:<ps_name>
+
+                   <ps_name>:      FC       first_come_first_served
+                                   SO       smallest_overlap
+
+                   DEFAULTS :      PS:FC

@@ -1,0 +1,21 @@
+
+
+                   *     COMPLETION_STRATEGY    *
+
+
+                   COMMANDS :      CS:<cs_name>
+
+                                   MR             switches MR on
+                                  -MR             switches MR off
+
+                                   SR             switches SR on
+                                  -SR             switches SR off
+
+                   <cs_name>:      KBS      Knuth-Bendix_standard
+                                   KBM      Knuth-Bendix_modified
+                                   ALL      all available comple-
+                                            tion_strategies
+
+                   DEFAULTS :      CS:KBM
+                                  -MR
+                                  -SR

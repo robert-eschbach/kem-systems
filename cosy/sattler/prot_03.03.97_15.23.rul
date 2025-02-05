@@ -1,0 +1,1433 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>U.>u.>B.>E.>Z.>z.>f.>a.>b.>g.>c.>v.>e.>*
+            *                 o                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          0 |          0 |        0 |     0.199 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>U.>u.>B.>E.>Z.>z.>f.>a.>b.>g.>c.>v.>e.>*
+            *                 o                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          0 |          0 |        0 |     0.200 |     0.000 |     0.017 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>U.>u.>B.>E.>Z.>z.>f.>a.>b.>g.>c.>v.>e.>*
+            *                 o                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+            33:  ube --> o
+            34:  ubbe --> o
+            35:  ubbbe --> o
+            36:  ubbbbe --> o
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          5 |          0 |        4 |     0.284 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>U.>u.>B.>E.>Z.>z.>f.>a.>b.>g.>c.>v.>e.>*
+            *                 o                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ue --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ube --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+            33:  ube --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ube --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ubbe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+            33:  ube --> o
+            34:  ubbe --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ubbe --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ubbbe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+            33:  ube --> o
+            34:  ubbe --> o
+            35:  ubbbe --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ubbbe --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ubbbbe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+            33:  ube --> o
+            34:  ubbe --> o
+            35:  ubbbe --> o
+            36:  ubbbbe --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  Uz --> o
+            11:  UZ --> u
+            12:  wH --> <eps>
+            13:  ho --> <eps>
+            14:  haH --> <eps>
+            15:  hbH --> <eps>
+            16:  hgH --> <eps>
+            17:  hcH --> <eps>
+            18:  hvH --> <eps>
+            19:  heH --> <eps>
+            20:  huH --> <eps>
+            21:  hzH --> <eps>
+            22:  hBH --> <eps>
+            23:  hEH --> <eps>
+            24:  hUH --> <eps>
+            25:  hZH --> <eps>
+            26:  fage --> agcve
+            27:  fbage --> bagcve
+            28:  fbbage --> bbagcve
+            29:  fbbbage --> bbbagcve
+            30:  fbbbbage --> bbbbagcve
+            31:  fbbbbbage --> bbbbbagve
+            32:  ue --> o
+            33:  ube --> o
+            34:  ubbe --> o
+            35:  ubbbe --> o
+            36:  ubbbbe --> o
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          5 |          0 |        4 |     0.366 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  V
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>U.>u.>B.>E.>Z.>z.>f.>a.>b.>g.>c.>v.>e.>*
+            *                 o                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  UZ --> u
+            11:  wH --> <eps>
+            12:  ho --> <eps>
+            13:  haH --> <eps>
+            14:  hbH --> <eps>
+            15:  hgH --> <eps>
+            16:  hcH --> <eps>
+            17:  hvH --> <eps>
+            18:  heH --> <eps>
+            19:  huH --> <eps>
+            20:  hzH --> <eps>
+            21:  hBH --> <eps>
+            22:  hEH --> <eps>
+            23:  hUH --> <eps>
+            24:  hZH --> <eps>
+            25:  fage --> agcve
+            26:  fbage --> bagcve
+            27:  fbbage --> bbagcve
+            28:  fbbbage --> bbbagcve
+            29:  fbbbbage --> bbbbagcve
+            30:  fbbbbbage --> bbbbbagve
+            31:  ue --> o
+            32:  Uz --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  UZ --> u
+            11:  wH --> <eps>
+            12:  ho --> <eps>
+            13:  haH --> <eps>
+            14:  hbH --> <eps>
+            15:  hgH --> <eps>
+            16:  hcH --> <eps>
+            17:  hvH --> <eps>
+            18:  heH --> <eps>
+            19:  huH --> <eps>
+            20:  hzH --> <eps>
+            21:  hBH --> <eps>
+            22:  hEH --> <eps>
+            23:  hUH --> <eps>
+            24:  hZH --> <eps>
+            25:  fage --> agcve
+            26:  fbage --> bagcve
+            27:  fbbage --> bbagcve
+            28:  fbbbage --> bbbagcve
+            29:  fbbbbage --> bbbbagcve
+            30:  fbbbbbage --> bbbbbagve
+            31:  ue --> o
+            32:  Uz --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ue --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ube --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  UZ --> u
+            11:  wH --> <eps>
+            12:  ho --> <eps>
+            13:  haH --> <eps>
+            14:  hbH --> <eps>
+            15:  hgH --> <eps>
+            16:  hcH --> <eps>
+            17:  hvH --> <eps>
+            18:  heH --> <eps>
+            19:  huH --> <eps>
+            20:  hzH --> <eps>
+            21:  hBH --> <eps>
+            22:  hEH --> <eps>
+            23:  hUH --> <eps>
+            24:  hZH --> <eps>
+            25:  fage --> agcve
+            26:  fbage --> bagcve
+            27:  fbbage --> bbagcve
+            28:  fbbbage --> bbbagcve
+            29:  fbbbbage --> bbbbagcve
+            30:  fbbbbbage --> bbbbbagve
+            31:  ue --> o
+            32:  Uz --> <eps>
+            33:  ube --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ube --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ubbe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  UZ --> u
+            11:  wH --> <eps>
+            12:  ho --> <eps>
+            13:  haH --> <eps>
+            14:  hbH --> <eps>
+            15:  hgH --> <eps>
+            16:  hcH --> <eps>
+            17:  hvH --> <eps>
+            18:  heH --> <eps>
+            19:  huH --> <eps>
+            20:  hzH --> <eps>
+            21:  hBH --> <eps>
+            22:  hEH --> <eps>
+            23:  hUH --> <eps>
+            24:  hZH --> <eps>
+            25:  fage --> agcve
+            26:  fbage --> bagcve
+            27:  fbbage --> bbagcve
+            28:  fbbbage --> bbbagcve
+            29:  fbbbbage --> bbbbagcve
+            30:  fbbbbbage --> bbbbbagve
+            31:  ue --> o
+            32:  Uz --> <eps>
+            33:  ube --> o
+            34:  ubbe --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ubbe --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ubbbe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  UZ --> u
+            11:  wH --> <eps>
+            12:  ho --> <eps>
+            13:  haH --> <eps>
+            14:  hbH --> <eps>
+            15:  hgH --> <eps>
+            16:  hcH --> <eps>
+            17:  hvH --> <eps>
+            18:  heH --> <eps>
+            19:  huH --> <eps>
+            20:  hzH --> <eps>
+            21:  hBH --> <eps>
+            22:  hEH --> <eps>
+            23:  hUH --> <eps>
+            24:  hZH --> <eps>
+            25:  fage --> agcve
+            26:  fbage --> bagcve
+            27:  fbbage --> bbagcve
+            28:  fbbbage --> bbbagcve
+            29:  fbbbbage --> bbbbagcve
+            30:  fbbbbbage --> bbbbbagve
+            31:  ue --> o
+            32:  Uz --> <eps>
+            33:  ube --> o
+            34:  ubbe --> o
+            35:  ubbbe --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ubbbe --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ubbbbe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> UwfE
+             2:  wo --> o
+             3:  wb --> Bw
+             4:  wagcv --> Z
+             5:  wagve --> z
+             6:  Eb --> bE
+             7:  Ee --> bage
+             8:  Bz --> z
+             9:  BZ --> Zb
+            10:  UZ --> u
+            11:  wH --> <eps>
+            12:  ho --> <eps>
+            13:  haH --> <eps>
+            14:  hbH --> <eps>
+            15:  hgH --> <eps>
+            16:  hcH --> <eps>
+            17:  hvH --> <eps>
+            18:  heH --> <eps>
+            19:  huH --> <eps>
+            20:  hzH --> <eps>
+            21:  hBH --> <eps>
+            22:  hEH --> <eps>
+            23:  hUH --> <eps>
+            24:  hZH --> <eps>
+            25:  fage --> agcve
+            26:  fbage --> bagcve
+            27:  fbbage --> bbagcve
+            28:  fbbbage --> bbbagcve
+            29:  fbbbbage --> bbbbagcve
+            30:  fbbbbbage --> bbbbbagve
+            31:  ue --> o
+            32:  Uz --> <eps>
+            33:  ube --> o
+            34:  ubbe --> o
+            35:  ubbbe --> o
+            36:  ubbbbe --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              wu --> UwfE
+              ubbbbe --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  o --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.050 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  o --> <eps>
+             2:  w --> <eps>
+             3:  H --> <eps>
+             4:  h --> <eps>
+             5:  a --> <eps>
+             6:  b --> <eps>
+             7:  g --> <eps>
+             8:  c --> <eps>
+             9:  v --> <eps>
+            10:  e --> <eps>
+            11:  u --> <eps>
+            12:  E --> <eps>
+            13:  U --> <eps>
+            14:  f --> <eps>
+            15:  B --> <eps>
+            16:  Z --> <eps>
+            17:  z --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  o --> <eps>
+             2:  w --> <eps>
+             3:  H --> <eps>
+             4:  h --> <eps>
+             5:  a --> <eps>
+             6:  b --> <eps>
+             7:  g --> <eps>
+             8:  c --> <eps>
+             9:  v --> <eps>
+            10:  e --> <eps>
+            11:  u --> <eps>
+            12:  E --> <eps>
+            13:  U --> <eps>
+            14:  f --> <eps>
+            15:  B --> <eps>
+            16:  Z --> <eps>
+            17:  z --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          5 |          0 |        5 |     0.417 |     0.016 |     0.050 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

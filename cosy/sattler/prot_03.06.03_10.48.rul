@@ -1,0 +1,522 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10 1000000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 F.>f.>A.>a.>B.>b.>C.>c.>D.>d.>E.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aA --> <eps>
+             2:  Aa --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  dD --> <eps>
+             8:  Dd --> <eps>
+             9:  eE --> <eps>
+            10:  Ee --> <eps>
+            11:  fF --> <eps>
+            12:  Ff --> <eps>
+            13:  ab --> c
+            14:  bc --> d
+            15:  cd --> e
+            16:  f --> de
+            17:  ef --> a
+            18:  fa --> b
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  dD --> <eps>
+             2:  Dd --> <eps>
+             3:  eE --> <eps>
+             4:  Ee --> <eps>
+             5:  f --> de
+             6:  deF --> <eps>
+             7:  Fde --> <eps>
+             8:  a --> ede
+             9:  b --> deede
+            10:  edeA --> <eps>
+            11:  Aede --> <eps>
+            12:  deedeB --> <eps>
+            13:  Bdeede --> <eps>
+            14:  c --> ededeede
+            15:  deedeededeede --> d
+            16:  ededeeded --> e
+            17:  ededeedeC --> <eps>
+            18:  Cededeede --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  eE --> <eps>
+             2:  Ee --> <eps>
+             3:  f --> de
+             4:  a --> ede
+             5:  ededd --> ddede
+             6:  F --> ddedee
+             7:  A --> ddede
+             8:  B --> dde
+             9:  C --> dE
+            10:  edded --> deddEEE
+            11:  Ed --> edee
+            12:  eed --> dEE
+            13:  b --> ddE
+            14:  c --> dded
+            15:  D --> deddE
+            16:  edddded --> deddddEEE
+            17:  ddedd --> e
+            18:  edddddded --> deddddddEEE
+            19:  edddddddddded --> deddddddddddEEE
+            20:  edddddddded --> deddddddddEEE
+            21:  edddddddddddddded --> deddddddddddddddEEE
+            22:  edddddddddddded --> deddddddddddddEEE
+            23:  edddddddddddddddded --> deddddddddddddddddEEE
+            24:  edddddddddddddddddded --> deddddddddddddddddddEEE
+            25:  edddddddddddddddddddded --> deddddddddddddddddddddEEE
+            26:  edddddddddddddddddddddded --> deddddddddddddddddddddddEEE
+            27:  edddddddddddddddddddddddded --> deddddddddddddddddddddddddEEE
+            28:  edddddddddddddddddddddddddded --> deddddddddddddddddddddddddddEEE
+            29:  edddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddEEE
+            30:  edddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddEEE
+            31:  edddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddEEE
+            32:  edddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddEEE
+            33:  edddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddEEE
+            34:  edddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddEEE
+            35:  edddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddEEE
+            36:  edddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddEEE
+            37:  edddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddEEE
+            38:  edddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddEEE
+            39:  edddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            40:  edddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            41:  edddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            42:  edddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            43:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            44:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            45:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            46:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            47:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            48:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            49:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            50:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            51:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            52:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            53:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            54:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            55:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            56:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            57:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            58:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            59:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            60:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            61:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            62:  edddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddded --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEEE
+            63:  eddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddede --> deddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddEE
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2640 |          4 |      170 |    20.540 |    20.400 |     0.040 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100 1000000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 F.>f.>A.>a.>B.>b.>C.>c.>D.>d.>E.>e.>o     *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aA --> <eps>
+             2:  Aa --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  dD --> <eps>
+             8:  Dd --> <eps>
+             9:  eE --> <eps>
+            10:  Ee --> <eps>
+            11:  fF --> <eps>
+            12:  Ff --> <eps>
+            13:  ab --> c
+            14:  bc --> d
+            15:  cd --> e
+            16:  f --> de
+            17:  ef --> a
+            18:  fa --> b
+            19:  eDE --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  dD --> <eps>
+             2:  Dd --> <eps>
+             3:  eE --> <eps>
+             4:  Ee --> <eps>
+             5:  f --> de
+             6:  eDE --> o
+             7:  deF --> <eps>
+             8:  Fde --> <eps>
+             9:  a --> ede
+            10:  b --> deede
+            11:  edeA --> <eps>
+            12:  Aede --> <eps>
+            13:  deedeB --> <eps>
+            14:  Bdeede --> <eps>
+            15:  c --> ededeede
+            16:  deedeededeede --> d
+            17:  ededeeded --> e
+            18:  ededeedeC --> <eps>
+            19:  Cededeede --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  c --> oe
+             2:  a --> oeooe
+             3:  ooeoo --> e
+             4:  ooee --> eeoo
+             5:  ooeoe --> eoeoo
+             6:  D --> eoeee
+             7:  eeoeooeo --> <eps>
+             8:  E --> eoeooeo
+             9:  C --> eoeooe
+            10:  d --> eoeeeoo
+            11:  f --> eoeeeooe
+            12:  oeeoe --> eoeooooeo
+            13:  b --> eoeooooeo
+            14:  F --> oeee
+            15:  A --> oee
+            16:  eeoee --> o
+            17:  eeeoeooe --> ooeo
+            18:  B --> ooe
+            19:  oeoee --> eeoeo
+            20:  oeeeeoe --> eoeeeooooeo
+            21:  oeeoooe --> eoeooooooeo
+            22:  eeeoeooooe --> ooooeo
+            23:  oeoeooe --> eeoooeo
+            24:  oeeeeoooe --> eoeeeooooooeo
+            25:  oeeeeeeoooe --> eoeeeeeooooooeo
+            26:  oeeoooooe --> eoeooooooooeo
+            27:  eeeoeooooooe --> ooooooeo
+            28:  oeeeeoooooe --> eoeeeooooooooeo
+            29:  oeoeooooe --> eeoooooeo
+            30:  oeeeeeeoe --> eoeeeeeooooeo
+            31:  oeeoooooooe --> eoeooooooooooeo
+            32:  eeeoeooooooooe --> ooooooooeo
+            33:  oeeeeeeoooooe --> eoeeeeeooooooooeo
+            34:  oeeeeoooooooe --> eoeeeooooooooooeo
+            35:  oeeeeeeoooooooe --> eoeeeeeooooooooooeo
+            36:  oeeeeeeeeoooooooe --> eoeeeeeeeooooooooooeo
+            37:  oeeeeoooooooooe --> eoeeeooooooooooooeo
+            38:  oeoeooooooe --> eeoooooooeo
+            39:  oeeeeeeoooooooooe --> eoeeeeeooooooooooooeo
+            40:  oeeeeeeeeoooooooooe --> eoeeeeeeeooooooooooooeo
+            41:  oeeeeoooooooooooe --> eoeeeooooooooooooooeo
+            42:  oeeeeeeoooooooooooe --> eoeeeeeooooooooooooooeo
+            43:  eoeeeeeeeeeeeeeeoe --> oeeeeeeeeeeeooooeo
+            44:  oeeeeeeeeeeoooooooe --> eoeeeeeeeeeooooooooooeo
+            45:  oeeeeeeeeeeeeeeoeoo --> eoeeeeeeeeeeeeeooeo
+            46:  oeeeeeeeeoe --> eoeeeeeeeooooeo
+            47:  oeeeeeeeeeeoooooooooe --> eoeeeeeeeeeooooooooooooeo
+            48:  oeeeeeeeeoooe --> eoeeeeeeeooooooeo
+            49:  oeeeeeeeeeeeeeeeeeeoeoo --> eoeeeeeeeeeeeeeeeeeooeo
+            50:  oeoeooooooooe --> eeoooooooooeo
+            51:  oeeoooooooooe --> eoeooooooooooooeo
+            52:  eeeoeooooooooooe --> ooooooooooeo
+            53:  oeeeeeeeeoooooe --> eoeeeeeeeooooooooeo
+            54:  oeeeeeeeeoooooooooooe --> eoeeeeeeeooooooooooooooeo
+            55:  oeeeeoooooooooooooe --> eoeeeooooooooooooooooeo
+            56:  oeeeeeeoooooooooooooe --> eoeeeeeooooooooooooooooeo
+            57:  eoeeeeeeeeeeeeoooooooooe --> oeeeeeeeeeooooooooooooeo
+            58:  oeeeeoooooooooooooooe --> eoeeeooooooooooooooooooeo
+            59:  oeeeeeeeeoooooooooooooe --> eoeeeeeeeooooooooooooooooeo
+            60:  oeeeeeeoooooooooooooooe --> eoeeeeeooooooooooooooooooeo
+            61:  oeeeeeeeeoooooooooooooooe --> eoeeeeeeeooooooooooooooooooeo
+            62:  oeeeeeeeeeeoooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooeo
+            63:  oeoeooooooooooooooooooeo --> eeoooooooooooooooooe
+            64:  oeeeeeeoooooooooooooooooe --> eoeeeeeooooooooooooooooooooeo
+            65:  oeoeooooooooooooe --> eeoooooooooooooeo
+            66:  oeoeooooooooooe --> eeoooooooooooeo
+            67:  eeeoeooooooooooooe --> ooooooooooooeo
+            68:  eeeoeoeoeooooooooooooooooooe --> eoeoooooooooooooooooooeo
+            69:  oeoeooooooooooooooooooooeo --> eeoooooooooooooooooooe
+            70:  oeeoooooooooooe --> eoeooooooooooooooeo
+            71:  oeoeooooooooooooooooooooooeo --> eeoooooooooooooooooooooe
+            72:  oeoeooooooooooooooooooooooooeo --> eeoooooooooooooooooooooooe
+            73:  eeeoeooooooooooooooooe --> ooooooooooooooooeo
+            74:  eeeoeooooooooooooooe --> ooooooooooooooeo
+            75:  eoeeeeeeeeeeeeeeeeoe --> oeeeeeeeeeeeeeooooeo
+            76:  eoeeeeeeeeeeeeeeoooe --> oeeeeeeeeeeeooooooeo
+            77:  eoeeeeeeeeeeeeeeeeoooe --> oeeeeeeeeeeeeeooooooeo
+            78:  eoeeeeeeeeeeeeeeoooooe --> oeeeeeeeeeeeooooooooeo
+            79:  eoeeeeeeeeeeeeeeeeoooooe --> oeeeeeeeeeeeeeooooooooeo
+            80:  eoeeeeeeeeeeeeeeeeeeoooooe --> oeeeeeeeeeeeeeeeooooooooeo
+            81:  eoeeeeeeeeeeeeeeoooooooe --> oeeeeeeeeeeeooooooooooeo
+            82:  eoeeeeeeeeeeeeeeeeoooooooe --> oeeeeeeeeeeeeeooooooooooeo
+            83:  eoeeeeeeeeeeeeeeeeeeoooooooe --> oeeeeeeeeeeeeeeeooooooooooeo
+            84:  eoeeeeeeeeeeeeeeoooooooooe --> oeeeeeeeeeeeooooooooooooeo
+            85:  eoeeeeeeeeeeeeeeeeoooooooooe --> oeeeeeeeeeeeeeooooooooooooeo
+            86:  oeeeeeeeeeeoe --> eoeeeeeeeeeooooeo
+            87:  eoeeeeeeeeeeeeeeeeeeoooe --> oeeeeeeeeeeeeeeeooooooeo
+            88:  oeeeeeeeeeeeeoooooooooeo --> eoeeeeeeeeeeeooooooooooe
+            89:  oeeeeeeeeeeoooe --> eoeeeeeeeeeooooooeo
+            90:  oeeeeeeeeeeoooooe --> eoeeeeeeeeeooooooooeo
+            91:  oeeeeeeeeeeeeeeeeeeeeeeoeoo --> eoeeeeeeeeeeeeeeeeeeeeeooeo
+            92:  oeeeeeeeeeeeeoooe --> eoeeeeeeeeeeeooooooeo
+            93:  oeeeeeeeeeeeeoe --> eoeeeeeeeeeeeooooeo
+            94:  oeeeeeeeeeeeeoooooe --> eoeeeeeeeeeeeooooooooeo
+            95:  oeeeeeeeeeeeeeeeeeeeeeeeeeeoeoo --> eoeeeeeeeeeeeeeeeeeeeeeeeeeooeo
+            96:  oeeeeeeeeeeeeoooooooooooeo --> eoeeeeeeeeeeeooooooooooooe
+            97:  oeeeeeeeeeeeeoooooooooooooeo --> eoeeeeeeeeeeeooooooooooooooe
+            98:  oeeeeeeeeeeeeeeoeoe --> eoeeeeeeeeeeeeeeeoo
+            99:  oeeeeeeeeeeeeoooooooooooooooeo --> eoeeeeeeeeeeeooooooooooooooooe
+           100:  eoeeeeeeeeeeeeeeoooooooooooeo --> oeeeeeeeeeeeooooooooooooe
+           101:  eoeeeeeeeeeeeeeeeeeeoe --> oeeeeeeeeeeeeeeeooooeo
+           102:  eoeeeeeeeeeeeeeeoooooooooooooeo --> oeeeeeeeeeeeooooooooooooooe
+           103:  oeeeeeeeeeeeeeeeeeeeeeeeeoeoooooooo --> eoeeeeeeeeeeeeeeeeeeeeeeeeooooo
+           104:  oeeeeeeeeeeeeeeeeeeeeeeeeoooooe --> eoeeeeeeeeeeeeeeeeeeeeeeeooooooooeo
+           105:  eoeeeeeeeeeeeeeeeeeeeeoooooe --> oeeeeeeeeeeeeeeeeeooooooooeo
+           106:  eoeeeeeeeeeeeeeeeeeeeeoooe --> oeeeeeeeeeeeeeeeeeooooooeo
+           107:  oeeeeeeeeeeeeeeeeeeoeoe --> eoeeeeeeeeeeeeeeeeeeeoo
+           108:  oeeeeeeeeeeeeeeeeoeoo --> eoeeeeeeeeeeeeeeeooeo
+           109:  oeeeeeeeeeeeeeeeeeeeeoeooo --> eoeeeeeeeeeeeeeeeeeeee
+           110:  oeeeeeeeeeeeeoooooooooooooooooeo --> eoeeeeeeeeeeeooooooooooooooooooe
+           111:  eoeeeeeeeeeeeeeeoooooooooooooooeo --> oeeeeeeeeeeeooooooooooooooooe
+           112:  oeeeeeeeeeeeeoooooooe --> eoeeeeeeeeeeeooooooooooeo
+           113:  oeeoooooooooooooooooooeo --> eoeooooooooooooooooooooe
+           114:  oeoeooooooooooooooe --> eeoooooooooooooooeo
+           115:  eeeoeoeoeooooooooooooooooooooe --> eoeoooooooooooooooooooooeo
+           116:  oeoeoeoeooooooooooooooooooe --> eeoeoeoooooooooooooooooooeo
+           117:  oeoeoeoeooooooooooooooooooooe --> eeoeoeoooooooooooooooooooooeo
+           118:  oeeeoeooooooooooooooooooooooe --> oooooooooooooooooooooooeo
+           119:  eeeoeoeoeooooooooooooooooooooooe --> eoeoooooooooooooooooooooooeo
+           120:  oeeoooooooooooooe --> eoeooooooooooooooooeo
+           121:  oeoeooooooooooooooooe --> eeoooooooooooooooooeo
+           122:  oeoeoeoeooooooooooooooooooooooe --> eeoeoeoooooooooooooooooooooooeo
+           123:  oeeeoeooooooooooooooooooooooooe --> oooooooooooooooooooooooooeo
+           124:  eeeoeoeoeooooooooooooooooooooooooe --> eoeoooooooooooooooooooooooooeo
+           125:  oeeeoeooooooooooooooooooooooooooeo --> oooooooooooooooooooooooooe
+           126:  oeoeooooooooooooooooooooooooooeo --> eeoooooooooooooooooooooooooe
+           127:  oeeeeeoeooooooooooooooooooooooooooooe --> oeeooooooooooooooooooooooooooooeo
+           128:  oeeeoeooooooooooooooooooooooooooooeo --> oooooooooooooooooooooooooooe
+           129:  oeeeeeeeoeooooooooooooooooooooooooooooe --> oeeeeooooooooooooooooooooooooooooeo
+           130:  oeoeooooooooooooooooooooooooooooeo --> eeoooooooooooooooooooooooooooe
+           131:  oeeeeeeeeeeoooooooooooe --> eoeeeeeeeeeooooooooooooooeo
+           132:  eoeeeeeeeeeeeeeeeeeeeeoe --> oeeeeeeeeeeeeeeeeeooooeo
+           133:  oeeeeeeeeeeeeeeeeeeeeeeeeoooooooe --> eoeeeeeeeeeeeeeeeeeeeeeeeooooooooooeo
+           134:  eoeeeeeeeeeeeeeeeeeeeeeeoe --> oeeeeeeeeeeeeeeeeeeeooooeo
+           135:  eoeeeeeeeeeeeeeeeeeeeeoooooooe --> oeeeeeeeeeeeeeeeeeooooooooooeo
+           136:  eoeeeeeeeeeeeeeeoooooooooooooooooeo --> oeeeeeeeeeeeooooooooooooooooooe
+           137:  oeeoooooooooooooooe --> eoeooooooooooooooooooeo
+           138:  oeeeoeooooooooooooooooooooooooooooooeo --> oooooooooooooooooooooooooooooe
+           139:  oeoeooooooooooooooooooooooooooooooeo --> eeoooooooooooooooooooooooooooooe
+           140:  oeeeeeoeooooooooooooooooooooooooooooooeo --> oeeooooooooooooooooooooooooooooe
+           141:  oeeeoeooooooooooooooooooooooooooooooooeo --> oooooooooooooooooooooooooooooooe
+           142:  eeeoeooooooooooooooooooooe --> ooooooooooooooooooooeo
+           143:  eeeoeooooooooooooooooooe --> ooooooooooooooooooeo
+           144:  oeeeeeeeoeooooooooooooooooooooooooooooooeo --> oeeeeooooooooooooooooooooooooooooe
+           145:  oeeeeeoeooooooooooooooooooooooooooooooooeo --> oeeooooooooooooooooooooooooooooooe
+           146:  oeoeooooooooooooooooooooooooooooooooeo --> eeoooooooooooooooooooooooooooooooe
+           147:  oeeeeeeeoeooooooooooooooooooooooooooooooooeo --> oeeeeooooooooooooooooooooooooooooooe
+           148:  oeeeeeeeeeeoooooooooooooe --> eoeeeeeeeeeooooooooooooooooeo
+           149:  oeeeeeeeeeeeeoooooooooooooooooooeo --> eoeeeeeeeeeeeooooooooooooooooooooe
+           150:  oeeeeeeeeeeeeoooooooooooooooooooooeo --> eoeeeeeeeeeeeooooooooooooooooooooooe
+           151:  oeeeeeeeeeoeooooooooooooooooooooooooooooeo --> oeeeeeeooooooooooooooooooooooooooe
+           152:  oeeeeeeeeeoeooooooooooooooooooooooooooooooeo --> oeeeeeeooooooooooooooooooooooooooooe
+           153:  oeeeeeeeeeoeooooooooooooooooooooooooooooooooeo --> oeeeeeeooooooooooooooooooooooooooooooe
+           154:  oeeoooooooooooooooooe --> eoeooooooooooooooooooooeo
+           155:  oeeeeoooooooooooooooooe --> eoeeeooooooooooooooooooooeo
+           156:  oeeeeoooooooooooooooooooe --> eoeeeooooooooooooooooooooooeo
+           157:  oeeeeeeoooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooeo
+           158:  oeeeeeeeeoooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooeo
+           159:  oeeeeoooooooooooooooooooooe --> eoeeeooooooooooooooooooooooooeo
+           160:  eeeeeoeooooooooooooooooooooooe --> eeooooooooooooooooooooooeo
+           161:  oeeeeeeoooooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooooeo
+           162:  oeeeeeeeeoooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooeo
+           163:  oeeeeoooooooooooooooooooooooe --> eoeeeooooooooooooooooooooooooooeo
+           164:  eeeeeoeooooooooooooooooooooooooe --> eeooooooooooooooooooooooooeo
+           165:  oeeeeeeeeoooooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooooeo
+           166:  oeeeeeeoooooooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooooooeo
+           167:  oeeeeeeeeoooooooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooooooeo
+           168:  oeeeeeeeeeeoooooooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooooooeo
+           169:  oeeeeeeoooooooooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooooooooeo
+           170:  oeeeeeeeeoooooooooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooooooooeo
+           171:  oeeeeeeeeeeoooooooooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooooooooeo
+           172:  oeeeeeeoooooooooooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooooooooooeo
+           173:  oeeeeeeeeoooooooooooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooooooooooeo
+           174:  eoeeeeeeeeeeeeeeeeoooooooooooooooooe --> oeeeeeeeeeeeeeooooooooooooooooooooeo
+           175:  oeeeeeeeeeeeeoooooooooooooooooooooooe --> eoeeeeeeeeeeeooooooooooooooooooooooooooeo
+           176:  eoeeeeeeeeeeeeeeeeoooooooooooooooe --> oeeeeeeeeeeeeeooooooooooooooooooeo
+           177:  oeeeeeeeeeeoooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooeo
+           178:  oeeeeeeeeeeeeoooooooooooooooooooooooooe --> eoeeeeeeeeeeeooooooooooooooooooooooooooooeo
+           179:  oeeeeeeeeeeoooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooeo
+           180:  eoeeeeeeeeeeeeeeeeeeeeoooooooooooooooe --> oeeeeeeeeeeeeeeeeeooooooooooooooooooeo
+           181:  oeeeeoooooooooooooooooooooooooe --> eoeeeooooooooooooooooooooooooooooeo
+           182:  eeeeeoeooooooooooooooooooooooooooe --> eeooooooooooooooooooooooooooeo
+           183:  oeeeeeeeeeeoooooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooooeo
+           184:  oeeeeeeeeeeoooooooooooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooooooooooeo
+           185:  oeeeeeeoooooooooooooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooooooooooooeo
+           186:  oeeeeeeeeoooooooooooooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooooooooooooeo
+           187:  eoeeeeeeeeeeeeeeoooooooooooooooooooooooooe --> oeeeeeeeeeeeooooooooooooooooooooooooooooeo
+           188:  oeeeeeeoooooooooooooooooooooooooooooooe --> eoeeeeeooooooooooooooooooooooooooooooooooeo
+           189:  oeeeeeeeeeeoooooooooooooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooooooooooooeo
+           190:  oeeeeeeeeoooooooooooooooooooooooooooooooe --> eoeeeeeeeooooooooooooooooooooooooooooooooooeo
+           191:  oeeeeeeeeeeoooooooooooooooooooooooooooooooe --> eoeeeeeeeeeooooooooooooooooooooooooooooooooooeo
+           192:  oeeeeeeeeeeeeoooooooooooooooooooooooooooooooe --> eoeeeeeeeeeeeooooooooooooooooooooooooooooooooooeo
+           193:  oeeeoeooooooooooooooooooooooooooooooooooe --> oooooooooooooooooooooooooooooooooooeo
+           194:  oeeeeeoeooooooooooooooooooooooooooooooooooeo --> oeeooooooooooooooooooooooooooooooooe
+           195:  oeoeooooooooooooooooooooooooooooooooooeo --> eeoooooooooooooooooooooooooooooooooe
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       3965 |          6 |      400 |     0.870 |     0.490 |     0.120 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

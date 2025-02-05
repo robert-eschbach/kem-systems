@@ -1,0 +1,66 @@
+
+
+/* Include file kommando.c from handle_tietze.c */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern save_status(undo_record **undo_list, long int *alph_, integer *func_g_, integer (*syl_tab)[95], regelmenge *rules, regelmenge *pp_set, regelmenge *ptr1, regelmenge *ptr2, regelmenge *ptr3);
+
+extern restore_status(undo_record **undo_list, long int *alph, integer *func_g, integer (*syl_tab)[95], regelmenge **rules, regelmenge **pp_set, regelmenge **ptr1, regelmenge **ptr2, regelmenge **ptr3);
+
+extern get_command(boolean *ready_, boolean *exit, boolean *terminal, boolean *interrupted_, regelmenge **set_of_rules_, list_of_crit_words **pairs_, long int *akt_alphabet_, long int *alphabet_, integer *function_g_, integer (*syllable_table_)[95], boolean *undo_, regelmenge **h_ptr1_, regelmenge **h_ptr2_, regelmenge **h_ptr3_);
+
+
+/* End. */

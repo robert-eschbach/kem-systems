@@ -1,0 +1,3587 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abba --> <eps>
+             2:  baab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abba --> <eps>
+             2:  baab --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bba --> abb
+             2:  aabb --> <eps>
+             3:  baa --> aab
+             4:  aababb --> ba
+             5:  aabababb --> baba
+             6:  aababababb --> bababa
+             7:  aabababababb --> babababa
+             8:  aababababababb --> bababababa
+             9:  aabababababababb --> babababababa
+            10:  aababababababababb --> bababababababa
+            11:  aabababababababababb --> babababababababa
+            12:  aababababababababababb --> bababababababababa
+            13:  aabababababababababababb --> babababababababababa
+            14:  aababababababababababababb --> bababababababababababa
+            15:  aabababababababababababababb --> babababababababababababa
+            16:  aababababababababababababababb --> bababababababababababababa
+            17:  aabababababababababababababababb --> babababababababababababababa
+            18:  aababababababababababababababababb --> bababababababababababababababa
+            19:  aabababababababababababababababababb --> babababababababababababababababa
+            20:  aababababababababababababababababababb --> bababababababababababababababababa
+            21:  aabababababababababababababababababababb --> babababababababababababababababababa
+            22:  aababababababababababababababababababababb --> bababababababababababababababababababa
+            23:  aabababababababababababababababababababababb --> babababababababababababababababababababa
+            24:  aababababababababababababababababababababababb --> bababababababababababababababababababababa
+            25:  aabababababababababababababababababababababababb --> babababababababababababababababababababababa
+            26:  aababababababababababababababababababababababababb --> bababababababababababababababababababababababa
+            27:  aabababababababababababababababababababababababababb --> babababababababababababababababababababababababa
+            28:  aababababababababababababababababababababababababababb --> bababababababababababababababababababababababababa
+            29:  aabababababababababababababababababababababababababababb --> babababababababababababababababababababababababababa
+            30:  aababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababa
+            31:  aabababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababa
+            32:  aababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababa
+            33:  aabababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababa
+            34:  aababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababa
+            35:  aabababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababa
+            36:  aababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababa
+            37:  aabababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababa
+            38:  aababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababa
+            39:  aabababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababa
+            40:  aababababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababababa
+            41:  aabababababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababababa
+            42:  aababababababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababababababa
+            43:  aabababababababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababababababa
+            44:  aababababababababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababababababababa
+            45:  aabababababababababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababababababababa
+            46:  aababababababababababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababababababababababa
+            47:  aabababababababababababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababababababababababa
+            48:  aababababababababababababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababababababababababababa
+            49:  aabababababababababababababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababababababababababababa
+            50:  aababababababababababababababababababababababababababababababababababababababababababababababababb --> bababababababababababababababababababababababababababababababababababababababababababababababa
+            51:  aabababababababababababababababababababababababababababababababababababababababababababababababababb --> babababababababababababababababababababababababababababababababababababababababababababababababa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        287 |          0 |       50 |     0.190 |     0.040 |     0.020 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abba --> <eps>
+             2:  baab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abba --> <eps>
+             2:  baab --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abb --> bba
+             2:  bbaa --> <eps>
+             3:  aab --> baa
+             4:  bbabaa --> ab
+             5:  bbababaa --> abab
+             6:  bbabababaa --> ababab
+             7:  bbababababaa --> abababab
+             8:  bbabababababaa --> ababababab
+             9:  bbababababababaa --> abababababab
+            10:  bbabababababababaa --> ababababababab
+            11:  bbababababababababaa --> abababababababab
+            12:  bbabababababababababaa --> ababababababababab
+            13:  bbababababababababababaa --> abababababababababab
+            14:  bbabababababababababababaa --> ababababababababababab
+            15:  bbababababababababababababaa --> abababababababababababab
+            16:  bbabababababababababababababaa --> ababababababababababababab
+            17:  bbababababababababababababababaa --> abababababababababababababab
+            18:  bbabababababababababababababababaa --> ababababababababababababababab
+            19:  bbababababababababababababababababaa --> abababababababababababababababab
+            20:  bbabababababababababababababababababaa --> ababababababababababababababababab
+            21:  bbababababababababababababababababababaa --> abababababababababababababababababab
+            22:  bbabababababababababababababababababababaa --> ababababababababababababababababababab
+            23:  bbababababababababababababababababababababaa --> abababababababababababababababababababab
+            24:  bbabababababababababababababababababababababaa --> ababababababababababababababababababababab
+            25:  bbababababababababababababababababababababababaa --> abababababababababababababababababababababab
+            26:  bbabababababababababababababababababababababababaa --> ababababababababababababababababababababababab
+            27:  bbababababababababababababababababababababababababaa --> abababababababababababababababababababababababab
+            28:  bbabababababababababababababababababababababababababaa --> ababababababababababababababababababababababababab
+            29:  bbababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababab
+            30:  bbabababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababab
+            31:  bbababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababab
+            32:  bbabababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababab
+            33:  bbababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababab
+            34:  bbabababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababab
+            35:  bbababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababab
+            36:  bbabababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababab
+            37:  bbababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababab
+            38:  bbabababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababab
+            39:  bbababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababab
+            40:  bbabababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababab
+            41:  bbababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababab
+            42:  bbabababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababab
+            43:  bbababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababab
+            44:  bbabababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababab
+            45:  bbababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababab
+            46:  bbabababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababab
+            47:  bbababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababab
+            48:  bbabababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababab
+            49:  bbababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababab
+            50:  bbabababababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababababab
+            51:  bbababababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababababab
+            52:  bbabababababababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababababababab
+            53:  bbababababababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababababababab
+            54:  bbabababababababababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababababababababab
+            55:  bbababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababababababababab
+            56:  bbabababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababababababababababab
+            57:  bbababababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababababababababababab
+            58:  bbabababababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+            59:  bbababababababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+            60:  bbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> ababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+            61:  bbababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaa --> abababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        348 |          0 |       60 |     0.340 |     0.030 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbba --> <eps>
+             2:  baaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbba --> <eps>
+             2:  baaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  aab --> baa
+             2:  aaaaaa --> <eps>
+             3:  bb --> aa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         25 |          5 |       11 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbbba --> <eps>
+             2:  baaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbbba --> <eps>
+             2:  baaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  aab --> baa
+             2:  bb --> aaaaaaaaaaaaaaaaaaaaaa
+             3:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         45 |         29 |       17 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> a
+             2:  aaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         10 |          4 |        6 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbba --> <eps>
+             2:  baaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbba --> <eps>
+             2:  baaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         19 |         20 |       11 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbba --> <eps>
+             2:  baaaab --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbba --> <eps>
+             2:  baaaab --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbba -->
+              abbbba -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  abbbb --> bbbba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  baaaab --> <eps>
+             2:  abbbb --> bbbba
+             3:  bbbbaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              baaaab -->
+              baaaab -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaaab --> baaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbb --> bbbba
+             2:  bbbbaa --> <eps>
+             3:  aaaab --> baaaa
+             4:  bbaaaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbb --> bbbba
+              bbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbabaa --> ab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbb --> bbbba
+             2:  bbbbaa --> <eps>
+             3:  aaaab --> baaaa
+             4:  bbaaaa --> <eps>
+             5:  bbbbabaa --> ab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbb --> bbbba
+              bbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbb --> bbbba
+             2:  bbbbaa --> <eps>
+             3:  aaaab --> baaaa
+             4:  bbaaaa --> <eps>
+             5:  bbbbabaa --> ab
+             6:  bbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbb --> bbbba
+              bbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbb --> bbbba
+             2:  bbbbaa --> <eps>
+             3:  aaaab --> baaaa
+             4:  bbaaaa --> <eps>
+             5:  bbbbabaa --> ab
+             6:  bbbbabbaa --> abb
+             7:  bbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbaa -->
+              aaaab --> baaaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aab --> baa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbb --> bbbba
+             2:  bbbbaa --> <eps>
+             3:  bbaaaa --> <eps>
+             4:  bbbbabaa --> ab
+             5:  bbbbabbaa --> abb
+             6:  bbbbabbbaa --> abbb
+             7:  aab --> baa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaa -->
+              abbbb --> bbbba
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbb --> bbaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aab --> baa
+             2:  bbbb --> bbaa
+             3:  bbabaaaa --> ab
+             4:  abb --> aaa
+             5:  bbaaa --> aaaaa
+             6:  aaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbabaaaa --> ab
+              aab --> baa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbababaaaa --> abab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aab --> baa
+             2:  bbbb --> bbaa
+             3:  bbabaaaa --> ab
+             4:  abb --> aaa
+             5:  bbaaa --> aaaaa
+             6:  aaaaaa --> <eps>
+             7:  bbababaaaa --> abab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbb --> bbaa
+              bbabaaaa --> ab
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbab --> abaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aab --> baa
+             2:  bbbb --> bbaa
+             3:  abb --> aaa
+             4:  bbaaa --> aaaaa
+             5:  aaaaaa --> <eps>
+             6:  bbab --> abaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              aab --> baa
+              abb --> aaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbaa --> aaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aab --> baa
+             2:  abb --> aaa
+             3:  aaaaaa --> <eps>
+             4:  bbab --> abaa
+             5:  bbaa --> aaaa
+             6:  bbbb --> aaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              aaaaaa -->
+              abb --> aaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bb --> aa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aab --> baa
+             2:  aaaaaa --> <eps>
+             3:  bb --> aa
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  aab --> baa
+             2:  aaaaaa --> <eps>
+             3:  bb --> aa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         25 |          5 |       11 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbba --> <eps>
+             2:  baaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbba --> <eps>
+             2:  baaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbba -->
+              abbbbbba -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  baaaaaab --> <eps>
+             2:  abbbbbb --> bbbbbba
+             3:  bbbbbbaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              baaaaaab -->
+              baaaaaab -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaaaaab --> baaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  aaaaaab --> baaaaaa
+             4:  bbaaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbb --> bbbbbba
+              bbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbabaa --> ab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  aaaaaab --> baaaaaa
+             4:  bbaaaaaa --> <eps>
+             5:  bbbbbbabaa --> ab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbb --> bbbbbba
+              bbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  aaaaaab --> baaaaaa
+             4:  bbaaaaaa --> <eps>
+             5:  bbbbbbabaa --> ab
+             6:  bbbbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbb --> bbbbbba
+              bbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  aaaaaab --> baaaaaa
+             4:  bbaaaaaa --> <eps>
+             5:  bbbbbbabaa --> ab
+             6:  bbbbbbabbaa --> abb
+             7:  bbbbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbb --> bbbbbba
+              bbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbabbbbaa --> abbbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  aaaaaab --> baaaaaa
+             4:  bbaaaaaa --> <eps>
+             5:  bbbbbbabaa --> ab
+             6:  bbbbbbabbaa --> abb
+             7:  bbbbbbabbbaa --> abbb
+             8:  bbbbbbabbbbaa --> abbbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbb --> bbbbbba
+              bbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbabbbbbaa --> abbbbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  aaaaaab --> baaaaaa
+             4:  bbaaaaaa --> <eps>
+             5:  bbbbbbabaa --> ab
+             6:  bbbbbbabbaa --> abb
+             7:  bbbbbbabbbaa --> abbb
+             8:  bbbbbbabbbbaa --> abbbb
+             9:  bbbbbbabbbbbaa --> abbbbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbbbaa -->
+              aaaaaab --> baaaaaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaaab --> baaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbb --> bbbbbba
+             2:  bbbbbbaa --> <eps>
+             3:  bbaaaaaa --> <eps>
+             4:  bbbbbbabaa --> ab
+             5:  bbbbbbabbaa --> abb
+             6:  bbbbbbabbbaa --> abbb
+             7:  bbbbbbabbbbaa --> abbbb
+             8:  bbbbbbabbbbbaa --> abbbbb
+             9:  aaaab --> baaaa
+            10:  aabaaaa --> baaaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaaaa -->
+              abbbbbb --> bbbbbba
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbb --> bbaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaa --> <eps>
+             2:  aaaab --> baaaa
+             3:  aabaaaa --> baaaaaa
+             4:  bbbbbb --> bbaaaa
+             5:  bbabaaaaaa --> ab
+             6:  abb --> bba
+             7:  bbbba --> aaaaa
+             8:  aaabaa --> abaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaaaa -->
+              aaaab --> baaaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aab --> baa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaa --> <eps>
+             2:  bbbbbb --> bbaaaa
+             3:  bbabaaaaaa --> ab
+             4:  abb --> bba
+             5:  bbbba --> aaaaa
+             6:  aab --> baa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbbb --> bbaaaa
+              bbaaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbb --> aaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaa --> <eps>
+             2:  bbabaaaaaa --> ab
+             3:  abb --> bba
+             4:  aab --> baa
+             5:  bbbb --> aaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abb --> bba
+              bbabaaaaaa --> ab
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbababaaaaaa --> abab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaa --> <eps>
+             2:  bbabaaaaaa --> ab
+             3:  abb --> bba
+             4:  aab --> baa
+             5:  bbbb --> aaaa
+             6:  bbababaaaaaa --> abab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbb --> aaaa
+              bbaaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bb --> aaaaaaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aab --> baa
+             2:  bb --> aaaaaaaaaa
+             3:  aaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  aab --> baa
+             2:  bb --> aaaaaaaaaa
+             3:  aaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         36 |         15 |       13 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaab --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaab --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbba -->
+              abbba -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  abbb --> bbba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  baaab --> <eps>
+             2:  abbb --> bbba
+             3:  bbbaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              baaab -->
+              baaab -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaab --> baaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbb --> bbba
+             2:  bbbaa --> <eps>
+             3:  aaab --> baaa
+             4:  bbaaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbb --> bbba
+              bbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbabaa --> ab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbb --> bbba
+             2:  bbbaa --> <eps>
+             3:  aaab --> baaa
+             4:  bbaaa --> <eps>
+             5:  bbbabaa --> ab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbb --> bbba
+              bbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbabbaa --> abb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbb --> bbba
+             2:  bbbaa --> <eps>
+             3:  aaab --> baaa
+             4:  bbaaa --> <eps>
+             5:  bbbabaa --> ab
+             6:  bbbabbaa --> abb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbaa -->
+              aaab --> baaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ab --> ba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbbaa --> <eps>
+             2:  bbaaa --> <eps>
+             3:  ab --> ba
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbaa -->
+              bbaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  b --> a
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  b --> a
+             2:  aaaaa --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> a
+             2:  aaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         10 |          4 |        6 |     0.010 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbba --> <eps>
+             2:  baaaaab --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbba --> <eps>
+             2:  baaaaab --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbba -->
+              abbbbba -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  abbbbb --> bbbbba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  baaaaab --> <eps>
+             2:  abbbbb --> bbbbba
+             3:  bbbbbaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              baaaaab -->
+              baaaaab -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaaaab --> baaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbb --> bbbbba
+             2:  bbbbbaa --> <eps>
+             3:  aaaaab --> baaaaa
+             4:  bbaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbb --> bbbbba
+              bbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbabaa --> ab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbb --> bbbbba
+             2:  bbbbbaa --> <eps>
+             3:  aaaaab --> baaaaa
+             4:  bbaaaaa --> <eps>
+             5:  bbbbbabaa --> ab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbb --> bbbbba
+              bbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbb --> bbbbba
+             2:  bbbbbaa --> <eps>
+             3:  aaaaab --> baaaaa
+             4:  bbaaaaa --> <eps>
+             5:  bbbbbabaa --> ab
+             6:  bbbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbb --> bbbbba
+              bbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbb --> bbbbba
+             2:  bbbbbaa --> <eps>
+             3:  aaaaab --> baaaaa
+             4:  bbaaaaa --> <eps>
+             5:  bbbbbabaa --> ab
+             6:  bbbbbabbaa --> abb
+             7:  bbbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbb --> bbbbba
+              bbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbabbbbaa --> abbbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbb --> bbbbba
+             2:  bbbbbaa --> <eps>
+             3:  aaaaab --> baaaaa
+             4:  bbaaaaa --> <eps>
+             5:  bbbbbabaa --> ab
+             6:  bbbbbabbaa --> abb
+             7:  bbbbbabbbaa --> abbb
+             8:  bbbbbabbbbaa --> abbbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbbaa -->
+              aaaaab --> baaaaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaab --> baaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbb --> bbbbba
+             2:  bbbbbaa --> <eps>
+             3:  bbaaaaa --> <eps>
+             4:  bbbbbabaa --> ab
+             5:  bbbbbabbaa --> abb
+             6:  bbbbbabbbaa --> abbb
+             7:  bbbbbabbbbaa --> abbbb
+             8:  aaab --> baaa
+             9:  aabaaa --> baaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaaa -->
+              abbbbb --> bbbbba
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbb --> bbaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaa --> <eps>
+             2:  aaab --> baaa
+             3:  aabaaa --> baaaaa
+             4:  bbbbb --> bbaaa
+             5:  bbabaaaaa --> ab
+             6:  abb --> bba
+             7:  bbbba --> baaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaaa -->
+              aaab --> baaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  ab --> ba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaa --> <eps>
+             2:  bbbbb --> bbaaa
+             3:  bbbba --> baaaa
+             4:  ab --> ba
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbb --> bbaaa
+              bbaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbb --> aaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaa --> <eps>
+             2:  ab --> ba
+             3:  bbb --> aaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbb --> aaa
+              bbaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  b --> aaaaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  b --> aaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         19 |         20 |       11 |     0.010 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbba --> <eps>
+             2:  baaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbba --> <eps>
+             2:  baaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbba -->
+              abbbbbbba -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  baaaaaaab --> <eps>
+             2:  abbbbbbb --> bbbbbbba
+             3:  bbbbbbbaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              baaaaaaab -->
+              baaaaaaab -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaaaaaab --> baaaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbb --> bbbbbbba
+              bbbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbbabaa --> ab
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+             5:  bbbbbbbabaa --> ab
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbb --> bbbbbbba
+              bbbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+             5:  bbbbbbbabaa --> ab
+             6:  bbbbbbbabbaa --> abb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbb --> bbbbbbba
+              bbbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+             5:  bbbbbbbabaa --> ab
+             6:  bbbbbbbabbaa --> abb
+             7:  bbbbbbbabbbaa --> abbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbb --> bbbbbbba
+              bbbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbbabbbbaa --> abbbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+             5:  bbbbbbbabaa --> ab
+             6:  bbbbbbbabbaa --> abb
+             7:  bbbbbbbabbbaa --> abbb
+             8:  bbbbbbbabbbbaa --> abbbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbb --> bbbbbbba
+              bbbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbbabbbbbaa --> abbbbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+             5:  bbbbbbbabaa --> ab
+             6:  bbbbbbbabbaa --> abb
+             7:  bbbbbbbabbbaa --> abbb
+             8:  bbbbbbbabbbbaa --> abbbb
+             9:  bbbbbbbabbbbbaa --> abbbbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              abbbbbbb --> bbbbbbba
+              bbbbbbbaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbbabbbbbbaa --> abbbbbb
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  aaaaaaab --> baaaaaaa
+             4:  bbaaaaaaa --> <eps>
+             5:  bbbbbbbabaa --> ab
+             6:  bbbbbbbabbaa --> abb
+             7:  bbbbbbbabbbaa --> abbb
+             8:  bbbbbbbabbbbaa --> abbbb
+             9:  bbbbbbbabbbbbaa --> abbbbb
+            10:  bbbbbbbabbbbbbaa --> abbbbbb
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbbbbaa -->
+              aaaaaaab --> baaaaaaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aaaaab --> baaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbb --> bbbbbbba
+             2:  bbbbbbbaa --> <eps>
+             3:  bbaaaaaaa --> <eps>
+             4:  bbbbbbbabaa --> ab
+             5:  bbbbbbbabbaa --> abb
+             6:  bbbbbbbabbbaa --> abbb
+             7:  bbbbbbbabbbbaa --> abbbb
+             8:  bbbbbbbabbbbbaa --> abbbbb
+             9:  bbbbbbbabbbbbbaa --> abbbbbb
+            10:  aaaaab --> baaaaa
+            11:  aabaaaaa --> baaaaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaaaaa -->
+              abbbbbbb --> bbbbbbba
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbbbb --> bbaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaaa --> <eps>
+             2:  aaaaab --> baaaaa
+             3:  aabaaaaa --> baaaaaaa
+             4:  bbbbbbb --> bbaaaaa
+             5:  bbabaaaaaaa --> ab
+             6:  abb --> bba
+             7:  bbbbbba --> baaaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbaaaaaaa -->
+              aaaaab --> baaaaa
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  aab --> baa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaaa --> <eps>
+             2:  bbbbbbb --> bbaaaaa
+             3:  bbbbbba --> baaaaaa
+             4:  ab --> ba
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbbbb --> bbaaaaa
+              bbaaaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbbbb --> aaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaaa --> <eps>
+             2:  ab --> ba
+             3:  bbbbb --> aaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbbbb --> aaaaa
+              bbaaaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bbb --> aaaaaaaaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bbaaaaaaa --> <eps>
+             2:  ab --> ba
+             3:  bbb --> aaaaaaaaaaaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              bbb --> aaaaaaaaaaaa
+              bbaaaaaaa -->
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaa
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         23 |         44 |       14 |     0.010 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbba --> <eps>
+             2:  baaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbba --> <eps>
+             2:  baaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         23 |         44 |       14 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbbbba --> <eps>
+             2:  baaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbbbba --> <eps>
+             2:  baaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         26 |         76 |       17 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbbbbbba --> <eps>
+             2:  baaaaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbbbbbba --> <eps>
+             2:  baaaaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         29 |        116 |       20 |     0.010 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbbbbbbbba --> <eps>
+             2:  baaaaaaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbbbbbbbba --> <eps>
+             2:  baaaaaaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+             2:  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         32 |        164 |       23 |     0.010 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaa
+             2:  aaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         15 |         13 |        8 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaa
+             2:  aaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         14 |         10 |        8 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbba --> <eps>
+             2:  baaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> aaaaa
+             2:  aaaaaaaaaaaaaaaaa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         15 |         16 |        8 |     0.010 |     0.000 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbbbbbbbbbbbbbbbbbbbba --> <eps>
+             2:  baaaaaaaaaaaaaaaaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbbbbbbbbbbbbbbbbbbbba --> <eps>
+             2:  baaaaaaaaaaaaaaaaaaaaaaab --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  a --> <eps>
+             2:  b --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         44 |          0 |       35 |     0.020 |     0.000 |     0.020 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

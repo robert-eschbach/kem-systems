@@ -1,0 +1,106 @@
+execve("../cosy", ["../cosy"], [/* 58 vars */]) = 0
+uname({sys="Linux", node="christie", ...}) = 0
+brk(0)                                  = 0x81233b4
+old_mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x40015000
+open("/etc/ld.so.preload", O_RDONLY)    = -1 ENOENT (No such file or directory)
+open("/home/systems/lib/i686/mmx/libc.so.6", O_RDONLY) = -1 ENOENT (No such file or directory)
+stat64("/home/systems/lib/i686/mmx", 0xbfffe8a4) = -1 ENOENT (No such file or directory)
+open("/home/systems/lib/i686/libc.so.6", O_RDONLY) = -1 ENOENT (No such file or directory)
+stat64("/home/systems/lib/i686", 0xbfffe8a4) = -1 ENOENT (No such file or directory)
+open("/home/systems/lib/mmx/libc.so.6", O_RDONLY) = -1 ENOENT (No such file or directory)
+stat64("/home/systems/lib/mmx", 0xbfffe8a4) = -1 ENOENT (No such file or directory)
+open("/home/systems/lib/libc.so.6", O_RDONLY) = -1 ENOENT (No such file or directory)
+stat64("/home/systems/lib", {st_mode=S_IFDIR|0755, st_size=141, ...}) = 0
+open("i686/mmx/libc.so.6", O_RDONLY)    = -1 ENOENT (No such file or directory)
+open("i686/libc.so.6", O_RDONLY)        = -1 ENOENT (No such file or directory)
+open("mmx/libc.so.6", O_RDONLY)         = -1 ENOENT (No such file or directory)
+open("libc.so.6", O_RDONLY)             = -1 ENOENT (No such file or directory)
+open("/etc/ld.so.cache", O_RDONLY)      = 3
+fstat64(3, {st_mode=S_IFREG|0644, st_size=129136, ...}) = 0
+old_mmap(NULL, 129136, PROT_READ, MAP_PRIVATE, 3, 0) = 0x40016000
+close(3)                                = 0
+open("/lib/libc.so.6", O_RDONLY)        = 3
+read(3, "\177ELF\1\1\1\0\0\0\0\0\0\0\0\0\3\0\3\0\1\0\0\0\300\330"..., 1024) = 1024
+fstat64(3, {st_mode=S_IFREG|0755, st_size=1384040, ...}) = 0
+old_mmap(NULL, 1201860, PROT_READ|PROT_EXEC, MAP_PRIVATE, 3, 0) = 0x40036000
+mprotect(0x40151000, 42692, PROT_NONE)  = 0
+old_mmap(0x40151000, 28672, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED, 3, 0x11a000) = 0x40151000
+old_mmap(0x40158000, 14020, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x40158000
+close(3)                                = 0
+open("/home/systems/lib/libm.so.6", O_RDONLY) = -1 ENOENT (No such file or directory)
+open("i686/mmx/libm.so.6", O_RDONLY)    = -1 ENOENT (No such file or directory)
+open("i686/libm.so.6", O_RDONLY)        = -1 ENOENT (No such file or directory)
+open("mmx/libm.so.6", O_RDONLY)         = -1 ENOENT (No such file or directory)
+open("libm.so.6", O_RDONLY)             = -1 ENOENT (No such file or directory)
+open("/lib/libm.so.6", O_RDONLY)        = 3
+read(3, "\177ELF\1\1\1\0\0\0\0\0\0\0\0\0\3\0\3\0\1\0\0\0 I\0\000"..., 1024) = 1024
+fstat64(3, {st_mode=S_IFREG|0755, st_size=187118, ...}) = 0
+old_mmap(NULL, 138180, PROT_READ|PROT_EXEC, MAP_PRIVATE, 3, 0) = 0x4015c000
+mprotect(0x4017d000, 3012, PROT_NONE)   = 0
+old_mmap(0x4017d000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED, 3, 0x20000) = 0x4017d000
+close(3)                                = 0
+munmap(0x40016000, 129136)              = 0
+brk(0)                                  = 0x81233b4
+brk(0x81233d4)                          = 0x81233d4
+brk(0x8124000)                          = 0x8124000
+time([1029250895])                      = 1029250895
+open("/etc/localtime", O_RDONLY)        = 3
+fstat64(3, {st_mode=S_IFREG|0644, st_size=755, ...}) = 0
+old_mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x40016000
+read(3, "TZif\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\4\0"..., 4096) = 755
+close(3)                                = 0
+munmap(0x40016000, 4096)                = 0
+time([1029250895])                      = 1029250895
+time([1029250895])                      = 1029250895
+time([1029250895])                      = 1029250895
+open("prot_13.08.02_17.01.rul", O_RDWR) = 3
+open("stat_13.08.02_17.01.rul", O_RDWR) = 4
+open("tp_13.08_17.01.35.rul", O_RDWR)   = -1 ENOENT (No such file or directory)
+open("tp_13.08_17.01.35.rul", O_RDWR|O_CREAT|O_TRUNC, 0666) = 5
+open("ts_13.08_17.01.35.rul", O_RDWR)   = -1 ENOENT (No such file or directory)
+open("ts_13.08_17.01.35.rul", O_RDWR|O_CREAT|O_TRUNC, 0666) = 6
+close(5)                                = 0
+close(6)                                = 0
+fstat64(3, {st_mode=S_IFREG|0644, st_size=0, ...}) = 0
+old_mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x40016000
+_llseek(3, 0, [0], SEEK_SET)            = 0
+fstat64(4, {st_mode=S_IFREG|0644, st_size=0, ...}) = 0
+old_mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x40018000
+_llseek(4, 0, [0], SEEK_SET)            = 0
+fstat64(1, {st_mode=S_IFCHR|0620, st_rdev=makedev(136, 9), ...}) = 0
+old_mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x4001a000
+write(1, "\f\n\n", 3)                   = 3
+write(1, "    ****************************"..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *          welcome to       "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *            cosy           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *      a completion system  "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *             for           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *       semi-tuhe-systems   "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    *                           "..., 37) = 37
+write(1, "    ****************************"..., 39) = 39
+write(1, "--->>  type \'h\' or \'?\' for help "..., 36) = 36
+fstat64(0, {st_mode=S_IFCHR|0620, st_rdev=makedev(136, 9), ...}) = 0
+old_mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x4001b000
+write(1, "CMD>>  ", 7)                  = 7
+read(0, "rf:gr_fdt\n", 1024)            = 10
+write(1, "\n\n", 2)                     = 2
+open("gr_fdt", O_RDWR)                  = 5
+close(5)                                = 0
+open("gr_fdt", O_RDWR)                  = 5
+fstat64(5, {st_mode=S_IFREG|0660, st_size=523, ...}) = 0
+old_mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x4001c000
+_llseek(5, 0, [0], SEEK_SET)            = 0
+read(5, "cs:kbm; -mr; -sr; \n\nda;   # dele"..., 8192) = 523
+--- SIGSEGV (Segmentation fault) ---
++++ killed by SIGSEGV +++

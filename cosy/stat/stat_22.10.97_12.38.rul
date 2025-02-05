@@ -1,0 +1,392 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 A.>a.>B.>b.>C.>c.>D.>d                    *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aA --> <eps>
+             2:  Aa --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  abc --> d
+            10:  bcd --> a
+            11:  cda --> b
+            12:  dab --> c
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aA --> <eps>
+             2:  Aa --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  abc --> d
+            10:  bcd --> a
+            11:  cda --> b
+            12:  dab --> c
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aA --> <eps>
+             2:  Aa --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  bcd --> a
+            10:  cda --> b
+            11:  Ad --> bc
+            12:  ab --> dC
+            13:  ddC --> c
+            14:  Ba --> cd
+            15:  aD --> bc
+            16:  bA --> cd
+            17:  Cb --> da
+            18:  bcD --> A
+            19:  bb --> dd
+            20:  aa --> dd
+            21:  cc --> dd
+            22:  Dc --> dC
+            23:  Ac --> aC
+            24:  cdA --> B
+            25:  cdbc --> bD
+            26:  cdd --> ddc
+            27:  acd --> dCA
+            28:  Ca --> cA
+            29:  ddda --> cb
+            30:  BA --> cD
+            31:  ddB --> b
+            32:  ddcd --> ba
+            33:  add --> dda
+            34:  ddA --> a
+            35:  ddcD --> cd
+            36:  bdd --> ddb
+            37:  adC --> ddb
+            38:  baC --> cdc
+            39:  Da --> dA
+            40:  CB --> dA
+            41:  Bd --> bD
+            42:  bDC --> cdb
+            43:  cB --> da
+            44:  Bc --> bC
+            45:  Ab --> DC
+            46:  bDD --> B
+            47:  ddbc --> ad
+            48:  cbD --> dad
+            49:  ddbD --> bd
+            50:  aB --> DC
+            51:  ddcA --> ca
+            52:  ddddd --> cba
+            53:  acD --> DCA
+            54:  Db --> dB
+            55:  adB --> bcb
+            56:  ddada --> acb
+            57:  adcd --> bcba
+            58:  ddddc --> bad
+            59:  bada --> cdcb
+            60:  bdCA --> cdba
+            61:  acba --> dcbd
+            62:  ddaC --> ac
+            63:  ddddb --> adc
+            64:  adA --> bca
+            65:  ddacA --> aca
+            66:  Cd --> cD
+            67:  adcD --> ddbd
+            68:  ddbC --> bc
+            69:  ddbdC --> bdc
+            70:  ddbda --> bcb
+            71:  adca --> bdcb
+            72:  ddbdB --> bdb
+            73:  ddbdcd --> bdba
+            74:  ddbdA --> bda
+            75:  ddbdcD --> bdcd
+            76:  adcA --> ddba
+            77:  CC --> DD
+            78:  bacA --> cdca
+            79:  cdbda --> bDB
+            80:  cbC --> dac
+            81:  BB --> DD
+            82:  AA --> DD
+            83:  BDC --> cdB
+            84:  adbc --> bcad
+            85:  ddcbc --> cad
+            86:  ddacbc --> acad
+            87:  ddbdbc --> bdad
+            88:  cbdC --> dadc
+            89:  cbdA --> dada
+            90:  adbD --> bcbd
+            91:  bdCD --> cdbd
+            92:  ddbdbD --> bdbd
+            93:  CDC --> cAB
+            94:  DDC --> dAB
+            95:  ddcaC --> cac
+            96:  ddbdcA --> bdca
+            97:  AD --> bC
+            98:  cbad --> dcba
+            99:  adcb --> dcba
+           100:  bdcba --> ddadc
+           101:  cbdB --> dadb
+           102:  cbda --> dacb
+           103:  adbC --> bcbc
+           104:  adada --> bcacb
+           105:  ddcada --> cacb
+           106:  ddacada --> acacb
+           107:  adadc --> dcbdb
+           108:  cbdcd --> dadba
+           109:  bcbdcb --> ddadba
+           110:  badc --> dcba
+           111:  cdcba --> ddbad
+           112:  cdbad --> ddbac
+           113:  adbad --> dcbdc
+           114:  cbac --> dbad
+           115:  bdcAC --> cdbac
+           116:  acbcba --> dcbcbd
+           117:  cdcbcba --> ddbacbd
+           118:  adaC --> bcac
+           119:  ddacaC --> acac
+           120:  bcadc --> ddadb
+           121:  badb --> cadc
+           122:  acadc --> dcbcb
+           123:  bdcbdc --> dcbdcb
+           124:  cbcA --> daca
+           125:  adacA --> bcaca
+           126:  ddcacA --> caca
+           127:  ddacacA --> acaca
+           128:  cDD --> C
+           129:  cDA --> DDB
+           130:  cdbC --> BD
+           131:  ddbdbC --> bdbc
+           132:  adbdC --> bcbdc
+           133:  bdcDC --> cdbdc
+           134:  ddbdbdC --> bdbdc
+           135:  adbda --> bcbcb
+           136:  ddbdbda --> bdbcb
+           137:  bcbcba --> ddadbd
+           138:  cdbdcb --> bdca
+           139:  dddbdcb --> cbdca
+           140:  ddbdbdcb --> bcbdca
+           141:  adbdB --> bcbdb
+           142:  bdcDB --> cdbdb
+           143:  ddbdbdB --> bdbdb
+           144:  adbdcd --> bcbdba
+           145:  bdcdcD --> cdbdba
+           146:  ddbdbdcd --> bdbdba
+           147:  adbdA --> bdacb
+           148:  ddbdbdA --> bdbda
+           149:  adbdcD --> bdadba
+           150:  bdcdCD --> cdbdcd
+           151:  ddbdbdcD --> bdbdcd
+           152:  cbdcD --> dbcba
+           153:  bcadba --> dcbdbd
+           154:  CDD --> dAB
+           155:  bacbc --> cdcad
+           156:  bacaC --> cdcac
+           157:  cdbdbc --> bDBD
+           158:  dcdbdA --> dBDB
+           159:  dcDCDA --> DCDB
+           160:  dcdCDA --> dCDB
+           161:  bdBCD --> BDA
+           162:  cdbdbdcb --> bdcdba
+           163:  bCD --> DDA
+           164:  BDD --> DDB
+           165:  cdBC --> DDBD
+           166:  cbcbc --> dacad
+           167:  cbdbc --> dadad
+           168:  ddbdcbc --> bdcad
+           169:  adacbc --> bcacad
+           170:  ddcacbc --> cacad
+           171:  ddacacbc --> acacad
+           172:  adbdbc --> bdacbd
+           173:  ddbdbdbc --> bdbdad
+           174:  cbdcA --> dbdcb
+           175:  adbdcb --> dcbdba
+           176:  cbdbD --> dadbd
+           177:  adbdbD --> bcbdbd
+           178:  bdcdBD --> cdbdbd
+           179:  ddbdbdbD --> bdbdbd
+           180:  cABC --> dABD
+           181:  bdcAB --> cdbdC
+           182:  bdAB --> BC
+           183:  DDDD --> dABC
+           184:  ddbdcaC --> bdcac
+           185:  adbdcA --> bcbdca
+           186:  bdcdCA --> cdbdca
+           187:  ddbdbdcA --> bdbdca
+           188:  cbdbC --> dbcad
+           189:  cbdcbd --> dcbdcb
+           190:  acbdcb --> dcbcba
+           191:  cdcbdcb --> ddbdcbd
+           192:  adbaca --> bdbacb
+           193:  cbdbdcb --> dacbdca
+           194:  cbcada --> dacacb
+           195:  bacada --> cdcacb
+           196:  ddbdcada --> bdcacb
+           197:  adacada --> bcacacb
+           198:  ddcacada --> cacacb
+           199:  ddacacada --> acacacb
+           200:  dcbdbda --> adadb
+           201:  dcbdbdA --> bcadb
+           202:  dcbdbdbc --> bcadbd
+           203:  dddcbdb --> acbdc
+           204:  adacbdc --> dcbcbdb
+           205:  bdcbdb --> cdcbdc
+           206:  bdacbdc --> ddadbdb
+           207:  dcbdbdbda --> bcbcbdb
+           208:  dcbdbdC --> ddadbdc
+           209:  bcacbdc --> ddacbdb
+           210:  bacbdb --> cacbdc
+           211:  acacbdc --> dcadadb
+           212:  dddcbdca --> adbacb
+           213:  bdcadc --> dcbdca
+           214:  bacbdca --> cadbacb
+           215:  adbdcadba --> dcbcbdcad
+           216:  dcbdcbc --> ddbdcbd
+           217:  ddbdbad --> adbac
+           218:  adbdbad --> dcbdbdc
+           219:  bdbdcbd --> ddadbac
+           220:  acbdbad --> dcbcbdc
+           221:  bdcbca --> cdbacb
+           222:  bdcaCD --> cdcdba
+           223:  bdcaCA --> cdbaca
+           224:  dcbdcaC --> bdcad
+           225:  cdcdcb --> ddbaca
+           226:  bdcdcAB --> cdbdcdC
+           227:  bdcdcdCD --> cdbdcdcd
+           228:  bcbdcaC --> bdbdcbc
+           229:  bdcadac --> cdbacad
+           230:  bdcacAC --> cdbacac
+           231:  bdcacbca --> cdbacacb
+           232:  dcbdbdbad --> acbdbac
+           233:  cdcbdbad --> ddbacbdc
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          8 |      271 |    10.999 |     3.497 |     2.523 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (critical_pair)              *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *   4002  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  "unnecessarily" rules treated            *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *      8  pairs had been eliminated                *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (minimize)                   *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *      0  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (time)                       *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       * 10.999  sec for completion                       *
+       *                                                  *
+       *  3.497  sec for normalizing the crit. pairs      *
+       *                                                  *
+       *  2.523  sec for minimizing                       *
+       *                                                  *
+       *  0.000  sec for eliminating                      *
+       *                                                  *
+       *                                                  *
+       ****************************************************

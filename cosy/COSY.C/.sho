@@ -1,0 +1,27 @@
+
+
+                   *            SHOW            *
+
+
+                   The show command displays the current  status,
+                   the environment of COSY and the user's files.
+
+                   COMMANDS  :     SH:<par_name>
+
+                   <par_name>:     AL        (alphabet)
+                                   AS        (actual statistics)
+                                   FB        (flags and bounds)
+                                   FI        (files of mask *.rul)
+                                   FI\Al     (files\all works interactive)
+                                   FT        (family_tree\current_system)
+                                   FT\CR     (family_tree\current_system)
+                                   FT\GR     (family_tree\generated_system)
+                                   PR        (precedence)
+                                   RU        (rules\current_rules)
+                                   RU\CR     (rules\current_rules)
+                                   RU\GR     (rules\generated_rules)
+                                   RU\RT     (rules\rules_to_reduce)
+                                   RU\RR     (rules\reduced_rules)
+                                   RU\PR     (rules\postponed_rules)
+                                   ST        (strategies)
+                                   WO        (wellfounded_ordering)

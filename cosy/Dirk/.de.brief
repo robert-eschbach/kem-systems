@@ -1,0 +1,17 @@
+
+
+                   *         DELETE_NOTES       *
+
+
+                   Before a new completion run is started the last
+                   one that has been terminated can be deleted  so
+                   that unimportant runs do not necessarily affect
+                   protocols and statistics.
+
+                   COMMANDS :      DN    the last completion run is 
+                                         ignored
+
+                                  -DN    the last completion run is not
+                                         ignored
+
+                   DEFAULT  :     -DN

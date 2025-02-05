@@ -1,0 +1,265 @@
+
+R0 : 
+   1:        Aa --> *            2:        aA --> *         
+   3:        bB --> *            4:        Bb --> *         
+   5:      cABB --> *            6:      bbbb --> *         
+   7:     aabbA --> c         
+
+     0.367 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe B
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+   1:      ABBc --> *         
+
+     0.017 :: Test 2.4.8.1 mit Buchstabe A
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.017 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:  abbAABBa --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.433
+Anzahl der Daten     : 5  7  20000  2000  9  1  2000  16  25  
+
+     0.017 :: Test 2.4.9 mit B-Invers=b
+
+   1:       bbb --> B         
+
+     0.033 :: Test 2.4.9 mit c-Invers=ABB
+
+   1:       bba --> c         
+
+     0.000 :: Test 2.4.9 mit A-Invers=a
+
+   1:   abbAABB --> A         
+
+     0.017 :: Test 2.4.9 mit b-Invers=B
+     0.017 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      0.517
+Anzahl der Daten     : 5  7  20000  2000  18  3  2000  18  29  
+
+
+R1 : 
+   1:      ABBc --> *            2:       bbb --> B         
+   3:       bba --> c            4:   abbAABB --> A         
+   5:        Aa --> *            6:        aA --> *         
+   7:        bB --> *            8:        Bb --> *         
+   9:      cABB --> *           10:     aabbA --> c         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe B
+     0.033 :: Test 2.4.8.1 mit Buchstabe c
+     0.017 :: Test 2.4.8.1 mit Buchstabe A
+
+   1:      BBcA --> *         
+
+     0.050 :: Test 2.4.8.1 mit Buchstabe b
+     0.050 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:  bbAABBaa --> *            2:bbAABBBBca --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.683
+Anzahl der Daten     : 5  7  20000  2000  18  3  2000  25  38  
+
+     0.033 :: Test 2.4.9 mit B-Invers=b
+     0.067 :: Test 2.4.9 mit c-Invers=ABB
+     0.033 :: Test 2.4.9 mit A-Invers=a
+
+   1:   bbAABBa --> A            2: bbAABBBBc --> A         
+
+     0.017 :: Test 2.4.9 mit b-Invers=B
+     0.033 :: Test 2.4.9 mit a-Invers=A
+
+   1:       BBc --> a         
+
+
+
+verbrauchte CPU-Zeit :      0.867
+Anzahl der Daten     : 5  7  20000  2000  18  3  2000  27  41  
+
+
+R2 : 
+   1:   bbAABBa --> A            2:       BBc --> a         
+   3:       bbb --> B            4:       bba --> c         
+   5:   abbAABB --> A            6:        Aa --> *         
+   7:        aA --> *            8:        bB --> *         
+   9:        Bb --> *           10:      cABB --> *         
+  11:     aabbA --> c         
+
+     0.017 :: CPU-Zeit fuer Vorlauf
+     0.050 :: Test 2.4.8.1 mit Buchstabe B
+
+   1:      BcAB --> *         
+
+     0.033 :: Test 2.4.8.1 mit Buchstabe c
+     0.033 :: Test 2.4.8.1 mit Buchstabe A
+     0.100 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:  bcabbAAB --> *            2:      bcAb --> *         
+   3:  bAABBaab --> *         
+
+     0.067 :: Test 2.4.8.1 mit Buchstabe a
+
+
+verbrauchte CPU-Zeit :      1.167
+Anzahl der Daten     : 5  7  20000  2000  23  3  2000  28  43  
+
+     0.067 :: Test 2.4.9 mit B-Invers=b
+
+   1:   bAABBaa --> B         
+
+     0.150 :: Test 2.4.9 mit c-Invers=ABB
+
+   1:     BcAba --> c            2:     BcABc --> c         
+
+     0.050 :: Test 2.4.9 mit A-Invers=a
+     0.050 :: Test 2.4.9 mit b-Invers=B
+
+   1:       BcA --> b         
+
+     0.033 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      1.517
+Anzahl der Daten     : 5  7  20000  2000  32  3  2000  30  48  
+
+
+R3 : 
+   1:      bcAb --> *            2:  bcabbAAB --> *         
+   3:   bAABBaa --> B            4:       BcA --> b         
+   5:   bbAABBa --> A            6:       BBc --> a         
+   7:       bbb --> B            8:       bba --> c         
+   9:   abbAABB --> A           10:        Aa --> *         
+  11:        aA --> *           12:        bB --> *         
+  13:        Bb --> *           14:      cABB --> *         
+  15:     aabbA --> c         
+
+     0.017 :: CPU-Zeit fuer Vorlauf
+     0.233 :: Test 2.4.8.1 mit Buchstabe B
+
+   1:    cAbcAB --> *            2:AbbcAAABBaac --> *         
+   3:cAbbcAAABBaa --> *            4:  cAbbcAcA --> *         
+   5:      cAbb --> *            6:  AAABBaac --> *         
+   7:  cAAABBaa --> *            8:      cAcA --> *         
+
+     0.067 :: Test 2.4.8.1 mit Buchstabe c
+     0.050 :: Test 2.4.8.1 mit Buchstabe A
+     0.250 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:bbcAAABBaabb --> *            2:bcAAABBaacAb --> *         
+   3:bbcAAABBaacAcabbAA --> *            4:bbcAAABBaacAcAbb --> *         
+   5:bbcAAABBaacA --> *            6:bbcAAABBaaBcabbAAB --> *         
+   7:bbcAcabbAA --> *            8:  bbcAcAbb --> *         
+   9:      bbcA --> *           10:  AABBaabb --> *         
+  11:ABBaacAbbcAA --> *           12:AABBaacAbbcAcabbAA --> *         
+  13:AABBaacAbbcAcAbb --> *           14:AABBaacAbbcA --> *         
+  15:  ABBaacAA --> *           16:AABBaacAcabbAA --> *         
+  17:AABBaacAcAbb --> *           18:  AABBaacA --> *         
+  19:AABBaaBcabbAAB --> *           20:    cabbAA --> *         
+
+     0.117 :: Test 2.4.8.1 mit Buchstabe a
+
+
+verbrauchte CPU-Zeit :      2.250
+Anzahl der Daten     : 5  7  20000  2000  36  3  2000  41  86  
+
+     0.167 :: Test 2.4.9 mit B-Invers=b
+
+   1:bbcAAABBaab --> B            2:bbcAAABBaacAcabbAAB --> B         
+   3:bbcAAABBaacAcAb --> B            4:bbcAAABBaacAB --> B         
+   5:bbcAcabbAAB --> B            6:   bbcAcAb --> B         
+   7:     bbcAB --> B            8:   AABBaab --> B         
+   9:AABBaacAbbcAcabbAAB --> B           10:AABBaacAbbcAcAb --> B         
+  11:AABBaacAbbcAB --> B           12:AABBaacAcabbAAB --> B         
+  13:AABBaacAcAb --> B           14: AABBaacAB --> B         
+  15:   cabbAAB --> B           16:       cAb --> B         
+
+     0.967 :: Test 2.4.9 mit c-Invers=ABB
+
+   1:bcAAABBaaba --> c            2:bcAAABBaacAcabbAABa --> c         
+   3:bcAAABBaacAcAba --> c            4:bcAAABBaacABa --> c         
+   5:bcAAABBaaBc --> c            6:bcAcabbAABa --> c         
+   7:   bcAcAba --> c            8:     bcABa --> c         
+   9:     cAbbc --> c           10:cAbbcAAABBaabcAAABBaaba --> c         
+  11:cAbbcAAABBaabcAAABBaacAcabbAABa --> c           12:cAbbcAAABBaabcAAABBaacAcAba --> c         
+  13:cAbbcAAABBaabcAAABBaacABa --> c           14:cAbbcAAABBaabcAAABBaaBc --> c         
+  15:cAbbcAAABBaabcAcabbAABa --> c           16:cAbbcAAABBaabcAcAba --> c         
+  17:cAbbcAAABBaabcABa --> c           18:cAbbcAAABBaac --> c         
+  19:cAbbcAAABBaaBcabbAAbbcAAABBaaba --> c           20:cAbbcAAABBaaBcabbAAbbcAAABBaacAcabbAABa --> c         
+  21:cAbbcAAABBaaBcabbAAbbcAAABBaacAcAba --> c           22:cAbbcAAABBaaBcabbAAbbcAAABBaacABa --> c         
+  23:cAbbcAAABBaaBcabbAAbbcAAABBaaBc --> c           24:cAbbcAAABBaaBcabbAAbbcAcabbAABa --> c         
+  25:cAbbcAAABBaaBcabbAAbbcAcAba --> c           26:cAbbcAAABBaaBcabbAAbbcABa --> c         
+  27:cAbbcAAABBaaBcabbAAAABBaaba --> c           28:cAbbcAAABBaaBcabbAAAABBaacAbbcAcabbAABa --> c         
+  29:cAbbcAAABBaaBcabbAAAABBaacAbbcAcAba --> c           30:cAbbcAAABBaaBcabbAAAABBaacAbbcABa --> c         
+  31:cAbbcAAABBaaBcabbAAAABBaacAcabbAABa --> c           32:cAbbcAAABBaaBcabbAAAABBaacAcAba --> c         
+  33:cAbbcAAABBaaBcabbAAAABBaacABa --> c           34:cAbbcAAABBaaBcabbAAAABBaaBc --> c         
+  35:cAbbcAAABBaaBcabbAAcabbAABa --> c           36:cAbbcAAABBaaBcabbAAcAba --> c         
+  37:cAbbcAAABBaaBcabbAABa --> c           38:cAbbcAcAbcAAABBaaba --> c         
+  39:cAbbcAcAbcAAABBaacAcabbAABa --> c           40:cAbbcAcAbcAAABBaacAcAba --> c         
+  41:cAbbcAcAbcAAABBaacABa --> c           42:cAbbcAcAbcAAABBaaBc --> c         
+  43:cAbbcAcAbcAcabbAABa --> c           44:cAbbcAcAbcAcAba --> c         
+  45:cAbbcAcAbcABa --> c           46:cAAABBaabcAAABBaaba --> c         
+  47:cAAABBaabcAAABBaacAcabbAABa --> c           48:cAAABBaabcAAABBaacAcAba --> c         
+  49:cAAABBaabcAAABBaacABa --> c           50:cAAABBaabcAAABBaaBc --> c         
+  51:cAAABBaabcAcabbAABa --> c           52:cAAABBaabcAcAba --> c         
+  53:cAAABBaabcABa --> c           54: cAAABBaac --> c         
+  55:cAAABBaaBcabbAAbbcAAABBaaba --> c           56:cAAABBaaBcabbAAbbcAAABBaacAcabbAABa --> c         
+  57:cAAABBaaBcabbAAbbcAAABBaacAcAba --> c           58:cAAABBaaBcabbAAbbcAAABBaacABa --> c         
+  59:cAAABBaaBcabbAAbbcAAABBaaBc --> c           60:cAAABBaaBcabbAAbbcAcabbAABa --> c         
+  61:cAAABBaaBcabbAAbbcAcAba --> c           62:cAAABBaaBcabbAAbbcABa --> c         
+  63:cAAABBaaBcabbAAAABBaaba --> c           64:cAAABBaaBcabbAAAABBaacAbbcAcabbAABa --> c         
+  65:cAAABBaaBcabbAAAABBaacAbbcAcAba --> c           66:cAAABBaaBcabbAAAABBaacAbbcABa --> c         
+  67:cAAABBaaBcabbAAAABBaacAcabbAABa --> c           68:cAAABBaaBcabbAAAABBaacAcAba --> c         
+  69:cAAABBaaBcabbAAAABBaacABa --> c           70:cAAABBaaBcabbAAAABBaaBc --> c         
+  71:cAAABBaaBcabbAAcabbAABa --> c           72:cAAABBaaBcabbAAcAba --> c         
+  73:cAAABBaaBcabbAABa --> c           74:cAcAbcAAABBaaba --> c         
+  75:cAcAbcAAABBaacAcabbAABa --> c           76:cAcAbcAAABBaacAcAba --> c         
+  77:cAcAbcAAABBaacABa --> c           78:cAcAbcAAABBaaBc --> c         
+  79:cAcAbcAcabbAABa --> c           80:cAcAbcAcAba --> c         
+  81: cAcAbcABa --> c           82:BcabbAAbbcAAABBaaba --> c         
+  83:BcabbAAbbcAAABBaacAcabbAABa --> c           84:BcabbAAbbcAAABBaacAcAba --> c         
+  85:BcabbAAbbcAAABBaacABa --> c           86:BcabbAAbbcAAABBaaBc --> c         
+  87:BcabbAAbbcAcabbAABa --> c           88:BcabbAAbbcAcAba --> c         
+  89:BcabbAAbbcABa --> c           90:BcabbAAAABBaaba --> c         
+  91:BcabbAAAABBaacAbbcAcabbAABa --> c           92:BcabbAAAABBaacAbbcAcAba --> c         
+  93:BcabbAAAABBaacAbbcABa --> c           94:BcabbAAAABBaacAcabbAABa --> c         
+  95:BcabbAAAABBaacAcAba --> c           96:BcabbAAAABBaacABa --> c         
+  97:BcabbAAAABBaaBc --> c           98:BcabbAAcabbAABa --> c         
+  99:BcabbAAcAba --> c          100: BcabbAABa --> c         
+
+     0.450 :: Test 2.4.9 mit A-Invers=a
+     0.550 :: Test 2.4.9 mit b-Invers=B
+
+   1:cAbbcAAABBaab --> b            2:cAbbcAcabbAAB --> b         
+   3: cAbbcAcAb --> b            4:   cAbbcAB --> b         
+   5: cAAABBaab --> b            6: cAcabbAAB --> b         
+   7:     cAcAb --> b            8:       cAB --> b         
+
+     0.433 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      4.816
+Anzahl der Daten     : 5  7  20000  4000  73  3  4000  43  226  
+
+
+R4 : 
+   1:    AcacAA --> *            2:     AAcab --> B         
+   3:    AAcacA --> *            4:    AAcaBB --> *         
+   5:    AAAcac --> *            6:   BAAcaBc --> c         
+   7:     bAAca --> B            8:    cAAAca --> *         
+   9:     bbAAc --> A           10:       BBa --> c         
+  11:      cAcA --> *           12:      bbcA --> *         
+  13:    cabbAA --> *           14:       cAb --> B         
+  15:       cAB --> b           16:       BcA --> b         
+  17:       BBc --> a           18:       bbb --> B         
+  19:       bba --> c           20:   abbAABB --> A         
+  21:        Aa --> *           22:        aA --> *         
+  23:        bB --> *           24:        Bb --> *         
+  25:     aabbA --> c         
+
+     0.133 :: CPU-Zeit fuer Vorlauf

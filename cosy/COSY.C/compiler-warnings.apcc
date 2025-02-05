@@ -1,0 +1,3387 @@
+apcc -O5 -XT=ss20/712   -c ableitung.c 
+"ableitung.c", line 545: warning: parameter "LINK" was declared but never referenced
+     struct LOC_ableiten *LINK;
+                          ^
+
+"ableitung.c", line 565: warning: parameter "LINK" was declared but never referenced
+     struct LOC_ableiten *LINK;
+                          ^
+
+"ableitung.c", line 583: warning: parameter "LINK" was declared but never referenced
+     struct LOC_ableiten_1 *LINK;
+                            ^
+
+"ableitung.c", line 665: warning: parameter "LINK" was declared but never referenced
+     struct LOC_ableiten *LINK;
+                          ^
+
+"ableitung.c", line 1409: warning: parameter "LINK" was declared but never referenced
+     struct LOC_make_ftreematcher *LINK;
+                                   ^
+
+"ableitung.c", line 1531: warning: variable "help" was declared but never referenced
+     failure *help;   /* Hilfsvariable                         */
+              ^
+
+"ableitung.c", line 1781: warning: parameter "LINK" was declared but never referenced
+     struct LOC_ableiten_6 *LINK;
+                            ^
+
+"ableitung.c", line 1819: warning: parameter "LINK" was declared but never referenced
+     struct LOC_ableiten_6 *LINK;
+                            ^
+
+"ableitung.c", line 1943: warning: parameter "LINK" was declared but never referenced
+     struct LOC_aufbau *LINK;
+                        ^
+
+"ableitung.c", line 1994: warning: parameter "LINK" was declared but never referenced
+     struct LOC_aufbau *LINK;
+                        ^
+
+"ableitung.c", line 2235: warning: variable "set" was declared but never referenced
+     int set[LASTCH_x_x / 32 + 2];
+         ^
+
+"ableitung.c", line 2430: warning: variable "ghilf" was declared but never referenced
+     element_x_x *ghilf;   /* output-Funktion                       */
+                  ^
+
+"ableitung.c", line 2505: warning: parameter "maximum" was declared but never referenced
+     posint_x maximum;
+              ^
+
+"ableitung.c", line 2506: warning: parameter "LINK" was declared but never referenced
+     struct LOC_aufbau *LINK;
+                        ^
+
+"ableitung.c", line 2584: warning: variable "hilfm2" was declared but never referenced
+     matched_at *hilfm2;   /* Matchedliste M                        */
+                 ^
+
+"ableitung.c", line 2657: warning: variable "hilfm2" was declared but never referenced
+     matched_at *hilfm2;   /* Matchedliste M                        */
+                 ^
+
+"ableitung.c", line 1707: warning: potential uninitialized reference to "hilfm2" in func "tmatch"
+"ableitung.c", line 755: warning: potential uninitialized reference to "d" in func "ableiten_1mb"
+apcc -O5 -XT=ss20/712   -c criteria.c 
+"criteria.c", line 150: warning: parameter "len" was declared but never referenced
+     int len;
+         ^
+
+"criteria.c", line 373: warning: parameter "len" was declared but never referenced
+     int len;
+         ^
+
+"criteria.c", line 673: warning: parameter "len" was declared but never referenced
+     int len;
+         ^
+
+"criteria.c", line 359: warning: potential uninitialized reference to "result" in func "criteria_mod"
+"criteria.c", line 660: warning: potential uninitialized reference to "result" in func "criteria_kb_overlap"
+"criteria.c", line 935: warning: potential uninitialized reference to "result" in func "criteria_kb_in"
+apcc -O5 -XT=ss20/712   -c critwords.c 
+"critwords.c", line 79: warning: parameter "LINK" was declared but never referenced
+     struct LOC_insert_crit_word *LINK;
+                                  ^
+
+"critwords.c", line 136: warning: parameter "LINK" was declared but never referenced
+     struct LOC_insert_crit_word *LINK;
+                                  ^
+
+"critwords.c", line 369: warning: parameter "crit_words" was declared but never referenced
+     list_of_crit_words **crit_words;
+                          ^
+
+"critwords.c", line 446: warning: parameter "crit_words" was declared but never referenced
+     list_of_crit_words **crit_words;
+                          ^
+
+"critwords.c", line 603: warning: parameter "count" was declared but never referenced
+     int *count;
+          ^
+
+"critwords.c", line 604: warning: parameter "equal" was declared but never referenced
+     boolean equal;
+             ^
+
+"critwords.c", line 608: warning: parameter "plus_overlap" was declared but never referenced
+     int *plus_overlap;
+          ^
+
+"critwords.c", line 653: warning: variable "times" was set but never used
+     integer times;
+             ^
+
+"critwords.c", line 913: warning: potential uninitialized reference to "compare1" in func "generate_all_overlap"
+apcc -O5 -XT=ss20/712   -c faktor.c 
+"faktor.c", line 1128: warning: potential uninitialized reference to "hilf" in func "maxl_nach_maxfl"
+"faktor.c", line 1289: warning: potential uninitialized reference to "hilf.7" in func "fakt_rules"
+"faktor.c", line 1289: warning: potential uninitialized reference to "hilf.9" in func "fakt_rules"
+"faktor.c", line 1404: warning: potential uninitialized reference to "hilf" in func "vergl_faktoren"
+"faktor.c", line 2238: warning: potential uninitialized reference to "ende1" in func "bearbeite_a_regel"
+"faktor.c", line 2238: warning: potential uninitialized reference to "ende2" in func "bearbeite_a_regel"
+"faktor.c", line 2314: warning: potential uninitialized reference to "ende1" in func "untersuche_regel"
+"faktor.c", line 2314: warning: potential uninitialized reference to "ende2" in func "untersuche_regel"
+"faktor.c", line 1617: warning: potential uninitialized reference to "hilf.27" in func "comp_fakt_strukt"
+"faktor.c", line 1617: warning: potential uninitialized reference to "hilf.29" in func "comp_fakt_strukt"
+"faktor.c", line 1617: warning: potential uninitialized reference to "hilf.35" in func "comp_fakt_strukt"
+"faktor.c", line 1617: warning: potential uninitialized reference to "hilf.37" in func "comp_fakt_strukt"
+"faktor.c", line 2630: warning: potential uninitialized reference to "ende1.53" in func "vgl_faktoren"
+"faktor.c", line 2630: warning: potential uninitialized reference to "ende2.53" in func "vgl_faktoren"
+"faktor.c", line 2630: warning: potential uninitialized reference to "ende1.59" in func "vgl_faktoren"
+"faktor.c", line 2630: warning: potential uninitialized reference to "ende2.59" in func "vgl_faktoren"
+"faktor.c", line 2968: warning: potential uninitialized reference to "hilf.65" in func "comp_fakt"
+"faktor.c", line 2968: warning: potential uninitialized reference to "hilf.67" in func "comp_fakt"
+"faktor.c", line 2968: warning: potential uninitialized reference to "hilf.73" in func "comp_fakt"
+"faktor.c", line 2968: warning: potential uninitialized reference to "hilf.75" in func "comp_fakt"
+apcc -O5 -XT=ss20/712   -c handle_tietze.c 
+"handle_tietze.c", line 196: warning: variable "set" was declared but never referenced
+     type_of_sigma set;
+                   ^
+
+apcc -O5 -XT=ss20/712   -c hauptprogramm.c 
+apcc -O5 -XT=ss20/712   -c help.c 
+apcc -O5 -XT=ss20/712   -c hypo_gen.c 
+"hypo_gen.c", line 1154: warning: variable "a" was set but never used
+     vektor a;
+            ^
+
+"hypo_gen.c", line 490: warning: potential uninitialized reference to "h_nr" in func "scan_function_type"
+"hypo_gen.c", line 645: warning: potential uninitialized reference to "x2" in func "zwei_punkte_gleichung"
+"hypo_gen.c", line 645: warning: potential uninitialized reference to "y2" in func "zwei_punkte_gleichung"
+"hypo_gen.c", line 1631: warning: potential uninitialized reference to "h_nr1" in func "make_args"
+"hypo_gen.c", line 1631: warning: potential uninitialized reference to "h_nr2" in func "make_args"
+"hypo_gen.c", line 934: warning: potential uninitialized reference to "r" in func "loese_lgs"
+"hypo_gen.c", line 934: warning: potential uninitialized reference to "c" in func "loese_lgs"
+"hypo_gen.c", line 2505: warning: potential uninitialized reference to "h_nr.67" in func "generate_hypothesis"
+apcc -O5 -XT=ss20/712   -c inout.c 
+"inout.c", line 1690: warning: parameter "LINK" was declared but never referenced
+     struct LOC_print_ordering *LINK;
+                                ^
+
+"inout.c", line 1692: warning: variable "result" was declared but never referenced
+     boolean result;
+             ^
+
+"inout.c", line 1810: warning: variable "function_g" was set but never used
+     g_type function_g;
+            ^
+
+"inout.c", line 2352: warning: variable "name" was set but never used
+     f_n_type name;
+              ^
+
+"inout.c", line 2353: warning: variable "def_name" was set but never used
+     f_n_type def_name;
+              ^
+
+"inout.c", line 2355: warning: variable "j" was declared but never referenced
+     integer j;
+             ^
+
+"inout.c", line 2357: warning: variable "status" was declared but never referenced
+     integer status;
+             ^
+
+"inout.c", line 2405: warning: parameter "pairs" was declared but never referenced
+     list_of_crit_words *pairs;
+                         ^
+
+"inout.c", line 2796: warning: parameter "stat_par" was declared but never referenced
+     statistic_params stat_par;
+                      ^
+
+"inout.c", line 2822: warning: parameter "stat_par" was declared but never referenced
+     statistic_params stat_par;
+                      ^
+
+"inout.c", line 2886: warning: parameter "stat_par" was declared but never referenced
+     statistic_params stat_par;
+                      ^
+
+apcc -O5 -XT=ss20/712   -c ip_handling.c 
+"ip_handling.c", line 461: warning: parameter "ord_type" was declared but never referenced
+     int ord_type;
+         ^
+
+apcc -O5 -XT=ss20/712   -c knuthbend.c 
+"knuthbend.c", line 132: warning: parameter "ord_type" was declared but never referenced
+     int ord_type;
+         ^
+
+"knuthbend.c", line 159: warning: variable "function_g" was set but never used
+     g_type function_g;
+            ^
+
+"knuthbend.c", line 349: warning: variable "status" was set but never used
+     int status;
+         ^
+
+"knuthbend.c", line 533: warning: variable "with" was set but never used
+     statistic_params *with;
+                       ^
+
+"knuthbend.c", line 701: warning: parameter "wo" was declared but never referenced
+     int wo;
+         ^
+
+"knuthbend.c", line 1122: warning: variable "with" was set but never used
+     statistic_params *with;
+                       ^
+
+"knuthbend.c", line 2065: warning: parameter "LINK" was declared but never referenced
+     struct LOC_select_norms *LINK;
+                              ^
+
+"knuthbend.c", line 2326: warning: variable "with" was set but never used
+     statistic_params *with;
+                       ^
+
+"knuthbend.c", line 2471: warning: parameter "method" was declared but never referenced
+     int method;
+         ^
+
+"knuthbend.c", line 2513: warning: variable "with" was set but never used
+     statistic_params *with;
+                       ^
+
+"knuthbend.c", line 2596: warning: parameter "method" was declared but never referenced
+     int method;
+         ^
+
+"knuthbend.c", line 2643: warning: variable "with" was set but never used
+     statistic_params *with;
+                       ^
+
+"knuthbend.c", line 4553: warning: parameter "ready1" was declared but never referenced
+     boolean *ready1;
+              ^
+
+"knuthbend.c", line 4554: warning: parameter "ready2" was declared but never referenced
+     boolean *ready2;
+              ^
+
+"knuthbend.c", line 4555: warning: parameter "change" was declared but never referenced
+     boolean change;
+             ^
+
+"knuthbend.c", line 4868: warning: variable "pt1" was declared but never referenced
+     regelmenge *pt1;
+                 ^
+
+"knuthbend.c", line 4874: warning: variable "modified" was declared but never referenced
+     boolean modified;
+             ^
+
+"knuthbend.c", line 6199: warning: variable "count2" was declared but never referenced
+     integer count2;
+             ^
+
+"knuthbend.c", line 6772: warning: variable "pairs2" was declared but never referenced
+     regelmenge *pairs2;   /* Listenkoepfe fuer kritische Paare */
+                 ^
+
+"knuthbend.c", line 6773: warning: variable "answer" was declared but never referenced
+     char answer;   /* Benutzerantwort    */
+          ^
+
+"knuthbend.c", line 6779: warning: variable "count2" was declared but never referenced
+     integer count2;   /* Zaehler fuer kritische Paare    */
+             ^
+
+"knuthbend.c", line 5310: warning: potential uninitialized reference to "swapped" in func "mod_rules1"
+"knuthbend.c", line 3992: warning: potential uninitialized reference to "swapped" in func "anpassen"
+apcc -O5 -XT=ss20/712   -c kommando.c 
+"kommando.c", line 428: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 429: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 430: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : GET_RULES                 /*/
+                                                                           ^
+
+"kommando.c", line 431: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 432: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 433: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 434: warning: nested comment is not allowed
+     /*/      -val. : alphabet, rules                                      /*/
+                                                                           ^
+
+"kommando.c", line 435: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 436: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 437: warning: nested comment is not allowed
+     /*/ description :  CHECK_ALPHABET = false  <==>  im r-Bereich eines   /*/
+                                                                           ^
+
+"kommando.c", line 438: warning: nested comment is not allowed
+     /*/ -----------    Listenelements von 'rules' tritt ein Zeichen auf,  /*/
+                                                                           ^
+
+"kommando.c", line 439: warning: nested comment is not allowed
+     /*/                das nicht Element von 'alphabet' ist.              /*/
+                                                                           ^
+
+"kommando.c", line 440: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 441: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 425: warning: parameter "LINK" was declared but never referenced
+     struct LOC_get_command *LINK;
+                             ^
+
+"kommando.c", line 477: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 478: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 479: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : GET_RULES                 /*/
+                                                                           ^
+
+"kommando.c", line 480: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 481: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 482: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 483: warning: nested comment is not allowed
+     /*/      -val. :   rules                                              /*/
+                                                                           ^
+
+"kommando.c", line 484: warning: nested comment is not allowed
+     /*/      -glob.:   akt_alphabet                                       /*/
+                                                                           ^
+
+"kommando.c", line 485: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 486: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 487: warning: nested comment is not allowed
+     /*/ description :  Diese Prozedur aktualisiert die                    /*/
+                                                                           ^
+
+"kommando.c", line 488: warning: nested comment is not allowed
+     /*/ -----------    'akt_alphabet' - Menge.                            /*/
+                                                                           ^
+
+"kommando.c", line 489: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 490: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 493: warning: variable "set" was declared but never referenced
+     int set[9];
+         ^
+
+"kommando.c", line 528: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 529: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 530: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : GET_RULES                 /*/
+                                                                           ^
+
+"kommando.c", line 531: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 532: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 533: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 534: warning: nested comment is not allowed
+     /*/      -ref. : word, rest, error                                    /*/
+                                                                           ^
+
+"kommando.c", line 535: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 536: warning: nested comment is not allowed
+     /*/      -val. : seperator                                            /*/
+                                                                           ^
+
+"kommando.c", line 537: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 538: warning: nested comment is not allowed
+     /*/     -glob. : infile                                               /*/
+                                                                           ^
+
+"kommando.c", line 539: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 540: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 541: warning: nested comment is not allowed
+     /*/ description :  BUILD_RULE liest von 'infile' solange Zeichen      /*/
+                                                                           ^
+
+"kommando.c", line 542: warning: nested comment is not allowed
+     /*/ -----------    zeilenweise ein bis 'seperator' gefunden oder eof  /*/
+                                                                           ^
+
+"kommando.c", line 543: warning: nested comment is not allowed
+     /*/                erreicht ist.                                      /*/
+                                                                           ^
+
+"kommando.c", line 544: warning: nested comment is not allowed
+     /*/                error = true  <==>  kein 'seperator' gefunden      /*/
+                                                                           ^
+
+"kommando.c", line 545: warning: nested comment is not allowed
+     /*/                'word' wird durch Konkatenation von 'rest' und den /*/
+                                                                           ^
+
+"kommando.c", line 546: warning: nested comment is not allowed
+     /*/                bis zum 'seperator' eingelesenen, von Blank ver-   /*/
+                                                                           ^
+
+"kommando.c", line 547: warning: nested comment is not allowed
+     /*/                schiedenen, Zeichen aufgebaut.                     /*/
+                                                                           ^
+
+"kommando.c", line 548: warning: nested comment is not allowed
+     /*/                'rest' ergibt sich aus den uebrig eingelesenen     /*/
+                                                                           ^
+
+"kommando.c", line 549: warning: nested comment is not allowed
+     /*/                Zeichen.                                           /*/
+                                                                           ^
+
+"kommando.c", line 550: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 551: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 830: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 831: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 832: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 833: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 834: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 835: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 836: warning: nested comment is not allowed
+     /*/      -ref. : ready, exit, terminal, interrupted                   /*/
+                                                                           ^
+
+"kommando.c", line 837: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 838: warning: nested comment is not allowed
+     /*/     -glob. : maxleng, infile, f_name                              /*/
+                                                                           ^
+
+"kommando.c", line 839: warning: nested comment is not allowed
+     /*/              STANDARDIZE_INPUT                                    /*/
+                                                                           ^
+
+"kommando.c", line 840: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 841: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 842: warning: nested comment is not allowed
+     /*/ description : GET_FILE oeffnet und liest zeilenweise die Datei    /*/
+                                                                           ^
+
+"kommando.c", line 843: warning: nested comment is not allowed
+     /*/ -----------   'infile'.                                           /*/
+                                                                           ^
+
+"kommando.c", line 844: warning: nested comment is not allowed
+     /*/               Die Eingaben werden gescanned und interpretiert.    /*/
+                                                                           ^
+
+"kommando.c", line 845: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 846: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 847: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 921: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 941: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 942: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 943: warning: nested comment is not allowed
+     /*/ level : 2                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 944: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 945: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 946: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 947: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 948: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 949: warning: nested comment is not allowed
+     /*/      -val. : ini, length, letter                                  /*/
+                                                                           ^
+
+"kommando.c", line 950: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 951: warning: nested comment is not allowed
+     /*/     -glob. : PRINT_ERROR                                          /*/
+                                                                           ^
+
+"kommando.c", line 952: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 953: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 954: warning: nested comment is not allowed
+     /*/ description : SCAN_NEW sucht in 'ini' ab der Position 'pos' nach  /*/
+                                                                           ^
+
+"kommando.c", line 955: warning: nested comment is not allowed
+     /*/ -----------   dem ersten Vorkommen von 'letter'.                  /*/
+                                                                           ^
+
+"kommando.c", line 956: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 957: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 958: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 981: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 982: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 983: warning: nested comment is not allowed
+     /*/ level : 2                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 984: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 985: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 986: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 987: warning: nested comment is not allowed
+     /*/      -ref. : pos, ok                                              /*/
+                                                                           ^
+
+"kommando.c", line 988: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 989: warning: nested comment is not allowed
+     /*/      -val. : ini, length, boolparam                               /*/
+                                                                           ^
+
+"kommando.c", line 990: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 991: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 992: warning: nested comment is not allowed
+     /*/ description : SCAN_END scanned 'ini' ab der Position 'pos'        /*/
+                                                                           ^
+
+"kommando.c", line 993: warning: nested comment is not allowed
+     /*/ -----------   in Abhaengigkeit von 'boolparam' bis zum naechsten  /*/
+                                                                           ^
+
+"kommando.c", line 994: warning: nested comment is not allowed
+     /*/               Vorkommen von ';' bzw. '.' und merkt sich evtl.     /*/
+                                                                           ^
+
+"kommando.c", line 995: warning: nested comment is not allowed
+     /*/               Fehler in 'ok'.                                     /*/
+                                                                           ^
+
+"kommando.c", line 996: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 997: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 998: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 978: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 1023: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 1057: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 1082: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 1207: warning: parameter "LINK" was declared but never referenced
+     struct LOC_put_file *LINK;
+                          ^
+
+"kommando.c", line 1238: warning: parameter "LINK" was declared but never referenced
+     struct LOC_put_file *LINK;
+                          ^
+
+"kommando.c", line 1701: warning: parameter "LINK" was declared but never referenced
+     struct LOC_put_file *LINK;
+                          ^
+
+"kommando.c", line 1772: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 1773: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1774: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 1775: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1776: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 1777: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 1778: warning: nested comment is not allowed
+     /*/      -val. : set_of_rules                                         /*/
+                                                                           ^
+
+"kommando.c", line 1779: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1780: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 1781: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1782: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1783: warning: nested comment is not allowed
+     /*/ description : PUT_FILE legt die aktuelle Umgebung auf die Datei   /*/
+                                                                           ^
+
+"kommando.c", line 1784: warning: nested comment is not allowed
+     /*/ -----------   'outfile' ab.                                       /*/
+                                                                           ^
+
+"kommando.c", line 1785: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1786: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1787: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 1912: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 1913: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1914: warning: nested comment is not allowed
+     /*/ level : 0                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 1915: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1916: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 1917: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 1918: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 1919: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1920: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 1921: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1922: warning: nested comment is not allowed
+     /*/     -glob. : strategy                                             /*/
+                                                                           ^
+
+"kommando.c", line 1923: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 1924: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1925: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1926: warning: nested comment is not allowed
+     /*/ description : SCAN_STRAT scanned und interpretiert aus 'ini' ab   /*/
+                                                                           ^
+
+"kommando.c", line 1927: warning: nested comment is not allowed
+     /*/ -----------   der Position 'pos' die Vervollstaendigungsstrategie /*/
+                                                                           ^
+
+"kommando.c", line 1928: warning: nested comment is not allowed
+     /*/               'strategy'.                                         /*/
+                                                                           ^
+
+"kommando.c", line 1929: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1930: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 1931: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2034: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2035: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2036: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2037: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2038: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2039: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2040: warning: nested comment is not allowed
+     /*/      -ref. : pos, number, ok                                      /*/
+                                                                           ^
+
+"kommando.c", line 2041: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2042: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 2043: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2044: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2045: warning: nested comment is not allowed
+     /*/ description : SCAN_NUMBER scanned und interpretiert aus 'ini' ab  /*/
+                                                                           ^
+
+"kommando.c", line 2046: warning: nested comment is not allowed
+     /*/ -----------   der Position 'pos' eine Integer-Zahl.               /*/
+                                                                           ^
+
+"kommando.c", line 2047: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2048: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2049: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2031: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 2109: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2110: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2111: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2112: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2113: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2114: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2115: warning: nested comment is not allowed
+     /*/      -ref. : pos, number, ok                                      /*/
+                                                                           ^
+
+"kommando.c", line 2116: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2117: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 2118: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2119: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2120: warning: nested comment is not allowed
+     /*/ description : SCAN_ALL_NUMBERS scanned und interpretiert aus      /*/
+                                                                           ^
+
+"kommando.c", line 2121: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' eine oder mehrere       /*/
+                                                                           ^
+
+"kommando.c", line 2122: warning: nested comment is not allowed
+     /*/               (durch Komma getrennte) Integer-Zahlen.             /*/
+                                                                           ^
+
+"kommando.c", line 2123: warning: nested comment is not allowed
+     /*/               Erweiterung: i1-i2                                  /*/
+                                                                           ^
+
+"kommando.c", line 2124: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2125: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2106: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 2224: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2225: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2226: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2227: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2228: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2229: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2230: warning: nested comment is not allowed
+     /*/      -ref. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2231: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2232: warning: nested comment is not allowed
+     /*/      -val. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2233: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2234: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2235: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2236: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2237: warning: nested comment is not allowed
+     /*/ description :                                                     /*/
+                                                                           ^
+
+"kommando.c", line 2238: warning: nested comment is not allowed
+     /*/ -----------                                                       /*/
+                                                                           ^
+
+"kommando.c", line 2239: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2240: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2241: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2250: warning: variable "set" was declared but never referenced
+     int set[9];
+         ^
+
+"kommando.c", line 2334: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2335: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2336: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2337: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2338: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2339: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2340: warning: nested comment is not allowed
+     /*/      -ref. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2341: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2342: warning: nested comment is not allowed
+     /*/      -val. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2343: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2344: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2345: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2346: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2347: warning: nested comment is not allowed
+     /*/ description :                                                     /*/
+                                                                           ^
+
+"kommando.c", line 2348: warning: nested comment is not allowed
+     /*/ -----------                                                       /*/
+                                                                           ^
+
+"kommando.c", line 2349: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2350: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2351: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2360: warning: variable "set" was declared but never referenced
+     int set[9];
+         ^
+
+"kommando.c", line 2448: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2449: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2450: warning: nested comment is not allowed
+     /*/ level : 2                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2451: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2452: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2453: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2454: warning: nested comment is not allowed
+     /*/      -ref. : alphabet                                             /*/
+                                                                           ^
+
+"kommando.c", line 2455: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2456: warning: nested comment is not allowed
+     /*/      -val. : terminal                                             /*/
+                                                                           ^
+
+"kommando.c", line 2457: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2458: warning: nested comment is not allowed
+     /*/     -glob. : alpha, input, infile,                                /*/
+                                                                           ^
+
+"kommando.c", line 2459: warning: nested comment is not allowed
+     /*/              CUT_BLANKS                                           /*/
+                                                                           ^
+
+"kommando.c", line 2460: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2461: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2462: warning: nested comment is not allowed
+     /*/ description : GET_ALPHABET liest in Abhaengigkeit von 'terminal'  /*/
+                                                                           ^
+
+"kommando.c", line 2463: warning: nested comment is not allowed
+     /*/ -----------   ein neues alphabet von 'input' oder 'infile' ein.   /*/
+                                                                           ^
+
+"kommando.c", line 2464: warning: nested comment is not allowed
+     /*/               Blanks werden dabei ueberlesen.                     /*/
+                                                                           ^
+
+"kommando.c", line 2465: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2466: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2471: warning: variable "set" was declared but never referenced
+     type_of_sigma set;
+                   ^
+
+"kommando.c", line 2560: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2561: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2562: warning: nested comment is not allowed
+     /*/ level : 2                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2563: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2564: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2565: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2566: warning: nested comment is not allowed
+     /*/      -ref. : alphabet                                             /*/
+                                                                           ^
+
+"kommando.c", line 2567: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2568: warning: nested comment is not allowed
+     /*/      -val. : terminal                                             /*/
+                                                                           ^
+
+"kommando.c", line 2569: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2570: warning: nested comment is not allowed
+     /*/     -glob. : alpha, input, infile,                                /*/
+                                                                           ^
+
+"kommando.c", line 2571: warning: nested comment is not allowed
+     /*/              CUT_BLANKS                                           /*/
+                                                                           ^
+
+"kommando.c", line 2572: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2573: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2574: warning: nested comment is not allowed
+     /*/ description : GET_ALPHABET liest in Abhaengigkeit von 'terminal'  /*/
+                                                                           ^
+
+"kommando.c", line 2575: warning: nested comment is not allowed
+     /*/ -----------   ein neues alphabet von 'input' oder 'infile' ein.   /*/
+                                                                           ^
+
+"kommando.c", line 2576: warning: nested comment is not allowed
+     /*/               Blanks werden dabei ueberlesen.                     /*/
+                                                                           ^
+
+"kommando.c", line 2577: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2578: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2579: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2685: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2686: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2687: warning: nested comment is not allowed
+     /*/ level : 2                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2688: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2689: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2690: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2691: warning: nested comment is not allowed
+     /*/      -ref. : alphabet                                             /*/
+                                                                           ^
+
+"kommando.c", line 2692: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2693: warning: nested comment is not allowed
+     /*/      -val. : terminal                                             /*/
+                                                                           ^
+
+"kommando.c", line 2694: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2695: warning: nested comment is not allowed
+     /*/     -glob. : alpha, input, infile,                                /*/
+                                                                           ^
+
+"kommando.c", line 2696: warning: nested comment is not allowed
+     /*/              CUT_BLANKS                                           /*/
+                                                                           ^
+
+"kommando.c", line 2697: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2698: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2699: warning: nested comment is not allowed
+     /*/ description : GET_RL_STATUS liest in Abhaengigkeit von 'terminal' /*/
+                                                                           ^
+
+"kommando.c", line 2700: warning: nested comment is not allowed
+     /*/ -----------   einen neuen rl_Status von 'input' oder 'infile' ein./*/
+                                                                           ^
+
+"kommando.c", line 2701: warning: nested comment is not allowed
+     /*/               Blanks werden dabei ueberlesen.                     /*/
+                                                                           ^
+
+"kommando.c", line 2702: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2703: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2714: warning: variable "set" was declared but never referenced
+     type_of_sigma set;
+                   ^
+
+"kommando.c", line 2863: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 2864: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2865: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 2866: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2867: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 2868: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 2869: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 2870: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2871: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 2872: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2873: warning: nested comment is not allowed
+     /*/     -glob. : alpha, alphabet                                      /*/
+                                                                           ^
+
+"kommando.c", line 2874: warning: nested comment is not allowed
+     /*/              SCAN_NEW, SCAN_END, GET_ALPHABET                     /*/
+                                                                           ^
+
+"kommando.c", line 2875: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2876: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2877: warning: nested comment is not allowed
+     /*/ description : SCAN_ALP scanned und interpretiert aus 'ini' ab der /*/
+                                                                           ^
+
+"kommando.c", line 2878: warning: nested comment is not allowed
+     /*/ -----------   Position 'pos' den Alphabet-Typ.                    /*/
+                                                                           ^
+
+"kommando.c", line 2879: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2880: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 2881: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3044: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3045: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3046: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 3047: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3048: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3049: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3050: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3051: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3052: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3053: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3054: warning: nested comment is not allowed
+     /*/     -glob. : alpha, alphabet                                      /*/
+                                                                           ^
+
+"kommando.c", line 3055: warning: nested comment is not allowed
+     /*/              SCAN_NEW, SCAN_END, GET_ALPHABET                     /*/
+                                                                           ^
+
+"kommando.c", line 3056: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3057: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3058: warning: nested comment is not allowed
+     /*/ description : SCAN_PRECEDENCE scanned und interpretiert aus 'ini' /*/
+                                                                           ^
+
+"kommando.c", line 3059: warning: nested comment is not allowed
+     /*/ -----------   ab der Position 'pos' den Vorordnung-Typ.           /*/
+                                                                           ^
+
+"kommando.c", line 3060: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3061: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3062: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3146: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3147: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3148: warning: nested comment is not allowed
+     /*/ level : 0                   called_by :                           /*/
+                                                                           ^
+
+"kommando.c", line 3149: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3150: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3151: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3152: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3153: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3154: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3155: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3156: warning: nested comment is not allowed
+     /*/     -glob. : alpha, alphabet                                      /*/
+                                                                           ^
+
+"kommando.c", line 3157: warning: nested comment is not allowed
+     /*/              SCAN_NEW, SCAN_END, GET_ALPHABET                     /*/
+                                                                           ^
+
+"kommando.c", line 3158: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3159: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3160: warning: nested comment is not allowed
+     /*/ description : SCAN_RL_STATUS scanned und interpretiert aus 'ini'  /*/
+                                                                           ^
+
+"kommando.c", line 3161: warning: nested comment is not allowed
+     /*/ -----------   ab der Position 'pos' den rl_status-Typ.            /*/
+                                                                           ^
+
+"kommando.c", line 3162: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3163: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3164: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3237: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3238: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3239: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN_TIETZE_TRANSF        /*/
+                                                                           ^
+
+"kommando.c", line 3240: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3241: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3242: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3243: warning: nested comment is not allowed
+     /*/      -ref. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3244: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3245: warning: nested comment is not allowed
+     /*/      -val. : ersetze, durch richtung                              /*/
+                                                                           ^
+
+"kommando.c", line 3246: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3247: warning: nested comment is not allowed
+     /*/     -glob. : set_of_rules                                         /*/
+                                                                           ^
+
+"kommando.c", line 3248: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3249: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3250: warning: nested comment is not allowed
+     /*/ description : exec_tietze_trans fuehrt die Tietze-Transf durch.   /*/
+                                                                           ^
+
+"kommando.c", line 3251: warning: nested comment is not allowed
+     /*/ -----------   In set_of_rules wird jedes Vorkommen von ersetze    /*/
+                                                                           ^
+
+"kommando.c", line 3252: warning: nested comment is not allowed
+     /*/               durch durch ersetzt. Ist richtung=1, geschieht dies /*/
+                                                                           ^
+
+"kommando.c", line 3253: warning: nested comment is not allowed
+     /*/               von links nach rechts, sonst umgekehrt.             /*/
+                                                                           ^
+
+"kommando.c", line 3254: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3255: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3346: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3347: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3348: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 3349: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3350: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3351: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3352: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3353: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3354: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3355: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3356: warning: nested comment is not allowed
+     /*/     -glob. : SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 3357: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3358: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3359: warning: nested comment is not allowed
+     /*/ description : SCAN_TIETZE_TRANSF scanned und interpretiert aus    /*/
+                                                                           ^
+
+"kommando.c", line 3360: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' die Tietze-Transf. und  /*/
+                                                                           ^
+
+"kommando.c", line 3361: warning: nested comment is not allowed
+     /*/               fuehrt sie aus.                                     /*/
+                                                                           ^
+
+"kommando.c", line 3362: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3363: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3364: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3379: warning: variable "set" was declared but never referenced
+     int set[9];
+         ^
+
+"kommando.c", line 3545: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3546: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3547: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 3548: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3549: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3550: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3551: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3552: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3553: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3554: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3555: warning: nested comment is not allowed
+     /*/     -glob. : SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 3556: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3557: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3558: warning: nested comment is not allowed
+     /*/ description : SCAN_TAKE_RULES                                     /*/
+                                                                           ^
+
+"kommando.c", line 3559: warning: nested comment is not allowed
+     /*/ -----------                                                       /*/
+                                                                           ^
+
+"kommando.c", line 3560: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3561: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3562: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3563: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3643: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3644: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3645: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 3646: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3647: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3648: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3649: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3650: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3651: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3652: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3653: warning: nested comment is not allowed
+     /*/     -glob. : reduce_strategy                                      /*/
+                                                                           ^
+
+"kommando.c", line 3654: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 3655: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3656: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3657: warning: nested comment is not allowed
+     /*/ description : SCAN_RED_STRAT scanned und interpretiert aus 'ini'  /*/
+                                                                           ^
+
+"kommando.c", line 3658: warning: nested comment is not allowed
+     /*/ -----------   ab der Position 'pos' die Reduktionsstrategie       /*/
+                                                                           ^
+
+"kommando.c", line 3659: warning: nested comment is not allowed
+     /*/               'reduce_strategy'.                                  /*/
+                                                                           ^
+
+"kommando.c", line 3660: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3661: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3662: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3757: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3758: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3759: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 3760: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3761: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3762: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3763: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3764: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3765: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3766: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3767: warning: nested comment is not allowed
+     /*/     -glob. : reduce_strategy                                      /*/
+                                                                           ^
+
+"kommando.c", line 3768: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 3769: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3770: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3771: warning: nested comment is not allowed
+     /*/ description : SCAN_RED_STRAT scanned und interpretiert aus 'ini'  /*/
+                                                                           ^
+
+"kommando.c", line 3772: warning: nested comment is not allowed
+     /*/ -----------   ab der Position 'pos' die Reduktionsstrategie       /*/
+                                                                           ^
+
+"kommando.c", line 3773: warning: nested comment is not allowed
+     /*/               'reduce_strategy'.                                  /*/
+                                                                           ^
+
+"kommando.c", line 3774: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3775: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3776: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3913: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3914: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3915: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 3916: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3917: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3918: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3919: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 3920: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3921: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 3922: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3923: warning: nested comment is not allowed
+     /*/     -glob. : pair_strategy                                        /*/
+                                                                           ^
+
+"kommando.c", line 3924: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 3925: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3926: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3927: warning: nested comment is not allowed
+     /*/ description : SCAN_PAIR_STRAT scanned und interpretiert aus 'ini' /*/
+                                                                           ^
+
+"kommando.c", line 3928: warning: nested comment is not allowed
+     /*/ -----------   ab der Position 'pos' die Startegie 'pair_strategy',/*/
+                                                                           ^
+
+"kommando.c", line 3929: warning: nested comment is not allowed
+     /*/               die die Reihenfolge der Bearbeitung der kritischen  /*/
+                                                                           ^
+
+"kommando.c", line 3930: warning: nested comment is not allowed
+     /*/               Paare bestimmt.                                     /*/
+                                                                           ^
+
+"kommando.c", line 3931: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3932: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3987: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 3988: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3989: warning: nested comment is not allowed
+     /*/ level : 3                   called_by : SCAN_PAIR_CRITERIA        /*/
+                                                                           ^
+
+"kommando.c", line 3990: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3991: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3992: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 3993: warning: nested comment is not allowed
+     /*/      -ref. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3994: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3995: warning: nested comment is not allowed
+     /*/      -val. : crit1,crit2                                          /*/
+                                                                           ^
+
+"kommando.c", line 3996: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3997: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 3998: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 3999: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4000: warning: nested comment is not allowed
+     /*/ description :                                                     /*/
+                                                                           ^
+
+"kommando.c", line 4001: warning: nested comment is not allowed
+     /*/ -----------                                                       /*/
+                                                                           ^
+
+"kommando.c", line 4002: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4003: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4055: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4056: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4057: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4058: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4059: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4060: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4061: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4062: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4063: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4064: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4065: warning: nested comment is not allowed
+     /*/     -glob. : pair_strategy                                        /*/
+                                                                           ^
+
+"kommando.c", line 4066: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4067: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4068: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4069: warning: nested comment is not allowed
+     /*/ description : SCAN_PAIR_CRITERIA scanned und interpretiert aus    /*/
+                                                                           ^
+
+"kommando.c", line 4070: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' das Kriterium           /*/
+                                                                           ^
+
+"kommando.c", line 4071: warning: nested comment is not allowed
+     /*/               'pair_criteria', das die Elimination von kritischen /*/
+                                                                           ^
+
+"kommando.c", line 4072: warning: nested comment is not allowed
+     /*/               Paaren bestimmt.                                    /*/
+                                                                           ^
+
+"kommando.c", line 4073: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4074: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4253: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4254: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4255: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4256: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4257: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4258: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4259: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4260: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4261: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4262: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4263: warning: nested comment is not allowed
+     /*/     -glob. : incomp_pairs                                         /*/
+                                                                           ^
+
+"kommando.c", line 4264: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4265: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4266: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4267: warning: nested comment is not allowed
+     /*/ description : SCAN_INCOMP_PAIRS scanned und interpretiert aus     /*/
+                                                                           ^
+
+"kommando.c", line 4268: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' den Param.              /*/
+                                                                           ^
+
+"kommando.c", line 4269: warning: nested comment is not allowed
+     /*/               'incomp_pairs', der die Vorgehensweise beim         /*/
+                                                                           ^
+
+"kommando.c", line 4270: warning: nested comment is not allowed
+     /*/               Auftreten von unvergleichbaren Paaren bestimmt.     /*/
+                                                                           ^
+
+"kommando.c", line 4271: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4272: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4386: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4387: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4388: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4389: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4390: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4391: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4392: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4393: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4394: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4395: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4396: warning: nested comment is not allowed
+     /*/     -glob. : pair_strategy                                        /*/
+                                                                           ^
+
+"kommando.c", line 4397: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4398: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4399: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4400: warning: nested comment is not allowed
+     /*/ description : SCAN_TIETZE_HANDLING scanned und interpretiert aus  /*/
+                                                                           ^
+
+"kommando.c", line 4401: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' den Param.              /*/
+                                                                           ^
+
+"kommando.c", line 4402: warning: nested comment is not allowed
+     /*/               'tietze_handling', der die Vorgehensweise bei der   /*/
+                                                                           ^
+
+"kommando.c", line 4403: warning: nested comment is not allowed
+     /*/               Tietze-Transformation bestimmt.                     /*/
+                                                                           ^
+
+"kommando.c", line 4404: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4405: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4468: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4469: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4470: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4471: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4472: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4473: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4474: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4475: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4476: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4477: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4478: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4479: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4480: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4481: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4482: warning: nested comment is not allowed
+     /*/ description : SCAN_HYPO_STRAT  scanned und interpretiert aus      /*/
+                                                                           ^
+
+"kommando.c", line 4483: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' den Param.              /*/
+                                                                           ^
+
+"kommando.c", line 4484: warning: nested comment is not allowed
+     /*/               'hypothesis_gen', der die Vorgehensweise bei der    /*/
+                                                                           ^
+
+"kommando.c", line 4485: warning: nested comment is not allowed
+     /*/               Hypothesen-Generierung bestimmt.                    /*/
+                                                                           ^
+
+"kommando.c", line 4486: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4487: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4547: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4548: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4549: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4550: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4551: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4552: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4553: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4554: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4555: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4556: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4557: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4558: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4559: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4560: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4561: warning: nested comment is not allowed
+     /*/ description : SCAN_GENERATE_HYPO  scanned und interpretiert aus   /*/
+                                                                           ^
+
+"kommando.c", line 4562: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' die Spezif. des Bereichs/*/
+                                                                           ^
+
+"kommando.c", line 4563: warning: nested comment is not allowed
+     /*/               fi/2,3,4 , fuer den eine Hypothese generiert werden /*/
+                                                                           ^
+
+"kommando.c", line 4564: warning: nested comment is not allowed
+     /*/               soll.                                               /*/
+                                                                           ^
+
+"kommando.c", line 4565: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4566: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4693: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4694: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4695: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4696: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4697: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4698: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4699: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4700: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4701: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4702: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4703: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4704: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4705: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4706: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4707: warning: nested comment is not allowed
+     /*/ description : SCAN_CHECK_HYPO  scanned und interpretiert aus      /*/
+                                                                           ^
+
+"kommando.c", line 4708: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' die Spezif. von Regeln, /*/
+                                                                           ^
+
+"kommando.c", line 4709: warning: nested comment is not allowed
+     /*/               fuer die die Hypothese getestet werden soll.        /*/
+                                                                           ^
+
+"kommando.c", line 4710: warning: nested comment is not allowed
+     /*/               Fehlt die Angabe von Regeln, werden alle neuen      /*/
+                                                                           ^
+
+"kommando.c", line 4711: warning: nested comment is not allowed
+     /*/               Regeln getestet, sonst nur die angegebenen neuen.   /*/
+                                                                           ^
+
+"kommando.c", line 4712: warning: nested comment is not allowed
+     /*/               Die Nummern sind relativ und die Beziehung          /*/
+                                                                           ^
+
+"kommando.c", line 4713: warning: nested comment is not allowed
+     /*/               Nummer<-->Regeln kann durch sh:ru/nr in Erfahrung   /*/
+                                                                           ^
+
+"kommando.c", line 4714: warning: nested comment is not allowed
+     /*/               gebracht werden.                                    /*/
+                                                                           ^
+
+"kommando.c", line 4715: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4716: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4754: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 4755: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4756: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 4757: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4758: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4759: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 4760: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 4761: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4762: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 4763: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4764: warning: nested comment is not allowed
+     /*/     -glob. :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 4765: warning: nested comment is not allowed
+     /*/              SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 4766: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4767: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4768: warning: nested comment is not allowed
+     /*/ description : SCAN_TAKE_EXAMPLE scanned und interpretiert aus     /*/
+                                                                           ^
+
+"kommando.c", line 4769: warning: nested comment is not allowed
+     /*/ -----------   'ini' ab der Position 'pos' die Spezif. von Faktor- /*/
+                                                                           ^
+
+"kommando.c", line 4770: warning: nested comment is not allowed
+     /*/               isierungen, die als Beispiele fuer die aktuelle     /*/
+                                                                           ^
+
+"kommando.c", line 4771: warning: nested comment is not allowed
+     /*/               Hypothese mit aufgenommen werden sollen.            /*/
+                                                                           ^
+
+"kommando.c", line 4772: warning: nested comment is not allowed
+     /*/               Fehlt die Angabe von Faktor., werden alle Faktor.,  /*/
+                                                                           ^
+
+"kommando.c", line 4773: warning: nested comment is not allowed
+     /*/               werden all diejenigen, die beim Aufruf von 'ch'     /*/
+                                                                           ^
+
+"kommando.c", line 4774: warning: nested comment is not allowed
+     /*/               als auf die Form und die Hypothese passend gekenn-  /*/
+                                                                           ^
+
+"kommando.c", line 4775: warning: nested comment is not allowed
+     /*/               zeichnet wurden. Sonst wird aus denjenigen, auf die /*/
+                                                                           ^
+
+"kommando.c", line 4776: warning: nested comment is not allowed
+     /*/               Form und/oder Hypothese passt, ausgewaehlt.         /*/
+                                                                           ^
+
+"kommando.c", line 4777: warning: nested comment is not allowed
+     /*/               Die Nummern sind relativ und die Beziehung          /*/
+                                                                           ^
+
+"kommando.c", line 4778: warning: nested comment is not allowed
+     /*/               Nummer<-->Regeln kann durch ch[:i,j,..] in Erfahrung/*/
+                                                                           ^
+
+"kommando.c", line 4779: warning: nested comment is not allowed
+     /*/               gebracht werden.                                    /*/
+                                                                           ^
+
+"kommando.c", line 4780: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 4781: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 5187: warning: variable "pos1" was set but never used
+     range pos1;
+           ^
+
+"kommando.c", line 5537: warning: variable "pos1" was set but never used
+     range pos1;
+           ^
+
+"kommando.c", line 5667: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 5935: warning: variable "pos1" was set but never used
+     range pos1;
+           ^
+
+"kommando.c", line 6233: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6234: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6235: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 6236: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6237: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 6238: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 6239: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 6240: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6241: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 6242: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6243: warning: nested comment is not allowed
+     /*/     -glob. : SCAN_END, SCAN_NEW,                                  /*/
+                                                                           ^
+
+"kommando.c", line 6244: warning: nested comment is not allowed
+     /*/              PUT_HELP_BO, PUT_HELP_CS, PUT_HELP_FL,               /*/
+                                                                           ^
+
+"kommando.c", line 6245: warning: nested comment is not allowed
+     /*/              PUT_HELP_IN, PUT_HELP_RF, PUT_HELP_RS,               /*/
+                                                                           ^
+
+"kommando.c", line 6246: warning: nested comment is not allowed
+     /*/              PUT_HELP_NA, PUT_HELP_NR, PUT_HELP_NS,               /*/
+                                                                           ^
+
+"kommando.c", line 6247: warning: nested comment is not allowed
+     /*/              PUT_HELP_SA, PUT_HELP_SH, PUT_HELP_WO,               /*/
+                                                                           ^
+
+"kommando.c", line 6248: warning: nested comment is not allowed
+     /*/              PUT_HELP_DN, PUT_HELP_DR                             /*/
+                                                                           ^
+
+"kommando.c", line 6249: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6250: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6251: warning: nested comment is not allowed
+     /*/ description : SCAN_HELP scanned und interpretiert aus 'ini' ab    /*/
+                                                                           ^
+
+"kommando.c", line 6252: warning: nested comment is not allowed
+     /*/ -----------   der Position 'pos' die Help-Topics.                 /*/
+                                                                           ^
+
+"kommando.c", line 6253: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6254: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6255: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6402: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6403: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6404: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 6405: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6406: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 6407: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 6408: warning: nested comment is not allowed
+     /*/     -glob. : strategy, ord_type, minimize_rules,                  /*/
+                                                                           ^
+
+"kommando.c", line 6409: warning: nested comment is not allowed
+     /*/              sort_rules, norm_strategy, take_rules                /*/
+                                                                           ^
+
+"kommando.c", line 6410: warning: nested comment is not allowed
+     /*/              choose_norms, choose_priority, reduce_strategy       /*/
+                                                                           ^
+
+"kommando.c", line 6411: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6412: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6413: warning: nested comment is not allowed
+     /*/ description : SHOW_STRAT schreibt eine Beschreibung der aktuellen /*/
+                                                                           ^
+
+"kommando.c", line 6414: warning: nested comment is not allowed
+     /*/ -----------   Strategien in 'output'.                             /*/
+                                                                           ^
+
+"kommando.c", line 6415: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6416: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6417: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6399: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 6611: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6612: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6613: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 6614: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6615: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 6616: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 6617: warning: nested comment is not allowed
+     /*/     -glob. : interrupt, reduce_test, protocol_steps               /*/
+                                                                           ^
+
+"kommando.c", line 6618: warning: nested comment is not allowed
+     /*/              norm_listimg, pair_listing, minimize_statistic       /*/
+                                                                           ^
+
+"kommando.c", line 6619: warning: nested comment is not allowed
+     /*/              overlap_statistic, maximimum, max_pairs              /*/
+                                                                           ^
+
+"kommando.c", line 6620: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6621: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6622: warning: nested comment is not allowed
+     /*/ description : SHOW_FL_BO schreibt eine Beschreibung der aktuellen /*/
+                                                                           ^
+
+"kommando.c", line 6623: warning: nested comment is not allowed
+     /*/ -----------   Flags und Bounds in 'output'.                       /*/
+                                                                           ^
+
+"kommando.c", line 6624: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6625: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6626: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6608: warning: parameter "LINK" was declared but never referenced
+     struct LOC_scan *LINK;
+                      ^
+
+"kommando.c", line 6714: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 6715: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6716: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 6717: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6718: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 6719: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 6720: warning: nested comment is not allowed
+     /*/     -glob. : interrupt, reduce_test, protocol_steps               /*/
+                                                                           ^
+
+"kommando.c", line 6721: warning: nested comment is not allowed
+     /*/              norm_listimg, pair_listing, minimize_statistic       /*/
+                                                                           ^
+
+"kommando.c", line 6722: warning: nested comment is not allowed
+     /*/              overlap_statistic, maximimum, max_pairs              /*/
+                                                                           ^
+
+"kommando.c", line 6723: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6724: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6725: warning: nested comment is not allowed
+     /*/ description : SHOW_FL_BO schreibt eine Beschreibung der aktuellen /*/
+                                                                           ^
+
+"kommando.c", line 6726: warning: nested comment is not allowed
+     /*/ -----------   Flags und Bounds in 'output'.                       /*/
+                                                                           ^
+
+"kommando.c", line 6727: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6728: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 6729: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 7477: warning: parameter "stat_par" was declared but never referenced
+     statistic_params stat_par;
+                      ^
+
+"kommando.c", line 7516: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 7517: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7518: warning: nested comment is not allowed
+     /*/ level : 2                   called_by : SCAN                      /*/
+                                                                           ^
+
+"kommando.c", line 7519: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7520: warning: nested comment is not allowed
+     /*/ parameters :                                                      /*/
+                                                                           ^
+
+"kommando.c", line 7521: warning: nested comment is not allowed
+     /*/ ----------                                                        /*/
+                                                                           ^
+
+"kommando.c", line 7522: warning: nested comment is not allowed
+     /*/      -ref. : pos                                                  /*/
+                                                                           ^
+
+"kommando.c", line 7523: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7524: warning: nested comment is not allowed
+     /*/      -val. : ini, length                                          /*/
+                                                                           ^
+
+"kommando.c", line 7525: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7526: warning: nested comment is not allowed
+     /*/     -glob. : SCAN_END, SCAN_NEW                                   /*/
+                                                                           ^
+
+"kommando.c", line 7527: warning: nested comment is not allowed
+     /*/              SHOW_STRAT, PRINT_RULES, PRINT_ERROR                 /*/
+                                                                           ^
+
+"kommando.c", line 7528: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7529: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7530: warning: nested comment is not allowed
+     /*/ description : SCAN_SHOW scanned und interpretiert aus 'ini' ab    /*/
+                                                                           ^
+
+"kommando.c", line 7531: warning: nested comment is not allowed
+     /*/ -----------   der Position 'pos' die SHOW-Topics.                 /*/
+                                                                           ^
+
+"kommando.c", line 7532: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7533: warning: nested comment is not allowed
+     /*/                                                                   /*/
+                                                                           ^
+
+"kommando.c", line 7534: warning: nested comment is not allowed
+     /*/////////////////////////////////////////////////////////////////////*/
+                                                                           ^
+
+"kommando.c", line 5813: warning: potential uninitialized reference to "status" in func "lese_kommentar"
+"kommando.c", line 5922: warning: potential uninitialized reference to "open_stat" in func "scan_add_comment"
+"kommando.c", line 5922: warning: potential uninitialized reference to "am_ende" in func "scan_add_comment"
+"kommando.c", line 7856: warning: potential uninitialized reference to "rule" in func "eliminate_letter"
+"kommando.c", line 804: warning: potential uninitialized reference to "error" in func "get_rules"
+apcc -O5 -XT=ss20/712   -c multimat.c 
+"multimat.c", line 87: warning: variable "m" was declared but never referenced
+     integer m;   /* Laufvariablen                     */
+             ^
+
+"multimat.c", line 335: warning: variable "m" was declared but never referenced
+     integer m;   /* Laufvariablen                     */
+             ^
+
+"multimat.c", line 497: warning: potential uninitialized reference to "hilf4" in func "match"
+apcc -O5 -XT=ss20/712   -c normalf.c 
+"normalf.c", line 202: warning: parameter "close" was declared but never referenced
+     list *close;
+           ^
+
+"normalf.c", line 289: warning: parameter "close" was declared but never referenced
+     list **close;
+            ^
+
+"normalf.c", line 388: warning: variable "found" was set but never used
+     boolean found;
+             ^
+
+"normalf.c", line 441: warning: potential uninitialized reference to "sons_list" in func "normalform"
+apcc -O5 -XT=ss20/712   -c oberfl.c 
+"oberfl.c", line 72: warning: variable "tloc" was set but never used
+     time_t      *ptloc, tloc;
+                         ^
+
+"oberfl.c", line 99: warning: variable "tloc" was set but never used
+     time_t      *ptloc, tloc;
+                         ^
+
+"oberfl.c", line 127: warning: variable "tloc" was set but never used
+     time_t      *ptloc, tloc;
+                         ^
+
+"oberfl.c", line 155: warning: variable "tloc" was set but never used
+     time_t      *ptloc, tloc;
+                         ^
+
+"oberfl.c", line 182: warning: variable "tloc" was set but never used
+     time_t      *ptloc, tloc;
+                         ^
+
+"oberfl.c", line 264: warning: parameter "y" was declared but never referenced
+     int y;
+         ^
+
+"oberfl.c", line 295: warning: variable "i" was declared but never referenced
+     integer i;
+             ^
+
+"oberfl.c", line 296: warning: variable "status" was declared but never referenced
+     status_$t status;
+               ^
+
+"oberfl.c", line 358: warning: variable "status" was set but never used
+     integer  status;
+              ^
+
+"oberfl.c", line 362: warning: variable "tloc" was set but never used
+     time_t      *ptloc, tloc;
+                         ^
+
+apcc -O5 -XT=ss20/712   -c orderings.c 
+"orderings.c", line 1280: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"orderings.c", line 1791: warning: potential uninitialized reference to "result" in func "first_syllable_x"
+"orderings.c", line 1997: warning: potential uninitialized reference to "result" in func "smaller"
+apcc -O5 -XT=ss20/712   -c overlap.c 
+"overlap.c", line 450: warning: parameter "init" was declared but never referenced
+     boolean init;
+             ^
+
+apcc -O5 -XT=ss20/712   -c p2clib.c 
+"p2clib.c", line 366: warning: non-void function "_Escape" (declared at line 349) should return a value
+  }
+  ^
+
+"p2clib.c", line 373: warning: potential uninitialized reference to ".rad0004" in func "_EscIO"
+apcc -O5 -XT=ss20/712   -c prakt.c 
+"prakt.c", line 1861: warning: parameter "LINK" was declared but never referenced
+     struct LOC_max_liste *LINK;
+                           ^
+
+"prakt.c", line 1881: warning: parameter "LINK" was declared but never referenced
+     struct LOC_max_liste *LINK;
+                           ^
+
+"prakt.c", line 1898: warning: parameter "LINK" was declared but never referenced
+     struct LOC_max_liste *LINK;
+                           ^
+
+"prakt.c", line 1959: warning: parameter "LINK" was declared but never referenced
+     struct LOC_max_liste *LINK;
+                           ^
+
+"prakt.c", line 2228: warning: parameter "LINK" was declared but never referenced
+     struct LOC_max_liste *LINK;
+                           ^
+
+"prakt.c", line 1207: warning: potential uninitialized reference to "z1" in func "q"
+"prakt.c", line 1207: warning: potential uninitialized reference to "z2" in func "q"
+"prakt.c", line 1207: warning: potential uninitialized reference to "zaehler" in func "q"
+"prakt.c", line 1207: warning: potential uninitialized reference to "mz1" in func "q"
+"prakt.c", line 1207: warning: potential uninitialized reference to "mz2" in func "q"
+"prakt.c", line 1207: warning: potential uninitialized reference to "abstand" in func "q"
+"prakt.c", line 1807: warning: potential uninitialized reference to "lip" in func "rep"
+"prakt.c", line 1807: warning: potential uninitialized reference to "lrp" in func "rep"
+"prakt.c", line 1807: warning: potential uninitialized reference to "lqp" in func "rep"
+"prakt.c", line 1807: warning: potential uninitialized reference to "lsp" in func "rep"
+"prakt.c", line 2087: warning: potential uninitialized reference to "hilf_ex" in func "pruefe"
+"prakt.c", line 2475: warning: potential uninitialized reference to "i" in func "max_liste"
+"prakt.c", line 2475: warning: potential uninitialized reference to "p_x" in func "max_liste"
+"prakt.c", line 2475: warning: potential uninitialized reference to "ex" in func "max_liste"
+"prakt.c", line 2626: warning: potential uninitialized reference to "z1.111" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "z2.111" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "zaehler.111" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "mz1.111" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "mz2.111" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "abstand.111" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "z1.113" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "z2.113" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "zaehler.113" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "mz1.113" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "mz2.113" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "abstand.113" in func "maxim"
+"prakt.c", line 2626: warning: potential uninitialized reference to "j" in func "maxim"
+apcc -O5 -XT=ss20/712   -c service.c 
+"service.c", line 107: warning: parameter "first" was declared but never referenced
+     regelmenge **first;
+                  ^
+
+"service.c", line 580: warning: parameter "ord_type" was declared but never referenced
+     int ord_type;
+         ^
+
+"service.c", line 604: warning: variable "function_g" was set but never used
+     g_type function_g;
+            ^
+
+"service.c", line 605: warning: variable "syllabl_table" was set but never used
+     table syllabl_table;
+           ^
+
+apcc -O5 -XT=ss20/712   -c speicher.c 
+apcc -O5 -XT=ss20/712   -c zeigen.c 
+apcc -O5 -XT=ss20/712   -c zkette.c 
+"zkette.c", line 553: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"zkette.c", line 615: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"zkette.c", line 682: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"zkette.c", line 746: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"zkette.c", line 797: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"zkette.c", line 847: warning: variable "result" was declared but never referenced
+     int result;
+         ^
+
+"zkette.c", line 585: warning: potential uninitialized reference to "d" in func "index1"
+"zkette.c", line 645: warning: potential uninitialized reference to "d" in func "index1_r"
+"zkette.c", line 716: warning: potential uninitialized reference to "d" in func "index1_s"
+"zkette.c", line 768: warning: potential uninitialized reference to "d" in func "index2"
+"zkette.c", line 819: warning: potential uninitialized reference to "d" in func "index3"
+"zkette.c", line 874: warning: potential uninitialized reference to "d" in func "index4"
+apcc -o cosy ableitung.o criteria.o critwords.o faktor.o handle_tietze.o hauptprogramm.o help.o hypo_gen.o inout.o ip_handling.o knuthbend.o kommando.o multimat.o normalf.o oberfl.o orderings.o overlap.o p2clib.o prakt.o service.o speicher.o zeigen.o zkette.o 

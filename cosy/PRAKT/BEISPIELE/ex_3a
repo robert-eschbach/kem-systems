@@ -1,0 +1,29 @@
+# es gibt kein endliches vollstaendiges WES, das aequivalent zu diesem Regelsystem ist;
+# die Knuth-Bendix Prozedur divergiert also stets (unabh. von der verwendeten Ordnung);
+
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           1;
+
+np:sp;
+zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA9876543210-;
+
+xx:lr;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:       500; mp:      2000; 
+
+nr:         1\cr
+bab\
+aba;
+

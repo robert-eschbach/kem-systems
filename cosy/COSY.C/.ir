@@ -1,0 +1,14 @@
+
+
+                   *         INSERT_RULES       *
+
+
+                   If a completion run  is  terminated  or  inter-
+                   rupted the set of rules can be extended. 
+
+                   COMMAND:    IR:<integer>    reads and inserts 
+                                               <integer> new rules
+
+                   If the additional rules are entered by file the
+                   same seperators as for the NR-command  have  to
+                   be used.

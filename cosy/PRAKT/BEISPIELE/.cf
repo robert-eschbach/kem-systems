@@ -1,0 +1,9 @@
+
+
+             *       COMPARE_FACTORS       *
+
+                   COMMANDS :     CF:<first>,<list>
+
+                   <first>  :     integer
+                   <list>   :     <comp>,<list>
+                   <comp>   :     integer or integer-integer

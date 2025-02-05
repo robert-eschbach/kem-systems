@@ -1,0 +1,81 @@
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           4;
+
+np:sp;
+BAdDabc-BAdlabc-;
+
+xx:lr;
+
+ss:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:       500; mp:      2000; 
+
+nr:        24\cr
+aA\
+;
+Aa\
+;
+cC\
+;
+Cc\
+;
+Dd\
+;
+dD\
+;
+bd\
+daa;
+ad\
+dbb;
+Adbb\
+d;
+aaD\
+Db;
+Addaaaa\
+dd;
+bbD\
+Da;
+ADb\
+aD;
+B\
+DAdb;
+bDAdb\
+;
+dAA\
+DAddaa;
+ddA\
+Addaaa;
+Adddbbbbbbbb\
+ddd;
+AddaDbb\
+ddaD;
+AdbDa\
+dbD;
+ADDa\
+aDbD;
+bDAddaa\
+d;
+aDDAdb\
+AD;
+bDAd\
+DAdb;
+nr:         2\rt
+cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\
+;
+cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba\
+;
+

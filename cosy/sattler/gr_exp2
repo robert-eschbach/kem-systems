@@ -1,0 +1,44 @@
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           4;
+
+np:sp;
+baB-bac-;
+
+xx:lr;
+
+ss:sp;
+Abc;
+a;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:    100000; mp:    100000; 
+
+nr:         8\cr
+Aa\
+;
+aA\
+;
+bB\
+;
+Bb\
+;
+cC\
+;
+Cc\
+;
+ab\
+cbaa;
+ac\
+cca;
+

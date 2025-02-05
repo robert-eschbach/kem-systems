@@ -1,0 +1,74 @@
+# Darstellung des trivialen Monoids;
+# enthaelt Kodierung der Ackermann-Funktion;
+# allgemein gilt: Ersetzt man die Regel 'uabaaaaccge -> o '  durch die  Regel 'uaba^(n+1)c^mge -> o' (n,m aus N_0)
+# so ist das resultierende WES eine Darstellung des trivialen Monoids und es werden mindestens A(n,m)-m
+# kritische Paare berechnet, bevor das zugehoerige triviale kanonische System erzeugt wird; 
+
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           1;
+
+np:sp;
+gfu-hbaD-hbaF-hbad-hbaxCcefu-ol-yaD-yaF-yad-yaxCcefu-;
+
+xx:lr;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:       500; mp:      2000; 
+
+nr:        22\cr
+cf\
+fC;
+baf\
+afC;
+aF\
+FA;
+yA\
+ay;
+yG\
+g;
+of\
+o;
+gefff\
+fFcGe;
+ycG\
+cg;
+aaf\
+aDa;
+aaD\
+aDa;
+baD\
+abh;
+aC\
+Ca;
+hC\
+bh;
+hF\
+y;
+uabaaaaccge\
+o;
+luaD\
+l;
+lC\
+l;
+lF\
+l;
+lA\
+l;
+lcG\
+l;
+le\
+;
+lo\
+o;
+

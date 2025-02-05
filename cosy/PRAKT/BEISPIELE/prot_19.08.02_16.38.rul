@@ -1,0 +1,2695 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>c.>b.>a                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbb --> aa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbb --> aa
+             4:  bcb --> ab
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbb --> aa
+             3:  bcb --> ab
+             4:  baa --> aab
+             5:  abbcda --> caaba
+             6:  cdacaaba --> cbbbcda
+             7:  caaaab --> abab
+             8:  bcaa --> aaa
+             9:  bbbbab --> aacb
+            10:  bcab --> aab
+            11:  aabbbcda --> bacaaba
+            12:  caabacaaba --> ababbbcda
+            13:  caaaaaa --> aaaba
+            14:  abbcdcaaba --> aaabba
+            15:  cbbbcdcaaba --> caabbba
+            16:  aabbbba --> aacaa
+            17:  aaaaab --> babab
+            18:  cbabab --> aaabb
+            19:  aacab --> aaaa
+            20:  aacaab --> aaaacb
+            21:  caaaaacba --> aaaaba
+            22:  bcacaaba --> aaaacba
+            23:  aacbbcda --> aabbbaba
+            24:  aaaabbbb --> aacaaa
+            25:  bccaaba --> acaaba
+            26:  cdbacaaba --> cbbbbcda
+            27:  cdabacaaba --> cbabbbcda
+            28:  aabbbbcda --> bbacaaba
+            29:  aababbbcda --> babacaaba
+            30:  aabbbcdcaaba --> aaaabbba
+            31:  cdacaabbacaaba --> cbbabbbbcda
+            32:  ababbbcdcaaba --> aaababbba
+            33:  bababbbcda --> aaabacaaba
+            34:  caabacaabbacaaba --> ababbabbbbcda
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         69 |          0 |       30 |     0.020 |     0.000 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>c.>b.>a                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbb --> aa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbb --> aa
+             4:  bcb --> ab
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbb --> aa
+             3:  bcb --> ab
+             4:  baa --> aab
+             5:  caaaab --> abab
+             6:  bcaa --> aaa
+             7:  bbbbab --> aacb
+             8:  bcab --> aab
+             9:  aabbbba --> aacaa
+            10:  aacab --> aaaa
+            11:  ababba --> aaabbb
+            12:  ababa --> aaabb
+            13:  aaabba --> aaaabb
+            14:  babab --> ababb
+            15:  aabab --> aaabb
+            16:  cbbacaa --> abab
+            17:  cbbbab --> ababb
+            18:  cbabb --> abab
+            19:  aaaaa --> abab
+            20:  abacaa --> abab
+            21:  ababcda --> abab
+            22:  cbbab --> abab
+            23:  cbacaa --> caaaa
+            24:  aaabbbb --> caaaa
+            25:  abbab --> ababb
+            26:  aaaacb --> abab
+            27:  aacaab --> abab
+            28:  abbacaa --> ababb
+            29:  abbacab --> aaaabb
+            30:  aaacba --> abab
+            31:  caacba --> caaaa
+            32:  cbbbacaa --> ababb
+            33:  ababbb --> caacb
+            34:  cdcaaaa --> caacb
+            35:  cbbbbacaa --> caacb
+            36:  abbbab --> caacb
+            37:  cbbbacab --> aaaabb
+            38:  aaaba --> aaaab
+            39:  aacbab --> aaaab
+            40:  abacab --> aaaab
+            41:  cbbacab --> aaaab
+            42:  cdcaacb --> aaaabb
+            43:  ccaacb --> aaabbb
+            44:  acaacb --> caaaa
+            45:  abbbacaa --> caacb
+            46:  caaab --> aaacb
+            47:  aaacbcda --> aaacb
+            48:  aaacbb --> aaaab
+            49:  caaba --> aaacb
+            50:  abbcda --> aaacb
+            51:  cbacab --> aaacb
+            52:  caacaa --> cbacb
+            53:  cdabab --> aaacb
+            54:  caaacb --> caaaa
+            55:  caacbb --> aaacb
+            56:  ccbacb --> caacb
+            57:  cbacba --> aaacb
+            58:  cbbbcda --> aaacb
+            59:  acbacb --> aaacb
+            60:  aaaabbb --> cbacb
+            61:  aaabbba --> cbacb
+            62:  cbacbcda --> cbacb
+            63:  cdcbacb --> aaabbb
+            64:  ccaaaa --> cbacb
+            65:  cabab --> abacb
+            66:  abacbb --> aaabb
+            67:  aaacaa --> abacb
+            68:  aacaaa --> abacb
+            69:  cbaba --> abacb
+            70:  aacbbcda --> abacb
+            71:  cdabacb --> caaaa
+            72:  acaaaa --> abacb
+            73:  aabacb --> aaaab
+            74:  cabacb --> aaacb
+            75:  caacbcda --> caacb
+            76:  cbacbb --> abacb
+            77:  abacbcda --> abacb
+            78:  abbbbacaa --> aaacb
+            79:  abbbacab --> cbacb
+            80:  abacba --> aaaab
+            81:  abbbcda --> aaaab
+            82:  caabb --> abacb
+            83:  babacb --> aaabb
+            84:  cbbacb --> abacb
+            85:  cbbbbcda --> aaaab
+            86:  cbbbbacb --> aaabbb
+            87:  caabcda --> cbacb
+            88:  cbbbbacab --> cbacb
+            89:  cbbbacb --> aaabb
+            90:  caacda --> aaaabb
+            91:  abbacb --> aaabb
+            92:  abbbbcda --> aaaabb
+            93:  abbbbacb --> caaaa
+            94:  aaabcda --> abacb
+            95:  abbbbacab --> abacb
+            96:  abbbacb --> aaabbb
+            97:  aaacda --> cbacb
+            98:  cbabcda --> caaaa
+            99:  cbacda --> aaabbb
+           100:  abacda --> caaaa
+           101:  cbbacda --> caaaa
+           102:  abbacda --> abab
+           103:  cbbbacda --> abab
+           104:  abbbacda --> ababb
+           105:  cbbbbacda --> ababb
+           106:  abbbbacda --> caacb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |      24149 |         21 |      498 |     2.520 |     1.340 |     0.180 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>c.>b.>a                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbb --> aa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbb --> aa
+             4:  bcb --> ab
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbb --> aa
+             3:  bcb --> ab
+             4:  baa --> aab
+             5:  caaaab --> abab
+             6:  bcaa --> aaa
+             7:  bbbbab --> aacb
+             8:  bcab --> aab
+             9:  aabbbba --> aacaa
+            10:  aacab --> aaaa
+            11:  ababba --> aaabbb
+            12:  ababa --> aaabb
+            13:  aaabba --> aaaabb
+            14:  babab --> ababb
+            15:  aabab --> aaabb
+            16:  cbbacaa --> abab
+            17:  cbbbab --> ababb
+            18:  cbabb --> abab
+            19:  aaaaa --> abab
+            20:  abacaa --> abab
+            21:  ababcda --> abab
+            22:  cbbab --> abab
+            23:  cbacaa --> caaaa
+            24:  aaabbbb --> caaaa
+            25:  abbab --> ababb
+            26:  aaaacb --> abab
+            27:  aacaab --> abab
+            28:  abbacaa --> ababb
+            29:  abbacab --> aaaabb
+            30:  aaacba --> abab
+            31:  caacba --> caaaa
+            32:  cbbbacaa --> ababb
+            33:  ababbb --> caacb
+            34:  cdcaaaa --> caacb
+            35:  cbbbbacaa --> caacb
+            36:  abbbab --> caacb
+            37:  cbbbacab --> aaaabb
+            38:  aaaba --> aaaab
+            39:  aacbab --> aaaab
+            40:  abacab --> aaaab
+            41:  cbbacab --> aaaab
+            42:  cdcaacb --> aaaabb
+            43:  ccaacb --> aaabbb
+            44:  acaacb --> caaaa
+            45:  abbbacaa --> caacb
+            46:  caaab --> aaacb
+            47:  aaacbcda --> aaacb
+            48:  aaacbb --> aaaab
+            49:  caaba --> aaacb
+            50:  abbcda --> aaacb
+            51:  cbacab --> aaacb
+            52:  caacaa --> cbacb
+            53:  cdabab --> aaacb
+            54:  caaacb --> caaaa
+            55:  caacbb --> aaacb
+            56:  ccbacb --> caacb
+            57:  cbacba --> aaacb
+            58:  cbbbcda --> aaacb
+            59:  acbacb --> aaacb
+            60:  aaaabbb --> cbacb
+            61:  aaabbba --> cbacb
+            62:  cbacbcda --> cbacb
+            63:  cdcbacb --> aaabbb
+            64:  ccaaaa --> cbacb
+            65:  cabab --> abacb
+            66:  abacbb --> aaabb
+            67:  aaacaa --> abacb
+            68:  aacaaa --> abacb
+            69:  cbaba --> abacb
+            70:  aacbbcda --> abacb
+            71:  cdabacb --> caaaa
+            72:  acaaaa --> abacb
+            73:  aabacb --> aaaab
+            74:  cabacb --> aaacb
+            75:  caacbcda --> caacb
+            76:  cbacbb --> abacb
+            77:  abacbcda --> abacb
+            78:  abbbbacaa --> aaacb
+            79:  abbbacab --> cbacb
+            80:  abacba --> aaaab
+            81:  abbbcda --> aaaab
+            82:  caabb --> abacb
+            83:  babacb --> aaabb
+            84:  cbbacb --> abacb
+            85:  cbbbbcda --> aaaab
+            86:  cbbbbacb --> aaabbb
+            87:  caabcda --> cbacb
+            88:  cbbbbacab --> cbacb
+            89:  abacdacab --> aaaab
+            90:  cbbbacb --> aaabb
+            91:  caacda --> aaaabb
+            92:  abbacb --> aaabb
+            93:  abbbbcda --> aaaabb
+            94:  abacdacaa --> abab
+            95:  abbbbacb --> caaaa
+            96:  aaabcda --> abacb
+            97:  abbbbacab --> abacb
+            98:  cbbacdabb --> ababb
+            99:  cbbacdacab --> aaaab
+           100:  cbbacdaba --> aaabb
+           101:  abacdacb --> abacb
+           102:  abbbacb --> aaabbb
+           103:  aaacda --> cbacb
+           104:  cbbacdacaa --> abab
+           105:  cbabcda --> caaaa
+           106:  abbacdabb --> caacb
+           107:  abacdacdabb --> ababb
+           108:  abbacdacab --> aaaabb
+           109:  abacdacdacab --> aaaab
+           110:  abbacdacbab --> cbacb
+           111:  abacdacdacbab --> aaaabb
+           112:  abacdab --> abab
+           113:  abbacdaba --> aaabbb
+           114:  abacdacdaba --> aaabb
+           115:  abbacdacbbcda --> aaabbb
+           116:  abacdacdacbbcda --> aaabb
+           117:  cbbacdacb --> abacb
+           118:  aabbacdacb --> aaaabb
+           119:  cbacda --> aaabbb
+           120:  aabacda --> abacb
+           121:  abbacdacaa --> ababb
+           122:  cbbbacdabb --> caacb
+           123:  aabbbacdabb --> abab
+           124:  cbbacdacdabb --> ababb
+           125:  aabbacdacdabb --> caaaa
+           126:  cbbbacdacab --> aaaabb
+           127:  aabbbacdacab --> aaacb
+           128:  cbbacdacdacab --> aaaab
+           129:  abacdacdacaaa --> aaabb
+           130:  abacdacdacaab --> ababb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |      15146 |         21 |      400 |     1.470 |     0.770 |     0.200 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  -    100 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>c.>b.>a                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbb --> aa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbb --> aa
+             4:  bcb --> ab
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbb --> aa
+             3:  bcb --> ab
+             4:  baa --> aab
+             5:  caaaab --> abab
+             6:  bcaa --> aaa
+             7:  bbbbab --> aacb
+             8:  bcab --> aab
+             9:  aabbbba --> aacaa
+            10:  aacab --> aaaa
+            11:  ababba --> aaabbb
+            12:  ababa --> aaabb
+            13:  aaabba --> aaaabb
+            14:  babab --> ababb
+            15:  aabab --> aaabb
+            16:  cbbacaa --> abab
+            17:  cbbbab --> ababb
+            18:  cbabb --> abab
+            19:  aaaaa --> abab
+            20:  abacaa --> abab
+            21:  ababcda --> abab
+            22:  cbbab --> abab
+            23:  cbacaa --> caaaa
+            24:  aaabbbb --> caaaa
+            25:  abbab --> ababb
+            26:  aaaacb --> abab
+            27:  aacaab --> abab
+            28:  abbacaa --> ababb
+            29:  abbacab --> aaaabb
+            30:  aaacba --> abab
+            31:  caacba --> caaaa
+            32:  cbbbacaa --> ababb
+            33:  ababbb --> caacb
+            34:  cdcaaaa --> caacb
+            35:  cbbbbacaa --> caacb
+            36:  abbbab --> caacb
+            37:  cbbbacab --> aaaabb
+            38:  aaaba --> aaaab
+            39:  aacbab --> aaaab
+            40:  abacab --> aaaab
+            41:  cbbacab --> aaaab
+            42:  cdcaacb --> aaaabb
+            43:  ccaacb --> aaabbb
+            44:  acaacb --> caaaa
+            45:  abbbacaa --> caacb
+            46:  caaab --> aaacb
+            47:  aaacbcda --> aaacb
+            48:  aaacbb --> aaaab
+            49:  caaba --> aaacb
+            50:  abbcda --> aaacb
+            51:  cbacab --> aaacb
+            52:  caacaa --> cbacb
+            53:  cdabab --> aaacb
+            54:  caaacb --> caaaa
+            55:  caacbb --> aaacb
+            56:  ccbacb --> caacb
+            57:  cbacba --> aaacb
+            58:  cbbbcda --> aaacb
+            59:  acbacb --> aaacb
+            60:  aaaabbb --> cbacb
+            61:  aaabbba --> cbacb
+            62:  cbacbcda --> cbacb
+            63:  cdcbacb --> aaabbb
+            64:  ccaaaa --> cbacb
+            65:  cabab --> abacb
+            66:  abacbb --> aaabb
+            67:  aaacaa --> abacb
+            68:  aacaaa --> abacb
+            69:  cbaba --> abacb
+            70:  aacbbcda --> abacb
+            71:  cdabacb --> caaaa
+            72:  acaaaa --> abacb
+            73:  aabacb --> aaaab
+            74:  cabacb --> aaacb
+            75:  caacbcda --> caacb
+            76:  cbacbb --> abacb
+            77:  abacbcda --> abacb
+            78:  abbbbacaa --> aaacb
+            79:  abbbacab --> cbacb
+            80:  abacba --> aaaab
+            81:  abbbcda --> aaaab
+            82:  caabb --> abacb
+            83:  babacb --> aaabb
+            84:  cbbacb --> abacb
+            85:  cbbbbcda --> aaaab
+            86:  cbbbbacb --> aaabbb
+            87:  caabcda --> cbacb
+            88:  cbbbbacab --> cbacb
+            89:  cbbbacb --> aaabb
+            90:  caacda --> aaaabb
+            91:  abbacb --> aaabb
+            92:  abbbbcda --> aaaabb
+            93:  abbbbacb --> caaaa
+            94:  aaabcda --> abacb
+            95:  abbbbacab --> abacb
+            96:  abbbacb --> aaabbb
+            97:  aaacda --> cbacb
+            98:  cbabcda --> caaaa
+            99:  cbacda --> aaabbb
+           100:  abacda --> caaaa
+           101:  cbbacda --> caaaa
+           102:  abbacda --> abab
+           103:  cbbbacda --> abab
+           104:  abbbacda --> ababb
+           105:  cbbbbacda --> ababb
+           106:  abbbbacda --> caacb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |      24149 |         21 |      498 |     2.510 |     1.470 |     0.150 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    300 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>c.>b.>a                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbb --> aa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbb --> aa
+             4:  bcb --> ab
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbb --> aa
+             3:  bcb --> ab
+             4:  baa --> aab
+             5:  caaaab --> abab
+             6:  bcaa --> aaa
+             7:  bbbbab --> aacb
+             8:  bcab --> aab
+             9:  aabbbba --> aacaa
+            10:  aacab --> aaaa
+            11:  ababba --> aaabbb
+            12:  ababa --> aaabb
+            13:  aaabba --> aaaabb
+            14:  babab --> ababb
+            15:  aabab --> aaabb
+            16:  cbbacaa --> abab
+            17:  cbbbab --> ababb
+            18:  cbabb --> abab
+            19:  aaaaa --> abab
+            20:  abacaa --> abab
+            21:  ababcda --> abab
+            22:  cbbab --> abab
+            23:  cbacaa --> caaaa
+            24:  aaabbbb --> caaaa
+            25:  abbab --> ababb
+            26:  aaaacb --> abab
+            27:  aacaab --> abab
+            28:  abbacaa --> ababb
+            29:  abbacab --> aaaabb
+            30:  aaacba --> abab
+            31:  caacba --> caaaa
+            32:  cbbbacaa --> ababb
+            33:  ababbb --> caacb
+            34:  cdcaaaa --> caacb
+            35:  cbbbbacaa --> caacb
+            36:  abbbab --> caacb
+            37:  cbbbacab --> aaaabb
+            38:  aaaba --> aaaab
+            39:  aacbab --> aaaab
+            40:  abacab --> aaaab
+            41:  cbbacab --> aaaab
+            42:  cdcaacb --> aaaabb
+            43:  ccaacb --> aaabbb
+            44:  acaacb --> caaaa
+            45:  abbbacaa --> caacb
+            46:  caaab --> aaacb
+            47:  aaacbcda --> aaacb
+            48:  aaacbb --> aaaab
+            49:  caaba --> aaacb
+            50:  abbcda --> aaacb
+            51:  cbacab --> aaacb
+            52:  caacaa --> cbacb
+            53:  cdabab --> aaacb
+            54:  caaacb --> caaaa
+            55:  caacbb --> aaacb
+            56:  ccbacb --> caacb
+            57:  cbacba --> aaacb
+            58:  cbbbcda --> aaacb
+            59:  acbacb --> aaacb
+            60:  aaaabbb --> cbacb
+            61:  aaabbba --> cbacb
+            62:  cbacbcda --> cbacb
+            63:  cdcbacb --> aaabbb
+            64:  ccaaaa --> cbacb
+            65:  cabab --> abacb
+            66:  abacbb --> aaabb
+            67:  aaacaa --> abacb
+            68:  aacaaa --> abacb
+            69:  cbaba --> abacb
+            70:  aacbbcda --> abacb
+            71:  cdabacb --> caaaa
+            72:  acaaaa --> abacb
+            73:  aabacb --> aaaab
+            74:  cabacb --> aaacb
+            75:  caacbcda --> caacb
+            76:  cbacbb --> abacb
+            77:  abacbcda --> abacb
+            78:  abbbbacaa --> aaacb
+            79:  abbbacab --> cbacb
+            80:  abacba --> aaaab
+            81:  abbbcda --> aaaab
+            82:  caabb --> abacb
+            83:  babacb --> aaabb
+            84:  cbbacb --> abacb
+            85:  cbbbbcda --> aaaab
+            86:  cbbbbacb --> aaabbb
+            87:  caabcda --> cbacb
+            88:  cbbbbacab --> cbacb
+            89:  cbbbacb --> aaabb
+            90:  caacda --> aaaabb
+            91:  abbacb --> aaabb
+            92:  abbbbcda --> aaaabb
+            93:  abbbbacb --> caaaa
+            94:  aaabcda --> abacb
+            95:  abbbbacab --> abacb
+            96:  abbbacb --> aaabbb
+            97:  aaacda --> cbacb
+            98:  cbabcda --> caaaa
+            99:  cbacda --> aaabbb
+           100:  abacda --> caaaa
+           101:  cbbacda --> caaaa
+           102:  abbacda --> abab
+           103:  cbbbacda --> abab
+           104:  abbbacda --> ababb
+           105:  cbbbbacda --> ababb
+           106:  abbbbacda --> caacb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |      24149 |         21 |      498 |     2.530 |     1.380 |     0.200 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    300    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 g.>f.>u                                   *
+            *                 h.>b.>a.>D                                *
+            *                 h.>b.>a.>F                                *
+            *                 h.>b.>a.>d                                *
+            *                 h.>b.>a.>x.>C.>c.>e.>f.>u                 *
+            *                 o.>l                                      *
+            *                 y.>a.>D                                   *
+            *                 y.>a.>F                                   *
+            *                 y.>a.>d                                   *
+            *                 y.>a.>x.>C.>c.>e.>f.>u                    *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  o --> <eps>
+             2:  f --> <eps>
+             3:  l --> <eps>
+             4:  c --> <eps>
+             5:  F --> <eps>
+             6:  A --> <eps>
+             7:  G --> <eps>
+             8:  e --> <eps>
+             9:  g --> <eps>
+            10:  C --> <eps>
+            11:  a --> <eps>
+            12:  y --> <eps>
+            13:  h --> <eps>
+            14:  D --> <eps>
+            15:  u --> <eps>
+            16:  b --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         29 |          0 |       28 |     0.020 |     0.000 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +    300    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 g.>f.>u                                   *
+            *                 h.>b.>a.>D                                *
+            *                 h.>b.>a.>F                                *
+            *                 h.>b.>a.>d                                *
+            *                 h.>b.>a.>x.>C.>c.>e.>f.>u                 *
+            *                 o.>l                                      *
+            *                 y.>a.>D                                   *
+            *                 y.>a.>F                                   *
+            *                 y.>a.>d                                   *
+            *                 y.>a.>x.>C.>c.>e.>f.>u                    *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uabaaaaccge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaabbbaaacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaabbbaaacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaabbabbaacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaabbabbaacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaabbababbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaabbababbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaabbaabbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaabbaabbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaababbbbbbaacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaababbbbbbaacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaababbbbbabbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaababbbbbabbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaababbbbabbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaababbbbabbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaababbbabbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaababbbabbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaababbabbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaababbabbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaabababbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaabababbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaabaabbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaabaabbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbbbbbbbaacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbbbbbbbaacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbbbbbbabbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbbbbbbabbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbbbbbabbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbbbbbabbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbbbbabbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbbbbabbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbbbabbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbbabbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            44:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            44:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            45:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            44:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            45:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            46:  uaaabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaababbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            44:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            45:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            46:  uaaabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            47:  uaaababbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaababbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            44:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            45:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            46:  uaaabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            47:  uaaababbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            48:  uaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              uaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+              gefff --> fFcGe
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  uaDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCFAAAAcGe --> o
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccge --> o
+            16:  luaD --> l
+            17:  lC --> l
+            18:  lF --> l
+            19:  lA --> l
+            20:  lcG --> l
+            21:  le --> <eps>
+            22:  lo --> o
+            23:  uaabbbaaacge --> o
+            24:  uaabbabbaacge --> o
+            25:  uaabbababbacge --> o
+            26:  uaabbaabbbbacge --> o
+            27:  uaababbbbbbaacge --> o
+            28:  uaababbbbbabbacge --> o
+            29:  uaababbbbabbbbacge --> o
+            30:  uaababbbabbbbbbacge --> o
+            31:  uaababbabbbbbbbbacge --> o
+            32:  uaabababbbbbbbbbbacge --> o
+            33:  uaabaabbbbbbbbbbbbacge --> o
+            34:  uaaabbbbbbbbbbbbbbaacge --> o
+            35:  uaaabbbbbbbbbbbbbabbacge --> o
+            36:  uaaabbbbbbbbbbbbabbbbacge --> o
+            37:  uaaabbbbbbbbbbbabbbbbbacge --> o
+            38:  uaaabbbbbbbbbbabbbbbbbbacge --> o
+            39:  uaaabbbbbbbbbabbbbbbbbbbacge --> o
+            40:  uaaabbbbbbbbabbbbbbbbbbbbacge --> o
+            41:  uaaabbbbbbbabbbbbbbbbbbbbbacge --> o
+            42:  uaaabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            43:  uaaabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            44:  uaaabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            45:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            46:  uaaabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            47:  uaaababbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            48:  uaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            49:  uaDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCFAAAAcGe --> o
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              luaD --> l
+              uaDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCFAAAAcGe --> o
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  o --> <eps>
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  o --> <eps>
+             2:  f --> <eps>
+             3:  l --> <eps>
+             4:  c --> <eps>
+             5:  F --> <eps>
+             6:  A --> <eps>
+             7:  G --> <eps>
+             8:  e --> <eps>
+             9:  g --> <eps>
+            10:  C --> <eps>
+            11:  a --> <eps>
+            12:  y --> <eps>
+            13:  h --> <eps>
+            14:  D --> <eps>
+            15:  u --> <eps>
+            16:  b --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  o --> <eps>
+             2:  f --> <eps>
+             3:  l --> <eps>
+             4:  c --> <eps>
+             5:  F --> <eps>
+             6:  A --> <eps>
+             7:  G --> <eps>
+             8:  e --> <eps>
+             9:  g --> <eps>
+            10:  C --> <eps>
+            11:  a --> <eps>
+            12:  y --> <eps>
+            13:  h --> <eps>
+            14:  D --> <eps>
+            15:  u --> <eps>
+            16:  b --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         29 |          0 |       28 |     0.040 |     0.020 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

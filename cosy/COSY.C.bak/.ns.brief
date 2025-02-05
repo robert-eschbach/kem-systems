@@ -1,0 +1,27 @@
+
+
+
+                   *    NORMALFORM_STRATEGIES   *
+
+
+                   COMMANDS :     NS:<ns_name>
+                                  TR:<tr_name>     take_rules
+
+                                  CN        switches CN (choose_norms) on
+                                 -CN        switches CN off
+
+                                  CP:SF     choose_priority: smallest first
+                                  CP:LF     choose_priority: largest first
+
+                   <ns_name>:     OO                one_one
+                                  OA                one_all
+                                  AA                all_all
+
+                   <tr_name>:     AL                all
+                                  NO                none
+                                  ON                one
+
+                   DEFAULTS :     NS:OO
+                                  TR:no
+                                  CP:SF
+                                 -CN

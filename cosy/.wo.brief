@@ -1,0 +1,12 @@
+
+
+                   *    WELL-FOUNDED ORDERING   *
+
+
+                   COMMANDS      :     WO:<type_number>
+
+                                       NW     reads the weighting function
+
+                   <type_number> :     1,2,3,4     (as below)
+
+                   DEFAULT       :     WO:1

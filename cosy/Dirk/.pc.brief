@@ -1,0 +1,16 @@
+
+
+                   *        PAIR_CRITERIA       *
+
+
+                   COMMANDS :     PC:<pc_name>
+
+                   <pc_name>:     WB    Winkler&Buchberger
+                                  KA    Kapur
+                                  KU    Kuechlin
+                                  NO    no
+                                  OP    'optimal' 
+                                  NO    no
+                                  AL    all available criteria
+
+                   DEFAULT :      PC:NO

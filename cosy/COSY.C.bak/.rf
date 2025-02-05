@@ -1,0 +1,63 @@
+
+
+                   *          READ_FILE         *
+
+
+                   The input of commands can be entered from  file
+                   with the following restrictions:
+
+                   - The commands  IN , -IN, CO  and  ST  are  not
+                     allowed.
+
+                   - The command NR:<integer> must be followed  by
+                     <integer> rules using the seperators
+                       '\' : to seperate left\right side of a rule
+                       ';' : to seperate rules
+                     There must be a line feed between the command
+                     NR and the first rule.
+
+                   - The command wo:3 must  be  followed  by  the
+                     definition of the weights for  each  element
+                     of the alphabet using the following format:
+                            <element> : <integer>;  <CR>
+
+                   EXAMPLE :
+                                CS:KBS; MR;
+                                NM:AA;  TR;
+                                MP:3000;
+                                NR:3;
+                                abab\baa;
+                                b a\ab; abb\;
+                                aaaaaaaa  aaa aaaaa;
+                                OS;MS;NA:SP;
+                                ab;
+                                WO:3
+                                a:2;
+                                b:8;
+                                NR:2;
+                                baba\a;ba\ab;
+                                END
+
+                   COMMANDS :  RF:<file_name>      reads the  input from
+                                                   <file_name> until 'EN(D)'
+                                                   or <eof> is recognized
+
+                               RF:<file_name>\AL   same as RF:<file_name>
+
+                               RF:<file_name>\CR   reads the 'current_rules' 
+                                                   from <file_name>
+
+                               RF:<file_name>\RT   reads the 'rules_to_reduce' 
+                                                   from <file_name>
+
+                   If the file-type is not  specified  the  default
+                   'RUL' is used.
+                   The shortend command  'RF:<file_name>'  must  be
+                   the last one of a command sequence.
+                   If the qualifier  'CR'  or  'RT'  is used it  is
+                   expected that the  'NR'  command (new_rules)  is
+                   standing at the beginning of the file.
+                   There is also the possibility
+                   to  delete  a file          (DF:<file_name>) ,
+                   to  list    a file          (TF:<file_name>) and
+                   to  print   a file          (PF:<file_name>)

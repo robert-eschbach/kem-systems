@@ -1,0 +1,177 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  -     10    500   2000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbb --> aa
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbb --> aa
+             4:  bcb --> ab
+       **********************************************
+
+
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbb --> aa
+             3:  bcb --> ab
+             4:  baa --> aab
+             5:  abbcda --> caaba
+             6:  caaaab --> abab
+             7:  bcaa --> aaa
+             8:  bbbbab --> aacb
+             9:  bcab --> aab
+            10:  aabbbba --> aacaa
+            11:  aacab --> aaaa
+            12:  aacaab --> aaaacb
+            13:  cbacab --> caaba
+            14:  ccaaba --> caacba
+            15:  acaaba --> aaacba
+            16:  cbbbbcda --> cbbacba
+            17:  aacaacba --> aaaabcda
+            18:  cbbbcda --> cbacba
+            19:  cbbbbcdcaaba --> caacaa
+            20:  aacbab --> aaaba
+            21:  aacbbcdcaaba --> aaabbb
+            22:  caabba --> aaaba
+            23:  abbabb --> ababbb
+            24:  aaabacda --> aaaba
+            25:  abacab --> aaaba
+            26:  ababba --> aaabbb
+            27:  caaaacb --> cabab
+            28:  ababa --> aaabb
+            29:  cbbbcdcaaba --> aaaabb
+            30:  aaabba --> aaaabb
+            31:  abbcdcaaba --> aaaabb
+            32:  babab --> ababb
+            33:  cababb --> aaabb
+            34:  aaaaba --> ababb
+            35:  aaabacb --> ababb
+            36:  aabab --> aaabb
+            37:  abbbbcda --> abbacba
+            38:  aaaabbb --> caacaa
+            39:  aaabbba --> caacaa
+            40:  aaaabcdcaaba --> caacaa
+            41:  aaacaa --> cabab
+            42:  abbbcdcaaba --> caacaa
+            43:  caaabb --> aaaba
+            44:  ababbbb --> ccabab
+            45:  aacaaa --> cabab
+            46:  acabab --> aaaba
+            47:  aabacbbcdcaaba --> cabab
+            48:  ccaacaa --> ababbb
+            49:  aaaabcdacab --> aaabbb
+            50:  cbacbbcdcaaba --> aaabbb
+            51:  abbbcda --> abacba
+            52:  cbacbab --> aaaba
+            53:  abacbbcda --> aaabb
+            54:  abbbbcdcaaba --> cabab
+            55:  cbaba --> cabab
+            56:  cbacbbcda --> cabab
+            57:  aaaacba --> aaabb
+            58:  aaaacbb --> ababb
+            59:  aabacbab --> ababbb
+            60:  aaaabcdab --> aaaabb
+            61:  aaaabcdacaa --> aaaabb
+            62:  aaaabcdacbbcda --> ababbb
+            63:  cbbacaa --> abab
+            64:  cbbbab --> ababb
+            65:  aabbacaa --> aaabbb
+            66:  aaabacdcaaba --> caacaa
+            67:  caacaacda --> caacaa
+            68:  cbbacab --> aaaba
+            69:  aabbacab --> ababbb
+            70:  caabbb --> aaabb
+            71:  abbaba --> aaabbb
+            72:  cbabb --> abab
+            73:  aaaaa --> abab
+            74:  abacaa --> abab
+            75:  caaaba --> abab
+            76:  aabbbabb --> abab
+            77:  ababcda --> abab
+            78:  cbbab --> abab
+            79:  caabacb --> abab
+            80:  acaacaa --> ccabab
+            81:  accabab --> abab
+            82:  ababcdcaaba --> ababbb
+            83:  caacaacb --> ccabab
+            84:  aabbab --> aaabbb
+            85:  abbacaab --> abbbab
+            86:  cbbbacba --> caacda
+            87:  aabbbacba --> aaaacda
+            88:  abbbabacba --> aaaba
+            89:  cdcaacaa --> aaabbb
+            90:  cdccabab --> caacaa
+            91:  bccabab --> aaaba
+            92:  caacaacdcaaba --> aaabb
+            93:  cdabab --> ccabab
+            94:  aabbbaba --> cabab
+            95:  aacbbcda --> cabab
+            96:  cbacaa --> caaaa
+            97:  aaabbbb --> caaaa
+            98:  ababbba --> caaaa
+            99:  cccabab --> caaaa
+           100:  accaaaa --> ccabab
+           101:  cdcabab --> caaaa
+           102:  aabbbacaa --> caaaa
+           103:  acaaaa --> cabab
+           104:  cbbacbbcdcaaba --> caaaa
+           105:  aabbacbbcdcaaba --> aaabb
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          2 |      215 |     5.266 |     2.800 |     0.897 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+

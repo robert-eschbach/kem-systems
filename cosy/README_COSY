@@ -1,0 +1,50 @@
+Moyen moyen ihr da in K'lautern,
+
+ich bin derjenige Achim, der unter Freds Anleitung COSY in C uebersetzt hat.
+Dabei hab ich 'n paar Modifikationen eingebracht, die da waeren :
+
+0. COSY wird mit cosy aufgerufen
+
+1. den quit_handler hab ich einfach mal eliminiert, damit bewirkt ein
+   "Control-C" wieder einen stinknormalen Programm-Abbruch. Er hatte in meiner
+   Version zu wirklich interessanten Situationen gefuehrt, da sein Aufruf an
+   zufaellig gewaehlten Zeitpunkten nicht einheitlich behandelt werden konnte.
+
+2. die Rolle des Slashes '/' in den COSY-Commands spielt nun der Backslash '\'.
+   Damit ist es nun moeglich z.B. mit "rf" auf Dateien in anderen Verzeichnissen
+   zuzugreifen. Desweiteren hat diese Modifikation zur Aenderung des COSY-
+   Dateiformats gefuehrt, irgendwie muessen ja auch da die Slashes durch
+   Backslashes ersetzt werden.
+
+3. basierend auf 2. zeigt sh:fi zwar noch alle *.rul - Files im aktuellen
+   directory an, jedoch kann mit sh:fi\al eine naeher zu spezifierende Klasse
+   von Dateien aufgelistet werden. Dies wird durch eine kurze Interaktion
+   mit dem Anwender realisiert.
+
+4. die ganzen Print-Anweisungen hab ich ebenfalls rausgeschmissen.
+
+5. im dem Verzeichnis, in dem COSY steht, sollten sich folgende Dateien 
+   ebenfalls befinden :
+
+          .bo         .ep.brief   .ip         .ns.brief   .se
+          .bo.brief   .es         .ip.brief   .pc         .se.brief
+          .cf         .es.brief   .ir         .pc.brief   .sho
+          .cf.brief   .fl         .ir.brief   .pst        .sho.brief
+          .cs         .fl.brief   .na         .pst.brief  .ss
+          .cs.brief   .fr         .na.brief   .rf         .ss.brief
+          .de         .fr.brief   .np         .rf.brief   .wo
+          .de.brief   .hh         .np.brief   .rs         .wo.brief
+          .dr         .hh.brief   .nr         .rs.brief
+          .dr.brief   .in         .nr.brief   .sa
+          .ep         .in.brief   .ns         .sa.brief
+
+   In ihnen befindet sich der Text zur Online-Hilfe. Ich hab sie aus help.pas
+   extrahiert, ich denk mir mal ihr ahnt schon was in welcher Datei drinsteht.
+
+6. nun gibt's noch 'ne Todesmeldung, das Statusfenster gibt es nicht mehr.
+   Bisher bewirkte das Kommando "sh" eine Anzeige des aktuellen Regelsystems,
+   das ist soweit geblieben, es wird allerdings nun auch die Liste der einzelnen
+   Status-Flaggen angezeigt.
+
+Das waren sie, die (wesentlichen) Aenderungen, es kann zwar immer noch sein, 
+dass ich hier und da noch was leicht modifiziert habe, aber das hab ich inzwischen vergessen - war wohl auch nicht so wichtig.

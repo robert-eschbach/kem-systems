@@ -1,0 +1,108 @@
+
+R0 : 
+   1:        ab --> *            2:        ba --> *         
+   3:        cc --> d            4:        cd --> *         
+   5:        dc --> *            6:        dd --> c         
+   7:       acb --> c            8:       adb --> d         
+   9:       bca --> c           10:       bda --> d         
+
+     0.233 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+
+
+verbrauchte CPU-Zeit :      0.250
+Anzahl der Daten     : 4  7  20000  2000  7  1  2000  9  19  
+
+     0.000 :: Test 2.4.9 mit c-Invers=d
+     0.017 :: Test 2.4.9 mit a-Invers=b
+
+   1:       dac --> a            2:       cad --> a         
+
+     0.000 :: Test 2.4.9 mit d-Invers=c
+     0.000 :: Test 2.4.9 mit b-Invers=a
+
+   1:       dbc --> b            2:       cbd --> b         
+
+
+
+verbrauchte CPU-Zeit :      0.267
+Anzahl der Daten     : 4  7  20000  2000  7  1  2000  9  23  
+
+
+R1 : 
+   1:       cad --> a            2:       dac --> a         
+   3:       cbd --> b            4:       dbc --> b         
+   5:        ab --> *            6:        ba --> *         
+   7:        cd --> *            8:        dc --> *         
+   9:        dd --> c           10:       acb --> c         
+  11:       adb --> d           12:       bca --> c         
+  13:       bda --> d           14:        cc --> d         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.033 :: Test 2.4.8.1 mit Buchstabe a
+     0.017 :: Test 2.4.8.1 mit Buchstabe d
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+
+
+verbrauchte CPU-Zeit :      0.350
+Anzahl der Daten     : 4  7  20000  2000  14  1  2000  11  25  
+
+     0.000 :: Test 2.4.9 mit c-Invers=d
+     0.000 :: Test 2.4.9 mit a-Invers=b
+     0.017 :: Test 2.4.9 mit d-Invers=c
+     0.000 :: Test 2.4.9 mit b-Invers=a
+
+
+verbrauchte CPU-Zeit :      0.367
+Anzahl der Daten     : 4  7  20000  2000  14  1  2000  11  25  
+
+
+IDUCP(R1) : 
+
+   1:        ca --> ac           2:        cb --> bc        
+   3:        da --> ad           4:        db --> bd        
+   5:       caa --> aac          6:       cac --> ad        
+   7:       cac --> da           8:       cbb --> bbc       
+   9:       cbc --> bd          10:       cbc --> db        
+  11:       daa --> aad         12:       dad --> ac        
+  13:       dad --> ca          14:       dbb --> bbd       
+  15:       dbd --> bc          16:       dbd --> cb        
+
+     0.150 :: iducp-Test    1 mit (         ca ,         ac )
+     0.117 :: iducp-Test    2 mit (         cb ,         bc )
+     0.133 :: iducp-Test    3 mit (         da ,         ad )
+     0.133 :: iducp-Test    4 mit (         db ,         bd )
+     0.283 :: iducp-Test    5 mit (        caa ,        aac )
+     0.217 :: iducp-Test    6 mit (        cac ,         ad )
+     0.233 :: iducp-Test    7 mit (        cac ,         da )
+     0.283 :: iducp-Test    8 mit (        cbb ,        bbc )
+     0.233 :: iducp-Test    9 mit (        cbc ,         bd )
+     0.217 :: iducp-Test   10 mit (        cbc ,         db )
+     0.283 :: iducp-Test   11 mit (        daa ,        aad )
+     0.233 :: iducp-Test   12 mit (        dad ,         ac )
+     0.217 :: iducp-Test   13 mit (        dad ,         ca )
+     0.283 :: iducp-Test   14 mit (        dbb ,        bbd )
+     0.217 :: iducp-Test   15 mit (        dbd ,         bc )
+     0.233 :: iducp-Test   16 mit (        dbd ,         cb )
+
+
+verbrauchte CPU-Zeit :      3.833
+Anzahl der Daten     : 4  7  20000  2000  46  3  2000  18  56  
+
+
+verbrauchte CPU-Zeit total    : 3.833180 
+verbrauchter Speicherplatz    : 60812 
+Endergebnis : 
+
+   1:        ab --> *            2:        ba --> *         
+   3:        cc --> d            4:        cd --> *         
+   5:        dc --> *            6:        dd --> c         
+   7:       acb --> c            8:       adb --> d         
+   9:       bca --> c           10:       bda --> d         
+  11:       cad --> a           12:       cbd --> b         
+  13:       dac --> a           14:       dbc --> b         
+

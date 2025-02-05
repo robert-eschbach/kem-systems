@@ -1,0 +1,145 @@
+
+R0 : 
+   1:        ab --> *            2:        ba --> *         
+   3:        cc --> *            4:       cac --> b         
+
+     0.067 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+
+verbrauchte CPU-Zeit :      0.067
+Anzahl der Daten     : 3  7  20000  2000  5  1  2000  7  11  
+
+     0.017 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+     0.000 :: Test 2.4.9 mit c-Invers=c
+
+   1:       aca --> c         
+
+
+
+verbrauchte CPU-Zeit :      0.083
+Anzahl der Daten     : 3  7  20000  2000  5  1  2000  7  12  
+
+
+R1 : 
+   1:       aca --> c            2:        ab --> *         
+   3:        ba --> *            4:        cc --> *         
+   5:       cac --> b         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+
+verbrauchte CPU-Zeit :      0.083
+Anzahl der Daten     : 3  7  20000  2000  7  1  2000  8  13  
+
+     0.000 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+     0.000 :: Test 2.4.9 mit c-Invers=c
+
+
+verbrauchte CPU-Zeit :      0.083
+Anzahl der Daten     : 3  7  20000  2000  7  1  2000  8  13  
+
+
+IDUCP(R1) : 
+
+   1:        ca --> bc           2:        cb --> ac        
+
+     0.000 :: iducp-Test    1 mit (         ca ,         bc )
+
+   1:      bcbc --> *         
+
+     0.017 :: iducp-Test    2 mit (         cb ,         ac )
+
+   1:      cbcb --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.100
+Anzahl der Daten     : 3  7  20000  2000  11  2  2000  9  18  
+
+
+R2 : 
+   1:      bcbc --> *            2:      cbcb --> *         
+   3:       aca --> c            4:        ab --> *         
+   5:        ba --> *            6:        cc --> *         
+   7:       cac --> b         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+
+verbrauchte CPU-Zeit :      0.100
+Anzahl der Daten     : 3  7  20000  2000  11  2  2000  11  18  
+
+     0.017 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+
+   1:       cbc --> a         
+
+     0.000 :: Test 2.4.9 mit c-Invers=c
+
+   1:       bcb --> c         
+
+
+
+verbrauchte CPU-Zeit :      0.117
+Anzahl der Daten     : 3  7  20000  2000  11  2  2000  11  20  
+
+
+R3 : 
+   1:       cbc --> a            2:       bcb --> c         
+   3:       aca --> c            4:        ab --> *         
+   5:        ba --> *            6:        cc --> *         
+   7:       cac --> b         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+
+verbrauchte CPU-Zeit :      0.117
+Anzahl der Daten     : 3  7  20000  2000  11  2  2000  11  20  
+
+     0.017 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+     0.000 :: Test 2.4.9 mit c-Invers=c
+
+
+verbrauchte CPU-Zeit :      0.133
+Anzahl der Daten     : 3  7  20000  2000  11  2  2000  11  20  
+
+
+IDUCP(R3) : 
+
+   1:        ca --> bc           2:        cb --> ac        
+   3:       caa --> bbc          4:       cbb --> aac       
+
+     0.017 :: iducp-Test    1 mit (         ca ,         bc )
+     0.033 :: iducp-Test    2 mit (         cb ,         ac )
+     0.050 :: iducp-Test    3 mit (        caa ,        bbc )
+     0.050 :: iducp-Test    4 mit (        cbb ,        aac )
+
+
+verbrauchte CPU-Zeit :      0.283
+Anzahl der Daten     : 3  7  20000  2000  30  3  2000  13  25  
+
+
+verbrauchte CPU-Zeit total    : 0.283322 
+verbrauchter Speicherplatz    : 28044 
+Endergebnis : 
+
+   1:        ab --> *            2:        ba --> *         
+   3:        cc --> *            4:       aca --> c         
+   5:       bcb --> c            6:       cac --> b         
+   7:       cbc --> a         
+

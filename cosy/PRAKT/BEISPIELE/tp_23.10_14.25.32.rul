@@ -1,0 +1,274 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100   2000   2000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ttSTsTrtRRStsTTrrTRtrrTRt --> <eps>
+             2:  rrTRtRsrSSTrtRRssRSrssRsr --> <eps>
+             3:  ssRSrStsTTRsrSSttSTsttSts --> <eps>
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ttSTsTrtRRStsTTrrTRtrrTRt --> <eps>
+             2:  rrTRtRsrSSTrtRRssRSrssRsr --> <eps>
+             3:  ssRSrStsTTRsrSSttSTsttSts --> <eps>
+       **********************************************
+
+
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rrrTRtRsrSSTrtRRssRSrssRs --> <eps>
+             2:  SSTrtRRssRSrssRsrrrTRt --> rrTRtRsrSSTrtRRssRSrss
+             3:  tSTsTrtRRStsTTrrTRtrrTR --> STsTrtRRStsTTrrTRtrrTRt
+             4:  srrrTRtRsrSSTrtRRssRSrssR --> <eps>
+             5:  sRSrStsTTRsrSSttSTsttSt --> RsrrrTRtRsrSSTrtRRssRSr
+             6:  rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> RSrStsTTRsrSSttSTsttSt
+             7:  RsrrrTRtRsrSSTrtRRssRSrs --> rrrTRtRsrSSTrtRRssRSrssR
+             8:  RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR --> sRSrStsTTRsrSSttSTsttS
+             9:  rrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> RsrrrTRtRsrSSTrtRRssRSr
+            10:  SSTrtRRssRSrssRsrrrTRSTsTrtRRStsTTrrTRtrrTRt --> rrTRtRsrSSTrtRRssRSrssSTsTrtRRStsTTrrTRtrrTR
+            11:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrss --> tSTsTrtRRStsTTrrTRtrrT
+            12:  srrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SrStsTTRsrSSttSTsttSt
+            13:  SrStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrRsrrrTRtRsrSSTrtRRssRSr
+            14:  RsrrrTRtRsrSSTrtRRssRSrRsrrrTRtRsrSSTrtRRssRSr --> rrrTRtRsrSSTrtRRssRSrssRRSrStsTTRsrSSttSTsttSt
+            15:  RsrSSTrtRRssRSrssRsr --> rrTRtttSTsTrtRRStsTT
+            16:  ttSTsTrtRRStsTTrrTRt --> rrTRtttSTsTrtRRStsTT
+            17:  STsTrtRRStsTTrrTRtrrTRtt --> rrTRtttSTsTrtRRStsTTrrTR
+            18:  ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTT --> rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRt
+            19:  STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTT --> rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRt
+            20:  TRtrrTRtttSTsTrtRRStsTT --> rTRtRsrSSTrtRRssRSrssRs
+            21:  SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTT --> rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRt
+            22:  trrTRtttSTsTrtRRStsTTrrT --> srrrTRtRsrSSTrtRRssRSrss
+            23:  sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTT --> RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRt
+            24:  ttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtrrTRt --> rrTRtttSTsTrtRRStsTTSTsTrtRRStsTTrrTRtrrTR
+            25:  SrStsTTRsrSSttSTsttSts --> srrrTRtRsrSSTrtRRssRSr
+            26:  sRSrStsTTRsrSSttSTsttSSTsTrtRRStsTTrrTRtrrTRt --> RsrrrTRtRsrSSTrtRRssRSrSTsTrtRRStsTTrrTRtrrTR
+            27:  tSTsTrtRRStsTTrrTRtrrTrrrTRtRsrSSTrtRRssRSrssR --> STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrs
+            28:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttS --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR
+            29:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR --> tSTsTrtRRStsTTrrTRtrrTsRSrStsTTRsrSSttSTsttS
+            30:  RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrssR --> sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrs
+            31:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTsRSrStsTTRsrSSttSTsttS
+            32:  sRsrrrTRtRsrSSTrtRRssRSr --> rrrTRtRsrSSTrtRRssRSrssR
+            33:  rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+            34:  rrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> RsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+            35:  srrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            36:  SSTrtRRssRSrssRsrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> rrTRtRsrSSTrtRRssRSrssSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+            37:  SrStsTTRsrSSttSTsttStRsrrrTRtRsrSSTrtRRssRSr --> srrrTRtRsrSSTrtRRssRSrRSrStsTTRsrSSttSTsttSt
+            38:  tSTsTrtRRStsTTrrTRtrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttSt
+            39:  SrStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+            40:  RsrrrTRtRsrSSTrtRRssRSrRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> rrrTRtRsrSSTrtRRssRSrssRRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+            41:  tSTsTrtRRStsTTrrTRtrrTrrTRtttSTsTrtRRStsTT --> STsTrtRRStsTTrrTRtrrTRtsrSSTrtRRssRSrssRsr
+            42:  RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTT --> sRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsr
+            43:  RsrSSTrtRRssRSrssrrTRtttSTsTrtRRStsTT --> rrTRtttSTsTrtRRStsTTSSTrtRRssRSrssRsr
+            44:  ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+            45:  STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+            46:  TRtrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTT
+            47:  SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+            48:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrss --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrT
+            49:  sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+            50:  ttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> rrTRtttSTsTrtRRStsTTSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+            51:  sRSrStsTTRsrSSttSTsttSSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> RsrrrTRtRsrSSTrtRRssRSrSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+            52:  SrStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRs --> srrrTRtRsrSSTrtRRssRSrsRsrrrTRtRsrSSTrtRRssRS
+            53:  SrStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> srrrTRtRsrSSTrtRRssRSrsRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttSt
+            54:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrss --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRt
+            55:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRt
+            56:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTstSTsTrtRRStsTTrrTRt
+            57:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttSts
+            58:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttS --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR
+            59:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrssR --> tSTsTrtRRStsTTrrTRtrrTsRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrs
+            60:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTT --> tSTsTrtRRStsTTrrTRtrrTsRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsr
+            61:  RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttSt
+            62:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrssR --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTsRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrs
+            63:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTT --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTsRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsr
+            64:  rrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRs --> sRsrrrTRtRsrSSTrtRRssRS
+            65:  sRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttSt
+            66:  rrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> sRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttSt
+            67:  rrrTRtRsrSSTrtRRssRSrssRrrTRtttSTsTrtRRStsTTrrTR --> ssRSrStsTTRsrSSttSTsttS
+            68:  rrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> sRsrrrTRtRsrSSTrtRRssRSRsrrrTRtRsrSSTrtRRssRSr
+            69:  rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrssR --> sRsrrrTRtRsrSSTrtRRRsrrrTRtRsrSSTrtRRssRSr
+            70:  rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttSts --> sRsrrrTRtRsrSSTrtRR
+            71:  rrrTRtRsrSSTrtRRssRSrssRrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrssR --> ssRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrs
+            72:  rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            73:  RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStRsrrrTRtRsrSSTrtRRssRSr --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRRSrStsTTRsrSSttSTsttSt
+            74:  SrStsTTRsrSSttSTsttStRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+            75:  rrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> sRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+            76:  RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+            77:  rrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> RsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            78:  RSrStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+            79:  rrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> sRsrrrTRtRsrSSTrtRRssRSRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+            80:  RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+            81:  SrStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrsRsrrrTRtRsrSSTrtRRssRSRsrrrTRtRsrSSTrtRRssRSr
+            82:  srrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            83:  tSTsTrtRRStsTTrrTRtrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            84:  SSTrtRRssRSrssRsrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> rrTRtRsrSSTrtRRssRSrssSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+            85:  rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttStRsrrrTRtRsrSSTrtRRssRSr --> sRsrrrTRtRsrSSTrtRRRSrStsTTRsrSSttSTsttSt
+            86:  SrStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            87:  rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> sRsrrrTRtRsrSSTrtRRRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+            88:  SrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrsRsrrrTRtRsrSSTrtRRRsrrrTRtRsrSSTrtRRssRSr
+            89:  RsrrrTRtRsrSSTrtRRssRSrRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> rrrTRtRsrSSTrtRRssRSrssRRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+            90:  tSTsTrtRRStsTTrrTRtrrTrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> STsTrtRRStsTTrrTRtrrTRtsrSSTrtRRssRSrssRsrRtrrTRtttSTsTrtRRStsTT
+            91:  RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> sRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsrRtrrTRtttSTsTrtRRStsTT
+            92:  rrrTRtRsrSSTrtRRssRSrssRrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTT --> ssRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsr
+            93:  RsrSSTrtRRssRSrssrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> rrTRtttSTsTrtRRStsTTSSTrtRRssRSrssRsrRtrrTRtttSTsTrtRRStsTT
+            94:  rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRt --> ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRt
+            95:  ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRSrStsTTRsrSSttSTsttSt
+            96:  rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRt --> ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRt
+            97:  ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrrTRtRsrSSTrtRRssRSrssRs --> rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTr
+            98:  rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTT --> ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTT
+            99:  ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRsrrrTRtRsrSSTrtRRssRSr
+           100:  rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt
+           101:  rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRt --> STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRt
+           102:  STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRSrStsTTRsrSSttSTsttSt
+           103:  rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRt --> STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRt
+           104:  STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrrTRtRsrSSTrtRRssRSrssRs --> rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTr
+           105:  rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTT --> STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTT
+           106:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+           107:  STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRsrrrTRtRsrSSTrtRRssRSr
+           108:  rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt
+           109:  rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTrrrTRt --> TRtrrTRtttSTsTrtRRStsTrTRt
+           110:  TRtrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTRSrStsTTRsrSSttSTsttSt
+           111:  rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRt --> TRtrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRt
+           112:  TRtrrTRtttSTsTrtRRStsTrrTRtRsrSSTrtRRssRSrssRs --> rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTr
+           113:  rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTT --> TRtrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTT
+           114:  TRtrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTRsrrrTRtRsrSSTrtRRssRSr
+           115:  rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> TRtrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt
+           116:  rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRt --> SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRt
+           117:  SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRSrStsTTRsrSSttSTsttSt
+           118:  rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRt --> SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRt
+           119:  SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrrTRtRsrSSTrtRRssRSrssRs --> rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTr
+           120:  rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTT
+           121:  SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRsrrrTRtRsrSSTrtRRssRSr
+           122:  rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt
+           123:  rrTRtttSTsTrtRRStsTTtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> ttSTsTrtRRStsTTrrTRrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs
+           124:  rrTRtttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> STsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs
+           125:  rTRtRsrSSTrtRRssRSrssRsRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> TRtrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs
+           126:  rrTRtRsrSSTrtRRssRSrsstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> SSTrtRRssRSrssRsrrrTRrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs
+           127:  RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+           128:  RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRt --> sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRt
+           129:  sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRSrStsTTRsrSSttSTsttSt
+           130:  RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRt --> sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRt
+           131:  sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrrTRtRsrSSTrtRRssRSrssRs --> RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTr
+           132:  RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTT --> sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTT
+           133:  sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTRsrrrTRtRsrSSTrtRRssRSr
+           134:  RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt
+           135:  RsrrrTRtRsrSSTrtRRssRSrtSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTTrrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> sRSrStsTTRsrSSttSTsttSrrTRtttSTsTrtRRStsTrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs
+           136:  ttSTsTrtRRStsTTrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> rrTRtttSTsTrtRRStsTTSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+           137:  SrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSts --> srrrTRtRsrSSTrtRRssRSrsRsrrrTRtRsrSSTrtRR
+           138:  sRSrStsTTRsrSSttSTsttSSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> RsrrrTRtRsrSSTrtRRssRSrSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+           139:  RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRs --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRsRsrrrTRtRsrSSTrtRRssRS
+           140:  rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRs --> sRsrrrTRtRsrSSTrtRRsRsrrrTRtRsrSSTrtRRssRS
+           141:  SrStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> srrrTRtRsrSSTrtRRssRSrsRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+           142:  RSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRsRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttSt
+           143:  rrrTRtRsrSSTrtRRssRSrssRStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> sRsrrrTRtRsrSSTrtRRsRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttSt
+           144:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRtrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrs
+           145:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRtRSrStsTTRsrSSttSTsttSt
+           146:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRtrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttSt
+           147:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRtRsr --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTstt
+           148:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRtsRSrStsTTRsrSSttSTsttS
+           149:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrss --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRt
+           150:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRtrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttStSrStsTTRsrSSttSTsttSt
+           151:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRt --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTs
+           152:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+           153:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsSTsTrtRRStsTTrrTRtrrTR
+           154:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRt
+           155:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTRt --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsSTsTrtRRStsTTrrTRtrrTRSTsTrtRRStsTTrrTRtrrTR
+           156:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTstSTsTrtRRStsTTrrTRt
+           157:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtRsrSSTrtRRssRSrssRs --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRS
+           158:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTstt
+           159:  SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttSt
+           160:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttSt
+           161:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSRsrrrTRtRsrSSTrtRRssRSr
+           162:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRRsrrrTRtRsrSSTrtRRssRSr
+           163:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttSts --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRR
+           164:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStssssRSrStsTTRsrSSttSTsttS --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTR
+           165:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttSts
+           166:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttStStsTTRsrSSttSTsttSt
+           167:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtRsrSSTrtRRssRSrssRrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+           168:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttStRsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRRSrStsTTRsrSSttSTsttSt
+           169:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttStrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRRsrrrTRtRsrSSTrtRRssRSrSrStsTTRsrSSttSTsttSt
+           170:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsssrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrSSTrtRRssRSrssRsr
+           171:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRs --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRsRsrrrTRtRsrSSTrtRRssRS
+           172:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRsRsrrrTRtRsrSSTrtRRssRSRSrStsTTRsrSSttSTsttSt
+           173:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStssssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrss --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRt
+           174:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStssssRSrStsTTRsrSSttSTsrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRt
+           175:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStssssRSrStsTTRsrSSttSTstSTsTrtRRStsTTrrTRt
+           176:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStssssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttSts
+           177:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrss --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTssrrrTRtRsrSSTrtRRssRSrss
+           178:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRtt --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTst
+           179:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttS --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR
+           180:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTssrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR
+           181:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTstSTsTrtRRStsTTrrTRtRtrrTRtttSTsTrtRRStsTT
+           182:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttrrTRtRsrSSTrtRRssRSrss --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrssRsrrrTRt
+           183:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRt
+           184:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTstSTsTrtRRStsTTrrTRt
+           185:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttsrrrTRtRsrSSTrtRRssRSr --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttSts
+           186:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttS --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRrStsTTRsrSSttSTsttStsrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR
+           187:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTsttS --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTR
+           188:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> tSTsTrtRRStsTTrrTRtrrTsRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttSt
+           189:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrssR --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTssrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrssR
+           190:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> tSTsTrtRRStsTTrrTRtrrTsRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsrRtrrTRtttSTsTrtRRStsTT
+           191:  SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRTsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTT --> SSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTRSTrtRRssRSrsssRSrStsTTRsrSSttSTssrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTT
+           192:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTsRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttSt
+           193:  rrrTRtRsrSSTrtRRssRSrssRrrTRtttSTsTrtRRStsTTrrTrrrTRtRsrSSTrtRRssRSrrrrTRtRsrSSTrtRRssRSrssR --> ssRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrsSrStsTTRsrSSttSTsttSt
+           194:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTrrTRtttSTsTrtRRStsTrTRtRsrSSTrtRRssRSrssRs --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTsRSrStsTTRsrSSttSTsttSsrSSTrtRRssRSrssRsrRtrrTRtttSTsTrtRRStsTT
+           195:  ssRsrrrTRtRsrSSTrtRRssRS --> rrTRtRsrSSTrtRRssRSrssRs
+           196:  RSrStsTTRsrSSttSTsttStrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRs --> rrrTRtRsrSSTrtRRssRSrssRRsrrrTRtRsrSSTrtRRssRSsRsrrrTRtRsrSSTrtRRssRS
+           197:  STsTrtRRStsTTrrTRtrrTRtsrrrTRtRsrSSTrtRRssRSrsrrTRtRsrSSTrtRRssRSrssRs --> tSTsTrtRRStsTTrrTRtrrTsRsrrrTRtRsrSSTrtRRssRS
+           198:  sRSrStsTTRsrSSttSTsttSsrrrTRtRsrSSTrtRRssRSrsrrTRtRsrSSTrtRRssRSrssRs --> RsrrrTRtRsrSSTrtRRssRSrrrTRtttSTsTrtRRStsTTrrTsRsrrrTRtRsrSSTrtRRssRS
+           199:  rrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRrrTRtRsrSSTrtRRssRSrssRs --> sRsrrrTRtRsrSSTrtRRssRSsRsrrrTRtRsrSSTrtRRssRS
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          9 |      271 |    24.615 |    15.367 |     2.031 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+

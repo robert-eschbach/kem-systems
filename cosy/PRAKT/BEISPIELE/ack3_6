@@ -1,0 +1,58 @@
+# Kodierung der Ackermann-Funktion; 
+# Regel 'uaba^(n+1)c^mge -> o' kodiert Argumente (n,m), d.h. A(n,m) wird berechnet
+
+
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           1;
+
+np:sp;
+gfu-hbaD-hbaF-hbad-hbaxCcefu-yaD-yaF-yad-yaxCcefu-;
+
+xx:lr;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:       500; mp:      2000; 
+
+nr:        15\cr
+cf\
+fC;
+baf\
+afC;
+aF\
+FA;
+yA\
+ay;
+yG\
+g;
+of\
+o;
+gefff\
+fFcGe;
+ycG\
+cg;
+aaf\
+aDa;
+aaD\
+aDa;
+baD\
+abh;
+aC\
+Ca;
+hC\
+bh;
+hF\
+y;
+uabaaaaccccge\
+o;
+

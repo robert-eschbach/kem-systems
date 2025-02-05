@@ -1,0 +1,3102 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  AbC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  AbC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  cdd --> Dc
+            10:  CDc --> dd
+            11:  DcD --> cd
+            12:  ddC --> CD
+            13:  dddd --> CDDc
+            14:  dcd --> cD
+            15:  cdcD --> Dccd
+            16:  CDac --> add
+            17:  cDa --> acD
+            18:  dCa --> adC
+            19:  DCD --> dC
+            20:  cdCD --> DcdC
+            21:  CDDcdC --> dCDD
+            22:  dCDDc --> CDDcd
+            23:  dCDDDc --> CDDDcd
+            24:  cDD --> dc
+            25:  CDDccd --> dddcD
+            26:  dccD --> cDcd
+            27:  CDbc --> bdd
+            28:  CDabc --> abdd
+            29:  CDDaccd --> adddcD
+            30:  ACCa --> CC
+            31:  aD --> Da
+            32:  Ab --> a
+            33:  bD --> Db
+            34:  Dad --> a
+            35:  aC --> Ca
+            36:  ca --> ac
+            37:  aa --> b
+            38:  da --> ad
+            39:  Dbd --> b
+            40:  DacD --> acd
+            41:  cDb --> bcD
+            42:  DabcD --> abcd
+            43:  bC --> Cb
+            44:  dCb --> bdC
+            45:  ba --> ab
+            46:  Cabc --> ab
+            47:  Dabd --> ab
+            48:  dCCb --> bdCC
+            49:  Cbc --> b
+            50:  Cac --> a
+            51:  DbcD --> bcd
+            52:  cDCa --> acDC
+            53:  dCd --> DC
+            54:  dCCD --> DCdC
+            55:  CDDacdC --> adCDD
+            56:  CDDDcdC --> dCDDD
+            57:  dCDDDac --> CDDDacd
+            58:  dCDDa --> adCDD
+            59:  dCDDDDc --> CDDDDcd
+            60:  dCDDDDDc --> CDDDDDcd
+            61:  Cdc --> DD
+            62:  dddcDcd --> CDDcccD
+            63:  CDDcccDcd --> dddcDccD
+            64:  db --> bd
+            65:  CDDbccd --> bdddcD
+            66:  CDDbcdC --> bdCDD
+            67:  dCDDDbc --> CDDDbcd
+            68:  CDDabccd --> abdddcD
+            69:  CDDabcdC --> abdCDD
+            70:  dCDDDabc --> CDDDabcd
+            71:  CDDacccDcd --> adddcDccD
+            72:  BDDbccd --> DDccd
+            73:  BCb --> C
+            74:  dCCa --> adCC
+            75:  ADa --> D
+            76:  dCDa --> adCD
+            77:  dCDb --> bdCD
+            78:  ACCDa --> CCD
+            79:  aB --> A
+            80:  ACa --> C
+            81:  BDb --> D
+            82:  ADb --> Da
+            83:  CDbbc --> bbdd
+            84:  ACCCa --> CCC
+            85:  bA --> a
+            86:  ACCb --> CCa
+            87:  cb --> bc
+            88:  Dbbd --> bb
+            89:  DbbcD --> bbcd
+            90:  DabbcD --> abbcd
+            91:  CDabbc --> abbdd
+            92:  ACb --> Ca
+            93:  cDCb --> bcDC
+            94:  dCDDb --> bdCDD
+            95:  Cabdc --> DDab
+            96:  Cbbc --> bb
+            97:  Cabbc --> abb
+            98:  Dabbd --> abb
+            99:  cDCCb --> bcDCC
+           100:  dCCCb --> bdCCC
+           101:  Cbdc --> DDb
+           102:  Cadc --> DDa
+           103:  BCDa --> ACD
+           104:  BCDDa --> ACDD
+           105:  cA --> Ac
+           106:  Ba --> A
+           107:  CA --> AC
+           108:  AA --> B
+           109:  BCCa --> ACC
+           110:  DB --> BD
+           111:  BADc --> ABDc
+           112:  DA --> AD
+           113:  cB --> Bc
+           114:  BAc --> ABc
+           115:  dA --> Ad
+           116:  CB --> BC
+           117:  BCa --> AC
+           118:  BDa --> AD
+           119:  dB --> Bd
+           120:  BAd --> ABd
+           121:  BCDDDacd --> ACDDDcd
+           122:  BDDa --> ADD
+           123:  BDCa --> ADC
+           124:  BDDDac --> ADDDc
+           125:  BDDDDac --> ADDDDc
+           126:  BACC --> ABCC
+           127:  BACd --> ABCd
+           128:  cDCCa --> acDCC
+           129:  DDC --> Cd
+           130:  dcDC --> cDCd
+           131:  cDCCDDc --> CDDccDC
+           132:  dCDC --> DCCd
+           133:  CDDccDCdC --> cDCdCDD
+           134:  CDDaccDCdC --> acDCdCDD
+           135:  CDDDacdC --> adCDDD
+           136:  CDDDDcdC --> dCDDDD
+           137:  dCDDDDac --> CDDDDacd
+           138:  dCDDDa --> adCDDD
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1352 |          8 |      390 |     9.216 |     1.557 |     4.058 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  AbC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  AbC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  bC --> aCa
+             8:  bD --> aDa
+             9:  caC --> Ab
+            10:  BaC --> CA
+            11:  BaD --> DA
+            12:  DDCD --> C
+            13:  cAC --> Ba
+            14:  CAb --> aC
+            15:  CDCD --> DDCC
+            16:  DcDD --> c
+            17:  CBa --> AC
+            18:  aCB --> CA
+            19:  CCa --> aCC
+            20:  CDa --> aCD
+            21:  CAAb --> BaaC
+            22:  Ac --> cBa
+            23:  DaDCD --> Ca
+            24:  cDDCC --> DCD
+            25:  DDDDCC --> CCD
+            26:  CDDDCC --> DDCCCD
+            27:  DcDC --> cDCD
+            28:  DcDc --> ccDD
+            29:  ACA --> CB
+            30:  bAC --> aCaBa
+            31:  ACC --> CCA
+            32:  CABa --> BC
+            33:  ACD --> CDA
+            34:  cADDCC --> DCDA
+            35:  DCDAAb --> DCD
+            36:  DDDDAC --> DDDDCA
+            37:  aCCA --> CC
+            38:  BCA --> CAB
+            39:  aCDA --> CD
+            40:  baCC --> aCaCa
+            41:  BaaCC --> CACa
+            42:  aCCCB --> CCCA
+            43:  baCD --> aCaDa
+            44:  BaaCD --> CADa
+            45:  CDDDCa --> CaDDDC
+            46:  DDaCC --> aDDCC
+            47:  aCDCB --> CDCA
+            48:  caaDDCC --> DaaCD
+            49:  Caaa --> aCaa
+            50:  Daaa --> aDaa
+            51:  cBaaC --> AAb
+            52:  caBaaC --> AbAAb
+            53:  cABaaC --> BAb
+            54:  cBC --> ABa
+            55:  bAb --> ab
+            56:  caaC --> b
+            57:  cbaaC --> aab
+            58:  caaaC --> ab
+            59:  cbaBaaC --> abAAb
+            60:  caaBaaC --> bAAb
+            61:  cBaaaC --> Ab
+            62:  cbaC --> ab
+            63:  bc --> cb
+            64:  Aba --> b
+            65:  cbaDDCC --> aDaaCD
+            66:  DCDb --> DaaCD
+            67:  Cb --> aCa
+            68:  Bc --> cABa
+            69:  CaDCD --> aDDCC
+            70:  DaDCC --> aDDCC
+            71:  DDDDCa --> DaDDDC
+            72:  aDDCCA --> DDCC
+            73:  DaDDDCC --> CaCD
+            74:  CaDCC --> aCDCC
+            75:  DcDaC --> caDCD
+            76:  DaDaCC --> CaaDCD
+            77:  DAADCC --> DDCCAA
+            78:  BaBa --> AA
+            79:  cAAC --> AA
+            80:  CAAAb --> AC
+            81:  DAADDDC --> DDDDAAC
+            82:  DAADaCC --> DDCCA
+            83:  ADCD --> DCDA
+            84:  d --> cDDC
+            85:  CaDcD --> cDDCa
+            86:  CADcD --> cDDCA
+            87:  cDDAC --> cDDCA
+            88:  cDDCAAC --> DCDABa
+            89:  CAADcD --> cDDBC
+            90:  cDDaaCaaC --> DaaCDb
+            91:  cDDCaaC --> DaaCD
+            92:  DaCD --> aDCD
+            93:  caDDCC --> aDCD
+            94:  DCDAb --> aDCD
+            95:  aDCDBa --> DCD
+            96:  DaaDCD --> Caa
+            97:  cDDaCaaC --> aDaaCD
+            98:  cDDCaC --> aDCD
+            99:  cDDCAC --> DCDBa
+           100:  DCDCa --> aDCDC
+           101:  DCDDa --> aDCDD
+           102:  CCDAb --> CaCD
+           103:  CCDBa --> DDDDCAC
+           104:  CCDCa --> CaCDC
+           105:  CCDDa --> CaCDD
+           106:  CCDAAb --> CCD
+           107:  CaDDDCC --> aDDCCCD
+           108:  CDc --> cDDDDC
+           109:  DaDDCC --> aDDDCC
+           110:  CADDDCC --> DDCCCDA
+           111:  CDDDACaC --> DDCCCD
+           112:  ccDDC --> DcD
+           113:  cDCDBa --> cDCDA
+           114:  DcDAC --> cDCDA
+           115:  cAb --> cbA
+           116:  ac --> cbA
+           117:  DcbA --> Dca
+           118:  DcDaD --> cbA
+           119:  cabaaC --> bab
+           120:  DcDAAD --> cABabAA
+           121:  DAD --> DDA
+           122:  aDcaDc --> ccaDaD
+           123:  ccDDaC --> DcDAb
+           124:  ccBBaaDaD --> ccDDBa
+           125:  DcDBa --> DcDA
+           126:  Dcc --> ccDDDD
+           127:  bADc --> Dca
+           128:  CBAb --> ABaaC
+           129:  abAABabA --> bA
+           130:  bADDCC --> aDDCC
+           131:  bAAC --> aCA
+           132:  aCaBAb --> bABaaC
+           133:  CACaBa --> BaaCAC
+           134:  aaDDCCCDA --> aDDCCCD
+           135:  CCACa --> ACaCC
+           136:  CCADa --> ACaCD
+           137:  AACaC --> CAC
+           138:  caBC --> AbABa
+           139:  BCC --> CCB
+           140:  CAABa --> BaBC
+           141:  BCD --> CADA
+           142:  cABC --> BBa
+           143:  cDDCBC --> DCDABa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        361 |          8 |      200 |     2.683 |     0.197 |     1.416 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  Cb --> AbC
+            11:  Abd --> d
+            12:  Db --> AbD
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  Cb --> AbC
+            11:  Abd --> d
+            12:  Db --> AbD
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cC --> <eps>
+             2:  Cc --> <eps>
+             3:  a --> <eps>
+             4:  b --> <eps>
+             5:  B --> <eps>
+             6:  A --> <eps>
+             7:  DDCD --> C
+             8:  CDCD --> DDCC
+             9:  DcDD --> c
+            10:  cDDCC --> DCD
+            11:  DDDDCC --> CCD
+            12:  CDDDCC --> DDCCCD
+            13:  DcDC --> cDCD
+            14:  DcDc --> ccDD
+            15:  d --> cDDC
+            16:  CDc --> cDDDDC
+            17:  ccDDC --> DcD
+            18:  Dcc --> ccDDDD
+            19:  ccDDDDC --> Dc
+            20:  ccDDDDDDC --> DDcD
+            21:  CDDc --> cDDDDDDDDC
+            22:  ccDDDDDDDDC --> DDc
+            23:  ccDDDDDDDDDDC --> DDDcD
+            24:  CDDDc --> cDDDDDDDDDDDDC
+            25:  ccDDDDDDDDDDDDC --> DDDc
+            26:  CDDDDc --> cDDDDDDDDDDDDDDDDC
+            27:  ccDDDDDDDDDDDDDDC --> DDDDcD
+            28:  CDDDDDc --> cDDDDDDDDDDDDDDDDDDDDC
+            29:  ccDDDDDDDDDDDDDDDDC --> DDDDc
+            30:  CDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDC
+            31:  CDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            32:  ccDDDDDDDDDDDDDDDDDDC --> DDDDDcD
+            33:  ccDDDDDDDDDDDDDDDDDDDDC --> DDDDDc
+            34:  CDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            35:  CDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            36:  ccDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDc
+            37:  CDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            38:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDc
+            39:  CDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            40:  ccDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDcD
+            41:  CDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            42:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDc
+            43:  CDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            44:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDc
+            45:  CDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            46:  CDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            47:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDc
+            48:  CDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            49:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDcD
+            50:  CDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            51:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDDc
+            52:  CDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            53:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDDDc
+            54:  CDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            55:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDcD
+            56:  CDDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            57:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDDDDc
+            58:  CDDDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            59:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDcD
+            60:  CDDDDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            61:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDDDDDc
+            62:  CDDDDDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            63:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDDDDDDc
+            64:  CDDDDDDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            65:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDcD
+            66:  CDDDDDDDDDDDDDDDDDDDDDDDDDc --> cDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC
+            67:  ccDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDC --> DDDDDDDDDDDDDDDDc
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        900 |          8 |      100 |     4.366 |     2.682 |     0.331 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  Abd --> da
+            11:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  Abd --> da
+            11:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  bc --> aca
+             8:  Bac --> cA
+             9:  caC --> Ab
+            10:  DDCD --> C
+            11:  cAC --> Ba
+            12:  CAb --> aC
+            13:  CDCD --> DDCC
+            14:  DcDD --> c
+            15:  CBa --> AC
+            16:  cAAC --> BaBa
+            17:  aCB --> CA
+            18:  caaC --> AbAb
+            19:  cDDCC --> DCD
+            20:  DDDDCC --> CCD
+            21:  DDCa --> aDDC
+            22:  CDDDCC --> DDCCCD
+            23:  DcDC --> cDCD
+            24:  DcDc --> ccDD
+            25:  DcDaD --> cAb
+            26:  ACA --> CB
+            27:  ADDC --> DDCA
+            28:  cDDCAC --> BaDCD
+            29:  cAAAC --> BaBaBa
+            30:  cDDCAAC --> BaBaDCD
+            31:  aDDCA --> DDC
+            32:  ACCB --> CBCA
+            33:  caaaC --> AbAbAb
+            34:  d --> cDDC
+            35:  DCDBa --> BaDCD
+            36:  BaDCDDc --> BaCDDcD
+            37:  DcDAC --> cBaDCD
+            38:  CCDBa --> DDDDCAC
+            39:  CDc --> cDDDDC
+            40:  CDCa --> aCDC
+            41:  DcaDDC --> a
+            42:  cAbDC --> cDCa
+            43:  DcDaC --> cDCaD
+            44:  aDDCCB --> DDCCA
+            45:  ccDDC --> DcD
+            46:  ccDDaC --> DcDAb
+            47:  ccDDAC --> DcDBa
+            48:  Dcc --> ccDDDD
+            49:  ccDDAAC --> DcDBaBa
+            50:  ccDDaaC --> DcDAbAb
+            51:  DDAb --> DaD
+            52:  CDAb --> CaD
+            53:  AbDCD --> DCaD
+            54:  AbCDDcD --> DCaDDc
+            55:  DDaDDCC --> CCaD
+            56:  caDDCC --> DCaD
+            57:  caaDDCC --> AbDCaD
+            58:  DcDac --> ccaDD
+            59:  cAbDDDCC --> cDCaDCD
+            60:  DcDaaDDC --> cDCaa
+            61:  DDCAc --> ADD
+            62:  DDCAD --> AC
+            63:  DDCAAb --> ADDaC
+            64:  DDCABa --> ADDAC
+            65:  ACDDCA --> CBDDC
+            66:  BaDCaD --> DCD
+            67:  BaDCC --> DCAC
+            68:  DBaDCD --> AC
+            69:  ccDDDDCAC --> DBa
+            70:  BaDCDA --> DCDB
+            71:  cAAAAC --> BaBaBaBa
+            72:  cDDCAAAC --> BaBaBaDCD
+            73:  ccDDAAAC --> DcDBaBaBa
+            74:  BaDCAC --> DCAAC
+            75:  DBaBaDCD --> AAC
+            76:  ccDDDDCAAC --> DBaBa
+            77:  DDCb --> aDDaC
+            78:  aCDCA --> CDC
+            79:  BaDCDCB --> DCDBCA
+            80:  acaaaaC --> bAbAbAb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        244 |          8 |      100 |     1.133 |     0.116 |     0.317 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  Abd --> da
+            11:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  Abd --> da
+            11:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  bc --> aca
+             8:  Bac --> cA
+             9:  caC --> Ab
+            10:  DDCD --> C
+            11:  cAC --> Ba
+            12:  CAb --> aC
+            13:  CDCD --> DDCC
+            14:  DcDD --> c
+            15:  CBa --> AC
+            16:  cAAC --> BaBa
+            17:  aCB --> CA
+            18:  caaC --> AbAb
+            19:  cDDCC --> DCD
+            20:  DDDDCC --> CCD
+            21:  DDCa --> aDDC
+            22:  CDDDCC --> DDCCCD
+            23:  DcDC --> cDCD
+            24:  DcDc --> ccDD
+            25:  DcDaD --> cAb
+            26:  ACA --> CB
+            27:  ADDC --> DDCA
+            28:  cDDCAC --> BaDCD
+            29:  cAAAC --> BaBaBa
+            30:  cDDCAAC --> BaBaDCD
+            31:  aDDCA --> DDC
+            32:  ACCB --> CBCA
+            33:  caaaC --> AbAbAb
+            34:  d --> cDDC
+            35:  DCDBa --> BaDCD
+            36:  BaDCDDc --> BaCDDcD
+            37:  DcDAC --> cBaDCD
+            38:  CCDBa --> DDDDCAC
+            39:  CDc --> cDDDDC
+            40:  CDCa --> aCDC
+            41:  DcaDDC --> a
+            42:  cAbDC --> cDCa
+            43:  DcDaC --> cDCaD
+            44:  aDDCCB --> DDCCA
+            45:  ccDDC --> DcD
+            46:  ccDDaC --> DcDAb
+            47:  ccDDAC --> DcDBa
+            48:  Dcc --> ccDDDD
+            49:  ccDDAAC --> DcDBaBa
+            50:  ccDDaaC --> DcDAbAb
+            51:  DDAb --> DaD
+            52:  CDAb --> CaD
+            53:  AbDCD --> DCaD
+            54:  AbCDDcD --> DCaDDc
+            55:  DDaDDCC --> CCaD
+            56:  caDDCC --> DCaD
+            57:  caaDDCC --> AbDCaD
+            58:  DcDac --> ccaDD
+            59:  cAbDDDCC --> cDCaDCD
+            60:  DcDaaDDC --> cDCaa
+            61:  DDCAc --> ADD
+            62:  DDCAD --> AC
+            63:  DDCAAb --> ADDaC
+            64:  DDCABa --> ADDAC
+            65:  ACDDCA --> CBDDC
+            66:  BaDCaD --> DCD
+            67:  BaDCC --> DCAC
+            68:  DBaDCD --> AC
+            69:  ccDDDDCAC --> DBa
+            70:  BaDCDA --> DCDB
+            71:  cAAAAC --> BaBaBaBa
+            72:  cDDCAAAC --> BaBaBaDCD
+            73:  ccDDAAAC --> DcDBaBaBa
+            74:  BaDCAC --> DCAAC
+            75:  DBaBaDCD --> AAC
+            76:  ccDDDDCAAC --> DBaBa
+            77:  DDCb --> aDDaC
+            78:  aCDCA --> CDC
+            79:  BaDCDCB --> DCDBCA
+            80:  acaaaaC --> bAbAbAb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        244 |          8 |      100 |     1.150 |     0.066 |     0.350 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many rules !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        971 |         16 |      576 |     0.383 |     1.028 |     3.303 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+                    Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+       **********************************************
+ 
+ 
+ 
+ 
+               !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+               !!!!!!! STATUS CHANGED !!!!!!!
+               !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+            13:  aca --> bc
+            14:  caC --> Ab
+            15:  BCa --> AC
+            16:  Cac --> bA
+            17:  ada --> bd
+            18:  daD --> Ab
+            19:  aDa --> bD
+            20:  Dad --> Ab
+            21:  bcA --> ac
+            22:  CAb --> aC
+            23:  caaC --> AbAb
+            24:  ACA --> BC
+            25:  bAbA --> Caac
+            26:  Cbc --> b
+            27:  bC --> Cb
+            28:  cabA --> Abac
+            29:  bdA --> ad
+            30:  DAb --> aD
+            31:  daaD --> AbAb
+            32:  bDA --> aD
+            33:  dbD --> Aba
+            34:  dAb --> ad
+            35:  Daad --> AbAb
+            36:  Dbd --> Aba
+            37:  Bac --> cA
+            38:  aCAC --> CACa
+            39:  aCd --> Cda
+            40:  aCD --> CDa
+            41:  CbAb --> baC
+            42:  aBC --> CA
+            43:  BCb --> C
+            44:  ACda --> Cd
+            45:  ACDa --> CD
+            46:  cb --> bc
+            47:  bcca --> abcc
+            48:  bcda --> abcd
+            49:  bcDa --> abcD
+            50:  Cabc --> bAb
+            51:  Caabcc --> bcaa
+            52:  Caabcd --> bdaa
+            53:  CaabcD --> bDaa
+            54:  CACaac --> aaCA
+            55:  Abbc --> cab
+            56:  CCaabc --> baaC
+            57:  Cbac --> bbA
+            58:  CACb --> aCC
+            59:  Cbbc --> bb
+            60:  Ababcc --> cabca
+            61:  Ababcd --> cabda
+            62:  AbabcD --> cabDa
+            63:  Bad --> dA
+            64:  bdBC --> adCA
+            65:  aDB --> DA
+            66:  aDc --> Dca
+            67:  aDAC --> DACa
+            68:  aDD --> DDa
+            69:  DACaac --> aaDA
+            70:  DACb --> aDC
+            71:  AbaaD --> DbAb
+            72:  BaD --> DA
+            73:  bDBC --> aDCA
+            74:  baD --> aDb
+            75:  aDbAb --> baaD
+            76:  Abaad --> dbAb
+            77:  AbbD --> Dba
+            78:  aDba --> bbD
+            79:  adB --> dA
+            80:  dca --> adc
+            81:  dACa --> adAC
+            82:  dda --> add
+            83:  adcA --> dc
+            84:  dACb --> adC
+            85:  addA --> dd
+            86:  bad --> adb
+            87:  caaaC --> Daaad
+            88:  ACaabc --> Daaad
+            89:  daaaD --> Daaad
+            90:  dabD --> Dabd
+            91:  AbAba --> Dabd
+            92:  caabA --> Dabdc
+            93:  dCaabc --> Abaaad
+            94:  Abbd --> dba
+            95:  DCaabc --> AbaaaD
+            96:  DbAba --> AbabD
+            97:  dbAba --> Ababd
+            98:  cAC --> Ba
+            99:  CB --> BC
+           100:  BCCA --> ABCC
+           101:  BCCa --> CAC
+           102:  ABCCCa --> ACCAC
+           103:  adCACa --> bdCAC
+           104:  BCCda --> ACCd
+           105:  adCda --> bdCd
+           106:  aDCda --> bDCd
+           107:  CDaaad --> aaaC
+           108:  CDabd --> aaCa
+           109:  aCad --> Cdb
+           110:  BCCDa --> ACCD
+           111:  adCDa --> bdCD
+           112:  aDCDa --> bDCD
+           113:  aCaD --> CDb
+           114:  bAbaC --> CabAb
+           115:  cabaC --> AbbAb
+           116:  CCaac --> baCA
+           117:  CCaaac --> baaCA
+           118:  baCC --> CCab
+           119:  CbbAb --> bbaC
+           120:  CAc --> aB
+           121:  aBaC --> CAAb
+           122:  cBC --> B
+           123:  BCCb --> CC
+           124:  CdA --> ACd
+           125:  CDA --> ACD
+           126:  ACDbc --> CDca
+           127:  ACDbD --> CDDa
+           128:  ACdbc --> Cadc
+           129:  ACdbd --> Cadd
+           130:  ACdCda --> CdCd
+           131:  ACdCDa --> CdCD
+           132:  ACdCA --> CdBC
+           133:  ACDCda --> CDCd
+           134:  ACDCDa --> CDCD
+           135:  ACDCA --> CDBC
+           136:  bcB --> c
+           137:  bccA --> cac
+           138:  bcdA --> cad
+           139:  bcDA --> caD
+           140:  Babc --> cAb
+           141:  abccca --> bbccc
+           142:  abccda --> bbccd
+           143:  abccDa --> bbccD
+           144:  adcca --> dbcc
+           145:  cabcc --> bccca
+           146:  abcadc --> bcdbc
+           147:  abcadd --> bcdbd
+           148:  adcda --> dbcd
+           149:  bcdCACa --> abcdCAC
+           150:  bcdCda --> abcdCd
+           151:  bcdCDa --> abcdCD
+           152:  abcdBC --> bcdCA
+           153:  cabcd --> bccda
+           154:  abcDca --> bcDbc
+           155:  abcDDa --> bcDbD
+           156:  adcDa --> dbcD
+           157:  bcDCACa --> abcDCAC
+           158:  bcDCda --> abcDCd
+           159:  bcDCDa --> abcDCD
+           160:  cabcD --> bccDa
+           161:  CaCaabc --> bAbaaC
+           162:  Cbabc --> bbAb
+           163:  CabAbac --> bAbabA
+           164:  Cabbc --> bAbb
+           165:  Caaabcc --> bcaaa
+           166:  bDaaad --> Caaabc
+           167:  Abaabcc --> cabcaa
+           168:  bcaaaaC --> Caaaabc
+           169:  Dabdabcc --> caabcaa
+           170:  Cbaabcc --> bbcaa
+           171:  Caabbcc --> bcaab
+           172:  Caaabcd --> bdaaa
+           173:  Abaabcd --> cabdaa
+           174:  Dabdabcd --> caabdaa
+           175:  Cbaabcd --> bbdaa
+           176:  bdaaaaD --> Caaaabc
+           177:  Caabcad --> bdab
+           178:  CaaabcD --> bDaaa
+           179:  AbaabcD --> cabDaa
+           180:  DabdabcD --> caabDaa
+           181:  CbaabcD --> bbDaa
+           182:  CaabcaD --> bDab
+           183:  bDaaaad --> Caaaabc
+           184:  bdaabD --> bDaabd
+           185:  Caaabca --> bDaabd
+           186:  bcaaabA --> bDaabdc
+           187:  CACab --> aaCC
+           188:  DaaadA --> ACaaac
+           189:  caaaaCA --> ACaaaac
+           190:  CACaaac --> aaaCA
+           191:  CAACaac --> aBaaCA
+           192:  ACbaabc --> cabaaC
+           193:  AbbAbac --> cababA
+           194:  Ababbcc --> cabcab
+           195:  aDbc --> Dcab
+           196:  bDca --> Dcab
+           197:  cDcab --> bcDca
+           198:  aDbbc --> Dcabb
+           199:  Abbbc --> cabb
+           200:  baaCC --> CCaab
+           201:  CCaabAb --> baaCaC
+           202:  CCaaCaabc --> baaCaaC
+           203:  ACabaabc --> caabaaC
+           204:  CCbaabc --> bbaaC
+           205:  CCaabbc --> baaCb
+           206:  bAbbA --> Cabac
+           207:  ACababc --> caabaC
+           208:  cabbA --> Abbac
+           209:  AbAbbac --> caabbA
+           210:  Cbbac --> bbbA
+           211:  aCCAC --> CACCa
+           212:  DaaadC --> ACaab
+           213:  CACCb --> aCCC
+           214:  Cbbbc --> bbb
+           215:  adbabcc --> bbdbcc
+           216:  Dcabca --> bDbcc
+           217:  Dcabbca --> bbDbcc
+           218:  adbabcd --> bbdbcd
+           219:  Dcabda --> bDbcd
+           220:  Dcabbda --> bbDbcd
+           221:  cabDabd --> Abaabca
+           222:  Ababcad --> cabdb
+           223:  adbabcD --> bbdbcD
+           224:  AbabcaD --> cabDb
+           225:  DcabDa --> bDbcD
+           226:  DcabbDa --> bbDbcD
+           227:  dAD --> Ba
+           228:  dAAb --> Baad
+           229:  adCAAb --> bdBaC
+           230:  addBC --> ddCA
+           231:  cadCA --> bcdBC
+           232:  baadc --> adbca
+           233:  baadd --> adbda
+           234:  adCAACb --> bdBaCC
+           235:  CACadCA --> aCCdBC
+           236:  ADA --> DB
+           237:  bcDB --> acDA
+           238:  aacDAC --> bcDCA
+           239:  BACD --> ACDB
+           240:  ACDDA --> CDDB
+           241:  abccDB --> bccDA
+           242:  abcDDB --> bcDDA
+           243:  ADca --> Dc
+           244:  acDca --> bcDc
+           245:  BCDca --> ACDc
+           246:  DDaaad --> aaaD
+           247:  ACDDca --> CDDc
+           248:  bccDca --> abccDc
+           249:  bcDDca --> abcDDc
+           250:  acDACa --> caDC
+           251:  bccDACa --> abccDAC
+           252:  bcDDACa --> abcDDAC
+           253:  DACCb --> aDCC
+           254:  ADDa --> DD
+           255:  acDDa --> bcDD
+           256:  BCDDa --> ACDD
+           257:  bDD --> DDb
+           258:  aDbD --> DDba
+           259:  cDDba --> bcDDa
+           260:  CACDDba --> aCCDDa
+           261:  DDabd --> abD
+           262:  ACDDDa --> CDDD
+           263:  bccDDa --> abccDD
+           264:  bcDDDa --> abcDDD
+           265:  DACab --> aaDC
+           266:  daaaaDA --> ACaaaac
+           267:  aDCaac --> baaDA
+           268:  dbaaDA --> ACbaac
+           269:  DACaaac --> aaaDA
+           270:  DDCaac --> bDaDA
+           271:  aDCAC --> DACCa
+           272:  DACCaa --> bDCAC
+           273:  DACadCA --> aDCdBC
+           274:  bcDbAb --> abcaaD
+           275:  aCaaD --> CDbAb
+           276:  ACDbAb --> CaaD
+           277:  CaabcaaD --> bDabAb
+           278:  AbabcaaD --> cabDbAb
+           279:  adbaaD --> bbAb
+           280:  DDbAb --> bDaD
+           281:  DDbbAb --> bbDaD
+           282:  AbaaaaDA --> DCaaaac
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        860 |          8 |      300 |     6.583 |     0.945 |     3.293 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  AbD --> Da
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  bAC --> Ca
+            10:  bD --> aDa
+            11:  ac --> cbA
+            12:  bc --> cb
+            13:  cbC --> b
+            14:  Bc --> cB
+            15:  Cb --> bC
+            16:  cbbC --> bb
+            17:  daD --> Ab
+            18:  BaD --> DA
+            19:  bCB --> C
+            20:  bCAC --> CCa
+            21:  bAbC --> Cab
+            22:  bCD --> CaDa
+            23:  cbbbC --> bbb
+            24:  dAD --> Ba
+            25:  DAb --> aD
+            26:  ad --> dAb
+            27:  bd --> dAba
+            28:  bCd --> CdAba
+            29:  dAbaaD --> bAb
+            30:  Ac --> caB
+            31:  cAC --> Ba
+            32:  ACA --> CB
+            33:  BC --> CB
+            34:  bCCB --> CC
+            35:  bCCAC --> CCCa
+            36:  bAbbC --> Cabb
+            37:  bCCD --> CCaDa
+            38:  cbbbbC --> bbbb
+            39:  DBa --> AD
+            40:  aDB --> DA
+            41:  DACa --> aDAC
+            42:  DDa --> aDD
+            43:  aDc --> Dca
+            44:  daaD --> AbAb
+            45:  DAAb --> BaaD
+            46:  aDCB --> DAC
+            47:  DACCa --> aDCAC
+            48:  Ad --> dBa
+            49:  dAbaD --> b
+            50:  bCCd --> CCdAba
+            51:  dAbaaaD --> bAbAb
+            52:  dAbAbaaD --> abAb
+            53:  dAbbaaD --> bbAb
+            54:  caC --> Ab
+            55:  cabC --> Abb
+            56:  cabbC --> Abbb
+            57:  CBa --> AC
+            58:  cBAC --> BBa
+            59:  cAbC --> Bab
+            60:  caBAC --> ABa
+            61:  aCB --> CA
+            62:  ACCB --> CCBA
+            63:  bCCCB --> CCC
+            64:  aDCCB --> DACC
+            65:  bCCCAC --> CCCCa
+            66:  DACCCa --> aDCCAC
+            67:  bAbbbC --> Cabbb
+            68:  bCCCD --> CCCaDa
+            69:  cbbbbbC --> bbbbb
+            70:  cabbbC --> Abbbb
+            71:  ADA --> DB
+            72:  bAD --> aDaBa
+            73:  ADc --> DcA
+            74:  ADD --> DDA
+            75:  DABa --> BD
+            76:  bCAD --> CaDaBa
+            77:  dAAD --> BaBa
+            78:  bCCAD --> CCaDaBa
+            79:  aDDA --> DD
+            80:  BDA --> DAB
+            81:  baDAC --> aDCa
+            82:  BaaDAC --> DAACa
+            83:  bCaDAC --> CaDCa
+            84:  bCCaDAC --> CCaDCa
+            85:  baDD --> aDaDa
+            86:  aDDc --> DDcbA
+            87:  BaaDD --> DADa
+            88:  bCaDD --> CaDaDa
+            89:  bCCaDD --> CCaDaDa
+            90:  aDDDB --> DDDA
+            91:  Db --> AbaD
+            92:  aDDDc --> DDDca
+            93:  daaaD --> AbAbAb
+            94:  dBaaD --> AAb
+            95:  daBaaD --> AbAAb
+            96:  DAAAb --> BaBaaD
+            97:  BaaDCAC --> DAACCa
+            98:  DAACab --> BaaaDC
+            99:  DAACaDa --> BaaDCD
+           100:  dABaaD --> BAb
+           101:  dAbaaBaaD --> bAbAAb
+           102:  BaaDCCAC --> DAACCCa
+           103:  DAACCaDa --> BaaDCCD
+           104:  daaBaaD --> AbAbAAb
+           105:  aDDDCB --> DDDAC
+           106:  baDCAC --> aDCCa
+           107:  bCaDCAC --> CaDCCa
+           108:  bCCaDCAC --> CCaDCCa
+           109:  dBD --> ABa
+           110:  dBaaaD --> AAbAb
+           111:  dAbbaD --> bb
+           112:  dAbaBaaD --> bAAb
+           113:  Bd --> dABa
+           114:  bCCCd --> CCCdAba
+           115:  aDCCd --> DACCdAba
+           116:  dAbaaaaD --> bAbAbAb
+           117:  dAbAbaaaD --> abAbAb
+           118:  dAbbaaaD --> bbAbAb
+           119:  dAbaaaBaaD --> bAbAbAAb
+           120:  DabAb --> AbAbaaD
+           121:  dAbAbAbaaD --> aabAb
+           122:  dAbbAbaaD --> babAb
+           123:  dAbAbaaBaaD --> abAbAAb
+           124:  dAbAbbaaD --> abbAb
+           125:  dAbbbaaD --> bbbAb
+           126:  dAbbaaBaaD --> bbAbAAb
+           127:  dbaaD --> AbbAb
+           128:  CAb --> aC
+           129:  CCab --> baCC
+           130:  cbaC --> bAb
+           131:  cBaC --> BAb
+           132:  caBaC --> AAb
+           133:  DcaaC --> aaD
+           134:  cbabC --> bAbb
+           135:  cBabC --> BAbb
+           136:  caBabC --> AAbb
+           137:  DcaabC --> abaD
+           138:  cbabbC --> bAbbb
+           139:  cBabbC --> BAbbb
+           140:  caBabbC --> AAbbb
+           141:  DcaabbC --> abbaD
+           142:  bAAC --> CaBa
+           143:  ACD --> CDA
+           144:  aDCDAB --> DCDAA
+           145:  aDCDcaB --> DCDcaBa
+           146:  aDCDACB --> DCDAAC
+           147:  aDCCDcaB --> DACCDca
+           148:  bCAAC --> CCaBa
+           149:  ACd --> CdA
+           150:  aDCd --> DCdAAba
+           151:  aDDDCd --> DDDCdAAba
+           152:  aDCDCdA --> DCDCdAAAba
+           153:  aDCCDCdA --> DACCDCdAAba
+           154:  cAAC --> BaBa
+           155:  CBBa --> BAC
+           156:  bCCAAC --> CCCaBa
+           157:  cbABAC --> aBBa
+           158:  cBBAC --> BBBa
+           159:  cBAbC --> BBab
+           160:  caBBAC --> ABBa
+           161:  cBAAC --> BBaBa
+           162:  cbAAbC --> aBab
+           163:  cAbbC --> Babb
+           164:  caBAbC --> ABab
+           165:  CABa --> aBAC
+           166:  cbaBAC --> bABa
+           167:  cBaBAC --> BABa
+           168:  caBaBAC --> AABa
+           169:  DcaaBAC --> aBD
+           170:  caBAAC --> ABaBa
+           171:  aCDA --> CD
+           172:  aCCB --> CAC
+           173:  ADCB --> DCBA
+           174:  aDDCB --> DDCA
+           175:  CCBAb --> ACC
+           176:  ACCDA --> CCBD
+           177:  aDCCDAB --> DCCBD
+           178:  aDCCDACB --> DCCBDC
+           179:  ACCCB --> CCBAC
+           180:  bCCCCB --> CCCC
+           181:  aDCCCB --> DACCC
+           182:  aDCDCCBA --> DCDAACC
+           183:  aDDDCCB --> DDDACC
+           184:  aDCCDCCBA --> DCCBDCC
+           185:  bCCCCAC --> CCCCCa
+           186:  DACCCCa --> aDCCCAC
+           187:  BaaDCCCAC --> DAACCCCa
+           188:  bCCCAAC --> CCCCaBa
+           189:  bCCCCCBA --> CCCCCA
+           190:  baDCCAC --> aDCCCa
+           191:  bCaDCCAC --> CaDCCCa
+           192:  aDCCCdA --> DACCCdAb
+           193:  bCCaDCCAC --> CCaDCCCa
+           194:  aDCCCDAB --> DACCCDA
+           195:  aDCCCDcaB --> DACCCDca
+           196:  aDCCCDACB --> DACCCDAC
+           197:  aDCCCCBA --> DACCCCA
+           198:  aDCCCDCCBA --> DACCCDACC
+           199:  bAbbbbC --> Cabbbb
+           200:  bCCCCD --> CCCCaDa
+           201:  bCCCAD --> CCCaDaBa
+           202:  bCCCaDAC --> CCCaDCa
+           203:  bCCCaDD --> CCCaDaDa
+           204:  DAACCCaDa --> BaaDCCCD
+           205:  bCCCaDCAC --> CCCaDCCa
+           206:  bCCCaDCCAC --> CCCaDCCCa
+           207:  cbAbbbbbC --> abbbbb
+           208:  cbbbbbbC --> bbbbbb
+           209:  cabbbbC --> Abbbbb
+           210:  DcabbbbbC --> bbbbbaD
+           211:  cbabbbC --> bAbbbb
+           212:  cBabbbC --> BAbbbb
+           213:  caBabbbC --> AAbbbb
+           214:  DcaabbbC --> abbbaD
+           215:  DBAb --> ABaaD
+           216:  ADCCBA --> DCCBB
+           217:  bAAD --> aDaBaBa
+           218:  aDaBAb --> bABaaD
+           219:  DADaBa --> BaaDAD
+           220:  DcAbbbC --> AAbbbaD
+           221:  DcAbbbbC --> AAbbbbaD
+           222:  DcAAbC --> AAAbaD
+           223:  DcAbbbbbC --> AAbbbbbaD
+           224:  DDAACa --> ADaDAC
+           225:  DDADa --> ADaDD
+           226:  DDAACCa --> ADaDCAC
+           227:  DDAACCCa --> ADaDCCAC
+           228:  BDc --> DcaBA
+           229:  daBD --> AbABa
+           230:  BDD --> DDB
+           231:  DAABa --> BaBD
+           232:  dABD --> BBa
+           233:  dAbaaBD --> bAbABa
+           234:  daaBD --> AbAbABa
+           235:  dAbaBD --> bABa
+           236:  dAbaaaBD --> bAbAbABa
+           237:  dAbAbaaBD --> abAbABa
+           238:  dAbbaaBD --> bbAbABa
+           239:  BDCB --> DACBA
+           240:  DBBa --> ABD
+           241:  DcABAC --> AABD
+           242:  bABD --> aDaBBa
+           243:  bCAAD --> CaDaBaBa
+           244:  bCABD --> CaDaBBa
+           245:  dAAAD --> BaBaBa
+           246:  dAABaaD --> BaBAb
+           247:  dBAD --> ABaBa
+           248:  dAABD --> BaBBa
+           249:  bCCAAD --> CCaDaBaBa
+           250:  bCCABD --> CCaDaBBa
+           251:  aDaDAC --> DDCa
+           252:  aDCDDB --> DCDAD
+           253:  aDDDDA --> DDDD
+           254:  aDaDCAC --> DDCCa
+           255:  aDCCDDB --> DACCDD
+           256:  aDDCCBA --> DDCCB
+           257:  aDaDCCAC --> DDCCCa
+           258:  aDCCCDDB --> DACCCDD
+           259:  DABAb --> BBaaD
+           260:  BDCCBA --> DCCBAB
+           261:  DABBa --> BBD
+           262:  baaDAC --> aDCaa
+           263:  baaDCAC --> aDCaCa
+           264:  baDAAC --> aDCaBa
+           265:  baaDCCAC --> aDCaCCa
+           266:  BaaaDAC --> DAACaa
+           267:  BaaaDCAC --> DAACaCa
+           268:  DAACaBa --> BaaDAAC
+           269:  CDAACa --> ACaDAC
+           270:  BaaaDCCAC --> DAACaCCa
+           271:  DDBACa --> BDaDAC
+           272:  bCaaDAC --> CaDCaa
+           273:  BaaDCaDAC --> DAACaDCa
+           274:  bCaaDCAC --> CaDCaCa
+           275:  bCaDAAC --> CaDCaBa
+           276:  bCaaDCCAC --> CaDCaCCa
+           277:  bCCaaDAC --> CCaDCaa
+           278:  BaaDCCaDAC --> DAACCaDCa
+           279:  bCCaaDCAC --> CCaDCaCa
+           280:  bCCaDAAC --> CCaDCaBa
+           281:  bCCaaDCCAC --> CCaDCaCCa
+           282:  baDAD --> aDaDaBa
+           283:  baaDD --> aDaDaa
+           284:  baDaDD --> aDaDaDa
+           285:  BaaDaDD --> DADaDa
+           286:  aDCDDcA --> DCDDcAbA
+           287:  aDDDDc --> DDDDcbA
+           288:  aDCCDDcA --> DACCDDcbA
+           289:  aDCCCDDcA --> DACCCDDcbA
+           290:  BaaaDD --> DADaa
+           291:  CDADa --> ACaDD
+           292:  DDBDa --> BDaDD
+           293:  bCaDAD --> CaDaDaBa
+           294:  bCaaDD --> CaDaDaa
+           295:  bCaDaDD --> CaDaDaDa
+           296:  bCCaDAD --> CCaDaDaBa
+           297:  bCCaaDD --> CCaDaDaa
+           298:  bCCaDaDD --> CCaDaDaDa
+           299:  aDCDDDAB --> DCDDDAA
+           300:  aDDDDDB --> DDDDDA
+           301:  aDCCDDDAB --> DACCDDDA
+           302:  aDCCCDDDAB --> DACCCDDDA
+           303:  bAbaD --> aDab
+           304:  dbaD --> Abb
+           305:  DCab --> AbaaDC
+           306:  AbaDCD --> DCaDa
+           307:  CaDab --> baCaD
+           308:  dAAbaD --> Bab
+           309:  DaCdAAba --> DCdAba
+           310:  dAbabaD --> bAbb
+           311:  AbaDCCD --> DCCaDa
+           312:  dabaD --> AbAbb
+           313:  dAbaabaD --> bAbAbb
+           314:  dAbAbabaD --> abAbb
+           315:  dAbbabaD --> bbAbb
+           316:  AbaDCCCAC --> DCCCCa
+           317:  AbaDCCCD --> DCCCaDa
+           318:  bAAbaD --> aDaBab
+           319:  AbaDCAD --> DCaDaBa
+           320:  bCAAbaD --> CaDaBab
+           321:  dAAAbaD --> BaBab
+           322:  AbaDCCAD --> DCCaDaBa
+           323:  bCCAAbaD --> CCaDaBab
+           324:  AbaDCaDAC --> DCaDCa
+           325:  AbaDCCaDAC --> DCCaDCa
+           326:  aDaDab --> baaDaD
+           327:  DADab --> BaaaDaD
+           328:  AbaDCaDD --> DCaDaDa
+           329:  AbaDCCaDD --> DCCaDaDa
+           330:  aDCDDDcaB --> DCDDDcaBa
+           331:  aDDDDDc --> DDDDDca
+           332:  aDCCDDDcaB --> DACCDDDca
+           333:  aDCCCDDDcaB --> DACCCDDDca
+           334:  daaaaD --> AbAbAbAb
+           335:  daaaBaaD --> AbAbAbAAb
+           336:  dBaaaaD --> AAbAbAb
+           337:  daaaBD --> AbAbAbABa
+           338:  daabaD --> AbAbAbb
+           339:  dBaaBaaD --> AAbAAb
+           340:  dBaBaaD --> AAAb
+           341:  dBaaBD --> AAbABa
+           342:  dBabaD --> AAbb
+           343:  daBaaaD --> AbAAbAb
+           344:  daBaaBaaD --> AbAAbAAb
+           345:  daBaaBD --> AbAAbABa
+           346:  daBabaD --> AbAAbb
+           347:  daBaBaaD --> AbAAAb
+           348:  DAAAAb --> BaBaBaaD
+           349:  DAAACab --> BaBaaaDC
+           350:  BaBaaDCD --> DAAACaDa
+           351:  dABaBaaD --> BAAb
+           352:  dAbaaBaBaaD --> bAbAAAb
+           353:  BaBaaDCCD --> DAAACCaDa
+           354:  daaBaBaaD --> AbAbAAAb
+           355:  dAbaBaBaaD --> bAAAb
+           356:  dAbaaaBaBaaD --> bAbAbAAAb
+           357:  dAbAbaaBaBaaD --> abAbAAAb
+           358:  dAbbaaBaBaaD --> bbAbAAAb
+           359:  BaBaaDCCCD --> DAAACCCaDa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1395 |          8 |      400 |    11.433 |     2.019 |     5.406 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  bAC --> Ca
+            10:  bAD --> Da
+            11:  ac --> cbA
+            12:  bc --> cb
+            13:  cbC --> b
+            14:  ad --> dbA
+            15:  bd --> db
+            16:  dbD --> b
+            17:  Bc --> cB
+            18:  Cb --> bC
+            19:  cbbC --> bb
+            20:  Bd --> dB
+            21:  Db --> bD
+            22:  dbbD --> bb
+            23:  bCB --> C
+            24:  bCAC --> CCa
+            25:  bAbC --> Cab
+            26:  bCAD --> CDa
+            27:  bCd --> Cdb
+            28:  cbbbC --> bbb
+            29:  bDB --> D
+            30:  bDAC --> DCa
+            31:  bDAD --> DDa
+            32:  bAbD --> Dab
+            33:  bDc --> Dcb
+            34:  dbbbD --> bbb
+            35:  Ac --> caB
+            36:  cAC --> Ba
+            37:  ACA --> CB
+            38:  BC --> CB
+            39:  bCCB --> CC
+            40:  bDCB --> DC
+            41:  bCCAC --> CCCa
+            42:  bDCAC --> DCCa
+            43:  bAbbC --> Cabb
+            44:  bCCAD --> CCDa
+            45:  bDCAD --> DCDa
+            46:  bCCd --> CCdb
+            47:  bDCd --> DCdb
+            48:  cbbbbC --> bbbb
+            49:  Ad --> daB
+            50:  dAD --> Ba
+            51:  ADA --> DB
+            52:  BD --> DB
+            53:  bCDB --> CD
+            54:  bDDB --> DD
+            55:  bCDAC --> CDCa
+            56:  bDDAC --> DDCa
+            57:  bCDAD --> CDDa
+            58:  bDDAD --> DDDa
+            59:  bAbbD --> Dabb
+            60:  bCDc --> CDcb
+            61:  bDDc --> DDcb
+            62:  dbbbbD --> bbbb
+            63:  caC --> Ab
+            64:  cabC --> Abb
+            65:  cabbC --> Abbb
+            66:  CBa --> AC
+            67:  cBAC --> BBa
+            68:  cAbC --> Bab
+            69:  caBAC --> ABa
+            70:  aCB --> CA
+            71:  ACCB --> CCBA
+            72:  bCCCB --> CCC
+            73:  bDCCB --> DCC
+            74:  bCDCB --> CDC
+            75:  bDDCB --> DDC
+            76:  bCCCAC --> CCCCa
+            77:  bDCCAC --> DCCCa
+            78:  bCDCAC --> CDCCa
+            79:  bDDCAC --> DDCCa
+            80:  bAbbbC --> Cabbb
+            81:  bCCCAD --> CCCDa
+            82:  bDCCAD --> DCCDa
+            83:  bCDCAD --> CDCDa
+            84:  bDDCAD --> DDCDa
+            85:  bCCCd --> CCCdb
+            86:  bDCCd --> DCCdb
+            87:  bCDCd --> CDCdb
+            88:  bDDCd --> DDCdb
+            89:  cbbbbbC --> bbbbb
+            90:  cabbbC --> Abbbb
+            91:  daD --> Ab
+            92:  dabD --> Abb
+            93:  dabbD --> Abbb
+            94:  DBa --> AD
+            95:  dBAD --> BBa
+            96:  dAbD --> Bab
+            97:  daBAD --> ABa
+            98:  aDB --> DA
+            99:  ADCB --> DCBA
+           100:  ACDB --> CDBA
+           101:  bCCDB --> CCD
+           102:  bDCDB --> DCD
+           103:  ADDB --> DDBA
+           104:  bCDDB --> CDD
+           105:  bDDDB --> DDD
+           106:  bCCDAC --> CCDCa
+           107:  bDCDAC --> DCDCa
+           108:  bCDDAC --> CDDCa
+           109:  bDDDAC --> DDDCa
+           110:  bCCDAD --> CCDDa
+           111:  bDCDAD --> DCDDa
+           112:  bCDDAD --> CDDDa
+           113:  bDDDAD --> DDDDa
+           114:  bAbbbD --> Dabbb
+           115:  bCCDc --> CCDcb
+           116:  bDCDc --> DCDcb
+           117:  bCDDc --> CDDcb
+           118:  bDDDc --> DDDcb
+           119:  dbbbbbD --> bbbbb
+           120:  dabbbD --> Abbbb
+           121:  CAb --> aC
+           122:  CCab --> baCC
+           123:  CDab --> baCD
+           124:  cbaC --> bAb
+           125:  cBaC --> BAb
+           126:  caBaC --> AAb
+           127:  cbabC --> bAbb
+           128:  cBabC --> BAbb
+           129:  caBabC --> AAbb
+           130:  cbabbC --> bAbbb
+           131:  cBabbC --> BAbbb
+           132:  caBabbC --> AAbbb
+           133:  bAAC --> CaBa
+           134:  ACd --> CdA
+           135:  bCAAC --> CCaBa
+           136:  bDAAC --> DCaBa
+           137:  cAAC --> BaBa
+           138:  CBBa --> BAC
+           139:  bCCAAC --> CCCaBa
+           140:  bDCAAC --> DCCaBa
+           141:  bCDAAC --> CDCaBa
+           142:  bDDAAC --> DDCaBa
+           143:  cbABAC --> aBBa
+           144:  cBBAC --> BBBa
+           145:  cBAbC --> BBab
+           146:  caBBAC --> ABBa
+           147:  cBAAC --> BBaBa
+           148:  cbAAbC --> aBab
+           149:  cAbbC --> Babb
+           150:  caBAbC --> ABab
+           151:  CABa --> aBAC
+           152:  cbaBAC --> bABa
+           153:  cBaBAC --> BABa
+           154:  caBaBAC --> AABa
+           155:  caBAAC --> ABaBa
+           156:  aCdB --> CdaB
+           157:  aCCB --> CAC
+           158:  aCDB --> CAD
+           159:  CCBAb --> ACC
+           160:  ACCdB --> CCdBaB
+           161:  ACCCB --> CCBAC
+           162:  ACCDB --> CCBAD
+           163:  bCCCCB --> CCCC
+           164:  bDCCCB --> DCCC
+           165:  bCCCDB --> CCCD
+           166:  bCDCCB --> CDCC
+           167:  bDDCCB --> DDCC
+           168:  bDCCDB --> DCCD
+           169:  bCCDCB --> CCDC
+           170:  bDCDCB --> DCDC
+           171:  bCDCDB --> CDCD
+           172:  bCDDCB --> CDDC
+           173:  bDDDCB --> DDDC
+           174:  bDDCDB --> DDCD
+           175:  bCCCCAC --> CCCCCa
+           176:  bDCCCAC --> DCCCCa
+           177:  bCCCAAC --> CCCCaBa
+           178:  bCCCCCBA --> CCCCCA
+           179:  bCDCCAC --> CDCCCa
+           180:  bDDCCAC --> DDCCCa
+           181:  bDCCAAC --> DCCCaBa
+           182:  bDCCCCBA --> DCCCCA
+           183:  bCCDCAC --> CCDCCa
+           184:  bDCDCAC --> DCDCCa
+           185:  bCDCAAC --> CDCCaBa
+           186:  bCDCCCBA --> CDCCCA
+           187:  bCDDCAC --> CDDCCa
+           188:  bDDDCAC --> DDDCCa
+           189:  bDDCAAC --> DDCCaBa
+           190:  bDDCCCBA --> DDCCCA
+           191:  bAbbbbC --> Cabbbb
+           192:  bCCCCAD --> CCCCDa
+           193:  bDCCCAD --> DCCCDa
+           194:  bCDCCAD --> CDCCDa
+           195:  bDDCCAD --> DDCCDa
+           196:  bCCDCAD --> CCDCDa
+           197:  bDCDCAD --> DCDCDa
+           198:  bCDDCAD --> CDDCDa
+           199:  bDDDCAD --> DDDCDa
+           200:  bCCCCd --> CCCCdb
+           201:  bDCCCd --> DCCCdb
+           202:  bCDCCd --> CDCCdb
+           203:  bDDCCd --> DDCCdb
+           204:  bCCDCd --> CCDCdb
+           205:  bDCDCd --> DCDCdb
+           206:  bCDDCd --> CDDCdb
+           207:  bDDDCd --> DDDCdb
+           208:  cbAbbbbbC --> abbbbb
+           209:  cbbbbbbC --> bbbbbb
+           210:  cabbbbC --> Abbbbb
+           211:  cbabbbC --> bAbbbb
+           212:  cBabbbC --> BAbbbb
+           213:  caBabbbC --> AAbbbb
+           214:  DAb --> aD
+           215:  DCab --> baDC
+           216:  DDab --> baDD
+           217:  dbaD --> bAb
+           218:  dBaD --> BAb
+           219:  daBaD --> AAb
+           220:  dbabD --> bAbb
+           221:  dBabD --> BAbb
+           222:  daBabD --> AAbb
+           223:  dbabbD --> bAbbb
+           224:  dBabbD --> BAbbb
+           225:  daBabbD --> AAbbb
+           226:  bAAD --> DaBa
+           227:  ADc --> DcA
+           228:  bCAAD --> CDaBa
+           229:  bDAAD --> DDaBa
+           230:  bCCAAD --> CCDaBa
+           231:  bDCAAD --> DCDaBa
+           232:  dAAD --> BaBa
+           233:  DBBa --> BAD
+           234:  bCDAAD --> CDDaBa
+           235:  bDDAAD --> DDDaBa
+           236:  bCCCAAD --> CCCDaBa
+           237:  bDCCAAD --> DCCDaBa
+           238:  bCDCAAD --> CDCDaBa
+           239:  bDDCAAD --> DDCDaBa
+           240:  dbABAD --> aBBa
+           241:  dBBAD --> BBBa
+           242:  dBAbD --> BBab
+           243:  daBBAD --> ABBa
+           244:  dBAAD --> BBaBa
+           245:  dbAAbD --> aBab
+           246:  dAbbD --> Babb
+           247:  daBAbD --> ABab
+           248:  DABa --> aBAD
+           249:  dbaBAD --> bABa
+           250:  dBaBAD --> BABa
+           251:  daBaBAD --> AABa
+           252:  daBAAD --> ABaBa
+           253:  aDcB --> DcaB
+           254:  aDCB --> DAC
+           255:  aDDB --> DAD
+           256:  DCBAb --> ADC
+           257:  ADCdB --> DCdBaB
+           258:  ADCCB --> DCBAC
+           259:  ADCDB --> DCBAD
+           260:  bCCCDCBA --> CCCDCA
+           261:  bDCCDCBA --> DCCDCA
+           262:  bCDCDCBA --> CDCDCA
+           263:  bDDCDCBA --> DDCDCA
+           264:  CDBAb --> ACD
+           265:  ACDcB --> CDcBaB
+           266:  ACDCB --> CDBAC
+           267:  ACDDB --> CDBAD
+           268:  bCCCCDBA --> CCCCDA
+           269:  bDCCCDBA --> DCCCDA
+           270:  bCDCCDBA --> CDCCDA
+           271:  bDDCCDBA --> DDCCDA
+           272:  bCCDDB --> CCDD
+           273:  bDCDDB --> DCDD
+           274:  DDBAb --> ADD
+           275:  ADDcB --> DDcBaB
+           276:  ADDCB --> DDBAC
+           277:  ADDDB --> DDBAD
+           278:  bCCCDDBA --> CCCDDA
+           279:  bDCCDDBA --> DCCDDA
+           280:  bCDCDDBA --> CDCDDA
+           281:  bDDCDDBA --> DDCDDA
+           282:  bCDDDB --> CDDD
+           283:  bDDDDB --> DDDD
+           284:  bCCCDAC --> CCCDCa
+           285:  bDCCDAC --> DCCDCa
+           286:  bCCDAAC --> CCDCaBa
+           287:  bCCDCCBA --> CCDCCA
+           288:  bCCDCDBA --> CCDCDA
+           289:  bCDCDAC --> CDCDCa
+           290:  bDDCDAC --> DDCDCa
+           291:  bDCDAAC --> DCDCaBa
+           292:  bDCDCCBA --> DCDCCA
+           293:  bDCDCDBA --> DCDCDA
+           294:  bCCDDAC --> CCDDCa
+           295:  bDCDDAC --> DCDDCa
+           296:  bCDDAAC --> CDDCaBa
+           297:  bCDDCCBA --> CDDCCA
+           298:  bCDDCDBA --> CDDCDA
+           299:  bCDDDAC --> CDDDCa
+           300:  bDDDDAC --> DDDDCa
+           301:  bDDDAAC --> DDDCaBa
+           302:  bDDDCCBA --> DDDCCA
+           303:  bDDDCDBA --> DDDCDA
+           304:  bCCCDAD --> CCCDDa
+           305:  bDCCDAD --> DCCDDa
+           306:  bCCDAAD --> CCDDaBa
+           307:  bCCDDCBA --> CCDDCA
+           308:  bCCDDDBA --> CCDDDA
+           309:  bCDCDAD --> CDCDDa
+           310:  bDDCDAD --> DDCDDa
+           311:  bDCDAAD --> DCDDaBa
+           312:  bDCDDCBA --> DCDDCA
+           313:  bDCDDDBA --> DCDDDA
+           314:  bCCDDAD --> CCDDDa
+           315:  bDCDDAD --> DCDDDa
+           316:  bCDDAAD --> CDDDaBa
+           317:  bCDDDCBA --> CDDDCA
+           318:  bCDDDDBA --> CDDDDA
+           319:  bCDDDAD --> CDDDDa
+           320:  bDDDDAD --> DDDDDa
+           321:  bDDDAAD --> DDDDaBa
+           322:  bDDDDCBA --> DDDDCA
+           323:  bDDDDDBA --> DDDDDA
+           324:  bAbbbbD --> Dabbbb
+           325:  bCCCDc --> CCCDcb
+           326:  bDCCDc --> DCCDcb
+           327:  bCDCDc --> CDCDcb
+           328:  bDDCDc --> DDCDcb
+           329:  bCCDDc --> CCDDcb
+           330:  bDCDDc --> DCDDcb
+           331:  bCDDDc --> CDDDcb
+           332:  bDDDDc --> DDDDcb
+           333:  dbAbbbbbD --> abbbbb
+           334:  dbbbbbbD --> bbbbbb
+           335:  dabbbbD --> Abbbbb
+           336:  dbabbbD --> bAbbbb
+           337:  dBabbbD --> BAbbbb
+           338:  daBabbbD --> AAbbbb
+           339:  CACa --> aCAC
+           340:  CADa --> aCAD
+           341:  aCd --> Cda
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1940 |          8 |      400 |    14.082 |     2.897 |     4.955 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  bAC --> Ca
+             8:  bAD --> Da
+             9:  ac --> cbA
+            10:  bc --> cb
+            11:  cbC --> b
+            12:  BD --> ADA
+            13:  Bc --> cB
+            14:  Cb --> bC
+            15:  cbbC --> bb
+            16:  DDCD --> C
+            17:  DCDc --> CDcD
+            18:  d --> CDcD
+            19:  bCB --> C
+            20:  bCAC --> CCa
+            21:  bAbC --> Cab
+            22:  bCAD --> CDa
+            23:  cbbbC --> bbb
+            24:  DaDCD --> Ca
+            25:  CDCD --> DDCC
+            26:  DACDcD --> aB
+            27:  DaCDc --> CaDcD
+            28:  DcDD --> c
+            29:  DCDaDc --> aCDDcD
+            30:  Ac --> caB
+            31:  cAC --> Ba
+            32:  ACA --> CB
+            33:  BC --> CB
+            34:  ADACDc --> CADcDA
+            35:  bCAbC --> CCab
+            36:  bAbbC --> Cabb
+            37:  cbbbbC --> bbbb
+            38:  DaaDCD --> Caa
+            39:  CBa --> AC
+            40:  DaDCC --> CaDCD
+            41:  DDCCa --> CaDCD
+            42:  bCD --> aCDa
+            43:  CaDCDa --> CaaDCD
+            44:  cDDCC --> DCD
+            45:  cbDDCC --> bDCD
+            46:  cbbDDCC --> bbDCD
+            47:  DDDDCC --> CCD
+            48:  CCDc --> DDDDC
+            49:  cbbbDDCC --> bbbDCD
+            50:  CDCCa --> CaDCC
+            51:  DaDDDCC --> CaCD
+            52:  CDDDCC --> DDCCCD
+            53:  ADAACDcD --> BaB
+            54:  CACDcD --> DDCaB
+            55:  aCADcaB --> DACDDcD
+            56:  aBaDCD --> DACDa
+            57:  DaDCaB --> DDC
+            58:  aBACDcD --> DACDcaB
+            59:  DcDC --> cDCD
+            60:  DaaCDc --> CaaDcD
+            61:  aBaCDc --> DACDaDcD
+            62:  DcDaD --> cbaB
+            63:  ADcDAD --> cB
+            64:  cDCDa --> caDCD
+            65:  BaDcD --> DcDaB
+            66:  DACDcc --> cbAADAD
+            67:  DcDc --> ccDD
+            68:  ADACDaDc --> BaCDDcD
+            69:  DaCDDcD --> CaDc
+            70:  DaaCDDcD --> CaaDc
+            71:  CaDCDDc --> CaCDDcD
+            72:  ADcDAb --> DcD
+            73:  DcDabD --> cba
+            74:  DDb --> DbD
+            75:  DbDC --> bDDC
+            76:  aCDcc --> cDbDDAD
+            77:  bDc --> Dcb
+            78:  DcDb --> DcbD
+            79:  DcbDD --> cb
+            80:  aCDaDcD --> DCDDcb
+            81:  CDcbDAACDcD --> aCDcaB
+            82:  CaDcbDbbC --> DaCDbbb
+            83:  ACDcbD --> CDcDa
+            84:  DaCDaDc --> DCDDcb
+            85:  aCDDcbDbbC --> DCDaDbbb
+            86:  bDDcD --> DaDcbDA
+            87:  Dba --> bDa
+            88:  DcbaCDDcD --> DcDaCDaaDc
+            89:  DcbDC --> cbDCD
+            90:  Dccb --> ccDbDDD
+            91:  aCDcD --> CDcbDA
+            92:  caC --> Ab
+            93:  DCDaDaDc --> aCDADaDcbDA
+            94:  DACDADaDcbDA --> aCADDc
+            95:  ADcb --> DcbaB
+            96:  cabC --> Abb
+            97:  cabbC --> Abbb
+            98:  cBAC --> BBa
+            99:  cAbC --> Bab
+           100:  CDcDAC --> DCDBa
+           101:  cADDCC --> BaDCD
+           102:  CaDcDAC --> DaCDBa
+           103:  aCDDcDAC --> DCDaDBa
+           104:  caBAC --> ABa
+           105:  aCB --> CA
+           106:  ACCB --> CCBA
+           107:  CADACD --> ADADCC
+           108:  DADCD --> CA
+           109:  aCADcDA --> DACDc
+           110:  CADcDAC --> ADACD
+           111:  ADACDb --> DCD
+           112:  DCDb --> bDCD
+           113:  CDcbDbbC --> bbbDCD
+           114:  DcbDbC --> cbbDCD
+           115:  CADcDAAC --> ADACDBa
+           116:  CADAACDc --> ACCADcDA
+           117:  bCAbbC --> CCabb
+           118:  bAbbbC --> Cabbb
+           119:  bAbbDDCC --> CabbDCD
+           120:  bCaB --> DDCaD
+           121:  cbAbbbbC --> abbbb
+           122:  cbbbbbC --> bbbbb
+           123:  CDcbDbbbC --> bbbbDCD
+           124:  cbbbbDDCC --> bbbbDCD
+           125:  CaDcbDbbbC --> DaCDbbbb
+           126:  aCDDcbDbbbC --> DCDaDbbbb
+           127:  cabbbC --> Abbbb
+           128:  DaaaDCD --> Caaa
+           129:  DaaDCC --> CaaDCD
+           130:  CaaCDc --> DaaDDDC
+           131:  CaaDCDa --> CaaaDCD
+           132:  DaaDDDCC --> CaaCD
+           133:  aBaaDCD --> DACDaa
+           134:  caDCDa --> caaDCD
+           135:  DaaaCDDcD --> CaaaDc
+           136:  DaaDCaCDDcD --> CaaCDaDc
+           137:  CaaaDCDa --> CaaaaDCD
+           138:  bAAC --> CaBa
+           139:  bCAAC --> CCaBa
+           140:  cAAC --> BaBa
+           141:  CBBa --> BAC
+           142:  DDDDaCD --> DaDC
+           143:  DaaDCaB --> DaDC
+           144:  CaDCCa --> CaaDCC
+           145:  aBaDCC --> DACCa
+           146:  cDCCa --> caDCC
+           147:  CaaDCCa --> CaaaDCC
+           148:  CaDCDBa --> DaDCAC
+           149:  CaDCDA --> DDCC
+           150:  bDDCA --> DaDC
+           151:  ADADCCa --> ADDCC
+           152:  BaCDa --> CD
+           153:  AbDa --> bD
+           154:  cbaCDa --> bbD
+           155:  bCC --> aCCa
+           156:  aCCaB --> CC
+           157:  CCCa --> aCCC
+           158:  CCDa --> aCCD
+           159:  DDCaCDDcD --> aCCDDc
+           160:  DDCaCCDDc --> CDCaCDDcD
+           161:  aCCCA --> CCC
+           162:  aCCaCAC --> CaCCC
+           163:  aCCaCAD --> CaCCD
+           164:  aCCaCDDcD --> CDbDDDDDC
+           165:  CabDCD --> DaDaCCa
+           166:  CaCDa --> aCCaD
+           167:  bAbDDCC --> DaDaCCa
+           168:  DaDCaCDDcD --> aCCaDDc
+           169:  bCAbDDCC --> CDaDaCCa
+           170:  aCCaDcD --> bDDC
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        409 |          8 |      200 |     2.950 |     0.168 |     1.602 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  V
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+            13:  cdd --> Dc
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Aa --> <eps>
+             2:  aA --> <eps>
+             3:  bB --> <eps>
+             4:  Bb --> <eps>
+             5:  cC --> <eps>
+             6:  Cc --> <eps>
+             7:  Dd --> <eps>
+             8:  dD --> <eps>
+             9:  Abc --> ca
+            10:  bAC --> Ca
+            11:  Abd --> da
+            12:  bAD --> Da
+            13:  cdd --> Dc
+            14:  aca --> bc
+            15:  caC --> Ab
+            16:  BCa --> AC
+            17:  Cac --> bA
+            18:  ada --> bd
+            19:  daD --> Ab
+            20:  BDa --> AD
+            21:  Dad --> bA
+            22:  CDc --> dd
+            23:  DcD --> cd
+            24:  bcA --> ac
+            25:  CAb --> aC
+            26:  caaC --> AbAb
+            27:  ACA --> BC
+            28:  bAbA --> Caac
+            29:  Cbc --> b
+            30:  bC --> Cb
+            31:  cabA --> Abac
+            32:  bdA --> ad
+            33:  DAb --> aD
+            34:  daaD --> AbAb
+            35:  ADA --> BD
+            36:  Daad --> Caac
+            37:  Dbd --> b
+            38:  bD --> Db
+            39:  cadd --> ADbc
+            40:  dabA --> Abad
+            41:  ddC --> CD
+            42:  dddd --> CDDc
+            43:  ddaC --> CaD
+            44:  dcd --> cD
+            45:  dacd --> caD
+            46:  cdad --> Dac
+            47:  cdcD --> Dccd
+            48:  Bac --> cA
+            49:  aCAC --> CACa
+            50:  aCd --> Cda
+            51:  aCAD --> CADa
+            52:  AbAbac --> caabA
+            53:  CbAb --> baC
+            54:  caadd --> ADabc
+            55:  ddaaC --> CaaD
+            56:  aBC --> CA
+            57:  bcBC --> <eps>
+            58:  BCb --> C
+            59:  ACda --> Cd
+            60:  cb --> bc
+            61:  bcca --> abcc
+            62:  bcda --> abcd
+            63:  ACaabc --> caaaC
+            64:  Cabc --> bAb
+            65:  Caabcc --> bcaa
+            66:  Caabcd --> bdaa
+            67:  CaacD --> Daa
+            68:  CACaac --> aaCA
+            69:  CDbc --> bdd
+            70:  Abbc --> cab
+            71:  CCaabc --> baaC
+            72:  Cbac --> bbA
+            73:  CACb --> aCC
+            74:  Cbbc --> bb
+            75:  Ababcc --> cabca
+            76:  AbacD --> caDa
+            77:  dAbad --> CaDac
+            78:  Bad --> dA
+            79:  bdBC --> adCA
+            80:  aDB --> DA
+            81:  aDc --> Dca
+            82:  bAdd --> dda
+            83:  dAbAb --> bAdAb
+            84:  aCAdd --> CAdda
+            85:  aDAC --> DACa
+            86:  aDAD --> DADa
+            87:  DACaac --> aaDA
+            88:  DACb --> aDC
+            89:  daaaD --> caaaC
+            90:  AbAbad --> daabA
+            91:  DbAb --> baD
+            92:  daacd --> caaD
+            93:  cdACaac --> DcaaDA
+            94:  aBD --> DA
+            95:  bcBD --> acDA
+            96:  BDCA --> ADBC
+            97:  bdBD --> <eps>
+            98:  BDb --> D
+            99:  ADca --> Dc
+           100:  BDDA --> ADBD
+           101:  db --> bd
+           102:  bdca --> abdc
+           103:  bdda --> abdd
+           104:  dCaac --> aad
+           105:  Daaad --> Caaac
+           106:  Dabd --> bAb
+           107:  daCaac --> Abaad
+           108:  cdaad --> Daac
+           109:  bAbaD --> DabAb
+           110:  daaCaac --> AbAbaad
+           111:  Abbd --> dab
+           112:  DCaabc --> baaD
+           113:  Dbad --> bbA
+           114:  DbcD --> bcd
+           115:  CADb --> aCD
+           116:  DADb --> aDD
+           117:  Dbaad --> Cbaac
+           118:  Dbbd --> bb
+           119:  ddadd --> CaDDc
+           120:  CDabc --> badd
+           121:  Ababdc --> dabca
+           122:  AbadC --> daCa
+           123:  Ababdd --> dabda
+           124:  Dabad --> Cabac
+           125:  DCD --> dC
+           126:  dadC --> ACDb
+           127:  cdCD --> DcdC
+           128:  CDac --> dad
+           129:  bAdC --> DaCD
+           130:  CaacdC --> DaaCD
+           131:  dCb --> bdC
+           132:  ADbcdC --> cadCD
+           133:  ACDDbc --> daddd
+           134:  DaCDDc --> ddad
+           135:  CDDcaaD --> daddAb
+           136:  DaaCDDc --> ddaad
+           137:  CDDcdC --> dCDD
+           138:  dCDDc --> CDDcd
+           139:  dCDDDc --> CDDDcd
+           140:  DCaD --> daC
+           141:  ACbaD --> CDb
+           142:  cdCaD --> DcdaC
+           143:  bAdaC --> DaCaD
+           144:  CaDbc --> ddab
+           145:  CaacdaC --> DaaCaD
+           146:  DCbaD --> bdaC
+           147:  ADabcdC --> cadCaD
+           148:  CDDcdaC --> dCDaD
+           149:  cDD --> dc
+           150:  dcAb --> cDaD
+           151:  Caaccd --> DaacD
+           152:  ADbccd --> cadcD
+           153:  CDDccd --> dddcD
+           154:  dccD --> cDcd
+           155:  DcaD --> acd
+           156:  cdAb --> acd
+           157:  dddAb --> dadd
+           158:  cdACb --> acdC
+           159:  cdADb --> ac
+           160:  caDD --> dac
+           161:  cdcaD --> Dcacd
+           162:  dacAb --> caDaD
+           163:  DabcD --> bcad
+           164:  DbcaD --> bacd
+           165:  cadAb --> Abacd
+           166:  ADbcacd --> cadcaD
+           167:  CDDcacd --> dddcaD
+           168:  daccD --> cDcad
+           169:  dccaD --> cDacd
+           170:  daccaD --> caDacd
+           171:  DacD --> cda
+           172:  bAcd --> cda
+           173:  cAbAb --> bAcAb
+           174:  aCAcd --> CAcda
+           175:  Abaccd --> cacda
+           176:  aDAcd --> DAcda
+           177:  CaaccAb --> ccaaaC
+           178:  bAcAbad --> cdaabA
+           179:  bAccD --> ccaD
+           180:  cdAcda --> acdAcd
+           181:  bAccaD --> ccaaD
+           182:  ADbac --> Dbc
+           183:  bAdad --> CaDac
+           184:  dddad --> CDDac
+           185:  CDbac --> bdad
+           186:  cabd --> bacd
+           187:  Ababcd --> bacda
+           188:  cdaCD --> DacdC
+           189:  cdaCaD --> DacdaC
+           190:  cdacD --> Daccd
+           191:  bAdcD --> dcaD
+           192:  cAC --> Ba
+           193:  cAdd --> BDca
+           194:  cAdad --> BaDac
+           195:  BDcacd --> cAdcD
+           196:  CB --> BC
+           197:  BCCA --> ABCC
+           198:  BCDA --> ABCD
+           199:  BCCa --> CAC
+           200:  ABCCCa --> ACCAC
+           201:  adCACa --> bdCAC
+           202:  BCCda --> ACCd
+           203:  adCda --> bdCd
+           204:  BDCda --> ADCd
+           205:  CdaabA --> aaCad
+           206:  CACDb --> aCCD
+           207:  aCCDDc --> Cdaddd
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        452 |          8 |      200 |     3.484 |     0.451 |     1.520 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

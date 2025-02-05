@@ -1,0 +1,89 @@
+
+
+                   *            FLAGS           *
+
+
+                   There are several  flags (fl) that control  the
+                   information-depth shown. The following flags are 
+                   available:
+
+                   PR    (protocol)
+                   PL    (pair_listing)
+                   NL    (norm_listing)
+                   MS    (minimize_statistic)
+                   OS    (overlap_statistic)
+                   RT    (reduction_test)
+                   HI    (history)
+
+                   If they are switched  on  they  will  have  the 
+                   following effects:
+
+                   PS     if CS:KBM is chosen every new rule  and
+                          the comparison  from  which  it results
+                          is displayed
+
+                   PL     all critical pairs are displayed
+
+                   NL     to each critical pair all  normal forms
+                          are displayed
+
+                   OS     a  statistic of the critical pairs (c1,c2) 
+                          is made out, it has the following columns:
+
+                          crit.pair  :   number of critical pairs
+                                         that have been treated
+                                         (c1 <> c2)
+
+                          | Ni | > 1 :   number of sets of
+                                         normal forms including
+                                         more than one element
+
+                          | Ni | > 2 :   number of sets of
+                                         normal forms including
+                                         more than two elements
+
+                          fail.(ure) :   number of rules that
+                                         have been inserted
+                                         although c1 and c2
+                                         are confluent
+
+                          hit        :   number of cases in which
+                                         no new rule has been in-
+                                         serted although it might
+                                         has been possible by
+                                         choosing other
+                                         normal forms
+
+                          add.co.    :   (additional comparison)
+                                         number of 'unnecessarily' 
+                                         inserted rules that has
+                                         been treated
+
+                   MS     a statistic about modification of rules
+                          is made out, it has the following columns:
+
+                          modif.     :   number of modifications of rules
+                          | Ni | > 1 :   as in OS
+                          | Ni | > 2 :   as in OS
+                          fail.      :   as in OS
+                          hit        :   as in OS
+
+                   RT     it is tested how many  steps  could  be
+                          saved  if  all  critical pairs  (c1,c2) 
+                          would be treated as follows:
+                          Instead of comparing  the  normal forms
+                          that belong to c1 and c2,
+                          c1 and c2  are  reduced  by  turns  and
+                          compared after each step.
+
+                   HI     fehlt
+
+                   These flags also influence the notes which  are
+                   taken down of each terminated completion run on
+                   the files 'protocol.rul' and 'statistic.rul' if
+                   no delete command (DN) is entered.
+
+                   COMMANDS:      <flag_name>    switches <flag_name> on
+                                 -<flag_name>    switches <flag_name> off
+
+                   DEFAULTS:     -<flag_name>

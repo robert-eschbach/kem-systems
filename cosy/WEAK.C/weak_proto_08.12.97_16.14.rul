@@ -1,0 +1,3206 @@
+
+R0 : 
+   1:        ab --> *            2:        ba --> *         
+   3:        aa --> c            4:        cc --> d         
+   5:        dd --> e            6:        ee --> f         
+
+     0.200 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.000 :: Test 2.4.8.1 mit Buchstabe f
+     0.000 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :      0.200
+Anzahl der Daten     : 6  7  20000  2000  7  1  2000  9  15  
+
+     0.000 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+     0.000 :: Test 2.4.9 mit c-Invers=bb
+     0.000 :: Test 2.4.9 mit d-Invers=bbbb
+     0.017 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+     0.017 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+
+verbrauchte CPU-Zeit :      0.233
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  24  30  
+
+
+IDUCP(R0) : 
+
+   1:        bc --> a            2:        ca --> ac        
+   3:        cb --> a            4:        dc --> cd        
+   5:        ed --> de           6:        fe --> ef        
+
+     0.000 :: iducp-Test    1 mit (         bc ,          a )
+
+   1:       bcb --> *         
+
+     0.000 :: iducp-Test    2 mit (         ca ,         ac )
+     0.000 :: iducp-Test    3 mit (         cb ,          a )
+
+   1:       cbb --> *         
+
+     0.000 :: iducp-Test    4 mit (         dc ,         cd )
+     0.000 :: iducp-Test    5 mit (         ed ,         de )
+     0.000 :: iducp-Test    6 mit (         fe ,         ef )
+
+
+verbrauchte CPU-Zeit :      0.233
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  24  30  
+
+
+R1 : 
+   1:       bcb --> *            2:       cbb --> *         
+   3:        ab --> *            4:        ba --> *         
+   5:        aa --> c            6:        cc --> d         
+   7:        dd --> e            8:        ee --> f         
+
+     0.017 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.017 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+   1:       bbc --> *         
+
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.000 :: Test 2.4.8.1 mit Buchstabe f
+     0.000 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :      0.267
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  24  30  
+
+     0.000 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+
+   1:        cb --> a         
+
+     0.017 :: Test 2.4.9 mit c-Invers=bb
+
+   1:       acb --> c         
+
+     0.000 :: Test 2.4.9 mit d-Invers=bbbb
+     0.033 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+     0.017 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+
+verbrauchte CPU-Zeit :      0.333
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  37  
+
+
+R2 : 
+   1:       bbc --> *            2:        cb --> a         
+   3:        ab --> *            4:        ba --> *         
+   5:        aa --> c            6:        cc --> d         
+   7:        dd --> e            8:        ee --> f         
+
+     0.017 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.000 :: Test 2.4.8.1 mit Buchstabe f
+     0.000 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :      0.367
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  37  
+
+     0.000 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+
+   1:        bc --> a         
+
+     0.000 :: Test 2.4.9 mit c-Invers=bb
+
+   1:       bca --> c         
+
+     0.017 :: Test 2.4.9 mit d-Invers=bbbb
+
+   1:       aca --> d            2:      bcac --> d         
+
+     0.017 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+
+   1:acacacacaca --> f            2:bcacacacacac --> f         
+
+     0.017 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+   1:     cacac --> e            2:   bcacaca --> e         
+
+
+
+verbrauchte CPU-Zeit :      0.417
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  39  
+
+
+R3 : 
+   1:       ded --> f            2:       cdc --> e         
+   3:        bc --> a            4:       aca --> d         
+   5:        cb --> a            6:        ab --> *         
+   7:        ba --> *            8:        aa --> c         
+   9:        cc --> d           10:        dd --> e         
+  11:        ee --> f         
+
+     0.050 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+     0.017 :: Test 2.4.8.1 mit Buchstabe d
+     0.000 :: Test 2.4.8.1 mit Buchstabe f
+     0.000 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :      0.483
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  39  
+
+     0.000 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+     0.017 :: Test 2.4.9 mit c-Invers=bb
+     0.000 :: Test 2.4.9 mit d-Invers=bbbb
+     0.100 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+     0.033 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+
+verbrauchte CPU-Zeit :      0.633
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  39  
+
+
+IDUCP(R3) : 
+
+   1:        bd --> ac           2:        ca --> ac        
+   3:        ca --> bd           4:        da --> ad        
+   5:        db --> ac           6:        db --> ca        
+   7:        dc --> cd           8:        ec --> ce        
+   9:        ed --> de          10:        fd --> df        
+  11:        fe --> ef          12:       adc --> be        
+  13:       cda --> eb          14:       dca --> acd       
+  15:       edc --> cde         16:       fed --> def       
+
+     0.017 :: iducp-Test    1 mit (         bd ,         ac )
+
+   1:     bdbbb --> *         
+
+     0.017 :: iducp-Test    2 mit (         ca ,         ac )
+
+   1:     dbbbb --> *         
+
+     0.017 :: iducp-Test    3 mit (         ca ,         bd )
+     0.000 :: iducp-Test    4 mit (         da ,         ad )
+     0.017 :: iducp-Test    5 mit (         db ,         ac )
+     0.000 :: iducp-Test    6 mit (         db ,         ca )
+     0.017 :: iducp-Test    7 mit (         dc ,         cd )
+     0.000 :: iducp-Test    8 mit (         ec ,         ce )
+     0.017 :: iducp-Test    9 mit (         ed ,         de )
+     0.000 :: iducp-Test   10 mit (         fd ,         df )
+     0.000 :: iducp-Test   11 mit (         fe ,         ef )
+     0.017 :: iducp-Test   12 mit (        adc ,         be )
+     0.000 :: iducp-Test   13 mit (        cda ,         eb )
+     0.017 :: iducp-Test   14 mit (        dca ,        acd )
+     0.017 :: iducp-Test   15 mit (        edc ,        cde )
+     0.000 :: iducp-Test   16 mit (        fed ,        def )
+
+
+verbrauchte CPU-Zeit :      0.783
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  45  
+
+
+R4 : 
+   1:     bdbbb --> *            2:     dbbbb --> *         
+   3:       ded --> f            4:       cdc --> e         
+   5:        bc --> a            6:       aca --> d         
+   7:        cb --> a            8:        ab --> *         
+   9:        ba --> *           10:        aa --> c         
+  11:        cc --> d           12:        dd --> e         
+  13:        ee --> f         
+
+     0.017 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.017 :: Test 2.4.8.1 mit Buchstabe a
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+
+   1:     bbbbd --> *         
+
+     0.000 :: Test 2.4.8.1 mit Buchstabe f
+     0.000 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :      0.850
+Anzahl der Daten     : 6  7  20000  2000  112  16  2000  34  45  
+
+     0.017 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+
+   1:      dbbb --> a         
+
+     0.017 :: Test 2.4.9 mit c-Invers=bb
+
+   1:     adbbb --> c         
+
+     0.050 :: Test 2.4.9 mit d-Invers=bbbb
+
+   1:    cadbbb --> d            2:    acdbbb --> d         
+
+     0.417 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+     0.133 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+
+verbrauchte CPU-Zeit :      1.483
+Anzahl der Daten     : 6  7  20000  4000  177  16  4000  69  50  
+
+
+R5 : 
+   1:     bbbbd --> *            2:      dbbb --> a         
+   3:       ded --> f            4:       cdc --> e         
+   5:        bc --> a            6:       aca --> d         
+   7:        cb --> a            8:        ab --> *         
+   9:        ba --> *           10:        aa --> c         
+  11:        cc --> d           12:        dd --> e         
+  13:        ee --> f         
+
+     0.033 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:     bbbdb --> *         
+
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.017 :: Test 2.4.8.1 mit Buchstabe f
+     0.000 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :      1.567
+Anzahl der Daten     : 6  7  20000  4000  177  16  4000  69  50  
+
+     0.000 :: Test 2.4.9 mit b-Invers=a
+     0.000 :: Test 2.4.9 mit a-Invers=b
+
+   1:      bbbd --> a         
+
+     0.017 :: Test 2.4.9 mit c-Invers=bb
+
+   1:       bbd --> c            2:     bbbda --> c         
+
+     0.050 :: Test 2.4.9 mit d-Invers=bbbb
+
+   1:       bda --> d            2:      bbdc --> d         
+   3:    bbdbbd --> d            4:    bbbdca --> d         
+   5:    bbbdac --> d            6:    bbbdbd --> d         
+   7:  bbbdbbda --> d         
+
+    11.350 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+
+   1:    dcdada --> f            2:   dcdbdca --> f         
+   3:   dcdbdac --> f            4:   dcdbdbd --> f         
+   5: dcdbdbbda --> f            6: dcdbbdbda --> f         
+   7:dcdbbdbbdc --> f            8:dcdbbdbbdbbd --> f         
+   9:   dcadcac --> f           10:    dcadad --> f         
+  11:   dcadbdc --> f           12: dcadbdbbd --> f         
+  13: dcadbbdca --> f           14: dcadbbdac --> f         
+  15: dcadbbdbd --> f           16:dcadbbdbbda --> f         
+  17:   dcacdac --> f           18:   dcacdbd --> f         
+  19: dcacdbbda --> f           20:    dadcda --> f         
+  21:    dadcad --> f           22:    dadadc --> f         
+  23:  dadadbbd --> f           24:    dadacd --> f         
+  25:  dadbdbda --> f           26: dadbdbbdc --> f         
+  27:dadbdbbdbbd --> f           28: dadbbdcac --> f         
+  29:  dadbbdad --> f           30: dadbbdbdc --> f         
+  31:dadbbdbdbbd --> f           32:dadbbdbbdca --> f         
+  33:dadbbdbbdac --> f           34:dadbbdbbdbd --> f         
+  35:dadbbdbbdbbda --> f           36:    dacdad --> f         
+  37:   dacdbdc --> f           38: dacdbdbbd --> f         
+  39: dacdbbdca --> f           40: dacdbbdac --> f         
+  41: dacdbbdbd --> f           42:dacdbbdbbda --> f         
+  43:   dbdcdac --> f           44:   dbdcdbd --> f         
+  45: dbdcdbbda --> f           46:   dbdcadc --> f         
+  47: dbdcadbbd --> f           48:   dbdcacd --> f         
+  49:  dbdadbda --> f           50: dbdadbbdc --> f         
+  51:dbdadbbdbbd --> f           52: dbdacdbbd --> f         
+  53:   dbdbdcd --> f           54:  dbdbdada --> f         
+  55: dbdbdbdca --> f           56: dbdbdbdac --> f         
+  57: dbdbdbdbd --> f           58:dbdbdbdbbda --> f         
+  59:dbdbdbbdbda --> f           60:dbdbdbbdbbdc --> f         
+  61:dbdbdbbdbbdbbd --> f           62: dbdbbdcda --> f         
+  63: dbdbbdcad --> f           64: dbdbbdadc --> f         
+  65:dbdbbdadbbd --> f           66: dbdbbdacd --> f         
+  67:dbdbbdbdbda --> f           68:dbdbbdbdbbdc --> f         
+  69:dbdbbdbdbbdbbd --> f           70:dbdbbdbbdcac --> f         
+  71:dbdbbdbbdad --> f           72:dbdbbdbbdbdc --> f         
+  73:dbdbbdbbdbdbbd --> f           74:dbdbbdbbdbbdca --> f         
+  75:dbdbbdbbdbbdac --> f           76:dbdbbdbbdbbdbd --> f         
+  77:dbdbbdbbdbbdbbda --> f           78: dbbdcdbda --> f         
+  79:dbbdcdbbdc --> f           80:dbbdcdbbdbbd --> f         
+  81: dbbdcadca --> f           82: dbbdcadac --> f         
+  83: dbbdcadbd --> f           84:dbbdcadbbda --> f         
+  85: dbbdcacda --> f           86: dbbdadcac --> f         
+  87:  dbbdadad --> f           88: dbbdadbdc --> f         
+  89:dbbdadbdbbd --> f           90:dbbdadbbdca --> f         
+  91:dbbdadbbdac --> f           92:dbbdadbbdbd --> f         
+  93:dbbdadbbdbbda --> f           94: dbbdacdac --> f         
+  95: dbbdacdbd --> f           96:dbbdacdbbda --> f         
+  97: dbbdbdcda --> f           98: dbbdbdcad --> f         
+  99: dbbdbdadc --> f          100:dbbdbdadbbd --> f         
+ 101: dbbdbdacd --> f          102:dbbdbdbdbda --> f         
+ 103:dbbdbdbdbbdc --> f          104:dbbdbdbdbbdbbd --> f         
+ 105:dbbdbdbbdcac --> f          106:dbbdbdbbdad --> f         
+ 107:dbbdbdbbdbdc --> f          108:dbbdbdbbdbdbbd --> f         
+ 109:dbbdbdbbdbbdca --> f          110:dbbdbdbbdbbdac --> f         
+ 111:dbbdbdbbdbbdbd --> f          112:dbbdbdbbdbbdbbda --> f         
+ 113:dbbdbbdcdbbd --> f          114:dbbdbbdcada --> f         
+ 115:dbbdbbdadca --> f          116:dbbdbbdadac --> f         
+ 117:dbbdbbdadbd --> f          118:dbbdbbdadbbda --> f         
+ 119:dbbdbbdacda --> f          120:dbbdbbdbdcac --> f         
+ 121:dbbdbbdbdad --> f          122:dbbdbbdbdbdc --> f         
+ 123:dbbdbbdbdbdbbd --> f          124:dbbdbbdbdbbdca --> f         
+ 125:dbbdbbdbdbbdac --> f          126:dbbdbbdbdbbdbd --> f         
+ 127:dbbdbbdbdbbdbbda --> f          128:dbbdbbdbbdcd --> f         
+ 129:dbbdbbdbbdada --> f          130:dbbdbbdbbdbdca --> f         
+ 131:dbbdbbdbbdbdac --> f          132:dbbdbbdbbdbdbd --> f         
+ 133:dbbdbbdbbdbdbbda --> f          134:dbbdbbdbbdbbdbda --> f         
+ 135:dbbdbbdbbdbbdbbdc --> f          136:dbbdbbdbbdbbdbbdbbd --> f         
+ 137:   cdadcac --> f          138:    cdadad --> f         
+ 139:   cdadbdc --> f          140: cdadbdbbd --> f         
+ 141: cdadbbdca --> f          142: cdadbbdac --> f         
+ 143: cdadbbdbd --> f          144:cdadbbdbbda --> f         
+ 145:   cdacdac --> f          146:   cdacdbd --> f         
+ 147: cdacdbbda --> f          148:   cdbdcda --> f         
+ 149:   cdbdcad --> f          150:   cdbdadc --> f         
+ 151: cdbdadbbd --> f          152:   cdbdacd --> f         
+ 153: cdbdbdbda --> f          154:cdbdbdbbdc --> f         
+ 155:cdbdbdbbdbbd --> f          156:cdbdbbdcac --> f         
+ 157: cdbdbbdad --> f          158:cdbdbbdbdc --> f         
+ 159:cdbdbbdbdbbd --> f          160:cdbdbbdbbdca --> f         
+ 161:cdbdbbdbbdac --> f          162:cdbdbbdbbdbd --> f         
+ 163:cdbdbbdbbdbbda --> f          164:cdbbdcdbbd --> f         
+ 165: cdbbdcada --> f          166: cdbbdadca --> f         
+ 167: cdbbdadac --> f          168: cdbbdadbd --> f         
+ 169:cdbbdadbbda --> f          170: cdbbdacda --> f         
+ 171:cdbbdbdcac --> f          172: cdbbdbdad --> f         
+ 173:cdbbdbdbdc --> f          174:cdbbdbdbdbbd --> f         
+ 175:cdbbdbdbbdca --> f          176:cdbbdbdbbdac --> f         
+ 177:cdbbdbdbbdbd --> f          178:cdbbdbdbbdbbda --> f         
+ 179:cdbbdbbdcd --> f          180:cdbbdbbdada --> f         
+ 181:cdbbdbbdbdca --> f          182:cdbbdbbdbdac --> f         
+ 183:cdbbdbbdbdbd --> f          184:cdbbdbbdbdbbda --> f         
+ 185:cdbbdbbdbbdbda --> f          186:cdbbdbbdbbdbbdc --> f         
+ 187:cdbbdbbdbbdbbdbbd --> f          188:   cadcdac --> f         
+ 189:   cadcdbd --> f          190: cadcdbbda --> f         
+ 191:   cadcadc --> f          192: cadcadbbd --> f         
+ 193:   cadcacd --> f          194:  cadadbda --> f         
+ 195: cadadbbdc --> f          196:cadadbbdbbd --> f         
+ 197: cadacdbbd --> f          198:   cadbdcd --> f         
+ 199:  cadbdada --> f          200: cadbdbdca --> f         
+ 201: cadbdbdac --> f          202: cadbdbdbd --> f         
+ 203:cadbdbdbbda --> f          204:cadbdbbdbda --> f         
+ 205:cadbdbbdbbdc --> f          206:cadbdbbdbbdbbd --> f         
+ 207: cadbbdcda --> f          208: cadbbdcad --> f         
+ 209: cadbbdadc --> f          210:cadbbdadbbd --> f         
+ 211: cadbbdacd --> f          212:cadbbdbdbda --> f         
+ 213:cadbbdbdbbdc --> f          214:cadbbdbdbbdbbd --> f         
+ 215:cadbbdbbdcac --> f          216:cadbbdbbdad --> f         
+ 217:cadbbdbbdbdc --> f          218:cadbbdbbdbdbbd --> f         
+ 219:cadbbdbbdbbdca --> f          220:cadbbdbbdbbdac --> f         
+ 221:cadbbdbbdbbdbd --> f          222:cadbbdbbdbbdbbda --> f         
+ 223:   cacdadc --> f          224: cacdadbbd --> f         
+ 225:   cacdacd --> f          226: cacdbdbda --> f         
+ 227:cacdbdbbdc --> f          228:cacdbdbbdbbd --> f         
+ 229:cacdbbdcac --> f          230: cacdbbdad --> f         
+ 231:cacdbbdbdc --> f          232:cacdbbdbdbbd --> f         
+ 233:cacdbbdbbdca --> f          234:cacdbbdbbdac --> f         
+ 235:cacdbbdbbdbd --> f          236:cacdbbdbbdbbda --> f         
+ 237:    adcdad --> f          238:   adcdbdc --> f         
+ 239: adcdbdbbd --> f          240: adcdbbdca --> f         
+ 241: adcdbbdac --> f          242: adcdbbdbd --> f         
+ 243:adcdbbdbbda --> f          244:  adcadbda --> f         
+ 245: adcadbbdc --> f          246:adcadbbdbbd --> f         
+ 247: adcacdbbd --> f          248:    adadcd --> f         
+ 249:   adadada --> f          250:  adadbdca --> f         
+ 251:  adadbdac --> f          252:  adadbdbd --> f         
+ 253:adadbdbbda --> f          254:adadbbdbda --> f         
+ 255:adadbbdbbdc --> f          256:adadbbdbbdbbd --> f         
+ 257:  adacdbda --> f          258: adacdbbdc --> f         
+ 259:adacdbbdbbd --> f          260: adbdcdbbd --> f         
+ 261:  adbdcada --> f          262:  adbdadca --> f         
+ 263:  adbdadac --> f          264:  adbdadbd --> f         
+ 265:adbdadbbda --> f          266:  adbdacda --> f         
+ 267: adbdbdcac --> f          268:  adbdbdad --> f         
+ 269: adbdbdbdc --> f          270:adbdbdbdbbd --> f         
+ 271:adbdbdbbdca --> f          272:adbdbdbbdac --> f         
+ 273:adbdbdbbdbd --> f          274:adbdbdbbdbbda --> f         
+ 275: adbdbbdcd --> f          276:adbdbbdada --> f         
+ 277:adbdbbdbdca --> f          278:adbdbbdbdac --> f         
+ 279:adbdbbdbdbd --> f          280:adbdbbdbdbbda --> f         
+ 281:adbdbbdbbdbda --> f          282:adbdbbdbbdbbdc --> f         
+ 283:adbdbbdbbdbbdbbd --> f          284: adbbdcdac --> f         
+ 285: adbbdcdbd --> f          286:adbbdcdbbda --> f         
+ 287: adbbdcadc --> f          288:adbbdcadbbd --> f         
+ 289: adbbdcacd --> f          290:adbbdadbda --> f         
+ 291:adbbdadbbdc --> f          292:adbbdadbbdbbd --> f         
+ 293:adbbdacdbbd --> f          294: adbbdbdcd --> f         
+ 295:adbbdbdada --> f          296:adbbdbdbdca --> f         
+ 297:adbbdbdbdac --> f          298:adbbdbdbdbd --> f         
+ 299:adbbdbdbdbbda --> f          300:adbbdbdbbdbda --> f         
+ 301:adbbdbdbbdbbdc --> f          302:adbbdbdbbdbbdbbd --> f         
+ 303:adbbdbbdcda --> f          304:adbbdbbdcad --> f         
+ 305:adbbdbbdadc --> f          306:adbbdbbdadbbd --> f         
+ 307:adbbdbbdacd --> f          308:adbbdbbdbdbda --> f         
+ 309:adbbdbbdbdbbdc --> f          310:adbbdbbdbdbbdbbd --> f         
+ 311:adbbdbbdbbdcac --> f          312:adbbdbbdbbdad --> f         
+ 313:adbbdbbdbbdbdc --> f          314:adbbdbbdbbdbdbbd --> f         
+ 315:adbbdbbdbbdbbdca --> f          316:adbbdbbdbbdbbdac --> f         
+ 317:adbbdbbdbbdbbdbd --> f          318:adbbdbbdbbdbbdbbda --> f         
+ 319:  acdadbda --> f          320: acdadbbdc --> f         
+ 321:acdadbbdbbd --> f          322: acdacdbbd --> f         
+ 323:   acdbdcd --> f          324:  acdbdada --> f         
+ 325: acdbdbdca --> f          326: acdbdbdac --> f         
+ 327: acdbdbdbd --> f          328:acdbdbdbbda --> f         
+ 329:acdbdbbdbda --> f          330:acdbdbbdbbdc --> f         
+ 331:acdbdbbdbbdbbd --> f          332: acdbbdcda --> f         
+ 333: acdbbdcad --> f          334: acdbbdadc --> f         
+ 335:acdbbdadbbd --> f          336: acdbbdacd --> f         
+ 337:acdbbdbdbda --> f          338:acdbbdbdbbdc --> f         
+ 339:acdbbdbdbbdbbd --> f          340:acdbbdbbdcac --> f         
+ 341:acdbbdbbdad --> f          342:acdbbdbbdbdc --> f         
+ 343:acdbbdbbdbdbbd --> f          344:acdbbdbbdbbdca --> f         
+ 345:acdbbdbbdbbdac --> f          346:acdbbdbbdbbdbd --> f         
+ 347:acdbbdbbdbbdbbda --> f          348:   bdcdadc --> f         
+ 349: bdcdadbbd --> f          350:   bdcdacd --> f         
+ 351: bdcdbdbda --> f          352:bdcdbdbbdc --> f         
+ 353:bdcdbdbbdbbd --> f          354:bdcdbbdcac --> f         
+ 355: bdcdbbdad --> f          356:bdcdbbdbdc --> f         
+ 357:bdcdbbdbdbbd --> f          358:bdcdbbdbbdca --> f         
+ 359:bdcdbbdbbdac --> f          360:bdcdbbdbbdbd --> f         
+ 361:bdcdbbdbbdbbda --> f          362:   bdcadcd --> f         
+ 363:  bdcadada --> f          364: bdcadbdca --> f         
+ 365: bdcadbdac --> f          366: bdcadbdbd --> f         
+ 367:bdcadbdbbda --> f          368:bdcadbbdbda --> f         
+ 369:bdcadbbdbbdc --> f          370:bdcadbbdbbdbbd --> f         
+ 371: bdcacdbda --> f          372:bdcacdbbdc --> f         
+ 373:bdcacdbbdbbd --> f          374: bdadcdbbd --> f         
+ 375:  bdadcada --> f          376:  bdadadca --> f         
+ 377:  bdadadac --> f          378:  bdadadbd --> f         
+ 379:bdadadbbda --> f          380:  bdadacda --> f         
+ 381: bdadbdcac --> f          382:  bdadbdad --> f         
+ 383: bdadbdbdc --> f          384:bdadbdbdbbd --> f         
+ 385:bdadbdbbdca --> f          386:bdadbdbbdac --> f         
+ 387:bdadbdbbdbd --> f          388:bdadbdbbdbbda --> f         
+ 389: bdadbbdcd --> f          390:bdadbbdada --> f         
+ 391:bdadbbdbdca --> f          392:bdadbbdbdac --> f         
+ 393:bdadbbdbdbd --> f          394:bdadbbdbdbbda --> f         
+ 395:bdadbbdbbdbda --> f          396:bdadbbdbbdbbdc --> f         
+ 397:bdadbbdbbdbbdbbd --> f          398:  bdacdada --> f         
+ 399: bdacdbdca --> f          400: bdacdbdac --> f         
+ 401: bdacdbdbd --> f          402:bdacdbdbbda --> f         
+ 403:bdacdbbdbda --> f          404:bdacdbbdbbdc --> f         
+ 405:bdacdbbdbbdbbd --> f          406: bdbdcdbda --> f         
+ 407:bdbdcdbbdc --> f          408:bdbdcdbbdbbd --> f         
+ 409: bdbdcadca --> f          410: bdbdcadac --> f         
+ 411: bdbdcadbd --> f          412:bdbdcadbbda --> f         
+ 413: bdbdcacda --> f          414: bdbdadcac --> f         
+ 415:  bdbdadad --> f          416: bdbdadbdc --> f         
+ 417:bdbdadbdbbd --> f          418:bdbdadbbdca --> f         
+ 419:bdbdadbbdac --> f          420:bdbdadbbdbd --> f         
+ 421:bdbdadbbdbbda --> f          422: bdbdacdac --> f         
+ 423: bdbdacdbd --> f          424:bdbdacdbbda --> f         
+ 425: bdbdbdcda --> f          426: bdbdbdcad --> f         
+ 427: bdbdbdadc --> f          428:bdbdbdadbbd --> f         
+ 429: bdbdbdacd --> f          430:bdbdbdbdbda --> f         
+ 431:bdbdbdbdbbdc --> f          432:bdbdbdbdbbdbbd --> f         
+ 433:bdbdbdbbdcac --> f          434:bdbdbdbbdad --> f         
+ 435:bdbdbdbbdbdc --> f          436:bdbdbdbbdbdbbd --> f         
+ 437:bdbdbdbbdbbdca --> f          438:bdbdbdbbdbbdac --> f         
+ 439:bdbdbdbbdbbdbd --> f          440:bdbdbdbbdbbdbbda --> f         
+ 441:bdbdbbdcdbbd --> f          442:bdbdbbdcada --> f         
+ 443:bdbdbbdadca --> f          444:bdbdbbdadac --> f         
+ 445:bdbdbbdadbd --> f          446:bdbdbbdadbbda --> f         
+ 447:bdbdbbdacda --> f          448:bdbdbbdbdcac --> f         
+ 449:bdbdbbdbdad --> f          450:bdbdbbdbdbdc --> f         
+ 451:bdbdbbdbdbdbbd --> f          452:bdbdbbdbdbbdca --> f         
+ 453:bdbdbbdbdbbdac --> f          454:bdbdbbdbdbbdbd --> f         
+ 455:bdbdbbdbdbbdbbda --> f          456:bdbdbbdbbdcd --> f         
+ 457:bdbdbbdbbdada --> f          458:bdbdbbdbbdbdca --> f         
+ 459:bdbdbbdbbdbdac --> f          460:bdbdbbdbbdbdbd --> f         
+ 461:bdbdbbdbbdbdbbda --> f          462:bdbdbbdbbdbbdbda --> f         
+ 463:bdbdbbdbbdbbdbbdc --> f          464:bdbdbbdbbdbbdbbdbbd --> f         
+ 465: bdbbdcdad --> f          466:bdbbdcdbdc --> f         
+ 467:bdbbdcdbdbbd --> f          468:bdbbdcdbbdca --> f         
+ 469:bdbbdcdbbdac --> f          470:bdbbdcdbbdbd --> f         
+ 471:bdbbdcdbbdbbda --> f          472:bdbbdcadbda --> f         
+ 473:bdbbdcadbbdc --> f          474:bdbbdcadbbdbbd --> f         
+ 475:bdbbdcacdbbd --> f          476: bdbbdadcd --> f         
+ 477:bdbbdadada --> f          478:bdbbdadbdca --> f         
+ 479:bdbbdadbdac --> f          480:bdbbdadbdbd --> f         
+ 481:bdbbdadbdbbda --> f          482:bdbbdadbbdbda --> f         
+ 483:bdbbdadbbdbbdc --> f          484:bdbbdadbbdbbdbbd --> f         
+ 485:bdbbdacdbda --> f          486:bdbbdacdbbdc --> f         
+ 487:bdbbdacdbbdbbd --> f          488:bdbbdbdcdbbd --> f         
+ 489:bdbbdbdcada --> f          490:bdbbdbdadca --> f         
+ 491:bdbbdbdadac --> f          492:bdbbdbdadbd --> f         
+ 493:bdbbdbdadbbda --> f          494:bdbbdbdacda --> f         
+ 495:bdbbdbdbdcac --> f          496:bdbbdbdbdad --> f         
+ 497:bdbbdbdbdbdc --> f          498:bdbbdbdbdbdbbd --> f         
+ 499:bdbbdbdbdbbdca --> f          500:bdbbdbdbdbbdac --> f         
+ 501:bdbbdbdbdbbdbd --> f          502:bdbbdbdbdbbdbbda --> f         
+ 503:bdbbdbdbbdcd --> f          504:bdbbdbdbbdada --> f         
+ 505:bdbbdbdbbdbdca --> f          506:bdbbdbdbbdbdac --> f         
+ 507:bdbbdbdbbdbdbd --> f          508:bdbbdbdbbdbdbbda --> f         
+ 509:bdbbdbdbbdbbdbda --> f          510:bdbbdbdbbdbbdbbdc --> f         
+ 511:bdbbdbdbbdbbdbbdbbd --> f          512:bdbbdbbdcdac --> f         
+ 513:bdbbdbbdcdbd --> f          514:bdbbdbbdcdbbda --> f         
+ 515:bdbbdbbdcadc --> f          516:bdbbdbbdcadbbd --> f         
+ 517:bdbbdbbdcacd --> f          518:bdbbdbbdadbda --> f         
+ 519:bdbbdbbdadbbdc --> f          520:bdbbdbbdadbbdbbd --> f         
+ 521:bdbbdbbdacdbbd --> f          522:bdbbdbbdbdcd --> f         
+ 523:bdbbdbbdbdada --> f          524:bdbbdbbdbdbdca --> f         
+ 525:bdbbdbbdbdbdac --> f          526:bdbbdbbdbdbdbd --> f         
+ 527:bdbbdbbdbdbdbbda --> f          528:bdbbdbbdbdbbdbda --> f         
+ 529:bdbbdbbdbdbbdbbdc --> f          530:bdbbdbbdbdbbdbbdbbd --> f         
+ 531:bdbbdbbdbbdcda --> f          532:bdbbdbbdbbdcad --> f         
+ 533:bdbbdbbdbbdadc --> f          534:bdbbdbbdbbdadbbd --> f         
+ 535:bdbbdbbdbbdacd --> f          536:bdbbdbbdbbdbdbda --> f         
+ 537:bdbbdbbdbbdbdbbdc --> f          538:bdbbdbbdbbdbdbbdbbd --> f         
+ 539:bdbbdbbdbbdbbdcac --> f          540:bdbbdbbdbbdbbdad --> f         
+ 541:bdbbdbbdbbdbbdbdc --> f          542:bdbbdbbdbbdbbdbdbbd --> f         
+ 543:bdbbdbbdbbdbbdbbdca --> f          544:bdbbdbbdbbdbbdbbdac --> f         
+ 545:bdbbdbbdbbdbbdbbdbd --> f          546:bdbbdbbdbbdbbdbbdbbda --> f         
+ 547: bbdcdadca --> f          548: bbdcdadac --> f         
+ 549: bbdcdadbd --> f          550:bbdcdadbbda --> f         
+ 551: bbdcdacda --> f          552:bbdcdbdcac --> f         
+ 553: bbdcdbdad --> f          554:bbdcdbdbdc --> f         
+ 555:bbdcdbdbdbbd --> f          556:bbdcdbdbbdca --> f         
+ 557:bbdcdbdbbdac --> f          558:bbdcdbdbbdbd --> f         
+ 559:bbdcdbdbbdbbda --> f          560:bbdcdbbdcd --> f         
+ 561:bbdcdbbdada --> f          562:bbdcdbbdbdca --> f         
+ 563:bbdcdbbdbdac --> f          564:bbdcdbbdbdbd --> f         
+ 565:bbdcdbbdbdbbda --> f          566:bbdcdbbdbbdbda --> f         
+ 567:bbdcdbbdbbdbbdc --> f          568:bbdcdbbdbbdbbdbbd --> f         
+ 569: bbdcadcda --> f          570: bbdcadcad --> f         
+ 571: bbdcadadc --> f          572:bbdcadadbbd --> f         
+ 573: bbdcadacd --> f          574:bbdcadbdbda --> f         
+ 575:bbdcadbdbbdc --> f          576:bbdcadbdbbdbbd --> f         
+ 577:bbdcadbbdcac --> f          578:bbdcadbbdad --> f         
+ 579:bbdcadbbdbdc --> f          580:bbdcadbbdbdbbd --> f         
+ 581:bbdcadbbdbbdca --> f          582:bbdcadbbdbbdac --> f         
+ 583:bbdcadbbdbbdbd --> f          584:bbdcadbbdbbdbbda --> f         
+ 585: bbdcacdad --> f          586:bbdcacdbdc --> f         
+ 587:bbdcacdbdbbd --> f          588:bbdcacdbbdca --> f         
+ 589:bbdcacdbbdac --> f          590:bbdcacdbbdbd --> f         
+ 591:bbdcacdbbdbbda --> f          592: bbdadcdac --> f         
+ 593: bbdadcdbd --> f          594:bbdadcdbbda --> f         
+ 595: bbdadcadc --> f          596:bbdadcadbbd --> f         
+ 597: bbdadcacd --> f          598:bbdadadbda --> f         
+ 599:bbdadadbbdc --> f          600:bbdadadbbdbbd --> f         
+ 601:bbdadacdbbd --> f          602: bbdadbdcd --> f         
+ 603:bbdadbdada --> f          604:bbdadbdbdca --> f         
+ 605:bbdadbdbdac --> f          606:bbdadbdbdbd --> f         
+ 607:bbdadbdbdbbda --> f          608:bbdadbdbbdbda --> f         
+ 609:bbdadbdbbdbbdc --> f          610:bbdadbdbbdbbdbbd --> f         
+ 611:bbdadbbdcda --> f          612:bbdadbbdcad --> f         
+ 613:bbdadbbdadc --> f          614:bbdadbbdadbbd --> f         
+ 615:bbdadbbdacd --> f          616:bbdadbbdbdbda --> f         
+ 617:bbdadbbdbdbbdc --> f          618:bbdadbbdbdbbdbbd --> f         
+ 619:bbdadbbdbbdcac --> f          620:bbdadbbdbbdad --> f         
+ 621:bbdadbbdbbdbdc --> f          622:bbdadbbdbbdbdbbd --> f         
+ 623:bbdadbbdbbdbbdca --> f          624:bbdadbbdbbdbbdac --> f         
+ 625:bbdadbbdbbdbbdbd --> f          626:bbdadbbdbbdbbdbbda --> f         
+ 627: bbdacdadc --> f          628:bbdacdadbbd --> f         
+ 629: bbdacdacd --> f          630:bbdacdbdbda --> f         
+ 631:bbdacdbdbbdc --> f          632:bbdacdbdbbdbbd --> f         
+ 633:bbdacdbbdcac --> f          634:bbdacdbbdad --> f         
+ 635:bbdacdbbdbdc --> f          636:bbdacdbbdbdbbd --> f         
+ 637:bbdacdbbdbbdca --> f          638:bbdacdbbdbbdac --> f         
+ 639:bbdacdbbdbbdbd --> f          640:bbdacdbbdbbdbbda --> f         
+ 641: bbdbdcdad --> f          642:bbdbdcdbdc --> f         
+ 643:bbdbdcdbdbbd --> f          644:bbdbdcdbbdca --> f         
+ 645:bbdbdcdbbdac --> f          646:bbdbdcdbbdbd --> f         
+ 647:bbdbdcdbbdbbda --> f          648:bbdbdcadbda --> f         
+ 649:bbdbdcadbbdc --> f          650:bbdbdcadbbdbbd --> f         
+ 651:bbdbdcacdbbd --> f          652: bbdbdadcd --> f         
+ 653:bbdbdadada --> f          654:bbdbdadbdca --> f         
+ 655:bbdbdadbdac --> f          656:bbdbdadbdbd --> f         
+ 657:bbdbdadbdbbda --> f          658:bbdbdadbbdbda --> f         
+ 659:bbdbdadbbdbbdc --> f          660:bbdbdadbbdbbdbbd --> f         
+ 661:bbdbdacdbda --> f          662:bbdbdacdbbdc --> f         
+ 663:bbdbdacdbbdbbd --> f          664:bbdbdbdcdbbd --> f         
+ 665:bbdbdbdcada --> f          666:bbdbdbdadca --> f         
+ 667:bbdbdbdadac --> f          668:bbdbdbdadbd --> f         
+ 669:bbdbdbdadbbda --> f          670:bbdbdbdacda --> f         
+ 671:bbdbdbdbdcac --> f          672:bbdbdbdbdad --> f         
+ 673:bbdbdbdbdbdc --> f          674:bbdbdbdbdbdbbd --> f         
+ 675:bbdbdbdbdbbdca --> f          676:bbdbdbdbdbbdac --> f         
+ 677:bbdbdbdbdbbdbd --> f          678:bbdbdbdbdbbdbbda --> f         
+ 679:bbdbdbdbbdcd --> f          680:bbdbdbdbbdada --> f         
+ 681:bbdbdbdbbdbdca --> f          682:bbdbdbdbbdbdac --> f         
+ 683:bbdbdbdbbdbdbd --> f          684:bbdbdbdbbdbdbbda --> f         
+ 685:bbdbdbdbbdbbdbda --> f          686:bbdbdbdbbdbbdbbdc --> f         
+ 687:bbdbdbdbbdbbdbbdbbd --> f          688:bbdbdbbdcdac --> f         
+ 689:bbdbdbbdcdbd --> f          690:bbdbdbbdcdbbda --> f         
+ 691:bbdbdbbdcadc --> f          692:bbdbdbbdcadbbd --> f         
+ 693:bbdbdbbdcacd --> f          694:bbdbdbbdadbda --> f         
+ 695:bbdbdbbdadbbdc --> f          696:bbdbdbbdadbbdbbd --> f         
+ 697:bbdbdbbdacdbbd --> f          698:bbdbdbbdbdcd --> f         
+ 699:bbdbdbbdbdada --> f          700:bbdbdbbdbdbdca --> f         
+ 701:bbdbdbbdbdbdac --> f          702:bbdbdbbdbdbdbd --> f         
+ 703:bbdbdbbdbdbdbbda --> f          704:bbdbdbbdbdbbdbda --> f         
+ 705:bbdbdbbdbdbbdbbdc --> f          706:bbdbdbbdbdbbdbbdbbd --> f         
+ 707:bbdbdbbdbbdcda --> f          708:bbdbdbbdbbdcad --> f         
+ 709:bbdbdbbdbbdadc --> f          710:bbdbdbbdbbdadbbd --> f         
+ 711:bbdbdbbdbbdacd --> f          712:bbdbdbbdbbdbdbda --> f         
+ 713:bbdbdbbdbbdbdbbdc --> f          714:bbdbdbbdbbdbdbbdbbd --> f         
+ 715:bbdbdbbdbbdbbdcac --> f          716:bbdbdbbdbbdbbdad --> f         
+ 717:bbdbdbbdbbdbbdbdc --> f          718:bbdbdbbdbbdbbdbdbbd --> f         
+ 719:bbdbdbbdbbdbbdbbdca --> f          720:bbdbdbbdbbdbbdbbdac --> f         
+ 721:bbdbdbbdbbdbbdbbdbd --> f          722:bbdbdbbdbbdbbdbbdbbda --> f         
+ 723:bbdbbdcdada --> f          724:bbdbbdcdbdca --> f         
+ 725:bbdbbdcdbdac --> f          726:bbdbbdcdbdbd --> f         
+ 727:bbdbbdcdbdbbda --> f          728:bbdbbdcdbbdbda --> f         
+ 729:bbdbbdcdbbdbbdc --> f          730:bbdbbdcdbbdbbdbbd --> f         
+ 731:bbdbbdcadcac --> f          732:bbdbbdcadad --> f         
+ 733:bbdbbdcadbdc --> f          734:bbdbbdcadbdbbd --> f         
+ 735:bbdbbdcadbbdca --> f          736:bbdbbdcadbbdac --> f         
+ 737:bbdbbdcadbbdbd --> f          738:bbdbbdcadbbdbbda --> f         
+ 739:bbdbbdcacdac --> f          740:bbdbbdcacdbd --> f         
+ 741:bbdbbdcacdbbda --> f          742:bbdbbdadcda --> f         
+ 743:bbdbbdadcad --> f          744:bbdbbdadadc --> f         
+ 745:bbdbbdadadbbd --> f          746:bbdbbdadacd --> f         
+ 747:bbdbbdadbdbda --> f          748:bbdbbdadbdbbdc --> f         
+ 749:bbdbbdadbdbbdbbd --> f          750:bbdbbdadbbdcac --> f         
+ 751:bbdbbdadbbdad --> f          752:bbdbbdadbbdbdc --> f         
+ 753:bbdbbdadbbdbdbbd --> f          754:bbdbbdadbbdbbdca --> f         
+ 755:bbdbbdadbbdbbdac --> f          756:bbdbbdadbbdbbdbd --> f         
+ 757:bbdbbdadbbdbbdbbda --> f          758:bbdbbdacdad --> f         
+ 759:bbdbbdacdbdc --> f          760:bbdbbdacdbdbbd --> f         
+ 761:bbdbbdacdbbdca --> f          762:bbdbbdacdbbdac --> f         
+ 763:bbdbbdacdbbdbd --> f          764:bbdbbdacdbbdbbda --> f         
+ 765:bbdbbdbdcdac --> f          766:bbdbbdbdcdbd --> f         
+ 767:bbdbbdbdcdbbda --> f          768:bbdbbdbdcadc --> f         
+ 769:bbdbbdbdcadbbd --> f          770:bbdbbdbdcacd --> f         
+ 771:bbdbbdbdadbda --> f          772:bbdbbdbdadbbdc --> f         
+ 773:bbdbbdbdadbbdbbd --> f          774:bbdbbdbdacdbbd --> f         
+ 775:bbdbbdbdbdcd --> f          776:bbdbbdbdbdada --> f         
+ 777:bbdbbdbdbdbdca --> f          778:bbdbbdbdbdbdac --> f         
+ 779:bbdbbdbdbdbdbd --> f          780:bbdbbdbdbdbdbbda --> f         
+ 781:bbdbbdbdbdbbdbda --> f          782:bbdbbdbdbdbbdbbdc --> f         
+ 783:bbdbbdbdbdbbdbbdbbd --> f          784:bbdbbdbdbbdcda --> f         
+ 785:bbdbbdbdbbdcad --> f          786:bbdbbdbdbbdadc --> f         
+ 787:bbdbbdbdbbdadbbd --> f          788:bbdbbdbdbbdacd --> f         
+ 789:bbdbbdbdbbdbdbda --> f          790:bbdbbdbdbbdbdbbdc --> f         
+ 791:bbdbbdbdbbdbdbbdbbd --> f          792:bbdbbdbdbbdbbdcac --> f         
+ 793:bbdbbdbdbbdbbdad --> f          794:bbdbbdbdbbdbbdbdc --> f         
+ 795:bbdbbdbdbbdbbdbdbbd --> f          796:bbdbbdbdbbdbbdbbdca --> f         
+ 797:bbdbbdbdbbdbbdbbdac --> f          798:bbdbbdbdbbdbbdbbdbd --> f         
+ 799:bbdbbdbdbbdbbdbbdbbda --> f          800:bbdbbdbbdcdbda --> f         
+ 801:bbdbbdbbdcdbbdc --> f          802:bbdbbdbbdcdbbdbbd --> f         
+ 803:bbdbbdbbdcadca --> f          804:bbdbbdbbdcadac --> f         
+ 805:bbdbbdbbdcadbd --> f          806:bbdbbdbbdcadbbda --> f         
+ 807:bbdbbdbbdcacda --> f          808:bbdbbdbbdadcac --> f         
+ 809:bbdbbdbbdadad --> f          810:bbdbbdbbdadbdc --> f         
+ 811:bbdbbdbbdadbdbbd --> f          812:bbdbbdbbdadbbdca --> f         
+ 813:bbdbbdbbdadbbdac --> f          814:bbdbbdbbdadbbdbd --> f         
+ 815:bbdbbdbbdadbbdbbda --> f          816:bbdbbdbbdacdac --> f         
+ 817:bbdbbdbbdacdbd --> f          818:bbdbbdbbdacdbbda --> f         
+ 819:bbdbbdbbdbdcda --> f          820:bbdbbdbbdbdcad --> f         
+ 821:bbdbbdbbdbdadc --> f          822:bbdbbdbbdbdadbbd --> f         
+ 823:bbdbbdbbdbdacd --> f          824:bbdbbdbbdbdbdbda --> f         
+ 825:bbdbbdbbdbdbdbbdc --> f          826:bbdbbdbbdbdbdbbdbbd --> f         
+ 827:bbdbbdbbdbdbbdcac --> f          828:bbdbbdbbdbdbbdad --> f         
+ 829:bbdbbdbbdbdbbdbdc --> f          830:bbdbbdbbdbdbbdbdbbd --> f         
+ 831:bbdbbdbbdbdbbdbbdca --> f          832:bbdbbdbbdbdbbdbbdac --> f         
+ 833:bbdbbdbbdbdbbdbbdbd --> f          834:bbdbbdbbdbdbbdbbdbbda --> f         
+ 835:bbdbbdbbdbbdcdbbd --> f          836:bbdbbdbbdbbdcada --> f         
+ 837:bbdbbdbbdbbdadca --> f          838:bbdbbdbbdbbdadac --> f         
+ 839:bbdbbdbbdbbdadbd --> f          840:bbdbbdbbdbbdadbbda --> f         
+ 841:bbdbbdbbdbbdacda --> f          842:bbdbbdbbdbbdbdcac --> f         
+ 843:bbdbbdbbdbbdbdad --> f          844:bbdbbdbbdbbdbdbdc --> f         
+ 845:bbdbbdbbdbbdbdbdbbd --> f          846:bbdbbdbbdbbdbdbbdca --> f         
+ 847:bbdbbdbbdbbdbdbbdac --> f          848:bbdbbdbbdbbdbdbbdbd --> f         
+ 849:bbdbbdbbdbbdbdbbdbbda --> f          850:bbdbbdbbdbbdbbdcd --> f         
+ 851:bbdbbdbbdbbdbbdada --> f          852:bbdbbdbbdbbdbbdbdca --> f         
+ 853:bbdbbdbbdbbdbbdbdac --> f          854:bbdbbdbbdbbdbbdbdbd --> f         
+ 855:bbdbbdbbdbbdbbdbdbbda --> f          856:bbdbbdbbdbbdbbdbbdbda --> f         
+ 857:bbdbbdbbdbbdbbdbbdbbdc --> f          858:bbdbbdbbdbbdbbdbbdbbdbbd --> f         
+ 859:bbbdcdadbda --> f          860:bbbdcdadbbdc --> f         
+ 861:bbbdcdadbbdbbd --> f          862:bbbdcdacdbbd --> f         
+ 863:bbbdcdbdcd --> f          864:bbbdcdbdada --> f         
+ 865:bbbdcdbdbdca --> f          866:bbbdcdbdbdac --> f         
+ 867:bbbdcdbdbdbd --> f          868:bbbdcdbdbdbbda --> f         
+ 869:bbbdcdbdbbdbda --> f          870:bbbdcdbdbbdbbdc --> f         
+ 871:bbbdcdbdbbdbbdbbd --> f          872:bbbdcdbbdcda --> f         
+ 873:bbbdcdbbdcad --> f          874:bbbdcdbbdadc --> f         
+ 875:bbbdcdbbdadbbd --> f          876:bbbdcdbbdacd --> f         
+ 877:bbbdcdbbdbdbda --> f          878:bbbdcdbbdbdbbdc --> f         
+ 879:bbbdcdbbdbdbbdbbd --> f          880:bbbdcdbbdbbdcac --> f         
+ 881:bbbdcdbbdbbdad --> f          882:bbbdcdbbdbbdbdc --> f         
+ 883:bbbdcdbbdbbdbdbbd --> f          884:bbbdcdbbdbbdbbdca --> f         
+ 885:bbbdcdbbdbbdbbdac --> f          886:bbbdcdbbdbbdbbdbd --> f         
+ 887:bbbdcdbbdbbdbbdbbda --> f          888:bbbdcadcdbbd --> f         
+ 889:bbbdcadcada --> f          890:bbbdcadadca --> f         
+ 891:bbbdcadadac --> f          892:bbbdcadadbd --> f         
+ 893:bbbdcadadbbda --> f          894:bbbdcadacda --> f         
+ 895:bbbdcadbdcac --> f          896:bbbdcadbdad --> f         
+ 897:bbbdcadbdbdc --> f          898:bbbdcadbdbdbbd --> f         
+ 899:bbbdcadbdbbdca --> f          900:bbbdcadbdbbdac --> f         
+ 901:bbbdcadbdbbdbd --> f          902:bbbdcadbdbbdbbda --> f         
+ 903:bbbdcadbbdcd --> f          904:bbbdcadbbdada --> f         
+ 905:bbbdcadbbdbdca --> f          906:bbbdcadbbdbdac --> f         
+ 907:bbbdcadbbdbdbd --> f          908:bbbdcadbbdbdbbda --> f         
+ 909:bbbdcadbbdbbdbda --> f          910:bbbdcadbbdbbdbbdc --> f         
+ 911:bbbdcadbbdbbdbbdbbd --> f          912:bbbdcacdada --> f         
+ 913:bbbdcacdbdca --> f          914:bbbdcacdbdac --> f         
+ 915:bbbdcacdbdbd --> f          916:bbbdcacdbdbbda --> f         
+ 917:bbbdcacdbbdbda --> f          918:bbbdcacdbbdbbdc --> f         
+ 919:bbbdcacdbbdbbdbbd --> f          920:bbbdadcdbda --> f         
+ 921:bbbdadcdbbdc --> f          922:bbbdadcdbbdbbd --> f         
+ 923:bbbdadcadca --> f          924:bbbdadcadac --> f         
+ 925:bbbdadcadbd --> f          926:bbbdadcadbbda --> f         
+ 927:bbbdadcacda --> f          928:bbbdadadcac --> f         
+ 929:bbbdadadad --> f          930:bbbdadadbdc --> f         
+ 931:bbbdadadbdbbd --> f          932:bbbdadadbbdca --> f         
+ 933:bbbdadadbbdac --> f          934:bbbdadadbbdbd --> f         
+ 935:bbbdadadbbdbbda --> f          936:bbbdadacdac --> f         
+ 937:bbbdadacdbd --> f          938:bbbdadacdbbda --> f         
+ 939:bbbdadbdcda --> f          940:bbbdadbdcad --> f         
+ 941:bbbdadbdadc --> f          942:bbbdadbdadbbd --> f         
+ 943:bbbdadbdacd --> f          944:bbbdadbdbdbda --> f         
+ 945:bbbdadbdbdbbdc --> f          946:bbbdadbdbdbbdbbd --> f         
+ 947:bbbdadbdbbdcac --> f          948:bbbdadbdbbdad --> f         
+ 949:bbbdadbdbbdbdc --> f          950:bbbdadbdbbdbdbbd --> f         
+ 951:bbbdadbdbbdbbdca --> f          952:bbbdadbdbbdbbdac --> f         
+ 953:bbbdadbdbbdbbdbd --> f          954:bbbdadbdbbdbbdbbda --> f         
+ 955:bbbdadbbdcdbbd --> f          956:bbbdadbbdcada --> f         
+ 957:bbbdadbbdadca --> f          958:bbbdadbbdadac --> f         
+ 959:bbbdadbbdadbd --> f          960:bbbdadbbdadbbda --> f         
+ 961:bbbdadbbdacda --> f          962:bbbdadbbdbdcac --> f         
+ 963:bbbdadbbdbdad --> f          964:bbbdadbbdbdbdc --> f         
+ 965:bbbdadbbdbdbdbbd --> f          966:bbbdadbbdbdbbdca --> f         
+ 967:bbbdadbbdbdbbdac --> f          968:bbbdadbbdbdbbdbd --> f         
+ 969:bbbdadbbdbdbbdbbda --> f          970:bbbdadbbdbbdcd --> f         
+ 971:bbbdadbbdbbdada --> f          972:bbbdadbbdbbdbdca --> f         
+ 973:bbbdadbbdbbdbdac --> f          974:bbbdadbbdbbdbdbd --> f         
+ 975:bbbdadbbdbbdbdbbda --> f          976:bbbdadbbdbbdbbdbda --> f         
+ 977:bbbdadbbdbbdbbdbbdc --> f          978:bbbdadbbdbbdbbdbbdbbd --> f         
+ 979:bbbdacdadca --> f          980:bbbdacdadac --> f         
+ 981:bbbdacdadbd --> f          982:bbbdacdadbbda --> f         
+ 983:bbbdacdacda --> f          984:bbbdacdbdcac --> f         
+ 985:bbbdacdbdad --> f          986:bbbdacdbdbdc --> f         
+ 987:bbbdacdbdbdbbd --> f          988:bbbdacdbdbbdca --> f         
+ 989:bbbdacdbdbbdac --> f          990:bbbdacdbdbbdbd --> f         
+ 991:bbbdacdbdbbdbbda --> f          992:bbbdacdbbdcd --> f         
+ 993:bbbdacdbbdada --> f          994:bbbdacdbbdbdca --> f         
+ 995:bbbdacdbbdbdac --> f          996:bbbdacdbbdbdbd --> f         
+ 997:bbbdacdbbdbdbbda --> f          998:bbbdacdbbdbbdbda --> f         
+ 999:bbbdacdbbdbbdbbdc --> f         1000:bbbdacdbbdbbdbbdbbd --> f         
+1001:bbbdbdcdada --> f         1002:bbbdbdcdbdca --> f         
+1003:bbbdbdcdbdac --> f         1004:bbbdbdcdbdbd --> f         
+1005:bbbdbdcdbdbbda --> f         1006:bbbdbdcdbbdbda --> f         
+1007:bbbdbdcdbbdbbdc --> f         1008:bbbdbdcdbbdbbdbbd --> f         
+1009:bbbdbdcadcac --> f         1010:bbbdbdcadad --> f         
+1011:bbbdbdcadbdc --> f         1012:bbbdbdcadbdbbd --> f         
+1013:bbbdbdcadbbdca --> f         1014:bbbdbdcadbbdac --> f         
+1015:bbbdbdcadbbdbd --> f         1016:bbbdbdcadbbdbbda --> f         
+1017:bbbdbdcacdac --> f         1018:bbbdbdcacdbd --> f         
+1019:bbbdbdcacdbbda --> f         1020:bbbdbdadcda --> f         
+1021:bbbdbdadcad --> f         1022:bbbdbdadadc --> f         
+1023:bbbdbdadadbbd --> f         1024:bbbdbdadacd --> f         
+1025:bbbdbdadbdbda --> f         1026:bbbdbdadbdbbdc --> f         
+1027:bbbdbdadbdbbdbbd --> f         1028:bbbdbdadbbdcac --> f         
+1029:bbbdbdadbbdad --> f         1030:bbbdbdadbbdbdc --> f         
+1031:bbbdbdadbbdbdbbd --> f         1032:bbbdbdadbbdbbdca --> f         
+1033:bbbdbdadbbdbbdac --> f         1034:bbbdbdadbbdbbdbd --> f         
+1035:bbbdbdadbbdbbdbbda --> f         1036:bbbdbdacdad --> f         
+1037:bbbdbdacdbdc --> f         1038:bbbdbdacdbdbbd --> f         
+1039:bbbdbdacdbbdca --> f         1040:bbbdbdacdbbdac --> f         
+1041:bbbdbdacdbbdbd --> f         1042:bbbdbdacdbbdbbda --> f         
+1043:bbbdbdbdcdac --> f         1044:bbbdbdbdcdbd --> f         
+1045:bbbdbdbdcdbbda --> f         1046:bbbdbdbdcadc --> f         
+1047:bbbdbdbdcadbbd --> f         1048:bbbdbdbdcacd --> f         
+1049:bbbdbdbdadbda --> f         1050:bbbdbdbdadbbdc --> f         
+1051:bbbdbdbdadbbdbbd --> f         1052:bbbdbdbdacdbbd --> f         
+1053:bbbdbdbdbdcd --> f         1054:bbbdbdbdbdada --> f         
+1055:bbbdbdbdbdbdca --> f         1056:bbbdbdbdbdbdac --> f         
+1057:bbbdbdbdbdbdbd --> f         1058:bbbdbdbdbdbdbbda --> f         
+1059:bbbdbdbdbdbbdbda --> f         1060:bbbdbdbdbdbbdbbdc --> f         
+1061:bbbdbdbdbdbbdbbdbbd --> f         1062:bbbdbdbdbbdcda --> f         
+1063:bbbdbdbdbbdcad --> f         1064:bbbdbdbdbbdadc --> f         
+1065:bbbdbdbdbbdadbbd --> f         1066:bbbdbdbdbbdacd --> f         
+1067:bbbdbdbdbbdbdbda --> f         1068:bbbdbdbdbbdbdbbdc --> f         
+1069:bbbdbdbdbbdbdbbdbbd --> f         1070:bbbdbdbdbbdbbdcac --> f         
+1071:bbbdbdbdbbdbbdad --> f         1072:bbbdbdbdbbdbbdbdc --> f         
+1073:bbbdbdbdbbdbbdbdbbd --> f         1074:bbbdbdbdbbdbbdbbdca --> f         
+1075:bbbdbdbdbbdbbdbbdac --> f         1076:bbbdbdbdbbdbbdbbdbd --> f         
+1077:bbbdbdbdbbdbbdbbdbbda --> f         1078:bbbdbdbbdcdbda --> f         
+1079:bbbdbdbbdcdbbdc --> f         1080:bbbdbdbbdcdbbdbbd --> f         
+1081:bbbdbdbbdcadca --> f         1082:bbbdbdbbdcadac --> f         
+1083:bbbdbdbbdcadbd --> f         1084:bbbdbdbbdcadbbda --> f         
+1085:bbbdbdbbdcacda --> f         1086:bbbdbdbbdadcac --> f         
+1087:bbbdbdbbdadad --> f         1088:bbbdbdbbdadbdc --> f         
+1089:bbbdbdbbdadbdbbd --> f         1090:bbbdbdbbdadbbdca --> f         
+1091:bbbdbdbbdadbbdac --> f         1092:bbbdbdbbdadbbdbd --> f         
+1093:bbbdbdbbdadbbdbbda --> f         1094:bbbdbdbbdacdac --> f         
+1095:bbbdbdbbdacdbd --> f         1096:bbbdbdbbdacdbbda --> f         
+1097:bbbdbdbbdbdcda --> f         1098:bbbdbdbbdbdcad --> f         
+1099:bbbdbdbbdbdadc --> f         1100:bbbdbdbbdbdadbbd --> f         
+1101:bbbdbdbbdbdacd --> f         1102:bbbdbdbbdbdbdbda --> f         
+1103:bbbdbdbbdbdbdbbdc --> f         1104:bbbdbdbbdbdbdbbdbbd --> f         
+1105:bbbdbdbbdbdbbdcac --> f         1106:bbbdbdbbdbdbbdad --> f         
+1107:bbbdbdbbdbdbbdbdc --> f         1108:bbbdbdbbdbdbbdbdbbd --> f         
+1109:bbbdbdbbdbdbbdbbdca --> f         1110:bbbdbdbbdbdbbdbbdac --> f         
+1111:bbbdbdbbdbdbbdbbdbd --> f         1112:bbbdbdbbdbdbbdbbdbbda --> f         
+1113:bbbdbdbbdbbdcdbbd --> f         1114:bbbdbdbbdbbdcada --> f         
+1115:bbbdbdbbdbbdadca --> f         1116:bbbdbdbbdbbdadac --> f         
+1117:bbbdbdbbdbbdadbd --> f         1118:bbbdbdbbdbbdadbbda --> f         
+1119:bbbdbdbbdbbdacda --> f         1120:bbbdbdbbdbbdbdcac --> f         
+1121:bbbdbdbbdbbdbdad --> f         1122:bbbdbdbbdbbdbdbdc --> f         
+1123:bbbdbdbbdbbdbdbdbbd --> f         1124:bbbdbdbbdbbdbdbbdca --> f         
+1125:bbbdbdbbdbbdbdbbdac --> f         1126:bbbdbdbbdbbdbdbbdbd --> f         
+1127:bbbdbdbbdbbdbdbbdbbda --> f         1128:bbbdbdbbdbbdbbdcd --> f         
+1129:bbbdbdbbdbbdbbdada --> f         1130:bbbdbdbbdbbdbbdbdca --> f         
+1131:bbbdbdbbdbbdbbdbdac --> f         1132:bbbdbdbbdbbdbbdbdbd --> f         
+1133:bbbdbdbbdbbdbbdbdbbda --> f         1134:bbbdbdbbdbbdbbdbbdbda --> f         
+1135:bbbdbdbbdbbdbbdbbdbbdc --> f         1136:bbbdbdbbdbbdbbdbbdbbdbbd --> f         
+1137:bbbdbbdcdadc --> f         1138:bbbdbbdcdadbbd --> f         
+1139:bbbdbbdcdacd --> f         1140:bbbdbbdcdbdbda --> f         
+1141:bbbdbbdcdbdbbdc --> f         1142:bbbdbbdcdbdbbdbbd --> f         
+1143:bbbdbbdcdbbdcac --> f         1144:bbbdbbdcdbbdad --> f         
+1145:bbbdbbdcdbbdbdc --> f         1146:bbbdbbdcdbbdbdbbd --> f         
+1147:bbbdbbdcdbbdbbdca --> f         1148:bbbdbbdcdbbdbbdac --> f         
+1149:bbbdbbdcdbbdbbdbd --> f         1150:bbbdbbdcdbbdbbdbbda --> f         
+1151:bbbdbbdcadcd --> f         1152:bbbdbbdcadada --> f         
+1153:bbbdbbdcadbdca --> f         1154:bbbdbbdcadbdac --> f         
+1155:bbbdbbdcadbdbd --> f         1156:bbbdbbdcadbdbbda --> f         
+1157:bbbdbbdcadbbdbda --> f         1158:bbbdbbdcadbbdbbdc --> f         
+1159:bbbdbbdcadbbdbbdbbd --> f         1160:bbbdbbdcacdbda --> f         
+1161:bbbdbbdcacdbbdc --> f         1162:bbbdbbdcacdbbdbbd --> f         
+1163:bbbdbbdadcdbbd --> f         1164:bbbdbbdadcada --> f         
+1165:bbbdbbdadadca --> f         1166:bbbdbbdadadac --> f         
+1167:bbbdbbdadadbd --> f         1168:bbbdbbdadadbbda --> f         
+1169:bbbdbbdadacda --> f         1170:bbbdbbdadbdcac --> f         
+1171:bbbdbbdadbdad --> f         1172:bbbdbbdadbdbdc --> f         
+1173:bbbdbbdadbdbdbbd --> f         1174:bbbdbbdadbdbbdca --> f         
+1175:bbbdbbdadbdbbdac --> f         1176:bbbdbbdadbdbbdbd --> f         
+1177:bbbdbbdadbdbbdbbda --> f         1178:bbbdbbdadbbdcd --> f         
+1179:bbbdbbdadbbdada --> f         1180:bbbdbbdadbbdbdca --> f         
+1181:bbbdbbdadbbdbdac --> f         1182:bbbdbbdadbbdbdbd --> f         
+1183:bbbdbbdadbbdbdbbda --> f         1184:bbbdbbdadbbdbbdbda --> f         
+1185:bbbdbbdadbbdbbdbbdc --> f         1186:bbbdbbdadbbdbbdbbdbbd --> f         
+1187:bbbdbbdacdada --> f         1188:bbbdbbdacdbdca --> f         
+1189:bbbdbbdacdbdac --> f         1190:bbbdbbdacdbdbd --> f         
+1191:bbbdbbdacdbdbbda --> f         1192:bbbdbbdacdbbdbda --> f         
+1193:bbbdbbdacdbbdbbdc --> f         1194:bbbdbbdacdbbdbbdbbd --> f         
+1195:bbbdbbdbdcdbda --> f         1196:bbbdbbdbdcdbbdc --> f         
+1197:bbbdbbdbdcdbbdbbd --> f         1198:bbbdbbdbdcadca --> f         
+1199:bbbdbbdbdcadac --> f         1200:bbbdbbdbdcadbd --> f         
+1201:bbbdbbdbdcadbbda --> f         1202:bbbdbbdbdcacda --> f         
+1203:bbbdbbdbdadcac --> f         1204:bbbdbbdbdadad --> f         
+1205:bbbdbbdbdadbdc --> f         1206:bbbdbbdbdadbdbbd --> f         
+1207:bbbdbbdbdadbbdca --> f         1208:bbbdbbdbdadbbdac --> f         
+1209:bbbdbbdbdadbbdbd --> f         1210:bbbdbbdbdadbbdbbda --> f         
+1211:bbbdbbdbdacdac --> f         1212:bbbdbbdbdacdbd --> f         
+1213:bbbdbbdbdacdbbda --> f         1214:bbbdbbdbdbdcda --> f         
+1215:bbbdbbdbdbdcad --> f         1216:bbbdbbdbdbdadc --> f         
+1217:bbbdbbdbdbdadbbd --> f         1218:bbbdbbdbdbdacd --> f         
+1219:bbbdbbdbdbdbdbda --> f         1220:bbbdbbdbdbdbdbbdc --> f         
+1221:bbbdbbdbdbdbdbbdbbd --> f         1222:bbbdbbdbdbdbbdcac --> f         
+1223:bbbdbbdbdbdbbdad --> f         1224:bbbdbbdbdbdbbdbdc --> f         
+1225:bbbdbbdbdbdbbdbdbbd --> f         1226:bbbdbbdbdbdbbdbbdca --> f         
+1227:bbbdbbdbdbdbbdbbdac --> f         1228:bbbdbbdbdbdbbdbbdbd --> f         
+1229:bbbdbbdbdbdbbdbbdbbda --> f         1230:bbbdbbdbdbbdcdbbd --> f         
+1231:bbbdbbdbdbbdcada --> f         1232:bbbdbbdbdbbdadca --> f         
+1233:bbbdbbdbdbbdadac --> f         1234:bbbdbbdbdbbdadbd --> f         
+1235:bbbdbbdbdbbdadbbda --> f         1236:bbbdbbdbdbbdacda --> f         
+1237:bbbdbbdbdbbdbdcac --> f         1238:bbbdbbdbdbbdbdad --> f         
+1239:bbbdbbdbdbbdbdbdc --> f         1240:bbbdbbdbdbbdbdbdbbd --> f         
+1241:bbbdbbdbdbbdbdbbdca --> f         1242:bbbdbbdbdbbdbdbbdac --> f         
+1243:bbbdbbdbdbbdbdbbdbd --> f         1244:bbbdbbdbdbbdbdbbdbbda --> f         
+1245:bbbdbbdbdbbdbbdcd --> f         1246:bbbdbbdbdbbdbbdada --> f         
+1247:bbbdbbdbdbbdbbdbdca --> f         1248:bbbdbbdbdbbdbbdbdac --> f         
+1249:bbbdbbdbdbbdbbdbdbd --> f         1250:bbbdbbdbdbbdbbdbdbbda --> f         
+1251:bbbdbbdbdbbdbbdbbdbda --> f         1252:bbbdbbdbdbbdbbdbbdbbdc --> f         
+1253:bbbdbbdbdbbdbbdbbdbbdbbd --> f         1254:bbbdbbdbbdcdad --> f         
+1255:bbbdbbdbbdcdbdc --> f         1256:bbbdbbdbbdcdbdbbd --> f         
+1257:bbbdbbdbbdcdbbdca --> f         1258:bbbdbbdbbdcdbbdac --> f         
+1259:bbbdbbdbbdcdbbdbd --> f         1260:bbbdbbdbbdcdbbdbbda --> f         
+1261:bbbdbbdbbdcadbda --> f         1262:bbbdbbdbbdcadbbdc --> f         
+1263:bbbdbbdbbdcadbbdbbd --> f         1264:bbbdbbdbbdcacdbbd --> f         
+1265:bbbdbbdbbdadcd --> f         1266:bbbdbbdbbdadada --> f         
+1267:bbbdbbdbbdadbdca --> f         1268:bbbdbbdbbdadbdac --> f         
+1269:bbbdbbdbbdadbdbd --> f         1270:bbbdbbdbbdadbdbbda --> f         
+1271:bbbdbbdbbdadbbdbda --> f         1272:bbbdbbdbbdadbbdbbdc --> f         
+1273:bbbdbbdbbdadbbdbbdbbd --> f         1274:bbbdbbdbbdacdbda --> f         
+1275:bbbdbbdbbdacdbbdc --> f         1276:bbbdbbdbbdacdbbdbbd --> f         
+1277:bbbdbbdbbdbdcdbbd --> f         1278:bbbdbbdbbdbdcada --> f         
+1279:bbbdbbdbbdbdadca --> f         1280:bbbdbbdbbdbdadac --> f         
+1281:bbbdbbdbbdbdadbd --> f         1282:bbbdbbdbbdbdadbbda --> f         
+1283:bbbdbbdbbdbdacda --> f         1284:bbbdbbdbbdbdbdcac --> f         
+1285:bbbdbbdbbdbdbdad --> f         1286:bbbdbbdbbdbdbdbdc --> f         
+1287:bbbdbbdbbdbdbdbdbbd --> f         1288:bbbdbbdbbdbdbdbbdca --> f         
+1289:bbbdbbdbbdbdbdbbdac --> f         1290:bbbdbbdbbdbdbdbbdbd --> f         
+1291:bbbdbbdbbdbdbdbbdbbda --> f         1292:bbbdbbdbbdbdbbdcd --> f         
+1293:bbbdbbdbbdbdbbdada --> f         1294:bbbdbbdbbdbdbbdbdca --> f         
+1295:bbbdbbdbbdbdbbdbdac --> f         1296:bbbdbbdbbdbdbbdbdbd --> f         
+1297:bbbdbbdbbdbdbbdbdbbda --> f         1298:bbbdbbdbbdbdbbdbbdbda --> f         
+1299:bbbdbbdbbdbdbbdbbdbbdc --> f         1300:bbbdbbdbbdbdbbdbbdbbdbbd --> f         
+1301:bbbdbbdbbdbbdcdac --> f         1302:bbbdbbdbbdbbdcdbd --> f         
+1303:bbbdbbdbbdbbdcdbbda --> f         1304:bbbdbbdbbdbbdcadc --> f         
+1305:bbbdbbdbbdbbdcadbbd --> f         1306:bbbdbbdbbdbbdcacd --> f         
+1307:bbbdbbdbbdbbdadbda --> f         1308:bbbdbbdbbdbbdadbbdc --> f         
+1309:bbbdbbdbbdbbdadbbdbbd --> f         1310:bbbdbbdbbdbbdacdbbd --> f         
+1311:bbbdbbdbbdbbdbdcd --> f         1312:bbbdbbdbbdbbdbdada --> f         
+1313:bbbdbbdbbdbbdbdbdca --> f         1314:bbbdbbdbbdbbdbdbdac --> f         
+1315:bbbdbbdbbdbbdbdbdbd --> f         1316:bbbdbbdbbdbbdbdbdbbda --> f         
+1317:bbbdbbdbbdbbdbdbbdbda --> f         1318:bbbdbbdbbdbbdbdbbdbbdc --> f         
+1319:bbbdbbdbbdbbdbdbbdbbdbbd --> f         1320:bbbdbbdbbdbbdbbdcda --> f         
+1321:bbbdbbdbbdbbdbbdcad --> f         1322:bbbdbbdbbdbbdbbdadc --> f         
+1323:bbbdbbdbbdbbdbbdadbbd --> f         1324:bbbdbbdbbdbbdbbdacd --> f         
+1325:bbbdbbdbbdbbdbbdbdbda --> f         1326:bbbdbbdbbdbbdbbdbdbbdc --> f         
+1327:bbbdbbdbbdbbdbbdbdbbdbbd --> f         1328:bbbdbbdbbdbbdbbdbbdcac --> f         
+1329:bbbdbbdbbdbbdbbdbbdad --> f         1330:bbbdbbdbbdbbdbbdbbdbdc --> f         
+1331:bbbdbbdbbdbbdbbdbbdbdbbd --> f         1332:bbbdbbdbbdbbdbbdbbdbbdca --> f         
+1333:bbbdbbdbbdbbdbbdbbdbbdac --> f         1334:bbbdbbdbbdbbdbbdbbdbbdbd --> f         
+1335:bbbdbbdbbdbbdbbdbbdbbdbbda --> f         
+
+     8.050 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+   1:      dbda --> e            2:     dbbdc --> e         
+   3:   dbbdbbd --> e            4:     cdbbd --> e         
+   5:      cada --> e            6:      adca --> e         
+   7:      adac --> e            8:      adbd --> e         
+   9:    adbbda --> e           10:      acda --> e         
+  11:     bdcac --> e           12:      bdad --> e         
+  13:     bdbdc --> e           14:   bdbdbbd --> e         
+  15:   bdbbdca --> e           16:   bdbbdac --> e         
+  17:   bdbbdbd --> e           18: bdbbdbbda --> e         
+  19:     bbdcd --> e           20:    bbdada --> e         
+  21:   bbdbdca --> e           22:   bbdbdac --> e         
+  23:   bbdbdbd --> e           24: bbdbdbbda --> e         
+  25: bbdbbdbda --> e           26:bbdbbdbbdc --> e         
+  27:bbdbbdbbdbbd --> e           28:   bbbdcda --> e         
+  29:   bbbdcad --> e           30:   bbbdadc --> e         
+  31: bbbdadbbd --> e           32:   bbbdacd --> e         
+  33: bbbdbdbda --> e           34:bbbdbdbbdc --> e         
+  35:bbbdbdbbdbbd --> e           36:bbbdbbdcac --> e         
+  37: bbbdbbdad --> e           38:bbbdbbdbdc --> e         
+  39:bbbdbbdbdbbd --> e           40:bbbdbbdbbdca --> e         
+  41:bbbdbbdbbdac --> e           42:bbbdbbdbbdbd --> e         
+  43:bbbdbbdbbdbbda --> e         
+
+
+
+verbrauchte CPU-Zeit :     21.032
+Anzahl der Daten     : 6  7  20000  4000  177  16  4000  69  1993  
+
+
+R6 : 
+   1:    acebdc --> f            2:      aebe --> f         
+   3:     adaec --> f            4:    cacebd --> f         
+   5:     aedca --> f            6:       bea --> e         
+   7:     aedac --> f            8:     aedbd --> f         
+   9:     caeda --> f           10:    bdcdbe --> f         
+  11:    becdbd --> f           12:    becdac --> f         
+  13:    bedbdc --> f           14:     bedad --> f         
+  15:    bedcac --> f           16:     aeacd --> f         
+  17:     aeadc --> f           18:     aecad --> f         
+  19:     aecda --> f           20:     aceda --> f         
+  21:     dbeda --> f           22:    bdbecd --> f         
+  23:    bdbedc --> f           24:    caebdc --> f         
+  25:     caead --> f           26:    caecac --> f         
+  27:     daebd --> f           28:     daeac --> f         
+  29:     daeca --> f           30:    acdbec --> f         
+  31:     cadea --> f           32:     cdaea --> f         
+  33:     dcaea --> f           34:    dbdbec --> f         
+  35:    bdebdc --> f           36:    bdecac --> f         
+  37:    cacdbe --> f           38:    cdbdbe --> f         
+  39:    bdbdec --> f           40:     ceada --> f         
+  41:    cebdca --> f           42:    cebdbd --> f         
+  43:      cedc --> f           44:      cecd --> f         
+  45:     adeca --> f           46:     adeac --> f         
+  47:     adebd --> f           48:      cdec --> f         
+  49:      dcec --> f           50:     bdead --> f         
+  51:    bdceac --> f           52:    bdcebd --> f         
+  53:     acdea --> f           54:     dbdea --> f         
+  55:       bfa --> f           56:       bbd --> c         
+  57:       bda --> d           58:   bdcadcd --> f         
+  59:   bdcdacd --> f           60:   bdcdadc --> f         
+  61: acdbdbdbd --> f           62:   acdbdcd --> f         
+  63:   adadada --> f           64:    adadcd --> f         
+  65:   adcdbdc --> f           66:    adcdad --> f         
+  67:   cadcdbd --> f           68:   cadcdac --> f         
+  69:   cdbdcad --> f           70:   cdbdcda --> f         
+  71:   cdacdbd --> f           72:    cdadad --> f         
+  73: dbdbdbdbd --> f           74:   dbdcadc --> f         
+  75:   dbdcdbd --> f           76:   dbdcdac --> f         
+  77:   dacdbdc --> f           78:    dadadc --> f         
+  79:    dadcda --> f           80:   dcacdbd --> f         
+  81:   dcdbdbd --> f           82:   dcdbdca --> f         
+  83:    dcdada --> f           84:     bdbdc --> e         
+  85:     bdcac --> e           86:      acda --> e         
+  87:      adbd --> e           88:      adac --> e         
+  89:      adca --> e           90:      cada --> e         
+  91:      dbbb --> a           92:       ded --> f         
+  93:       cdc --> e           94:        bc --> a         
+  95:       aca --> d           96:        cb --> a         
+  97:        ab --> *           98:        ba --> *         
+  99:        aa --> c          100:        cc --> d         
+ 101:        dd --> e          102:        ee --> f         
+
+     1.250 :: CPU-Zeit fuer Vorlauf
+     0.433 :: Test 2.4.8.1 mit Buchstabe b
+     0.333 :: Test 2.4.8.1 mit Buchstabe a
+     0.300 :: Test 2.4.8.1 mit Buchstabe c
+     0.367 :: Test 2.4.8.1 mit Buchstabe d
+     0.083 :: Test 2.4.8.1 mit Buchstabe f
+     0.083 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :     23.882
+Anzahl der Daten     : 6  7  20000  4000  177  16  4000  136  1993  
+
+     0.233 :: Test 2.4.9 mit b-Invers=a
+     0.300 :: Test 2.4.9 mit a-Invers=b
+
+   1:      bdbb --> a         
+
+     1.100 :: Test 2.4.9 mit c-Invers=bb
+
+   1:       dbb --> c            2:       bdb --> c         
+
+     3.167 :: Test 2.4.9 mit d-Invers=bbbb
+
+   1:      cdbb --> d            2:       adb --> d         
+   3:    bdbdbb --> d         
+
+    44.498 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+
+   1:   dcdacdb --> f            2:   dcadcdb --> f         
+   3: dbdcdadbb --> f            4: dadcdbdbb --> f         
+   5: dacdbdbdb --> f            6:   cdadcdb --> f         
+   7: adcdacdbb --> f            8:bdcdbdcdbb --> f         
+
+    11.366 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+   1:     dcdbb --> e            2:   dbdbdbb --> e         
+   3:      dadb --> e            4:     cdbdb --> e         
+   5:     cacdb --> e            6:    adadbb --> e         
+   7:   acdbdbb --> e            8:     bdcdb --> e         
+   9:   bdcadbb --> e           10:   bdbdbdb --> e         
+
+
+
+verbrauchte CPU-Zeit :     84.547
+Anzahl der Daten     : 6  7  60000  28000  177  16  28000  151  1993  
+
+
+R7 : 
+   1:       aeb --> e            2:     daedb --> f         
+   3:     dadeb --> f            4:    dbdceb --> f         
+   5:       afb --> f            6:       bdb --> c         
+   7:       dbb --> c            8:       adb --> d         
+   9:   cdadcdb --> f           10:   dcadcdb --> f         
+  11:   dcdacdb --> f           12:     bdcdb --> e         
+  13:     cacdb --> e           14:    acebdc --> f         
+  15:     adaec --> f           16:    cacebd --> f         
+  17:     aedca --> f           18:       bea --> e         
+  19:     aedac --> f           20:     aedbd --> f         
+  21:     caeda --> f           22:    becdbd --> f         
+  23:    becdac --> f           24:    bedbdc --> f         
+  25:     bedad --> f           26:    bedcac --> f         
+  27:     aeacd --> f           28:     aeadc --> f         
+  29:     aecad --> f           30:     aecda --> f         
+  31:     aceda --> f           32:     dbeda --> f         
+  33:     caead --> f           34:    caecac --> f         
+  35:     daeac --> f           36:     daeca --> f         
+  37:    acdbec --> f           38:     cadea --> f         
+  39:     cdaea --> f           40:     dcaea --> f         
+  41:    bdebdc --> f           42:    bdecac --> f         
+  43:     ceada --> f           44:    cebdca --> f         
+  45:      cedc --> f           46:      cecd --> f         
+  47:     adeca --> f           48:     adeac --> f         
+  49:     adebd --> f           50:      cdec --> f         
+  51:      dcec --> f           52:     bdead --> f         
+  53:    bdceac --> f           54:    bdcebd --> f         
+  55:     acdea --> f           56:     dbdea --> f         
+  57:       bfa --> f           58:       bbd --> c         
+  59:       bda --> d           60:   bdcadcd --> f         
+  61:   bdcdacd --> f           62:   bdcdadc --> f         
+  63:   acdbdcd --> f           64:   adadada --> f         
+  65:    adadcd --> f           66:   adcdbdc --> f         
+  67:    adcdad --> f           68:   cadcdbd --> f         
+  69:   cadcdac --> f           70:   cdbdcad --> f         
+  71:   cdbdcda --> f           72:   cdacdbd --> f         
+  73:    cdadad --> f           74:   dbdcadc --> f         
+  75:   dbdcdac --> f           76:   dacdbdc --> f         
+  77:    dadadc --> f           78:    dadcda --> f         
+  79:   dcdbdca --> f           80:    dcdada --> f         
+  81:     bdcac --> e           82:      acda --> e         
+  83:      adac --> e           84:      adca --> e         
+  85:      cada --> e           86:       ded --> f         
+  87:       cdc --> e           88:        bc --> a         
+  89:       aca --> d           90:        cb --> a         
+  91:        ab --> *           92:        ba --> *         
+  93:        aa --> c           94:        cc --> d         
+  95:        dd --> e           96:        ee --> f         
+
+     0.267 :: CPU-Zeit fuer Vorlauf
+     0.350 :: Test 2.4.8.1 mit Buchstabe b
+     0.267 :: Test 2.4.8.1 mit Buchstabe a
+     0.267 :: Test 2.4.8.1 mit Buchstabe c
+     0.267 :: Test 2.4.8.1 mit Buchstabe d
+     0.067 :: Test 2.4.8.1 mit Buchstabe f
+     0.067 :: Test 2.4.8.1 mit Buchstabe e
+
+
+verbrauchte CPU-Zeit :     86.097
+Anzahl der Daten     : 6  7  60000  28000  177  16  28000  151  1993  
+
+     0.167 :: Test 2.4.9 mit b-Invers=a
+     0.250 :: Test 2.4.9 mit a-Invers=b
+     0.700 :: Test 2.4.9 mit c-Invers=bb
+     2.467 :: Test 2.4.9 mit d-Invers=bbbb
+    35.765 :: Test 2.4.9 mit f-Invers=bbbbbbbbbbbbbbbb
+     8.983 :: Test 2.4.9 mit e-Invers=bbbbbbbb
+
+
+verbrauchte CPU-Zeit :    134.428
+Anzahl der Daten     : 6  7  60000  28000  177  16  28000  151  1993  
+
+
+IDUCP(R7) : 
+
+   1:        bd --> ac           2:        ca --> bd        
+   3:        ca --> ac           4:        da --> ad        
+   5:        db --> bd           6:        db --> ac        
+   7:        db --> ca           8:        dc --> cd        
+   9:        ea --> ae          10:        eb --> be        
+  11:        ec --> ce          12:        ed --> de        
+  13:        fa --> af          14:        fb --> bf        
+  15:        fc --> cf          16:        fd --> df        
+  17:        fe --> ef          18:       acd --> eb        
+  19:       ada --> dc          20:       ada --> cd        
+  21:       adc --> eb          22:       adc --> be        
+  23:       aea --> ec          24:       aea --> ce        
+  25:       afa --> fc          26:       afa --> cf        
+  27:       bbe --> cd          28:       bdc --> ad        
+  29:       bdc --> da          30:       bec --> ea        
+  31:       bfc --> fa          32:       cad --> eb        
+  33:       cda --> be          34:       cda --> eb        
+  35:       cdb --> bdc         36:       cdb --> da        
+  37:       cdb --> ad          38:       cea --> bde       
+  39:       ceb --> ae          40:       ced --> bbf       
+  41:       cfa --> bdf         42:       cfb --> af        
+  43:       dac --> be          44:       dbd --> adc       
+  45:       dbd --> cda         46:       dbe --> cea       
+  47:       dbf --> cfa         48:       dca --> be        
+  49:       dca --> acd         50:       dea --> ade       
+  51:       deb --> bde         52:       deb --> ace       
+  53:       dec --> bbf         54:       dfa --> adf       
+  55:       dfb --> bdf         56:       dfb --> acf       
+  57:       eac --> bde         58:       eac --> dbe       
+  59:       eac --> ace         60:       ebb --> dc        
+  61:       ebd --> aec         62:       ebd --> bde       
+  63:       ebd --> cae         64:       eca --> bed       
+  65:       eca --> bde         66:       eca --> ace       
+  67:       eca --> cae         68:       eda --> aed       
+  69:       eda --> ade         70:       edb --> aec       
+  71:       edb --> bed         72:       edb --> bde       
+  73:       edb --> cae         74:       edb --> ace       
+  75:       edb --> dbe         76:       edc --> bbf       
+  77:       edc --> cde         78:       efa --> aef       
+  79:       efb --> bef         80:       fac --> acf       
+  81:       fac --> caf         82:       fac --> bdf       
+  83:       fac --> dbf         84:       fad --> adf       
+  85:       fad --> daf         86:       fbb --> ced       
+  87:       fbb --> cde         88:       fbb --> dec       
+  89:       fbd --> dbf         90:       fbd --> afc       
+  91:       fbd --> bdf         92:       fbd --> acf       
+  93:       fca --> caf         94:       fca --> acf       
+  95:       fca --> dbf         96:       fca --> bdf       
+  97:       fca --> bfd         98:       fcd --> cdf       
+  99:       fcd --> dcf        100:       fda --> daf       
+ 101:       fda --> afd        102:       fda --> adf       
+ 103:       fdb --> dbf        104:       fdb --> afc       
+ 105:       fdb --> acf        106:       fdb --> caf       
+ 107:       fdb --> bdf        108:       fdb --> bfd       
+ 109:       fdc --> cdf        110:       fdc --> dcf       
+ 111:       fea --> afe        112:       fea --> aef       
+ 113:       feb --> bef        114:       feb --> bfe       
+ 115:       fec --> cef        116:       fed --> def       
+ 117:       ffa --> aff        118:       ffb --> bff       
+ 119:      acde --> fb         120:      acdf --> feb       
+ 121:      acdf --> efb        122:      aced --> fb        
+ 123:      adad --> ec         124:      adae --> fbb       
+ 125:      adae --> edc        126:      adaf --> fdc       
+ 127:      adaf --> fcd        128:      adcd --> edb       
+ 129:      adcd --> eca        130:      adce --> fb        
+ 131:      adcf --> feb        132:      adcf --> efb       
+ 133:      adea --> fbb        134:      adea --> bbf       
+ 135:      adec --> fb         136:      adec --> bf        
+ 137:      aead --> fbb        138:      aeae --> fc        
+ 139:      aeaf --> fec        140:      aecd --> fb        
+ 141:      aecd --> bf         142:      aece --> fac       
+ 143:      aece --> fca        144:      aece --> fdb       
+ 145:      aeda --> fbb        146:      aeda --> bbf       
+ 147:      aedc --> fb         148:      aedc --> bf        
+ 149:      aede --> fda        150:      bdcd --> ea        
+ 151:      bdce --> eda        152:      bdcf --> fda       
+ 153:      bdcf --> fad        154:      bece --> fa        
+ 155:      becf --> fea        156:      bede --> fdb       
+ 157:      bede --> fac        158:      bede --> fca       
+ 159:      cacd --> ea         160:      cace --> eda       
+ 161:      cacf --> fda        162:      cadc --> ea        
+ 163:      cade --> fb         164:      cadf --> feb       
+ 165:      cadf --> efb        166:      caed --> fb        
+ 167:      cdac --> ae         168:      cdae --> fb        
+ 169:      cdaf --> feb        170:      cdbf --> fda       
+ 171:      cdea --> fb         172:      cdea --> bf        
+ 173:      cead --> fb         174:      cead --> bf        
+ 175:      ceae --> fdb        176:      ceae --> fca       
+ 177:      cebe --> fa         178:      cebf --> fea       
+ 179:      cece --> fd         180:      cecf --> fed       
+ 181:      ceda --> fb         182:      ceda --> bf        
+ 183:      cede --> fdc        184:      dace --> fb        
+ 185:      dacf --> feb        186:      dada --> ce        
+ 187:      dade --> fa         188:      dadf --> fea       
+ 189:      daea --> bbf        190:      daec --> fb        
+ 191:      daec --> bf         192:      daed --> fa        
+ 193:      dbde --> fb         194:      dbdf --> feb       
+ 195:      dbed --> fb         196:      dcac --> ae        
+ 197:      dcae --> fb         198:      dcaf --> feb       
+ 199:      dcda --> bde        200:      dcda --> ace       
+ 201:      dcdb --> ae         202:      dcde --> fc        
+ 203:      dcdf --> fec        204:      dcea --> fb        
+ 205:      dced --> fc         206:      deac --> bf        
+ 207:      dead --> af         208:      debd --> bf        
+ 209:      deca --> bf         210:      decd --> cf        
+ 211:      eacd --> bf         212:      eada --> bbf       
+ 213:      eada --> adae       214:      eada --> cde       
+ 215:      eadc --> bf         216:      eaea --> cf        
+ 217:      eaec --> bdf        218:      eaec --> acf       
+ 219:      ebec --> af         220:      ecac --> ade       
+ 221:      ecad --> bf         222:      ecda --> bf        
+ 223:      ecda --> acde       224:      ecda --> adce      
+ 225:      ecda --> cade       226:      ecdb --> ade       
+ 227:      eceb --> af         228:      ecec --> df        
+ 229:      edac --> bf         230:      edac --> acde      
+ 231:      edac --> adce       232:      edac --> cade      
+ 233:      edad --> af         234:      edbd --> bf        
+ 235:      edca --> bf         236:      edca --> acde      
+ 237:      edca --> adce       238:      edca --> cade      
+ 239:      edcd --> cf         240:      edea --> bdcf      
+ 241:      edea --> cacf       242:      edea --> adf       
+ 243:      edeb --> acf        244:      edeb --> caf       
+ 245:      edec --> adaf       246:      edec --> cdf       
+ 247:      facd --> bef        248:      facd --> acdf      
+ 249:      facd --> adcf       250:      facd --> cadf      
+ 251:      fada --> adaf       252:      fada --> cede      
+ 253:      fada --> cdf        254:      fada --> dcf       
+ 255:      fadc --> bef        256:      fadc --> acdf      
+ 257:      fadc --> adcf       258:      fadc --> cdaf      
+ 259:      fadc --> dacf       260:      fadc --> cadf      
+ 261:      faea --> aeaf       262:      faea --> cef       
+ 263:      faec --> bedf       264:      faec --> aecf      
+ 265:      faec --> caef       266:      faec --> bdef      
+ 267:      fbdc --> bdcf       268:      fbdc --> adf       
+ 269:      fbec --> aef        270:      fcac --> cacf      
+ 271:      fcac --> aede       272:      fcac --> adf       
+ 273:      fcac --> bdcf       274:      fcad --> bef       
+ 275:      fcad --> cadf       276:      fcad --> cdaf      
+ 277:      fcad --> acdf       278:      fcad --> adcf      
+ 279:      fcda --> bef        280:      fcda --> cadf      
+ 281:      fcda --> cdaf       282:      fcda --> dcaf      
+ 283:      fcda --> acdf       284:      fcda --> dbdf      
+ 285:      fcda --> bfe        286:      fcda --> adcf      
+ 287:      fcdb --> cacf       288:      fcdb --> aede      
+ 289:      fcdb --> daf        290:      fcdb --> adf       
+ 291:      fcdb --> bdcf       292:      fcdb --> cdbf      
+ 293:      fceb --> aef        294:      fceb --> becf      
+ 295:      fcec --> cecf       296:      fcec --> def       
+ 297:      fdac --> bef        298:      fdac --> acdf      
+ 299:      fdac --> cadf       300:      fdac --> cdaf      
+ 301:      fdac --> dcaf       302:      fdac --> dbdf      
+ 303:      fdac --> bfe        304:      fdac --> adcf      
+ 305:      fdac --> dacf       306:      fdad --> aef       
+ 307:      fdad --> dadf       308:      fdbd --> bef       
+ 309:      fdbd --> acdf       310:      fdbd --> cadf      
+ 311:      fdbd --> dbdf       312:      fdbd --> adcf      
+ 313:      fdca --> dbdf       314:      fdca --> cdaf      
+ 315:      fdca --> dcaf       316:      fdca --> bef       
+ 317:      fdca --> cadf       318:      fdca --> acdf      
+ 319:      fdca --> bfe        320:      fdca --> adcf      
+ 321:      fdcd --> dcdf       322:      fdcd --> cef       
+ 323:      fdea --> daef       324:      fdea --> aedf      
+ 325:      fdea --> adef       326:      fdeb --> caef      
+ 327:      fdeb --> aecf       328:      fdeb --> acef      
+ 329:      fdeb --> dbef       330:      fdeb --> ceaf      
+ 331:      fdec --> cedf       332:      fdec --> cdef      
+ 333:      fdec --> dcef       334:      feac --> acef      
+ 335:      feac --> caef       336:      feac --> bedf      
+ 337:      feac --> aecf       338:      feac --> dbef      
+ 339:      feac --> bdef       340:      feac --> ceaf      
+ 341:      fead --> aedf       342:      fead --> daef      
+ 343:      fead --> adef       344:      febd --> acef      
+ 345:      febd --> bedf       346:      febd --> aecf      
+ 347:      febd --> caef       348:      febd --> bdef      
+ 349:      feca --> caef       350:      feca --> bedf      
+ 351:      feca --> aecf       352:      feca --> acef      
+ 353:      feca --> dbef       354:      feca --> ceaf      
+ 355:      feca --> bdef       356:      fecd --> cedf      
+ 357:      fecd --> cdef       358:      fecd --> dcef      
+ 359:      feda --> daef       360:      feda --> aedf      
+ 361:      feda --> adef       362:      fedb --> caef      
+ 363:      fedb --> aecf       364:      fedb --> acef      
+ 365:      fedb --> dbef       366:      fedb --> ceaf      
+ 367:      fedc --> cedf       368:      fedc --> cdef      
+ 369:      fedc --> dcef       370:     acdbe --> fbb       
+ 371:     acdbf --> fada       372:     acdbf --> fdc       
+ 373:     acdef --> ffb        374:     acebe --> fc        
+ 375:     acebf --> fec        376:     acebf --> faea      
+ 377:     acede --> feb        378:     acede --> fdac      
+ 379:     acede --> fdca       380:     acede --> fcda      
+ 381:     acedf --> ffb        382:     adade --> fc        
+ 383:     adadf --> fec        384:     adadf --> fdcd      
+ 385:     adadf --> faea       386:     adaea --> fb        
+ 387:     adaea --> bf         388:     adaed --> fc        
+ 389:     adaef --> fedc       390:     adaef --> fecd      
+ 391:     adaef --> fdec       392:     adcdb --> ce        
+ 393:     adcde --> fdb        394:     adcde --> fac       
+ 395:     adcde --> fca        396:     adcdf --> feac      
+ 397:     adcdf --> febd       398:     adcdf --> feca      
+ 399:     adcdf --> faec       400:     adceb --> bbf       
+ 401:     adead --> fc         402:     adead --> cf        
+ 403:     adeae --> fada       404:     adeae --> fdc       
+ 405:     adeaf --> fedc       406:     adeaf --> fecd      
+ 407:     adeaf --> fdec       408:     adebe --> fd        
+ 409:     adebf --> fcec       410:     adebf --> fed       
+ 411:     adecd --> fdb        412:     adecd --> fca       
+ 413:     adece --> feb        414:     adece --> fdac      
+ 415:     adece --> fdca       416:     adece --> fcda      
+ 417:     adecf --> ffb        418:     aeace --> fd        
+ 419:     aeacf --> fcec       420:     aeacf --> fed       
+ 421:     aeada --> fb         422:     aeada --> bf        
+ 423:     aeade --> fada       424:     aeade --> fdc       
+ 425:     aeadf --> fedc       426:     aeadf --> fecd      
+ 427:     aeadf --> fdec       428:     aecac --> fbb       
+ 429:     aecae --> fd         430:     aecaf --> fcec      
+ 431:     aecaf --> fed        432:     aecde --> feb       
+ 433:     aecde --> fdac       434:     aecde --> fdca      
+ 435:     aecde --> fcda       436:     aecdf --> ffb       
+ 437:     aedad --> fc         438:     aedad --> cf        
+ 439:     aedae --> fada       440:     aedae --> fdc       
+ 441:     aedaf --> fedc       442:     aedaf --> fecd      
+ 443:     aedaf --> fdec       444:     aedbe --> fd        
+ 445:     aedbf --> fcec       446:     aedbf --> fed       
+ 447:     aedcd --> fdb        448:     aedcd --> fca       
+ 449:     aedce --> feb        450:     aedce --> fdac      
+ 451:     aedce --> fdca       452:     aedce --> fcda      
+ 453:     aedcf --> ffb        454:     bdcad --> ec        
+ 455:     bdcae --> fbb        456:     bdcae --> eada      
+ 457:     bdcae --> edc        458:     bdcaf --> fada      
+ 459:     bdcaf --> fdc        460:     bdcaf --> fcd       
+ 461:     bdcaf --> edec       462:     bdcda --> ec        
+ 463:     bdcde --> fa         464:     bdcdf --> fdad      
+ 465:     bdcdf --> efa        466:     bdcdf --> fea       
+ 467:     bdcdf --> fbec       468:     bdcea --> fbb       
+ 469:     bdced --> fa         470:     bdcef --> feda      
+ 471:     bdcef --> fdea       472:     bdcef --> fead      
+ 473:     bdeac --> fbb        474:     bdeae --> fd        
+ 475:     bdeaf --> fcec       476:     bdeaf --> fed       
+ 477:     bdebe --> fc         478:     bdebf --> fec       
+ 479:     bdebf --> faea       480:     bdecd --> fa        
+ 481:     bdece --> fda        482:     bdecf --> feda      
+ 483:     bdecf --> fdea       484:     becda --> fbb       
+ 485:     becde --> fcdb       486:     becde --> fcac      
+ 487:     becde --> fda        488:     becdf --> fead      
+ 489:     becdf --> feda       490:     becdf --> fdea      
+ 491:     bedac --> fbb        492:     bedae --> fd        
+ 493:     bedaf --> fcec       494:     bedaf --> fed       
+ 495:     bedbe --> fc         496:     bedbf --> fec       
+ 497:     bedbf --> faea       498:     bedcd --> fa        
+ 499:     bedce --> fda        500:     bedcf --> feda      
+ 501:     bedcf --> fdea       502:     cacde --> fa        
+ 503:     cacdf --> fdad       504:     cacdf --> efa       
+ 505:     cacea --> fbb        506:     cacec --> fb        
+ 507:     caced --> fa         508:     cacef --> fead      
+ 509:     cadce --> fa         510:     cadcf --> fea       
+ 511:     cadcf --> fceb       512:     cadeb --> bbf       
+ 513:     cadec --> fa         514:     cadef --> ffb       
+ 515:     caeac --> fbb        516:     caeac --> bbf       
+ 517:     caeae --> fd         518:     caeaf --> fcec      
+ 519:     caeaf --> fed        520:     caeca --> bbf       
+ 521:     caecd --> fa         522:     caece --> fda       
+ 523:     caecf --> feda       524:     caecf --> fdea      
+ 525:     caedb --> bbf        526:     caedc --> fa        
+ 527:     caede --> feb        528:     caede --> fdac      
+ 529:     caede --> fdca       530:     caede --> fcda      
+ 531:     caedf --> ffb        532:     cdace --> fa        
+ 533:     cdacf --> fea        534:     cdacf --> fceb      
+ 535:     cdade --> fdb        536:     cdade --> fbd       
+ 537:     cdade --> fac        538:     cdade --> fca       
+ 539:     cdadf --> feca       540:     cdadf --> feac      
+ 541:     cdadf --> febd       542:     cdadf --> faec      
+ 543:     cdaec --> fa         544:     cdaec --> af        
+ 545:     cdaed --> fdb        546:     cdaed --> fca       
+ 547:     cdaef --> ffb        548:     cdbde --> fa        
+ 549:     cdbdf --> fea        550:     cdbdf --> fdad      
+ 551:     cdbec --> bf         552:     cdeac --> af        
+ 553:     cdead --> bdf        554:     cdead --> dbf       
+ 555:     cdebd --> af         556:     ceacd --> af        
+ 557:     ceadc --> fa         558:     ceadc --> af        
+ 559:     ceade --> feb        560:     ceade --> fdac      
+ 561:     ceade --> fdca       562:     ceade --> fcda      
+ 563:     ceadf --> ffb        564:     cebdc --> fb        
+ 565:     cebdc --> bf         566:     cebde --> fcdb      
+ 567:     cebde --> fda        568:     cebdf --> feda      
+ 569:     cebdf --> fead       570:     cebdf --> fdea      
+ 571:     cecac --> bf         572:     cecad --> af        
+ 573:     cedac --> af         574:     cedad --> bdf       
+ 575:     cedad --> dbf        576:     cedbd --> af        
+ 577:     dacdb --> ce         578:     dacde --> fdb       
+ 579:     dacde --> fac        580:     dacdf --> feac      
+ 581:     dacdf --> febd       582:     dadae --> fc        
+ 583:     dadaf --> fec        584:     dadaf --> faea      
+ 585:     dadcd --> fb         586:     dadcd --> bf        
+ 587:     dadce --> fdb        588:     dadce --> fca       
+ 589:     dadcf --> fedb       590:     dadcf --> feac      
+ 591:     dadcf --> feca       592:     dadcf --> fdeb      
+ 593:     dadea --> fc         594:     dadea --> cf        
+ 595:     dadec --> fdb        596:     dadec --> fbd       
+ 597:     dadef --> ffa        598:     daead --> fc        
+ 599:     daead --> cf         600:     daeae --> fada      
+ 601:     daeae --> fdc        602:     daeaf --> fedc      
+ 603:     daeaf --> fecd       604:     daeaf --> fdec      
+ 605:     daecd --> fdb        606:     daecd --> fca       
+ 607:     daece --> feb        608:     daece --> fdac      
+ 609:     daece --> fdca       610:     daece --> fcda      
+ 611:     daecf --> ffb        612:     daeda --> fc        
+ 613:     daeda --> cf         614:     daedc --> fdb       
+ 615:     daedc --> fbd        616:     daede --> fea       
+ 617:     daedf --> ffa        618:     dbdce --> fa        
+ 619:     dbdcf --> fea        620:     dbdcf --> fdad      
+ 621:     dbdec --> fa         622:     dbdef --> ffb       
+ 623:     dbedc --> fa         624:     dbede --> feb       
+ 625:     dbede --> fdac       626:     dbede --> fdca      
+ 627:     dbede --> fcda       628:     dbedf --> ffb       
+ 629:     dcade --> fdb        630:     dcade --> fbd       
+ 631:     dcaec --> fa         632:     dcaed --> fdb       
+ 633:     dcaed --> fca        634:     dcaef --> ffb       
+ 635:     dcdad --> fb         636:     dcdad --> bf        
+ 637:     dcdae --> fdb        638:     dcdae --> fbd       
+ 639:     dcdae --> fca        640:     dcdaf --> fedb      
+ 641:     dcdaf --> feac       642:     dcdaf --> feca      
+ 643:     dcdaf --> fdeb       644:     dcdbe --> fa        
+ 645:     dcdbf --> fea        646:     dcdea --> bdf       
+ 647:     dcdea --> acf        648:     dceac --> af        
+ 649:     dcebd --> af         650:     dceda --> bdf       
+ 651:     dceda --> acf        652:     deacd --> bdf       
+ 653:     deacd --> acf        654:     deada --> cf        
+ 655:     deadc --> bdf        656:     deadc --> acf       
+ 657:     debdc --> af         658:     decac --> af        
+ 659:     decad --> bdf        660:     decad --> acf       
+ 661:     decda --> bdf        662:     decda --> acf       
+ 663:     eacdb --> bbf        664:     eacdb --> bdcae     
+ 665:     eacdb --> adae       666:     eacdb --> cde       
+ 667:     eadad --> cf         668:     eadcd --> bdf       
+ 669:     eadcd --> dbf        670:     eadcd --> acf       
+ 671:     eadea --> bdcaf      672:     eadea --> adaf      
+ 673:     eadea --> cdf        674:     eadeb --> df        
+ 675:     eaeac --> df         676:     eaead --> bdcaf     
+ 677:     eaead --> adaf       678:     eaead --> cdf       
+ 679:     eaeca --> df         680:     eaeda --> bdcaf     
+ 681:     eaeda --> adaf       682:     eaeda --> cdf       
+ 683:     eaedb --> df         684:     ebdca --> bbf       
+ 685:     ebdcd --> af         686:     ebdea --> df        
+ 687:     ebeda --> df         688:     ecadc --> af        
+ 689:     ecaea --> df         690:     ecdac --> af        
+ 691:     ecdad --> bdf        692:     ecdad --> acf       
+ 693:     ecdbd --> af         694:     ecdea --> bef       
+ 695:     ecdea --> acdf       696:     ecdea --> adcf      
+ 697:     ecdea --> cadf       698:     eceac --> adf       
+ 699:     ecebd --> adf        700:     eceda --> bef       
+ 701:     eceda --> acdf       702:     eceda --> adcf      
+ 703:     eceda --> cadf       704:     edacd --> bdf       
+ 705:     edacd --> dbf        706:     edada --> cf        
+ 707:     edadc --> bdf        708:     edadc --> acf       
+ 709:     edadc --> caf        710:     edadc --> dbf       
+ 711:     edaea --> bdcaf      712:     edaea --> adaf      
+ 713:     edaea --> cdf        714:     edaec --> bef       
+ 715:     edaec --> acdf       716:     edaec --> adcf      
+ 717:     edaec --> cadf       718:     edbdc --> af        
+ 719:     edbec --> bdcf       720:     edbec --> adf       
+ 721:     edcac --> af         722:     edcac --> bdcde     
+ 723:     edcac --> cacde      724:     edcad --> bdf       
+ 725:     edcad --> caf        726:     edcda --> bdf       
+ 727:     edcda --> caf        728:     edcda --> acf       
+ 729:     edcdb --> af         730:     edcdb --> bdcde     
+ 731:     edcdb --> cacde      732:     edceb --> bdcf      
+ 733:     edceb --> cacf       734:     edeac --> bef       
+ 735:     edeac --> acdf       736:     edeac --> adcf      
+ 737:     edeac --> cadf       738:     edead --> aef       
+ 739:     edead --> bdcdf      740:     edead --> cacdf     
+ 741:     edebd --> bef        742:     edebd --> acdf      
+ 743:     edebd --> adcf       744:     edebd --> cadf      
+ 745:     edeca --> bef        746:     edeca --> acdf      
+ 747:     edeca --> adcf       748:     edeca --> cadf      
+ 749:     facdb --> adaf       750:     facdb --> aedae     
+ 751:     facdb --> aeade      752:     facdb --> daeae     
+ 753:     facdb --> acdbf      754:     facdb --> cede      
+ 755:     facdb --> adeae      756:     facdb --> cdf       
+ 757:     facdb --> dcf        758:     facdb --> bdcaf     
+ 759:     fadad --> aeaf       760:     fadad --> cef       
+ 761:     fadad --> adadf      762:     fadcd --> acef      
+ 763:     fadcd --> bedf       764:     fadcd --> aecf      
+ 765:     fadcd --> caef       766:     fadcd --> bdef      
+ 767:     fadcd --> adcdf      768:     fadcd --> cdadf     
+ 769:     fadcd --> dacdf      770:     fadea --> adaef     
+ 771:     fadea --> aedaf      772:     fadea --> aeadf     
+ 773:     fadea --> daeaf      774:     fadea --> cedf      
+ 775:     fadea --> adeaf      776:     fadea --> cdef      
+ 777:     fadea --> dcef       778:     fadeb --> aedbf     
+ 779:     fadeb --> bedaf      780:     fadeb --> aeacf     
+ 781:     fadeb --> aecaf      782:     fadeb --> caeaf     
+ 783:     fadeb --> cecf       784:     fadeb --> adebf     
+ 785:     fadeb --> bdeaf      786:     fadeb --> def       
+ 787:     faeac --> aedbf      788:     faeac --> bedaf     
+ 789:     faeac --> aeacf      790:     faeac --> aecaf     
+ 791:     faeac --> caeaf      792:     faeac --> cecf      
+ 793:     faeac --> adebf      794:     faeac --> bdeaf     
+ 795:     faeac --> def        796:     faead --> adaef     
+ 797:     faead --> aedaf      798:     faead --> aeadf     
+ 799:     faead --> daeaf      800:     faead --> cedf      
+ 801:     faead --> adeaf      802:     faead --> cdef      
+ 803:     faead --> dcef       804:     faeca --> aedbf     
+ 805:     faeca --> bedaf      806:     faeca --> aeacf     
+ 807:     faeca --> aecaf      808:     faeca --> caeaf     
+ 809:     faeca --> cecf       810:     faeca --> adebf     
+ 811:     faeca --> bdeaf      812:     faeca --> def       
+ 813:     faeda --> adaef      814:     faeda --> aedaf     
+ 815:     faeda --> aeadf      816:     faeda --> daeaf     
+ 817:     faeda --> cedf       818:     faeda --> adeaf     
+ 819:     faeda --> cdef       820:     faeda --> dcef      
+ 821:     faedb --> aedbf      822:     faedb --> bedaf     
+ 823:     faedb --> aeacf      824:     faedb --> aecaf     
+ 825:     faedb --> caeaf      826:     faedb --> cecf      
+ 827:     faedb --> adebf      828:     faedb --> bdeaf     
+ 829:     faedb --> def        830:     fbdca --> bdcaf     
+ 831:     fbdca --> acdbf      832:     fbdca --> adaf      
+ 833:     fbdca --> cdf        834:     fbdcd --> aef       
+ 835:     fbdcd --> bdcdf      836:     fbdea --> aedbf     
+ 837:     fbdea --> bedaf      838:     fbdea --> aeacf     
+ 839:     fbdea --> aecaf      840:     fbdea --> caeaf     
+ 841:     fbdea --> cecf       842:     fbdea --> adebf     
+ 843:     fbdea --> bdeaf      844:     fbdea --> def       
+ 845:     fbeda --> aedbf      846:     fbeda --> bedaf     
+ 847:     fbeda --> aeacf      848:     fbeda --> aecaf     
+ 849:     fbeda --> caeaf      850:     fbeda --> cecf      
+ 851:     fbeda --> adebf      852:     fbeda --> bdeaf     
+ 853:     fbeda --> def        854:     fcadc --> aef       
+ 855:     fcadc --> becf       856:     fcadc --> cadcf     
+ 857:     fcadc --> cdacf      858:     fcaea --> aedbf     
+ 859:     fcaea --> bedaf      860:     fcaea --> aeacf     
+ 861:     fcaea --> aecaf      862:     fcaea --> caeaf     
+ 863:     fcaea --> cecf       864:     fcaea --> adebf     
+ 865:     fcaea --> bdeaf      866:     fcaea --> def       
+ 867:     fcdac --> aef        868:     fcdac --> bdcdf     
+ 869:     fcdac --> becf       870:     fcdac --> cacdf     
+ 871:     fcdac --> cadcf      872:     fcdac --> cdbdf     
+ 873:     fcdac --> cdacf      874:     fcdad --> bedf      
+ 875:     fcdad --> aecf       876:     fcdad --> caef      
+ 877:     fcdad --> bdef       878:     fcdad --> adcdf     
+ 879:     fcdad --> cdadf      880:     fcdbd --> aef       
+ 881:     fcdbd --> bdcdf      882:     fcdbd --> cacdf     
+ 883:     fcdbd --> cdbdf      884:     fcdbd --> dadf      
+ 885:     fcdea --> aedcf      886:     fcdea --> caedf     
+ 887:     fcdea --> aecdf      888:     fcdea --> acedf     
+ 889:     fcdea --> dbedf      890:     fcdea --> daecf     
+ 891:     fcdea --> cadef      892:     fcdea --> cdaef     
+ 893:     fcdea --> dcaef      894:     fcdea --> ceadf     
+ 895:     fcdea --> adecf      896:     fcdea --> acdef     
+ 897:     fcdea --> dbdef      898:     fcdea --> bff       
+ 899:     fceac --> cacef      900:     fceac --> aedf      
+ 901:     fceac --> becdf      902:     fceac --> adef      
+ 903:     fceac --> bdcef      904:     fcebd --> cacef     
+ 905:     fcebd --> aedf       906:     fcebd --> becdf     
+ 907:     fcebd --> daef       908:     fcebd --> cebdf     
+ 909:     fcebd --> adef       910:     fcebd --> bdcef     
+ 911:     fceda --> aedcf      912:     fceda --> caedf     
+ 913:     fceda --> aecdf      914:     fceda --> acedf     
+ 915:     fceda --> dbedf      916:     fceda --> daecf     
+ 917:     fceda --> cadef      918:     fceda --> cdaef     
+ 919:     fceda --> dcaef      920:     fceda --> ceadf     
+ 921:     fceda --> adecf      922:     fceda --> acdef     
+ 923:     fceda --> dbdef      924:     fceda --> bff       
+ 925:     fdacd --> acef       926:     fdacd --> bedf      
+ 927:     fdacd --> bdef       928:     fdacd --> adcdf     
+ 929:     fdacd --> dacdf      930:     fdada --> acebf     
+ 931:     fdada --> bedbf      932:     fdada --> aeaf      
+ 933:     fdada --> bdebf      934:     fdada --> cef       
+ 935:     fdada --> adadf      936:     fdada --> dadaf     
+ 937:     fdada --> dcdf       938:     fdadc --> acef      
+ 939:     fdadc --> caef       940:     fdadc --> bedf      
+ 941:     fdadc --> aecf       942:     fdadc --> dbef      
+ 943:     fdadc --> bdef       944:     fdadc --> ceaf      
+ 945:     fdadc --> adcdf      946:     fdadc --> dacdf     
+ 947:     fdadc --> dadcf      948:     fdadc --> dcdaf     
+ 949:     fdaea --> adaef      950:     fdaea --> aedaf     
+ 951:     fdaea --> aeadf      952:     fdaea --> daeaf     
+ 953:     fdaea --> cedf       954:     fdaea --> adeaf     
+ 955:     fdaea --> cdef       956:     fdaea --> dcef      
+ 957:     fdaec --> aedcf      958:     fdaec --> caedf     
+ 959:     fdaec --> aecdf      960:     fdaec --> acedf     
+ 961:     fdaec --> dbedf      962:     fdaec --> daecf     
+ 963:     fdaec --> cadef      964:     fdaec --> cdaef     
+ 965:     fdaec --> dcaef      966:     fdaec --> ceadf     
+ 967:     fdaec --> adecf      968:     fdaec --> acdef     
+ 969:     fdaec --> dbdef      970:     fdaec --> bff       
+ 971:     fdbdc --> aef        972:     fdbdc --> bdcdf     
+ 973:     fdbdc --> becf       974:     fdbdc --> cacdf     
+ 975:     fdbdc --> cadcf      976:     fdbdc --> dbdcf     
+ 977:     fdbdc --> dadf       978:     fdbec --> aedf      
+ 979:     fdbec --> becdf      980:     fdbec --> bedcf     
+ 981:     fdbec --> caecf      982:     fdbec --> daef      
+ 983:     fdbec --> bdecf      984:     fdbec --> adef      
+ 985:     fdbec --> bdcef      986:     fdcac --> daede     
+ 987:     fdcac --> dadf       988:     fdcac --> dbdcf     
+ 989:     fdcac --> afe        990:     fdcac --> aef       
+ 991:     fdcac --> bdcdf      992:     fdcac --> cacdf     
+ 993:     fdcad --> cdadf      994:     fdcad --> dcadf     
+ 995:     fdcad --> dcdaf      996:     fdcda --> cdadf     
+ 997:     fdcda --> dcadf      998:     fdcda --> dcdaf     
+ 999:     fdcda --> caef      1000:     fdcda --> aecf      
+1001:     fdcda --> acef      1002:     fdcda --> dbef      
+1003:     fdcda --> ceaf      1004:     fdcda --> dadcf     
+1005:     fdcdb --> daede     1006:     fdcdb --> dadf      
+1007:     fdcdb --> dbdcf     1008:     fdcdb --> afe       
+1009:     fdcdb --> aef       1010:     fdcdb --> cebf      
+1011:     fdcdb --> cdbdf     1012:     fdcdb --> dcdbf     
+1013:     fdceb --> daef      1014:     fdeac --> aedcf     
+1015:     fdeac --> caedf     1016:     fdeac --> aecdf     
+1017:     fdeac --> acedf     1018:     fdeac --> dbedf     
+1019:     fdeac --> daecf     1020:     fdeac --> cadef     
+1021:     fdeac --> cdaef     1022:     fdeac --> dcaef     
+1023:     fdeac --> ceadf     1024:     fdeac --> adecf     
+1025:     fdeac --> acdef     1026:     fdeac --> dbdef     
+1027:     fdeac --> bff       1028:     fdead --> daedf     
+1029:     fdead --> dadef     1030:     fdead --> aff       
+1031:     fdebd --> aedcf     1032:     fdebd --> caedf     
+1033:     fdebd --> aecdf     1034:     fdebd --> acedf     
+1035:     fdebd --> dbedf     1036:     fdebd --> daecf     
+1037:     fdebd --> cadef     1038:     fdebd --> cdaef     
+1039:     fdebd --> dcaef     1040:     fdebd --> ceadf     
+1041:     fdebd --> adecf     1042:     fdebd --> acdef     
+1043:     fdebd --> dbdef     1044:     fdebd --> bff       
+1045:     fdeca --> aedcf     1046:     fdeca --> caedf     
+1047:     fdeca --> aecdf     1048:     fdeca --> acedf     
+1049:     fdeca --> dbedf     1050:     fdeca --> daecf     
+1051:     fdeca --> cadef     1052:     fdeca --> cdaef     
+1053:     fdeca --> dcaef     1054:     fdeca --> ceadf     
+1055:     fdeca --> adecf     1056:     fdeca --> acdef     
+1057:     fdeca --> dbdef     1058:     fdeca --> bff       
+1059:     feacd --> aedcf     1060:     feacd --> caedf     
+1061:     feacd --> aecdf     1062:     feacd --> acedf     
+1063:     feacd --> dbedf     1064:     feacd --> daecf     
+1065:     feacd --> cadef     1066:     feacd --> cdaef     
+1067:     feacd --> dcaef     1068:     feacd --> ceadf     
+1069:     feacd --> adecf     1070:     feacd --> acdef     
+1071:     feacd --> dbdef     1072:     feacd --> bff       
+1073:     feada --> adaef     1074:     feada --> aedaf     
+1075:     feada --> aeadf     1076:     feada --> daeaf     
+1077:     feada --> cedf      1078:     feada --> adeaf     
+1079:     feada --> cdef      1080:     feada --> dcef      
+1081:     feadc --> aedcf     1082:     feadc --> caedf     
+1083:     feadc --> aecdf     1084:     feadc --> acedf     
+1085:     feadc --> dbedf     1086:     feadc --> daecf     
+1087:     feadc --> cadef     1088:     feadc --> cdaef     
+1089:     feadc --> dcaef     1090:     feadc --> ceadf     
+1091:     feadc --> adecf     1092:     feadc --> acdef     
+1093:     feadc --> dbdef     1094:     feadc --> bff       
+1095:     febdc --> cacef     1096:     febdc --> aedf      
+1097:     febdc --> becdf     1098:     febdc --> bedcf     
+1099:     febdc --> caecf     1100:     febdc --> daef      
+1101:     febdc --> bdecf     1102:     febdc --> adef      
+1103:     febdc --> bdcef     1104:     fecac --> cacef     
+1105:     fecac --> aedf      1106:     fecac --> becdf     
+1107:     fecac --> daef      1108:     fecac --> cebdf     
+1109:     fecac --> adef      1110:     fecac --> bdcef     
+1111:     fecad --> aedcf     1112:     fecad --> caedf     
+1113:     fecad --> aecdf     1114:     fecad --> acedf     
+1115:     fecad --> dbedf     1116:     fecad --> daecf     
+1117:     fecad --> cadef     1118:     fecad --> cdaef     
+1119:     fecad --> dcaef     1120:     fecad --> ceadf     
+1121:     fecad --> adecf     1122:     fecad --> acdef     
+1123:     fecad --> dbdef     1124:     fecad --> bff       
+1125:     fecda --> aedcf     1126:     fecda --> caedf     
+1127:     fecda --> aecdf     1128:     fecda --> acedf     
+1129:     fecda --> dbedf     1130:     fecda --> daecf     
+1131:     fecda --> cadef     1132:     fecda --> cdaef     
+1133:     fecda --> dcaef     1134:     fecda --> ceadf     
+1135:     fecda --> adecf     1136:     fecda --> acdef     
+1137:     fecda --> dbdef     1138:     fecda --> bff       
+1139:     fedac --> aedcf     1140:     fedac --> caedf     
+1141:     fedac --> aecdf     1142:     fedac --> acedf     
+1143:     fedac --> dbedf     1144:     fedac --> daecf     
+1145:     fedac --> cadef     1146:     fedac --> cdaef     
+1147:     fedac --> dcaef     1148:     fedac --> ceadf     
+1149:     fedac --> adecf     1150:     fedac --> acdef     
+1151:     fedac --> dbdef     1152:     fedac --> bff       
+1153:     fedad --> daedf     1154:     fedad --> dadef     
+1155:     fedad --> aff       1156:     fedbd --> aedcf     
+1157:     fedbd --> caedf     1158:     fedbd --> aecdf     
+1159:     fedbd --> acedf     1160:     fedbd --> dbedf     
+1161:     fedbd --> daecf     1162:     fedbd --> cadef     
+1163:     fedbd --> cdaef     1164:     fedbd --> dcaef     
+1165:     fedbd --> ceadf     1166:     fedbd --> adecf     
+1167:     fedbd --> acdef     1168:     fedbd --> dbdef     
+1169:     fedbd --> bff       1170:     fedca --> aedcf     
+1171:     fedca --> caedf     1172:     fedca --> aecdf     
+1173:     fedca --> acedf     1174:     fedca --> dbedf     
+1175:     fedca --> daecf     1176:     fedca --> cadef     
+1177:     fedca --> cdaef     1178:     fedca --> dcaef     
+1179:     fedca --> ceadf     1180:     fedca --> adecf     
+1181:     fedca --> acdef     1182:     fedca --> dbdef     
+1183:     fedca --> bff       1184:    acdbde --> fc        
+1185:    acdbdf --> fec       1186:    acdbdf --> faea      
+1187:    acdbdf --> fadad     1188:    acdbed --> fc        
+1189:    acdbef --> feada     1190:    acdbef --> fedc      
+1191:    acdbef --> fecd      1192:    acdbef --> faeda     
+1193:    acdbef --> faead     1194:    acdbef --> fadea     
+1195:    acdbef --> fdec      1196:    acdbef --> fdaea     
+1197:    acebde --> facdb     1198:    acebde --> fada      
+1199:    acebde --> fdc       1200:    acebdf --> feada     
+1201:    acebdf --> fedc      1202:    acebdf --> fecd      
+1203:    acebdf --> faeda     1204:    acebdf --> faead     
+1205:    acebdf --> fadea     1206:    acebdf --> fdec      
+1207:    acebdf --> fdaea     1208:    adadad --> fb        
+1209:    adadad --> bf        1210:    adadae --> fdb       
+1211:    adadae --> fca       1212:    adadaf --> fedb      
+1213:    adadaf --> feac      1214:    adadaf --> feca      
+1215:    adadaf --> fdeb      1216:    adadaf --> fdadc     
+1217:    adadaf --> fdcda     1218:    adadce --> fd        
+1219:    adadcf --> faedb     1220:    adadcf --> faeac     
+1221:    adadcf --> faeca     1222:    adadcf --> fadeb     
+1223:    adadcf --> fcec      1224:    adadcf --> fcaea     
+1225:    adadcf --> fbeda     1226:    adadcf --> fbdea     
+1227:    adadcf --> fed       1228:    adcdac --> fbb       
+1229:    adcdac --> bbf       1230:    adcdae --> fd        
+1231:    adcdaf --> faedb     1232:    adcdaf --> faeac     
+1233:    adcdaf --> faeca     1234:    adcdaf --> fadeb     
+1235:    adcdaf --> fcec      1236:    adcdaf --> fcaea     
+1237:    adcdaf --> fbeda     1238:    adcdaf --> fbdea     
+1239:    adcdaf --> fed       1240:    adcdbe --> fc        
+1241:    adcdbf --> fec       1242:    adcdbf --> faea      
+1243:    adcdbf --> fdada     1244:    adceac --> cf        
+1245:    adcebd --> cf        1246:    aecdbd --> cf        
+1247:    bdcade --> fc        1248:    bdcadf --> fec       
+1249:    bdcadf --> faea      1250:    bdcadf --> fadad     
+1251:    bdcdad --> fbb       1252:    bdcdae --> fc        
+1253:    bdcdaf --> fec       1254:    bdcdaf --> faea      
+1255:    bdcdaf --> fadad     1256:    bdcdaf --> fdada     
+1257:    bdcead --> fc        1258:    bdceae --> facdb     
+1259:    bdceae --> fada      1260:    bdceae --> fdc       
+1261:    bdceaf --> feada     1262:    bdceaf --> fedc      
+1263:    bdceaf --> fecd      1264:    bdceaf --> faeda     
+1265:    bdceaf --> faead     1266:    bdceaf --> fadea     
+1267:    bdceaf --> fdec      1268:    bdceaf --> fdaea     
+1269:    bdcebe --> fd        1270:    bdcebf --> faedb     
+1271:    bdcebf --> faeac     1272:    bdcebf --> faeca     
+1273:    bdcebf --> fadeb     1274:    bdcebf --> fcec      
+1275:    bdcebf --> fcaea     1276:    bdcebf --> fbeda     
+1277:    bdcebf --> fbdea     1278:    bdcebf --> fed       
+1279:    bdebde --> facdb     1280:    bdebde --> fada      
+1281:    bdebde --> fdc       1282:    bdebdf --> feada     
+1283:    bdebdf --> fedc      1284:    bdebdf --> fecd      
+1285:    bdebdf --> faeda     1286:    bdebdf --> faead     
+1287:    bdebdf --> fadea     1288:    bdebdf --> fdec      
+1289:    bdebdf --> fdaea     1290:    bdecad --> fc        
+1291:    bdecae --> facdb     1292:    bdecae --> fada      
+1293:    bdecae --> fdc       1294:    bdecaf --> feada     
+1295:    bdecaf --> fedc      1296:    bdecaf --> fecd      
+1297:    bdecaf --> faeda     1298:    bdecaf --> faead     
+1299:    bdecaf --> fadea     1300:    bdecaf --> fdec      
+1301:    bdecaf --> fdaea     1302:    becdad --> fc        
+1303:    becdae --> facdb     1304:    becdae --> fada      
+1305:    becdae --> fdc       1306:    becdaf --> feada     
+1307:    becdaf --> fedc      1308:    becdaf --> fecd      
+1309:    becdaf --> faeda     1310:    becdaf --> faead     
+1311:    becdaf --> fadea     1312:    becdaf --> fdec      
+1313:    becdaf --> fdaea     1314:    becdbe --> fd        
+1315:    becdbf --> faedb     1316:    becdbf --> faeac     
+1317:    becdbf --> faeca     1318:    becdbf --> fadeb     
+1319:    becdbf --> fcec      1320:    becdbf --> fcaea     
+1321:    becdbf --> fbeda     1322:    becdbf --> fbdea     
+1323:    becdbf --> fed       1324:    bedbde --> facdb     
+1325:    bedbde --> fada      1326:    bedbde --> fdc       
+1327:    bedbdf --> feada     1328:    bedbdf --> fedc      
+1329:    bedbdf --> fecd      1330:    bedbdf --> faeda     
+1331:    bedbdf --> faead     1332:    bedbdf --> fadea     
+1333:    bedbdf --> fdec      1334:    bedbdf --> fdaea     
+1335:    bedcad --> fc        1336:    bedcae --> facdb     
+1337:    bedcae --> fada      1338:    bedcae --> fdc       
+1339:    bedcaf --> feada     1340:    bedcaf --> fedc      
+1341:    bedcaf --> fecd      1342:    bedcaf --> faeda     
+1343:    bedcaf --> faead     1344:    bedcaf --> fadea     
+1345:    bedcaf --> fdec      1346:    bedcaf --> fdaea     
+1347:    cacebe --> fd        1348:    cacebf --> faedb     
+1349:    cacebf --> faeac     1350:    cacebf --> faeca     
+1351:    cacebf --> fadeb     1352:    cacebf --> fcec      
+1353:    cacebf --> fcaea     1354:    cacebf --> fbeda     
+1355:    cacebf --> fbdea     1356:    cacebf --> fed       
+1357:    cadcda --> fbb       1358:    cadcda --> bbf       
+1359:    cadcde --> fcdb      1360:    cadcde --> fcac      
+1361:    cadcde --> fda       1362:    cadcdf --> febdc     
+1363:    cadcdf --> fecac     1364:    cadcdf --> fead      
+1365:    cadcdf --> fceac     1366:    cadcdf --> fcebd     
+1367:    cadcdf --> feda      1368:    cadcdf --> fdea      
+1369:    cadcdf --> fdbec     1370:    caecae --> facdb     
+1371:    caecae --> fada      1372:    caecae --> fdc       
+1373:    caecaf --> feada     1374:    caecaf --> fedc      
+1375:    caecaf --> fecd      1376:    caecaf --> faeda     
+1377:    caecaf --> faead     1378:    caecaf --> fadea     
+1379:    caecaf --> fdec      1380:    caecaf --> fdaea     
+1381:    cdacde --> fcdb      1382:    cdacde --> fcac      
+1383:    cdacdf --> febdc     1384:    cdacdf --> fecac     
+1385:    cdacdf --> fead      1386:    cdacdf --> fceac     
+1387:    cdacdf --> fcebd     1388:    cdadae --> fd        
+1389:    cdadaf --> faedb     1390:    cdadaf --> faeac     
+1391:    cdadaf --> faeca     1392:    cdadaf --> fadeb     
+1393:    cdadaf --> fcec      1394:    cdadaf --> fcaea     
+1395:    cdadaf --> fbeda     1396:    cdadaf --> fbdea     
+1397:    cdadaf --> fed       1398:    cdadcd --> fa        
+1399:    cdadcd --> af        1400:    cdadce --> fda       
+1401:    cdadcf --> feda      1402:    cdadcf --> fdea      
+1403:    cdadcf --> fdceb     1404:    cdbdcd --> fb        
+1405:    cdbdcd --> bf        1406:    cdbdce --> fac       
+1407:    cdbdce --> fca       1408:    cdbdce --> fdb       
+1409:    cdbdcf --> feca      1410:    cdbdcf --> feac      
+1411:    cdbdcf --> febd      1412:    cdbdcf --> faec      
+1413:    cdbdcf --> fadcd     1414:    cdbdcf --> fcdad     
+1415:    cdbdcf --> fedb      1416:    cdbdcf --> fdeb      
+1417:    cdbdcf --> fdadc     1418:    cdbdcf --> fdcda     
+1419:    cdebdc --> bdf       1420:    cdebdc --> dbf       
+1421:    cebdcd --> fdb       1422:    cebdcd --> fca       
+1423:    cebdce --> feb       1424:    cebdce --> fdac      
+1425:    cebdce --> fdca      1426:    cebdce --> fcda      
+1427:    cebdcf --> ffb       1428:    cebdcf --> fedca     
+1429:    cebdcf --> fedac     1430:    cebdcf --> fedbd     
+1431:    cebdcf --> feacd     1432:    cebdcf --> feadc     
+1433:    cebdcf --> fecad     1434:    cebdcf --> fecda     
+1435:    cebdcf --> fdeca     1436:    cebdcf --> fdeac     
+1437:    cebdcf --> fdebd     1438:    cebdcf --> fdaec     
+1439:    cebdcf --> fceda     1440:    cebdcf --> fcdea     
+1441:    cedbdc --> bdf       1442:    cedbdc --> dbf       
+1443:    dacdbe --> fc        1444:    dacdbf --> fec       
+1445:    dacdbf --> faea      1446:    dacdbf --> fdada     
+1447:    dacebd --> cf        1448:    dadada --> fb        
+1449:    dadada --> bf        1450:    dadade --> facdb     
+1451:    dadade --> fada      1452:    dadade --> fdc       
+1453:    dadadf --> feada     1454:    dadadf --> fedc      
+1455:    dadadf --> fecd      1456:    dadadf --> faeda     
+1457:    dadadf --> faead     1458:    dadadf --> fadea     
+1459:    dadadf --> fdec      1460:    dadadf --> fdaea     
+1461:    dadcdb --> bbf       1462:    dadcde --> feb       
+1463:    dadcde --> fdac      1464:    dadcde --> fdca      
+1465:    dadcde --> fcda      1466:    dadcdf --> ffb       
+1467:    dadcdf --> fedca     1468:    dadcdf --> fedac     
+1469:    dadcdf --> fedbd     1470:    dadcdf --> feacd     
+1471:    dadcdf --> feadc     1472:    dadcdf --> fecad     
+1473:    dadcdf --> fecda     1474:    dadcdf --> fdeca     
+1475:    dadcdf --> fdeac     1476:    dadcdf --> fdebd     
+1477:    dadcdf --> fdaec     1478:    dadcdf --> fceda     
+1479:    dadcdf --> fcdea     1480:    dbdcae --> fc        
+1481:    dbdcaf --> fec       1482:    dbdcaf --> faea      
+1483:    dbdcaf --> fdada     1484:    dbdcde --> fda       
+1485:    dbdcdf --> febdc     1486:    dbdcdf --> feda      
+1487:    dbdcdf --> fdea      1488:    dbdcdf --> fdbec     
+1489:    dbdcea --> fc        1490:    dbdced --> fda       
+1491:    dbdcef --> fedad     1492:    dbdcef --> ffa       
+1493:    dbdcef --> fdead     1494:    dcadcd --> fa        
+1495:    dcadcd --> af        1496:    dcadce --> fda       
+1497:    dcadcf --> feda      1498:    dcadcf --> fdea      
+1499:    dcadcf --> fdceb     1500:    dcdacd --> fa        
+1501:    dcdacd --> af        1502:    dcdace --> fda       
+1503:    dcdacf --> feda      1504:    dcdacf --> fdea      
+1505:    dcdacf --> fdceb     1506:    dcdadc --> fa        
+1507:    dcdadc --> af        1508:    dcdade --> feb       
+1509:    dcdade --> fdac      1510:    dcdade --> fdca      
+1511:    dcdade --> fcda      1512:    dcdadf --> ffb       
+1513:    dcdadf --> fedca     1514:    dcdadf --> fedac     
+1515:    dcdadf --> fedbd     1516:    dcdadf --> feacd     
+1517:    dcdadf --> feadc     1518:    dcdadf --> fecad     
+1519:    dcdadf --> fecda     1520:    dcdadf --> fdeca     
+1521:    dcdadf --> fdeac     1522:    dcdadf --> fdebd     
+1523:    dcdadf --> fdaec     1524:    dcdadf --> fceda     
+1525:    dcdadf --> fcdea     1526:    dcdbdc --> fb        
+1527:    dcdbdc --> bf        1528:    dcdbde --> fcdb      
+1529:    dcdbde --> fda       1530:    dcdbdf --> feda      
+1531:    dcdbdf --> fead      1532:    dcdbdf --> fecac     
+1533:    dcdbdf --> fcebd     1534:    dcdbdf --> fdea      
+1535:    dcdbec --> bdf       1536:    dcdbec --> acf       
+1537:    dcebdc --> bdf       1538:    dcebdc --> acf       
+1539:    debdca --> cf        1540:    decdac --> adf       
+1541:    decdbd --> adf       1542:    eacdbd --> cf        
+1543:    eacebd --> bdcaf     1544:    eacebd --> adaf      
+1545:    eacebd --> cdf       1546:    eadada --> bdf       
+1547:    eadada --> acf       1548:    eadadc --> df        
+1549:    eadcda --> df        1550:    eadcdb --> cf        
+1551:    eaecac --> bdcaf     1552:    eaecac --> adaf      
+1553:    eaecac --> cdf       1554:    ebdcad --> cf        
+1555:    ebdcda --> cf        1556:    ebdceb --> df        
+1557:    ecadcd --> adf       1558:    ecdacd --> adf       
+1559:    ecdada --> df        1560:    ecdadc --> adf       
+1561:    ecdbdc --> bdf       1562:    ecdbdc --> acf       
+1563:    ecdbdc --> caf       1564:    ecdbec --> bef       
+1565:    ecdbec --> acdf      1566:    ecdbec --> adcf      
+1567:    ecdbec --> cadf      1568:    ecebdc --> bef       
+1569:    ecebdc --> acdf      1570:    ecebdc --> adcf      
+1571:    ecebdc --> cadf      1572:    edacdb --> cf        
+1573:    edadad --> bdcaf     1574:    edadad --> adaf      
+1575:    edadad --> cdf       1576:    edadcd --> bef       
+1577:    edadcd --> acdf      1578:    edadcd --> adcf      
+1579:    edadcd --> cadf      1580:    edbdca --> cf        
+1581:    edbdcd --> bdcf      1582:    edbdcd --> adf       
+1583:    edcadc --> bdcf      1584:    edcadc --> cacf      
+1585:    edcdac --> bdcf      1586:    edcdac --> cacf      
+1587:    edcdac --> adf       1588:    edcdad --> bef       
+1589:    edcdad --> acdf      1590:    edcdad --> adcf      
+1591:    edcdad --> cadf      1592:    edcdbd --> adf       
+1593:    edceac --> aef       1594:    edceac --> bdcdf     
+1595:    edceac --> cacdf     1596:    edcebd --> aef       
+1597:    edcebd --> bdcdf     1598:    edcebd --> cacdf     
+1599:    edebdc --> aef       1600:    edebdc --> bdcdf     
+1601:    edebdc --> cacdf     1602:    edecac --> aef       
+1603:    edecac --> bdcdf     1604:    edecac --> cacdf     
+1605:    facdbd --> aeaf      1606:    facdbd --> cef       
+1607:    facdbd --> bdcadf    1608:    facdbd --> bdcdaf    
+1609:    facdbd --> acdbdf    1610:    facdbd --> adadf     
+1611:    facebd --> acebdf    1612:    facebd --> adaef     
+1613:    facebd --> aedaf     1614:    facebd --> becdaf    
+1615:    facebd --> bedbdf    1616:    facebd --> bedcaf    
+1617:    facebd --> aeadf     1618:    facebd --> caecaf    
+1619:    facebd --> daeaf     1620:    facebd --> acdbef    
+1621:    facebd --> bdebdf    1622:    facebd --> bdecaf    
+1623:    facebd --> cedf      1624:    facebd --> adeaf     
+1625:    facebd --> cdef      1626:    facebd --> dcef      
+1627:    facebd --> bdceaf    1628:    facebd --> dadadf    
+1629:    fadada --> bedf      1630:    fadada --> aecf      
+1631:    fadada --> caef      1632:    fadada --> bdef      
+1633:    fadada --> adcdf     1634:    fadada --> cdbdcf    
+1635:    fadada --> cdadf     1636:    fadadc --> cacebf    
+1637:    fadadc --> aedbf     1638:    fadadc --> becdbf    
+1639:    fadadc --> bedaf     1640:    fadadc --> aeacf     
+1641:    fadadc --> aecaf     1642:    fadadc --> caeaf     
+1643:    fadadc --> cecf      1644:    fadadc --> adebf     
+1645:    fadadc --> bdeaf     1646:    fadadc --> bdcebf    
+1647:    fadadc --> adadcf    1648:    fadadc --> adcdaf    
+1649:    fadadc --> cdadaf    1650:    fadadc --> def       
+1651:    fadcda --> cacebf    1652:    fadcda --> aedbf     
+1653:    fadcda --> becdbf    1654:    fadcda --> bedaf     
+1655:    fadcda --> aeacf     1656:    fadcda --> aecaf     
+1657:    fadcda --> caeaf     1658:    fadcda --> cecf      
+1659:    fadcda --> adebf     1660:    fadcda --> bdeaf     
+1661:    fadcda --> bdcebf    1662:    fadcda --> adadcf    
+1663:    fadcda --> adcdaf    1664:    fadcda --> cdadaf    
+1665:    fadcda --> def       1666:    fadcdb --> acebf     
+1667:    fadcdb --> bedbf     1668:    fadcdb --> aeaf      
+1669:    fadcdb --> bdebf     1670:    fadcdb --> cef       
+1671:    fadcdb --> bdcadf    1672:    fadcdb --> bdcdaf    
+1673:    fadcdb --> acdbdf    1674:    fadcdb --> adadf     
+1675:    fadcdb --> adcdbf    1676:    fadcdb --> dbdcaf    
+1677:    fadcdb --> dacdbf    1678:    fadcdb --> dadaf     
+1679:    faecac --> acebdf    1680:    faecac --> adaef     
+1681:    faecac --> aedaf     1682:    faecac --> becdaf    
+1683:    faecac --> bedbdf    1684:    faecac --> bedcaf    
+1685:    faecac --> aeadf     1686:    faecac --> caecaf    
+1687:    faecac --> daeaf     1688:    faecac --> acdbef    
+1689:    faecac --> bdebdf    1690:    faecac --> bdecaf    
+1691:    faecac --> cedf      1692:    faecac --> adeaf     
+1693:    faecac --> cdef      1694:    faecac --> dcef      
+1695:    faecac --> bdceaf    1696:    faecac --> dadadf    
+1697:    fbdcad --> aeaf      1698:    fbdcad --> cef       
+1699:    fbdcad --> bdcadf    1700:    fbdcad --> bdcdaf    
+1701:    fbdcad --> acdbdf    1702:    fbdcad --> adadf     
+1703:    fbdcda --> aeaf      1704:    fbdcda --> cef       
+1705:    fbdcda --> bdcadf    1706:    fbdcda --> bdcdaf    
+1707:    fbdcda --> acdbdf    1708:    fbdcda --> adadf     
+1709:    fbdceb --> cacebf    1710:    fbdceb --> aedbf     
+1711:    fbdceb --> becdbf    1712:    fbdceb --> bedaf     
+1713:    fbdceb --> aeacf     1714:    fbdceb --> aecaf     
+1715:    fbdceb --> caeaf     1716:    fbdceb --> cecf      
+1717:    fbdceb --> adebf     1718:    fbdceb --> bdeaf     
+1719:    fbdceb --> bdcebf    1720:    fbdceb --> adadcf    
+1721:    fbdceb --> adcdaf    1722:    fbdceb --> cdadaf    
+1723:    fbdceb --> def       1724:    fcadcd --> cacef     
+1725:    fcadcd --> aedf      1726:    fcadcd --> becdf     
+1727:    fcadcd --> adef      1728:    fcadcd --> bdcef     
+1729:    fcadcd --> cadcdf    1730:    fcadcd --> cdacdf    
+1731:    fcdacd --> cacef     1732:    fcdacd --> aedf      
+1733:    fcdacd --> becdf     1734:    fcdacd --> adef      
+1735:    fcdacd --> bdcef     1736:    fcdacd --> cadcdf    
+1737:    fcdacd --> cdacdf    1738:    fcdada --> cacebf    
+1739:    fcdada --> aedbf     1740:    fcdada --> becdbf    
+1741:    fcdada --> bedaf     1742:    fcdada --> aeacf     
+1743:    fcdada --> aecaf     1744:    fcdada --> caeaf     
+1745:    fcdada --> cecf      1746:    fcdada --> adebf     
+1747:    fcdada --> bdeaf     1748:    fcdada --> bdcebf    
+1749:    fcdada --> adadcf    1750:    fcdada --> adcdaf    
+1751:    fcdada --> cdadaf    1752:    fcdada --> def       
+1753:    fcdadc --> cacef     1754:    fcdadc --> aedf      
+1755:    fcdadc --> becdf     1756:    fcdadc --> adef      
+1757:    fcdadc --> bdcef     1758:    fcdadc --> cadcdf    
+1759:    fcdadc --> cdacdf    1760:    fcdbdc --> caef      
+1761:    fcdbdc --> bedf      1762:    fcdbdc --> aecf      
+1763:    fcdbdc --> acef      1764:    fcdbdc --> dbef      
+1765:    fcdbdc --> ceaf      1766:    fcdbdc --> bdef      
+1767:    fcdbdc --> adadaf    1768:    fcdbdc --> adcdf     
+1769:    fcdbdc --> cdbdcf    1770:    fcdbdc --> cdadf     
+1771:    fcdbdc --> dadcf     1772:    fcdbdc --> dcdaf     
+1773:    fcdbec --> aedcf     1774:    fcdbec --> caedf     
+1775:    fcdbec --> aecdf     1776:    fcdbec --> acedf     
+1777:    fcdbec --> dbedf     1778:    fcdbec --> daecf     
+1779:    fcdbec --> cadef     1780:    fcdbec --> cdaef     
+1781:    fcdbec --> dcaef     1782:    fcdbec --> ceadf     
+1783:    fcdbec --> cebdcf    1784:    fcdbec --> adecf     
+1785:    fcdbec --> acdef     1786:    fcdbec --> dbdef     
+1787:    fcdbec --> bff       1788:    fcdbec --> dadcdf    
+1789:    fcdbec --> dcdadf    1790:    fcebdc --> aedcf     
+1791:    fcebdc --> caedf     1792:    fcebdc --> aecdf     
+1793:    fcebdc --> acedf     1794:    fcebdc --> dbedf     
+1795:    fcebdc --> daecf     1796:    fcebdc --> cadef     
+1797:    fcebdc --> cdaef     1798:    fcebdc --> dcaef     
+1799:    fcebdc --> ceadf     1800:    fcebdc --> cebdcf    
+1801:    fcebdc --> adecf     1802:    fcebdc --> acdef     
+1803:    fcebdc --> dbdef     1804:    fcebdc --> bff       
+1805:    fcebdc --> dadcdf    1806:    fcebdc --> dcdadf    
+1807:    fdacdb --> acebf     1808:    fdacdb --> bedbf     
+1809:    fdacdb --> aeaf      1810:    fdacdb --> bdebf     
+1811:    fdacdb --> cef       1812:    fdacdb --> bdcdaf    
+1813:    fdacdb --> adcdbf    1814:    fdacdb --> dbdcaf    
+1815:    fdacdb --> dacdbf    1816:    fdacdb --> dadaf     
+1817:    fdadad --> acebdf    1818:    fdadad --> adaef     
+1819:    fdadad --> aedaf     1820:    fdadad --> becdaf    
+1821:    fdadad --> bedbdf    1822:    fdadad --> bedcaf    
+1823:    fdadad --> aeadf     1824:    fdadad --> caecaf    
+1825:    fdadad --> daeaf     1826:    fdadad --> acdbef    
+1827:    fdadad --> bdebdf    1828:    fdadad --> bdecaf    
+1829:    fdadad --> cedf      1830:    fdadad --> adeaf     
+1831:    fdadad --> cdef      1832:    fdadad --> dcef      
+1833:    fdadad --> bdceaf    1834:    fdadad --> dadadf    
+1835:    fdadcd --> aedcf     1836:    fdadcd --> caedf     
+1837:    fdadcd --> aecdf     1838:    fdadcd --> acedf     
+1839:    fdadcd --> dbedf     1840:    fdadcd --> daecf     
+1841:    fdadcd --> cadef     1842:    fdadcd --> cdaef     
+1843:    fdadcd --> dcaef     1844:    fdadcd --> ceadf     
+1845:    fdadcd --> cebdcf    1846:    fdadcd --> adecf     
+1847:    fdadcd --> acdef     1848:    fdadcd --> dbdef     
+1849:    fdadcd --> bff       1850:    fdadcd --> dadcdf    
+1851:    fdadcd --> dcdadf    1852:    fdbdca --> acebf     
+1853:    fdbdca --> bedbf     1854:    fdbdca --> aeaf      
+1855:    fdbdca --> bdebf     1856:    fdbdca --> cef       
+1857:    fdbdca --> bdcdaf    1858:    fdbdca --> adcdbf    
+1859:    fdbdca --> dbdcaf    1860:    fdbdca --> dacdbf    
+1861:    fdbdca --> dadaf     1862:    fdbdcd --> aedf      
+1863:    fdbdcd --> becdf     1864:    fdbdcd --> bedcf     
+1865:    fdbdcd --> caecf     1866:    fdbdcd --> daef      
+1867:    fdbdcd --> bdecf     1868:    fdbdcd --> adef      
+1869:    fdbdcd --> bdcef     1870:    fdbdcd --> cadcdf    
+1871:    fdbdcd --> dbdcdf    1872:    fdcadc --> daef      
+1873:    fdcadc --> cdadcf    1874:    fdcadc --> dcadcf    
+1875:    fdcadc --> dcdacf    1876:    fdcdac --> daef      
+1877:    fdcdac --> cdadcf    1878:    fdcdac --> dcadcf    
+1879:    fdcdac --> dcdacf    1880:    fdcdac --> aedf      
+1881:    fdcdac --> cebdf     1882:    fdcdac --> adef      
+1883:    fdcdac --> dcdbdf    1884:    fdcdad --> aedcf     
+1885:    fdcdad --> caedf     1886:    fdcdad --> aecdf     
+1887:    fdcdad --> acedf     1888:    fdcdad --> dbedf     
+1889:    fdcdad --> daecf     1890:    fdcdad --> cadef     
+1891:    fdcdad --> cdaef     1892:    fdcdad --> dcaef     
+1893:    fdcdad --> ceadf     1894:    fdcdad --> cebdcf    
+1895:    fdcdad --> adecf     1896:    fdcdad --> acdef     
+1897:    fdcdad --> dbdef     1898:    fdcdad --> bff       
+1899:    fdcdad --> dadcdf    1900:    fdcdad --> dcdadf    
+1901:    fdcdbd --> aedf      1902:    fdcdbd --> daef      
+1903:    fdcdbd --> cebdf     1904:    fdcdbd --> adef      
+1905:    fdcdbd --> dcdbdf    1906:    fdceac --> daedf     
+1907:    fdceac --> dadef     1908:    fdceac --> dbdcef    
+1909:    fdceac --> aff       1910:    fdcebd --> daedf     
+1911:    fdcebd --> dadef     1912:    fdcebd --> dbdcef    
+1913:    fdcebd --> aff       1914:    fdebdc --> daedf     
+1915:    fdebdc --> dadef     1916:    fdebdc --> dbdcef    
+1917:    fdebdc --> aff       1918:    fdecac --> daedf     
+1919:    fdecac --> dadef     1920:    fdecac --> dbdcef    
+1921:    fdecac --> aff       1922:    febdca --> acebdf    
+1923:    febdca --> adaef     1924:    febdca --> aedaf     
+1925:    febdca --> becdaf    1926:    febdca --> bedbdf    
+1927:    febdca --> bedcaf    1928:    febdca --> aeadf     
+1929:    febdca --> caecaf    1930:    febdca --> daeaf     
+1931:    febdca --> acdbef    1932:    febdca --> bdebdf    
+1933:    febdca --> bdecaf    1934:    febdca --> cedf      
+1935:    febdca --> adeaf     1936:    febdca --> cdef      
+1937:    febdca --> dcef      1938:    febdca --> bdceaf    
+1939:    febdca --> dadadf    1940:    fecdac --> daedf     
+1941:    fecdac --> dadef     1942:    fecdac --> dbdcef    
+1943:    fecdac --> aff       1944:    fecdbd --> daedf     
+1945:    fecdbd --> dadef     1946:    fecdbd --> dbdcef    
+1947:    fecdbd --> aff       1948:    fedbdc --> daedf     
+1949:    fedbdc --> dadef     1950:    fedbdc --> dbdcef    
+1951:    fedbdc --> aff       1952:    fedcac --> daedf     
+1953:    fedcac --> dadef     1954:    fedcac --> dbdcef    
+1955:    fedcac --> aff       1956:   acdbdce --> fd        
+1957:   acdbdcf --> faedb     1958:   acdbdcf --> faeac     
+1959:   acdbdcf --> faeca     1960:   acdbdcf --> fadeb     
+1961:   acdbdcf --> fadadc    1962:   acdbdcf --> fadcda    
+1963:   acdbdcf --> fcec      1964:   acdbdcf --> fcaea     
+1965:   acdbdcf --> fcdada    1966:   acdbdcf --> fbeda     
+1967:   acdbdcf --> fbdea     1968:   acdbdcf --> fbdceb    
+1969:   acdbdcf --> fed       1970:   adadade --> feb       
+1971:   adadade --> fdac      1972:   adadade --> fdca      
+1973:   adadade --> fcda      1974:   adadadf --> ffb       
+1975:   adadadf --> fedca     1976:   adadadf --> fedac     
+1977:   adadadf --> fedbd     1978:   adadadf --> feacd     
+1979:   adadadf --> feadc     1980:   adadadf --> fecad     
+1981:   adadadf --> fecda     1982:   adadadf --> fdeca     
+1983:   adadadf --> fdeac     1984:   adadadf --> fdebd     
+1985:   adadadf --> fdaec     1986:   adadadf --> fdadcd    
+1987:   adadadf --> fdcdad    1988:   adadadf --> fcebdc    
+1989:   adadadf --> fceda     1990:   adadadf --> fcdea     
+1991:   adadadf --> fcdbec    1992:   adcdacd --> cf        
+1993:   adcdbde --> facdb     1994:   adcdbde --> fada      
+1995:   adcdbde --> fdc       1996:   adcdbdf --> feada     
+1997:   adcdbdf --> febdca    1998:   adcdbdf --> fedc      
+1999:   adcdbdf --> fecd      2000:   adcdbdf --> faeda     
+2001:   adcdbdf --> faead     2002:   adcdbdf --> faecac    
+2003:   adcdbdf --> facebd    2004:   adcdbdf --> fadea     
+2005:   adcdbdf --> fdec      2006:   adcdbdf --> fdaea     
+2007:   adcdbdf --> fdadad    2008:   bdcadce --> fd        
+2009:   bdcadcf --> faedb     2010:   bdcadcf --> faeac     
+2011:   bdcadcf --> faeca     2012:   bdcadcf --> fadeb     
+2013:   bdcadcf --> fadadc    2014:   bdcadcf --> fadcda    
+2015:   bdcadcf --> fcec      2016:   bdcadcf --> fcaea     
+2017:   bdcadcf --> fcdada    2018:   bdcadcf --> fbeda     
+2019:   bdcadcf --> fbdea     2020:   bdcadcf --> fbdceb    
+2021:   bdcadcf --> fed       2022:   bdcdace --> fd        
+2023:   bdcdacf --> faedb     2024:   bdcdacf --> faeac     
+2025:   bdcdacf --> faeca     2026:   bdcdacf --> fadeb     
+2027:   bdcdacf --> fadadc    2028:   bdcdacf --> fadcda    
+2029:   bdcdacf --> fcec      2030:   bdcdacf --> fcaea     
+2031:   bdcdacf --> fcdada    2032:   bdcdacf --> fbeda     
+2033:   bdcdacf --> fbdea     2034:   bdcdacf --> fbdceb    
+2035:   bdcdacf --> fed       2036:   bdcdade --> facdb     
+2037:   bdcdade --> fada      2038:   bdcdade --> fdc       
+2039:   bdcdadf --> feada     2040:   bdcdadf --> febdca    
+2041:   bdcdadf --> fedc      2042:   bdcdadf --> fecd      
+2043:   bdcdadf --> faeda     2044:   bdcdadf --> faead     
+2045:   bdcdadf --> faecac    2046:   bdcdadf --> facebd    
+2047:   bdcdadf --> fadea     2048:   bdcdadf --> fdec      
+2049:   bdcdadf --> fdaea     2050:   bdcdadf --> fdadad    
+2051:   cadcdae --> facdb     2052:   cadcdae --> fada      
+2053:   cadcdae --> fdc       2054:   cadcdaf --> feada     
+2055:   cadcdaf --> febdca    2056:   cadcdaf --> fedc      
+2057:   cadcdaf --> fecd      2058:   cadcdaf --> faeda     
+2059:   cadcdaf --> faead     2060:   cadcdaf --> faecac    
+2061:   cadcdaf --> facebd    2062:   cadcdaf --> fadea     
+2063:   cadcdaf --> fdec      2064:   cadcdaf --> fdaea     
+2065:   cadcdaf --> fdadad    2066:   cadcdbe --> fd        
+2067:   cadcdbf --> faedb     2068:   cadcdbf --> faeac     
+2069:   cadcdbf --> faeca     2070:   cadcdbf --> fadeb     
+2071:   cadcdbf --> fadadc    2072:   cadcdbf --> fadcda    
+2073:   cadcdbf --> fcec      2074:   cadcdbf --> fcaea     
+2075:   cadcdbf --> fcdada    2076:   cadcdbf --> fbeda     
+2077:   cadcdbf --> fbdea     2078:   cadcdbf --> fbdceb    
+2079:   cadcdbf --> fed       2080:   cdacdbe --> fd        
+2081:   cdacdbf --> faedb     2082:   cdacdbf --> faeac     
+2083:   cdacdbf --> faeca     2084:   cdacdbf --> fadeb     
+2085:   cdacdbf --> fadadc    2086:   cdacdbf --> fadcda    
+2087:   cdacdbf --> fcec      2088:   cdacdbf --> fcaea     
+2089:   cdacdbf --> fcdada    2090:   cdacdbf --> fbeda     
+2091:   cdacdbf --> fbdea     2092:   cdacdbf --> fbdceb    
+2093:   cdacdbf --> fed       2094:   cdadcde --> fea       
+2095:   cdadcde --> fdcdb     2096:   cdadcde --> fdcac     
+2097:   cdadcdf --> fecdbd    2098:   cdadcdf --> fecdac    
+2099:   cdadcdf --> fedbdc    2100:   cdadcdf --> fedad     
+2101:   cdadcdf --> fedcac    2102:   cdadcdf --> ffa       
+2103:   cdadcdf --> fdebdc    2104:   cdadcdf --> fdecac    
+2105:   cdadcdf --> fdead     2106:   cdadcdf --> fdceac    
+2107:   cdadcdf --> fdcebd    2108:   cdbdcae --> fd        
+2109:   cdbdcaf --> faedb     2110:   cdbdcaf --> faeac     
+2111:   cdbdcaf --> faeca     2112:   cdbdcaf --> fadeb     
+2113:   cdbdcaf --> fadadc    2114:   cdbdcaf --> fadcda    
+2115:   cdbdcaf --> fcec      2116:   cdbdcaf --> fcaea     
+2117:   cdbdcaf --> fcdada    2118:   cdbdcaf --> fbeda     
+2119:   cdbdcaf --> fbdea     2120:   cdbdcaf --> fbdceb    
+2121:   cdbdcaf --> fed       2122:   cdbdcde --> feb       
+2123:   cdbdcde --> fdac      2124:   cdbdcde --> fdca      
+2125:   cdbdcde --> fcda      2126:   cdbdcdf --> ffb       
+2127:   cdbdcdf --> fedca     2128:   cdbdcdf --> fedac     
+2129:   cdbdcdf --> fedbd     2130:   cdbdcdf --> feacd     
+2131:   cdbdcdf --> feadc     2132:   cdbdcdf --> fecad     
+2133:   cdbdcdf --> fecda     2134:   cdbdcdf --> fdeca     
+2135:   cdbdcdf --> fdeac     2136:   cdbdcdf --> fdebd     
+2137:   cdbdcdf --> fdaec     2138:   cdbdcdf --> fdadcd    
+2139:   cdbdcdf --> fdcdad    2140:   cdbdcdf --> fcebdc    
+2141:   cdbdcdf --> fceda     2142:   cdbdcdf --> fcdea     
+2143:   cdbdcdf --> fcdbec    2144:   dacdbde --> facdb     
+2145:   dacdbde --> fada      2146:   dacdbde --> fdc       
+2147:   dacdbdf --> feada     2148:   dacdbdf --> febdca    
+2149:   dacdbdf --> fedc      2150:   dacdbdf --> fecd      
+2151:   dacdbdf --> faeda     2152:   dacdbdf --> faead     
+2153:   dacdbdf --> faecac    2154:   dacdbdf --> facebd    
+2155:   dacdbdf --> fadea     2156:   dacdbdf --> fdec      
+2157:   dacdbdf --> fdaea     2158:   dacdbdf --> fdadad    
+2159:   dadcdbd --> cf        2160:   dbdcade --> facdb     
+2161:   dbdcade --> fada      2162:   dbdcade --> fdc       
+2163:   dbdcadf --> feada     2164:   dbdcadf --> febdca    
+2165:   dbdcadf --> fedc      2166:   dbdcadf --> fecd      
+2167:   dbdcadf --> faeda     2168:   dbdcadf --> faead     
+2169:   dbdcadf --> faecac    2170:   dbdcadf --> facebd    
+2171:   dbdcadf --> fadea     2172:   dbdcadf --> fdec      
+2173:   dbdcadf --> fdaea     2174:   dbdcadf --> fdadad    
+2175:   dbdcdad --> fc        2176:   dbdcdae --> facdb     
+2177:   dbdcdae --> fada      2178:   dbdcdae --> fdc       
+2179:   dbdcdaf --> feada     2180:   dbdcdaf --> febdca    
+2181:   dbdcdaf --> fedc      2182:   dbdcdaf --> fecd      
+2183:   dbdcdaf --> faeda     2184:   dbdcdaf --> faead     
+2185:   dbdcdaf --> faecac    2186:   dbdcdaf --> facebd    
+2187:   dbdcdaf --> fadea     2188:   dbdcdaf --> fdec      
+2189:   dbdcdaf --> fdaea     2190:   dbdcdaf --> fdadad    
+2191:   dcadcda --> fc        2192:   dcadcde --> fea       
+2193:   dcadcde --> fdcdb     2194:   dcadcde --> fdcac     
+2195:   dcadcdf --> fecdbd    2196:   dcadcdf --> fecdac    
+2197:   dcadcdf --> fedbdc    2198:   dcadcdf --> fedad     
+2199:   dcadcdf --> fedcac    2200:   dcadcdf --> ffa       
+2201:   dcadcdf --> fdebdc    2202:   dcadcdf --> fdecac    
+2203:   dcadcdf --> fdead     2204:   dcadcdf --> fdceac    
+2205:   dcadcdf --> fdcebd    2206:   dcdacde --> fea       
+2207:   dcdacde --> fdcdb     2208:   dcdacde --> fdcac     
+2209:   dcdacdf --> fecdbd    2210:   dcdacdf --> fecdac    
+2211:   dcdacdf --> fedbdc    2212:   dcdacdf --> fedad     
+2213:   dcdacdf --> fedcac    2214:   dcdacdf --> ffa       
+2215:   dcdacdf --> fdebdc    2216:   dcdacdf --> fdecac    
+2217:   dcdacdf --> fdead     2218:   dcdacdf --> fdceac    
+2219:   dcdacdf --> fdcebd    2220:   dcdbdcd --> fdb       
+2221:   dcdbdcd --> fca       2222:   dcdbdcd --> bdf       
+2223:   dcdbdcd --> acf       2224:   dcdbdce --> feb       
+2225:   dcdbdce --> fdac      2226:   dcdbdce --> fdca      
+2227:   dcdbdce --> fcda      2228:   dcdbdcf --> ffb       
+2229:   dcdbdcf --> fedca     2230:   dcdbdcf --> fedac     
+2231:   dcdbdcf --> fedbd     2232:   dcdbdcf --> feacd     
+2233:   dcdbdcf --> feadc     2234:   dcdbdcf --> fecad     
+2235:   dcdbdcf --> fecda     2236:   dcdbdcf --> fdeca     
+2237:   dcdbdcf --> fdeac     2238:   dcdbdcf --> fdebd     
+2239:   dcdbdcf --> fdaec     2240:   dcdbdcf --> fdadcd    
+2241:   dcdbdcf --> fdcdad    2242:   dcdbdcf --> fcebdc    
+2243:   dcdbdcf --> fceda     2244:   dcdbdcf --> fcdea     
+2245:   dcdbdcf --> fcdbec    2246:   eacdbdc --> df        
+2247:   eadcdac --> bdcaf     2248:   eadcdac --> adaf      
+2249:   eadcdac --> cdf       2250:   eadcdbd --> bdcaf     
+2251:   eadcdbd --> adaf      2252:   eadcdbd --> cdf       
+2253:   ebdcadc --> df        2254:   ebdcdac --> df        
+2255:   ecadcdb --> df        2256:   ecdacdb --> df        
+2257:   ecdbdca --> df        2258:   ecdbdcd --> bef       
+2259:   ecdbdcd --> acdf      2260:   ecdbdcd --> adcf      
+2261:   ecdbdcd --> cadf      2262:   edacdbd --> bdcaf     
+2263:   edacdbd --> adaf      2264:   edacdbd --> cdf       
+2265:   edadada --> bef       2266:   edadada --> acdf      
+2267:   edadada --> adcf      2268:   edadada --> cadf      
+2269:   edadcdb --> bdcaf     2270:   edadcdb --> adaf      
+2271:   edadcdb --> cdf       2272:   edbdcad --> bdcaf     
+2273:   edbdcad --> adaf      2274:   edbdcad --> cdf       
+2275:   edbdcda --> bdcaf     2276:   edbdcda --> adaf      
+2277:   edbdcda --> cdf       2278:   edcadcd --> aef       
+2279:   edcadcd --> bdcdf     2280:   edcadcd --> cacdf     
+2281:   edcdacd --> aef       2282:   edcdacd --> bdcdf     
+2283:   edcdacd --> cacdf     2284:   edcdadc --> aef       
+2285:   edcdadc --> bdcdf     2286:   edcdadc --> cacdf     
+2287:   edcdbdc --> bef       2288:   edcdbdc --> acdf      
+2289:   edcdbdc --> adcf      2290:   edcdbdc --> cadf      
+2291:   facdbdc --> cacebf    2292:   facdbdc --> aedbf     
+2293:   facdbdc --> becdbf    2294:   facdbdc --> bedaf     
+2295:   facdbdc --> aeacf     2296:   facdbdc --> aecaf     
+2297:   facdbdc --> caeaf     2298:   facdbdc --> cecf      
+2299:   facdbdc --> adebf     2300:   facdbdc --> bdeaf     
+2301:   facdbdc --> bdcebf    2302:   facdbdc --> bdcadcf   
+2303:   facdbdc --> bdcdacf   2304:   facdbdc --> acdbdcf   
+2305:   facdbdc --> adadcf    2306:   facdbdc --> adcdaf    
+2307:   facdbdc --> cadcdbf   2308:   facdbdc --> cdbdcaf   
+2309:   facdbdc --> cdacdbf   2310:   facdbdc --> cdadaf    
+2311:   facdbdc --> def       2312:   fadcdac --> acebdf    
+2313:   fadcdac --> adaef     2314:   fadcdac --> aedaf     
+2315:   fadcdac --> becdaf    2316:   fadcdac --> bedbdf    
+2317:   fadcdac --> bedcaf    2318:   fadcdac --> aeadf     
+2319:   fadcdac --> caecaf    2320:   fadcdac --> daeaf     
+2321:   fadcdac --> acdbef    2322:   fadcdac --> bdebdf    
+2323:   fadcdac --> bdecaf    2324:   fadcdac --> cedf      
+2325:   fadcdac --> adeaf     2326:   fadcdac --> cdef      
+2327:   fadcdac --> dcef      2328:   fadcdac --> bdceaf    
+2329:   fadcdac --> bdcdadf   2330:   fadcdac --> adcdbdf   
+2331:   fadcdac --> cadcdaf   2332:   fadcdac --> dbdcadf   
+2333:   fadcdac --> dbdcdaf   2334:   fadcdac --> dacdbdf   
+2335:   fadcdac --> dadadf    2336:   fadcdbd --> acebdf    
+2337:   fadcdbd --> adaef     2338:   fadcdbd --> aedaf     
+2339:   fadcdbd --> becdaf    2340:   fadcdbd --> bedbdf    
+2341:   fadcdbd --> bedcaf    2342:   fadcdbd --> aeadf     
+2343:   fadcdbd --> caecaf    2344:   fadcdbd --> daeaf     
+2345:   fadcdbd --> acdbef    2346:   fadcdbd --> bdebdf    
+2347:   fadcdbd --> bdecaf    2348:   fadcdbd --> cedf      
+2349:   fadcdbd --> adeaf     2350:   fadcdbd --> cdef      
+2351:   fadcdbd --> dcef      2352:   fadcdbd --> bdceaf    
+2353:   fadcdbd --> bdcdadf   2354:   fadcdbd --> adcdbdf   
+2355:   fadcdbd --> cadcdaf   2356:   fadcdbd --> dbdcadf   
+2357:   fadcdbd --> dbdcdaf   2358:   fadcdbd --> dacdbdf   
+2359:   fadcdbd --> dadadf    2360:   fbdcadc --> cacebf    
+2361:   fbdcadc --> aedbf     2362:   fbdcadc --> becdbf    
+2363:   fbdcadc --> bedaf     2364:   fbdcadc --> aeacf     
+2365:   fbdcadc --> aecaf     2366:   fbdcadc --> caeaf     
+2367:   fbdcadc --> cecf      2368:   fbdcadc --> adebf     
+2369:   fbdcadc --> bdeaf     2370:   fbdcadc --> bdcebf    
+2371:   fbdcadc --> bdcadcf   2372:   fbdcadc --> bdcdacf   
+2373:   fbdcadc --> acdbdcf   2374:   fbdcadc --> adadcf    
+2375:   fbdcadc --> adcdaf    2376:   fbdcadc --> cadcdbf   
+2377:   fbdcadc --> cdbdcaf   2378:   fbdcadc --> cdacdbf   
+2379:   fbdcadc --> cdadaf    2380:   fbdcadc --> def       
+2381:   fbdcdac --> cacebf    2382:   fbdcdac --> aedbf     
+2383:   fbdcdac --> becdbf    2384:   fbdcdac --> bedaf     
+2385:   fbdcdac --> aeacf     2386:   fbdcdac --> aecaf     
+2387:   fbdcdac --> caeaf     2388:   fbdcdac --> cecf      
+2389:   fbdcdac --> adebf     2390:   fbdcdac --> bdeaf     
+2391:   fbdcdac --> bdcebf    2392:   fbdcdac --> bdcadcf   
+2393:   fbdcdac --> bdcdacf   2394:   fbdcdac --> acdbdcf   
+2395:   fbdcdac --> adadcf    2396:   fbdcdac --> adcdaf    
+2397:   fbdcdac --> cadcdbf   2398:   fbdcdac --> cdbdcaf   
+2399:   fbdcdac --> cdacdbf   2400:   fbdcdac --> cdadaf    
+2401:   fbdcdac --> def       2402:   fcadcdb --> cacebf    
+2403:   fcadcdb --> aedbf     2404:   fcadcdb --> becdbf    
+2405:   fcadcdb --> bedaf     2406:   fcadcdb --> aeacf     
+2407:   fcadcdb --> aecaf     2408:   fcadcdb --> caeaf     
+2409:   fcadcdb --> cecf      2410:   fcadcdb --> adebf     
+2411:   fcadcdb --> bdeaf     2412:   fcadcdb --> bdcebf    
+2413:   fcadcdb --> bdcadcf   2414:   fcadcdb --> bdcdacf   
+2415:   fcadcdb --> acdbdcf   2416:   fcadcdb --> adadcf    
+2417:   fcadcdb --> adcdaf    2418:   fcadcdb --> cadcdbf   
+2419:   fcadcdb --> cdbdcaf   2420:   fcadcdb --> cdacdbf   
+2421:   fcadcdb --> cdadaf    2422:   fcadcdb --> def       
+2423:   fcdacdb --> cacebf    2424:   fcdacdb --> aedbf     
+2425:   fcdacdb --> becdbf    2426:   fcdacdb --> bedaf     
+2427:   fcdacdb --> aeacf     2428:   fcdacdb --> aecaf     
+2429:   fcdacdb --> caeaf     2430:   fcdacdb --> cecf      
+2431:   fcdacdb --> adebf     2432:   fcdacdb --> bdeaf     
+2433:   fcdacdb --> bdcebf    2434:   fcdacdb --> bdcadcf   
+2435:   fcdacdb --> bdcdacf   2436:   fcdacdb --> acdbdcf   
+2437:   fcdacdb --> adadcf    2438:   fcdacdb --> adcdaf    
+2439:   fcdacdb --> cadcdbf   2440:   fcdacdb --> cdbdcaf   
+2441:   fcdacdb --> cdacdbf   2442:   fcdacdb --> cdadaf    
+2443:   fcdacdb --> def       2444:   fcdbdca --> cacebf    
+2445:   fcdbdca --> aedbf     2446:   fcdbdca --> becdbf    
+2447:   fcdbdca --> bedaf     2448:   fcdbdca --> aeacf     
+2449:   fcdbdca --> aecaf     2450:   fcdbdca --> caeaf     
+2451:   fcdbdca --> cecf      2452:   fcdbdca --> adebf     
+2453:   fcdbdca --> bdeaf     2454:   fcdbdca --> bdcebf    
+2455:   fcdbdca --> bdcadcf   2456:   fcdbdca --> bdcdacf   
+2457:   fcdbdca --> acdbdcf   2458:   fcdbdca --> adadcf    
+2459:   fcdbdca --> adcdaf    2460:   fcdbdca --> cadcdbf   
+2461:   fcdbdca --> cdbdcaf   2462:   fcdbdca --> cdacdbf   
+2463:   fcdbdca --> cdadaf    2464:   fcdbdca --> def       
+2465:   fcdbdcd --> aedcf     2466:   fcdbdcd --> caedf     
+2467:   fcdbdcd --> aecdf     2468:   fcdbdcd --> acedf     
+2469:   fcdbdcd --> dbedf     2470:   fcdbdcd --> daecf     
+2471:   fcdbdcd --> cadef     2472:   fcdbdcd --> cdaef     
+2473:   fcdbdcd --> dcaef     2474:   fcdbdcd --> ceadf     
+2475:   fcdbdcd --> cebdcf    2476:   fcdbdcd --> adecf     
+2477:   fcdbdcd --> acdef     2478:   fcdbdcd --> dbdef     
+2479:   fcdbdcd --> bff       2480:   fcdbdcd --> adadadf   
+2481:   fcdbdcd --> cdbdcdf   2482:   fcdbdcd --> dadcdf    
+2483:   fcdbdcd --> dcdbdcf   2484:   fcdbdcd --> dcdadf    
+2485:   fdacdbd --> acebdf    2486:   fdacdbd --> adaef     
+2487:   fdacdbd --> aedaf     2488:   fdacdbd --> becdaf    
+2489:   fdacdbd --> bedbdf    2490:   fdacdbd --> bedcaf    
+2491:   fdacdbd --> aeadf     2492:   fdacdbd --> caecaf    
+2493:   fdacdbd --> daeaf     2494:   fdacdbd --> acdbef    
+2495:   fdacdbd --> bdebdf    2496:   fdacdbd --> bdecaf    
+2497:   fdacdbd --> cedf      2498:   fdacdbd --> adeaf     
+2499:   fdacdbd --> cdef      2500:   fdacdbd --> dcef      
+2501:   fdacdbd --> bdceaf    2502:   fdacdbd --> bdcdadf   
+2503:   fdacdbd --> adcdbdf   2504:   fdacdbd --> cadcdaf   
+2505:   fdacdbd --> dbdcadf   2506:   fdacdbd --> dbdcdaf   
+2507:   fdacdbd --> dacdbdf   2508:   fdacdbd --> dadadf    
+2509:   fdadada --> aedcf     2510:   fdadada --> caedf     
+2511:   fdadada --> aecdf     2512:   fdadada --> acedf     
+2513:   fdadada --> dbedf     2514:   fdadada --> daecf     
+2515:   fdadada --> cadef     2516:   fdadada --> cdaef     
+2517:   fdadada --> dcaef     2518:   fdadada --> ceadf     
+2519:   fdadada --> cebdcf    2520:   fdadada --> adecf     
+2521:   fdadada --> acdef     2522:   fdadada --> dbdef     
+2523:   fdadada --> bff       2524:   fdadada --> adadadf   
+2525:   fdadada --> cdbdcdf   2526:   fdadada --> dadcdf    
+2527:   fdadada --> dcdbdcf   2528:   fdadada --> dcdadf    
+2529:   fdadcdb --> acebdf    2530:   fdadcdb --> adaef     
+2531:   fdadcdb --> aedaf     2532:   fdadcdb --> becdaf    
+2533:   fdadcdb --> bedbdf    2534:   fdadcdb --> bedcaf    
+2535:   fdadcdb --> aeadf     2536:   fdadcdb --> caecaf    
+2537:   fdadcdb --> daeaf     2538:   fdadcdb --> acdbef    
+2539:   fdadcdb --> bdebdf    2540:   fdadcdb --> bdecaf    
+2541:   fdadcdb --> cedf      2542:   fdadcdb --> adeaf     
+2543:   fdadcdb --> cdef      2544:   fdadcdb --> dcef      
+2545:   fdadcdb --> bdceaf    2546:   fdadcdb --> bdcdadf   
+2547:   fdadcdb --> adcdbdf   2548:   fdadcdb --> cadcdaf   
+2549:   fdadcdb --> dbdcadf   2550:   fdadcdb --> dbdcdaf   
+2551:   fdadcdb --> dacdbdf   2552:   fdadcdb --> dadadf    
+2553:   fdbdcad --> acebdf    2554:   fdbdcad --> adaef     
+2555:   fdbdcad --> aedaf     2556:   fdbdcad --> becdaf    
+2557:   fdbdcad --> bedbdf    2558:   fdbdcad --> bedcaf    
+2559:   fdbdcad --> aeadf     2560:   fdbdcad --> caecaf    
+2561:   fdbdcad --> daeaf     2562:   fdbdcad --> acdbef    
+2563:   fdbdcad --> bdebdf    2564:   fdbdcad --> bdecaf    
+2565:   fdbdcad --> cedf      2566:   fdbdcad --> adeaf     
+2567:   fdbdcad --> cdef      2568:   fdbdcad --> dcef      
+2569:   fdbdcad --> bdceaf    2570:   fdbdcad --> bdcdadf   
+2571:   fdbdcad --> adcdbdf   2572:   fdbdcad --> cadcdaf   
+2573:   fdbdcad --> dbdcadf   2574:   fdbdcad --> dbdcdaf   
+2575:   fdbdcad --> dacdbdf   2576:   fdbdcad --> dadadf    
+2577:   fdbdcda --> acebdf    2578:   fdbdcda --> adaef     
+2579:   fdbdcda --> aedaf     2580:   fdbdcda --> becdaf    
+2581:   fdbdcda --> bedbdf    2582:   fdbdcda --> bedcaf    
+2583:   fdbdcda --> aeadf     2584:   fdbdcda --> caecaf    
+2585:   fdbdcda --> daeaf     2586:   fdbdcda --> acdbef    
+2587:   fdbdcda --> bdebdf    2588:   fdbdcda --> bdecaf    
+2589:   fdbdcda --> cedf      2590:   fdbdcda --> adeaf     
+2591:   fdbdcda --> cdef      2592:   fdbdcda --> dcef      
+2593:   fdbdcda --> bdceaf    2594:   fdbdcda --> bdcdadf   
+2595:   fdbdcda --> adcdbdf   2596:   fdbdcda --> cadcdaf   
+2597:   fdbdcda --> dbdcadf   2598:   fdbdcda --> dbdcdaf   
+2599:   fdbdcda --> dacdbdf   2600:   fdbdcda --> dadadf    
+2601:   fdcadcd --> daedf     2602:   fdcadcd --> dadef     
+2603:   fdcadcd --> dbdcef    2604:   fdcadcd --> aff       
+2605:   fdcadcd --> cdadcdf   2606:   fdcadcd --> dcadcdf   
+2607:   fdcadcd --> dcdacdf   2608:   fdcdacd --> daedf     
+2609:   fdcdacd --> dadef     2610:   fdcdacd --> dbdcef    
+2611:   fdcdacd --> aff       2612:   fdcdacd --> cdadcdf   
+2613:   fdcdacd --> dcadcdf   2614:   fdcdacd --> dcdacdf   
+2615:   fdcdadc --> daedf     2616:   fdcdadc --> dadef     
+2617:   fdcdadc --> dbdcef    2618:   fdcdadc --> aff       
+2619:   fdcdadc --> cdadcdf   2620:   fdcdadc --> dcadcdf   
+2621:   fdcdadc --> dcdacdf   2622:   fdcdbdc --> aedcf     
+2623:   fdcdbdc --> caedf     2624:   fdcdbdc --> aecdf     
+2625:   fdcdbdc --> acedf     2626:   fdcdbdc --> dbedf     
+2627:   fdcdbdc --> daecf     2628:   fdcdbdc --> cadef     
+2629:   fdcdbdc --> cdaef     2630:   fdcdbdc --> dcaef     
+2631:   fdcdbdc --> ceadf     2632:   fdcdbdc --> cebdcf    
+2633:   fdcdbdc --> adecf     2634:   fdcdbdc --> acdef     
+2635:   fdcdbdc --> dbdef     2636:   fdcdbdc --> bff       
+2637:   fdcdbdc --> adadadf   2638:   fdcdbdc --> cdbdcdf   
+2639:   fdcdbdc --> dadcdf    2640:   fdcdbdc --> dcdbdcf   
+2641:   fdcdbdc --> dcdadf    
+
+    30.115 :: iducp-Test    1 mit (         bd ,         ac )
+     1.850 :: iducp-Test    2 mit (         ca ,         bd )
+
+   1: bebbbbbbb --> *         
+
+     1.917 :: iducp-Test    3 mit (         ca ,         ac )
+     1.983 :: iducp-Test    4 mit (         da ,         ad )
+
+   1: ebbbbbbbb --> *         
+
+     2.050 :: iducp-Test    5 mit (         db ,         bd )
+     2.033 :: iducp-Test    6 mit (         db ,         ac )
+     1.967 :: iducp-Test    7 mit (         db ,         ca )
+     1.750 :: iducp-Test    8 mit (         dc ,         cd )
+     0.283 :: iducp-Test    9 mit (         ea ,         ae )
+     0.300 :: iducp-Test   10 mit (         eb ,         be )
+     0.300 :: iducp-Test   11 mit (         ec ,         ce )
+     0.283 :: iducp-Test   12 mit (         ed ,         de )
+     0.233 :: iducp-Test   13 mit (         fa ,         af )
+     0.300 :: iducp-Test   14 mit (         fb ,         bf )
+     0.300 :: iducp-Test   15 mit (         fc ,         cf )
+     0.283 :: iducp-Test   16 mit (         fd ,         df )
+     0.283 :: iducp-Test   17 mit (         fe ,         ef )
+     1.867 :: iducp-Test   18 mit (        acd ,         eb )
+     2.883 :: iducp-Test   19 mit (        ada ,         dc )
+     2.867 :: iducp-Test   20 mit (        ada ,         cd )
+
+   1:cebbbbbbbbbb --> *         
+
+     1.933 :: iducp-Test   21 mit (        adc ,         eb )
+     1.883 :: iducp-Test   22 mit (        adc ,         be )
+     0.417 :: iducp-Test   23 mit (        aea ,         ec )
+     0.400 :: iducp-Test   24 mit (        aea ,         ce )
+     0.383 :: iducp-Test   25 mit (        afa ,         fc )
+     0.367 :: iducp-Test   26 mit (        afa ,         cf )
+     1.100 :: iducp-Test   27 mit (        bbe ,         cd )
+
+   1: bbebbbbbb --> *         
+
+     2.950 :: iducp-Test   28 mit (        bdc ,         ad )
+     2.800 :: iducp-Test   29 mit (        bdc ,         da )
+     0.383 :: iducp-Test   30 mit (        bec ,         ea )
+     0.383 :: iducp-Test   31 mit (        bfc ,         fa )
+     2.000 :: iducp-Test   32 mit (        cad ,         eb )
+     1.800 :: iducp-Test   33 mit (        cda ,         be )
+     1.900 :: iducp-Test   34 mit (        cda ,         eb )
+     4.083 :: iducp-Test   35 mit (        cdb ,        bdc )
+
+   1:bdebbbbbbbbbbb --> *         
+
+     3.017 :: iducp-Test   36 mit (        cdb ,         da )
+     3.183 :: iducp-Test   37 mit (        cdb ,         ad )
+     0.467 :: iducp-Test   38 mit (        cea ,        bde )
+     0.367 :: iducp-Test   39 mit (        ceb ,         ae )
+     0.483 :: iducp-Test   40 mit (        ced ,        bbf )
+     0.467 :: iducp-Test   41 mit (        cfa ,        bdf )
+     0.367 :: iducp-Test   42 mit (        cfb ,         af )
+     1.983 :: iducp-Test   43 mit (        dac ,         be )
+     4.200 :: iducp-Test   44 mit (        dbd ,        adc )
+     3.933 :: iducp-Test   45 mit (        dbd ,        cda )
+
+   1:dbebbbbbbbbbbb --> *         
+
+     0.467 :: iducp-Test   46 mit (        dbe ,        cea )
+     0.450 :: iducp-Test   47 mit (        dbf ,        cfa )
+     1.800 :: iducp-Test   48 mit (        dca ,         be )
+     3.983 :: iducp-Test   49 mit (        dca ,        acd )
+
+   1:acebbbbbbbbbbb --> *         
+
+     0.433 :: iducp-Test   50 mit (        dea ,        ade )
+     0.467 :: iducp-Test   51 mit (        deb ,        bde )
+     0.450 :: iducp-Test   52 mit (        deb ,        ace )
+     0.450 :: iducp-Test   53 mit (        dec ,        bbf )
+     0.483 :: iducp-Test   54 mit (        dfa ,        adf )
+     0.467 :: iducp-Test   55 mit (        dfb ,        bdf )
+     0.483 :: iducp-Test   56 mit (        dfb ,        acf )
+     0.467 :: iducp-Test   57 mit (        eac ,        bde )
+     0.483 :: iducp-Test   58 mit (        eac ,        dbe )
+     0.483 :: iducp-Test   59 mit (        eac ,        ace )
+     1.150 :: iducp-Test   60 mit (        ebb ,         dc )
+     0.500 :: iducp-Test   61 mit (        ebd ,        aec )
+     0.483 :: iducp-Test   62 mit (        ebd ,        bde )
+     0.500 :: iducp-Test   63 mit (        ebd ,        cae )
+     0.483 :: iducp-Test   64 mit (        eca ,        bed )
+     0.467 :: iducp-Test   65 mit (        eca ,        bde )
+     0.467 :: iducp-Test   66 mit (        eca ,        ace )
+     0.467 :: iducp-Test   67 mit (        eca ,        cae )
+     0.483 :: iducp-Test   68 mit (        eda ,        aed )
+     0.483 :: iducp-Test   69 mit (        eda ,        ade )
+     0.467 :: iducp-Test   70 mit (        edb ,        aec )
+     0.450 :: iducp-Test   71 mit (        edb ,        bed )
+     0.483 :: iducp-Test   72 mit (        edb ,        bde )
+     0.483 :: iducp-Test   73 mit (        edb ,        cae )
+     0.450 :: iducp-Test   74 mit (        edb ,        ace )
+     0.467 :: iducp-Test   75 mit (        edb ,        dbe )
+     0.483 :: iducp-Test   76 mit (        edc ,        bbf )
+     0.450 :: iducp-Test   77 mit (        edc ,        cde )
+     0.467 :: iducp-Test   78 mit (        efa ,        aef )
+     0.433 :: iducp-Test   79 mit (        efb ,        bef )
+     0.467 :: iducp-Test   80 mit (        fac ,        acf )
+     0.433 :: iducp-Test   81 mit (        fac ,        caf )
+     0.467 :: iducp-Test   82 mit (        fac ,        bdf )
+     0.500 :: iducp-Test   83 mit (        fac ,        dbf )
+     0.450 :: iducp-Test   84 mit (        fad ,        adf )
+     0.483 :: iducp-Test   85 mit (        fad ,        daf )
+     0.500 :: iducp-Test   86 mit (        fbb ,        ced )
+     0.483 :: iducp-Test   87 mit (        fbb ,        cde )
+     0.517 :: iducp-Test   88 mit (        fbb ,        dec )
+     0.450 :: iducp-Test   89 mit (        fbd ,        dbf )
+     0.467 :: iducp-Test   90 mit (        fbd ,        afc )
+     0.467 :: iducp-Test   91 mit (        fbd ,        bdf )
+     0.450 :: iducp-Test   92 mit (        fbd ,        acf )
+     0.450 :: iducp-Test   93 mit (        fca ,        caf )
+     0.467 :: iducp-Test   94 mit (        fca ,        acf )
+     0.467 :: iducp-Test   95 mit (        fca ,        dbf )
+     0.483 :: iducp-Test   96 mit (        fca ,        bdf )
+     0.467 :: iducp-Test   97 mit (        fca ,        bfd )
+     0.483 :: iducp-Test   98 mit (        fcd ,        cdf )
+     0.467 :: iducp-Test   99 mit (        fcd ,        dcf )
+     0.450 :: iducp-Test  100 mit (        fda ,        daf )
+     0.467 :: iducp-Test  101 mit (        fda ,        afd )
+     0.467 :: iducp-Test  102 mit (        fda ,        adf )
+     0.467 :: iducp-Test  103 mit (        fdb ,        dbf )
+     0.467 :: iducp-Test  104 mit (        fdb ,        afc )
+     0.467 :: iducp-Test  105 mit (        fdb ,        acf )
+     0.467 :: iducp-Test  106 mit (        fdb ,        caf )
+     0.467 :: iducp-Test  107 mit (        fdb ,        bdf )
+     0.467 :: iducp-Test  108 mit (        fdb ,        bfd )
+     0.467 :: iducp-Test  109 mit (        fdc ,        cdf )
+     0.467 :: iducp-Test  110 mit (        fdc ,        dcf )
+     0.433 :: iducp-Test  111 mit (        fea ,        afe )
+     0.467 :: iducp-Test  112 mit (        fea ,        aef )
+     0.433 :: iducp-Test  113 mit (        feb ,        bef )
+     0.467 :: iducp-Test  114 mit (        feb ,        bfe )
+     0.467 :: iducp-Test  115 mit (        fec ,        cef )
+     0.450 :: iducp-Test  116 mit (        fed ,        def )
+     0.467 :: iducp-Test  117 mit (        ffa ,        aff )
+     0.433 :: iducp-Test  118 mit (        ffb ,        bff )
+     0.467 :: iducp-Test  119 mit (       acde ,         fb )
+     0.533 :: iducp-Test  120 mit (       acdf ,        feb )
+     0.550 :: iducp-Test  121 mit (       acdf ,        efb )
+     0.467 :: iducp-Test  122 mit (       aced ,         fb )
+     3.167 :: iducp-Test  123 mit (       adad ,         ec )
+     0.533 :: iducp-Test  124 mit (       adae ,        fbb )
+     0.550 :: iducp-Test  125 mit (       adae ,        edc )
+     0.533 :: iducp-Test  126 mit (       adaf ,        fdc )
+     0.533 :: iducp-Test  127 mit (       adaf ,        fcd )
+     3.267 :: iducp-Test  128 mit (       adcd ,        edb )
+     3.283 :: iducp-Test  129 mit (       adcd ,        eca )
+     0.533 :: iducp-Test  130 mit (       adce ,         fb )
+     0.567 :: iducp-Test  131 mit (       adcf ,        feb )
+     0.567 :: iducp-Test  132 mit (       adcf ,        efb )
+     0.567 :: iducp-Test  133 mit (       adea ,        fbb )
+     0.550 :: iducp-Test  134 mit (       adea ,        bbf )
+     0.500 :: iducp-Test  135 mit (       adec ,         fb )
+     0.483 :: iducp-Test  136 mit (       adec ,         bf )
+     0.567 :: iducp-Test  137 mit (       aead ,        fbb )
+     0.467 :: iducp-Test  138 mit (       aeae ,         fc )
+     0.583 :: iducp-Test  139 mit (       aeaf ,        fec )
+     0.483 :: iducp-Test  140 mit (       aecd ,         fb )
+     0.467 :: iducp-Test  141 mit (       aecd ,         bf )
+     0.550 :: iducp-Test  142 mit (       aece ,        fac )
+     0.550 :: iducp-Test  143 mit (       aece ,        fca )
+     0.550 :: iducp-Test  144 mit (       aece ,        fdb )
+     0.583 :: iducp-Test  145 mit (       aeda ,        fbb )
+     0.550 :: iducp-Test  146 mit (       aeda ,        bbf )
+     0.517 :: iducp-Test  147 mit (       aedc ,         fb )
+     0.483 :: iducp-Test  148 mit (       aedc ,         bf )
+     0.567 :: iducp-Test  149 mit (       aede ,        fda )
+     3.083 :: iducp-Test  150 mit (       bdcd ,         ea )
+     0.550 :: iducp-Test  151 mit (       bdce ,        eda )
+     0.533 :: iducp-Test  152 mit (       bdcf ,        fda )
+     0.550 :: iducp-Test  153 mit (       bdcf ,        fad )
+     0.467 :: iducp-Test  154 mit (       bece ,         fa )
+     0.533 :: iducp-Test  155 mit (       becf ,        fea )
+     0.550 :: iducp-Test  156 mit (       bede ,        fdb )
+     0.517 :: iducp-Test  157 mit (       bede ,        fac )
+     0.550 :: iducp-Test  158 mit (       bede ,        fca )
+     3.100 :: iducp-Test  159 mit (       cacd ,         ea )
+     0.550 :: iducp-Test  160 mit (       cace ,        eda )
+     0.533 :: iducp-Test  161 mit (       cacf ,        fda )
+     3.100 :: iducp-Test  162 mit (       cadc ,         ea )
+     0.467 :: iducp-Test  163 mit (       cade ,         fb )
+     0.567 :: iducp-Test  164 mit (       cadf ,        feb )
+     0.550 :: iducp-Test  165 mit (       cadf ,        efb )
+     0.467 :: iducp-Test  166 mit (       caed ,         fb )
+     3.100 :: iducp-Test  167 mit (       cdac ,         ae )
+     0.450 :: iducp-Test  168 mit (       cdae ,         fb )
+     0.517 :: iducp-Test  169 mit (       cdaf ,        feb )
+     0.550 :: iducp-Test  170 mit (       cdbf ,        fda )
+     0.467 :: iducp-Test  171 mit (       cdea ,         fb )
+     0.467 :: iducp-Test  172 mit (       cdea ,         bf )
+     0.483 :: iducp-Test  173 mit (       cead ,         fb )
+     0.467 :: iducp-Test  174 mit (       cead ,         bf )
+     0.567 :: iducp-Test  175 mit (       ceae ,        fdb )
+     0.550 :: iducp-Test  176 mit (       ceae ,        fca )
+     0.467 :: iducp-Test  177 mit (       cebe ,         fa )
+     0.533 :: iducp-Test  178 mit (       cebf ,        fea )
+     0.467 :: iducp-Test  179 mit (       cece ,         fd )
+     0.517 :: iducp-Test  180 mit (       cecf ,        fed )
+     0.467 :: iducp-Test  181 mit (       ceda ,         fb )
+     0.483 :: iducp-Test  182 mit (       ceda ,         bf )
+     0.533 :: iducp-Test  183 mit (       cede ,        fdc )
+     0.467 :: iducp-Test  184 mit (       dace ,         fb )
+     0.567 :: iducp-Test  185 mit (       dacf ,        feb )
+     3.067 :: iducp-Test  186 mit (       dada ,         ce )
+     0.450 :: iducp-Test  187 mit (       dade ,         fa )
+     0.533 :: iducp-Test  188 mit (       dadf ,        fea )
+     0.533 :: iducp-Test  189 mit (       daea ,        bbf )
+     0.450 :: iducp-Test  190 mit (       daec ,         fb )
+     0.467 :: iducp-Test  191 mit (       daec ,         bf )
+     0.467 :: iducp-Test  192 mit (       daed ,         fa )
+     0.467 :: iducp-Test  193 mit (       dbde ,         fb )
+     0.533 :: iducp-Test  194 mit (       dbdf ,        feb )
+     0.467 :: iducp-Test  195 mit (       dbed ,         fb )
+     3.117 :: iducp-Test  196 mit (       dcac ,         ae )
+     0.483 :: iducp-Test  197 mit (       dcae ,         fb )
+     0.533 :: iducp-Test  198 mit (       dcaf ,        feb )
+     3.133 :: iducp-Test  199 mit (       dcda ,        bde )
+
+   1:bfbbbbbbbbbbbbbbb --> *         
+
+     3.133 :: iducp-Test  200 mit (       dcda ,        ace )
+     3.283 :: iducp-Test  201 mit (       dcdb ,         ae )
+     0.467 :: iducp-Test  202 mit (       dcde ,         fc )
+     0.567 :: iducp-Test  203 mit (       dcdf ,        fec )
+     0.467 :: iducp-Test  204 mit (       dcea ,         fb )
+     0.467 :: iducp-Test  205 mit (       dced ,         fc )
+     0.467 :: iducp-Test  206 mit (       deac ,         bf )
+     0.467 :: iducp-Test  207 mit (       dead ,         af )
+     0.467 :: iducp-Test  208 mit (       debd ,         bf )
+     0.467 :: iducp-Test  209 mit (       deca ,         bf )
+     0.450 :: iducp-Test  210 mit (       decd ,         cf )
+     0.500 :: iducp-Test  211 mit (       eacd ,         bf )
+     0.550 :: iducp-Test  212 mit (       eada ,        bbf )
+     0.650 :: iducp-Test  213 mit (       eada ,       adae )
+     0.533 :: iducp-Test  214 mit (       eada ,        cde )
+     0.483 :: iducp-Test  215 mit (       eadc ,         bf )
+     0.467 :: iducp-Test  216 mit (       eaea ,         cf )
+     0.550 :: iducp-Test  217 mit (       eaec ,        bdf )
+     0.550 :: iducp-Test  218 mit (       eaec ,        acf )
+     0.483 :: iducp-Test  219 mit (       ebec ,         af )
+     0.567 :: iducp-Test  220 mit (       ecac ,        ade )
+     0.483 :: iducp-Test  221 mit (       ecad ,         bf )
+     0.483 :: iducp-Test  222 mit (       ecda ,         bf )
+     0.650 :: iducp-Test  223 mit (       ecda ,       acde )
+     0.650 :: iducp-Test  224 mit (       ecda ,       adce )
+     0.650 :: iducp-Test  225 mit (       ecda ,       cade )
+     0.550 :: iducp-Test  226 mit (       ecdb ,        ade )
+     0.467 :: iducp-Test  227 mit (       eceb ,         af )
+     0.450 :: iducp-Test  228 mit (       ecec ,         df )
+     0.500 :: iducp-Test  229 mit (       edac ,         bf )
+     0.633 :: iducp-Test  230 mit (       edac ,       acde )
+     0.683 :: iducp-Test  231 mit (       edac ,       adce )
+     0.700 :: iducp-Test  232 mit (       edac ,       cade )
+     0.500 :: iducp-Test  233 mit (       edad ,         af )
+     0.467 :: iducp-Test  234 mit (       edbd ,         bf )
+     0.483 :: iducp-Test  235 mit (       edca ,         bf )
+     0.650 :: iducp-Test  236 mit (       edca ,       acde )
+     0.650 :: iducp-Test  237 mit (       edca ,       adce )
+     0.667 :: iducp-Test  238 mit (       edca ,       cade )
+     0.467 :: iducp-Test  239 mit (       edcd ,         cf )
+     0.633 :: iducp-Test  240 mit (       edea ,       bdcf )
+     0.650 :: iducp-Test  241 mit (       edea ,       cacf )
+     0.550 :: iducp-Test  242 mit (       edea ,        adf )
+     0.567 :: iducp-Test  243 mit (       edeb ,        acf )
+     0.550 :: iducp-Test  244 mit (       edeb ,        caf )
+     0.650 :: iducp-Test  245 mit (       edec ,       adaf )
+     0.533 :: iducp-Test  246 mit (       edec ,        cdf )
+     0.533 :: iducp-Test  247 mit (       facd ,        bef )
+     0.650 :: iducp-Test  248 mit (       facd ,       acdf )
+     0.650 :: iducp-Test  249 mit (       facd ,       adcf )
+     0.667 :: iducp-Test  250 mit (       facd ,       cadf )
+     0.650 :: iducp-Test  251 mit (       fada ,       adaf )
+     0.683 :: iducp-Test  252 mit (       fada ,       cede )
+     0.583 :: iducp-Test  253 mit (       fada ,        cdf )
+     0.567 :: iducp-Test  254 mit (       fada ,        dcf )
+     0.567 :: iducp-Test  255 mit (       fadc ,        bef )
+     0.650 :: iducp-Test  256 mit (       fadc ,       acdf )
+     0.617 :: iducp-Test  257 mit (       fadc ,       adcf )
+     0.667 :: iducp-Test  258 mit (       fadc ,       cdaf )
+     0.667 :: iducp-Test  259 mit (       fadc ,       dacf )
+     0.633 :: iducp-Test  260 mit (       fadc ,       cadf )
+     0.600 :: iducp-Test  261 mit (       faea ,       aeaf )
+     0.550 :: iducp-Test  262 mit (       faea ,        cef )
+     0.633 :: iducp-Test  263 mit (       faec ,       bedf )
+     0.633 :: iducp-Test  264 mit (       faec ,       aecf )
+     0.617 :: iducp-Test  265 mit (       faec ,       caef )
+     0.617 :: iducp-Test  266 mit (       faec ,       bdef )
+     0.650 :: iducp-Test  267 mit (       fbdc ,       bdcf )
+     0.567 :: iducp-Test  268 mit (       fbdc ,        adf )
+     0.533 :: iducp-Test  269 mit (       fbec ,        aef )
+     0.650 :: iducp-Test  270 mit (       fcac ,       cacf )
+     0.633 :: iducp-Test  271 mit (       fcac ,       aede )
+     0.550 :: iducp-Test  272 mit (       fcac ,        adf )
+     0.650 :: iducp-Test  273 mit (       fcac ,       bdcf )
+     0.550 :: iducp-Test  274 mit (       fcad ,        bef )
+     0.650 :: iducp-Test  275 mit (       fcad ,       cadf )
+     0.633 :: iducp-Test  276 mit (       fcad ,       cdaf )
+     0.633 :: iducp-Test  277 mit (       fcad ,       acdf )
+     0.650 :: iducp-Test  278 mit (       fcad ,       adcf )
+     0.567 :: iducp-Test  279 mit (       fcda ,        bef )
+     0.650 :: iducp-Test  280 mit (       fcda ,       cadf )
+     0.633 :: iducp-Test  281 mit (       fcda ,       cdaf )
+     0.650 :: iducp-Test  282 mit (       fcda ,       dcaf )
+     0.633 :: iducp-Test  283 mit (       fcda ,       acdf )
+     0.633 :: iducp-Test  284 mit (       fcda ,       dbdf )
+     0.567 :: iducp-Test  285 mit (       fcda ,        bfe )
+     0.650 :: iducp-Test  286 mit (       fcda ,       adcf )
+     0.650 :: iducp-Test  287 mit (       fcdb ,       cacf )
+     0.650 :: iducp-Test  288 mit (       fcdb ,       aede )
+     0.550 :: iducp-Test  289 mit (       fcdb ,        daf )
+     0.550 :: iducp-Test  290 mit (       fcdb ,        adf )
+     0.650 :: iducp-Test  291 mit (       fcdb ,       bdcf )
+     0.633 :: iducp-Test  292 mit (       fcdb ,       cdbf )
+     0.533 :: iducp-Test  293 mit (       fceb ,        aef )
+     0.617 :: iducp-Test  294 mit (       fceb ,       becf )
+     0.600 :: iducp-Test  295 mit (       fcec ,       cecf )
+     0.533 :: iducp-Test  296 mit (       fcec ,        def )
+     0.550 :: iducp-Test  297 mit (       fdac ,        bef )
+     0.650 :: iducp-Test  298 mit (       fdac ,       acdf )
+     0.633 :: iducp-Test  299 mit (       fdac ,       cadf )
+     0.633 :: iducp-Test  300 mit (       fdac ,       cdaf )
+     0.633 :: iducp-Test  301 mit (       fdac ,       dcaf )
+     0.633 :: iducp-Test  302 mit (       fdac ,       dbdf )
+     0.550 :: iducp-Test  303 mit (       fdac ,        bfe )
+     0.650 :: iducp-Test  304 mit (       fdac ,       adcf )
+     0.633 :: iducp-Test  305 mit (       fdac ,       dacf )
+     0.550 :: iducp-Test  306 mit (       fdad ,        aef )
+     0.650 :: iducp-Test  307 mit (       fdad ,       dadf )
+     0.550 :: iducp-Test  308 mit (       fdbd ,        bef )
+     0.633 :: iducp-Test  309 mit (       fdbd ,       acdf )
+     0.650 :: iducp-Test  310 mit (       fdbd ,       cadf )
+     0.617 :: iducp-Test  311 mit (       fdbd ,       dbdf )
+     0.650 :: iducp-Test  312 mit (       fdbd ,       adcf )
+     0.667 :: iducp-Test  313 mit (       fdca ,       dbdf )
+     0.633 :: iducp-Test  314 mit (       fdca ,       cdaf )
+     0.633 :: iducp-Test  315 mit (       fdca ,       dcaf )
+     0.550 :: iducp-Test  316 mit (       fdca ,        bef )
+     0.633 :: iducp-Test  317 mit (       fdca ,       cadf )
+     0.650 :: iducp-Test  318 mit (       fdca ,       acdf )
+     0.533 :: iducp-Test  319 mit (       fdca ,        bfe )
+     0.633 :: iducp-Test  320 mit (       fdca ,       adcf )
+     0.650 :: iducp-Test  321 mit (       fdcd ,       dcdf )
+     0.567 :: iducp-Test  322 mit (       fdcd ,        cef )
+     0.617 :: iducp-Test  323 mit (       fdea ,       daef )
+     0.633 :: iducp-Test  324 mit (       fdea ,       aedf )
+     0.583 :: iducp-Test  325 mit (       fdea ,       adef )
+     0.617 :: iducp-Test  326 mit (       fdeb ,       caef )
+     0.617 :: iducp-Test  327 mit (       fdeb ,       aecf )
+     0.600 :: iducp-Test  328 mit (       fdeb ,       acef )
+     0.617 :: iducp-Test  329 mit (       fdeb ,       dbef )
+     0.633 :: iducp-Test  330 mit (       fdeb ,       ceaf )
+     0.617 :: iducp-Test  331 mit (       fdec ,       cedf )
+     0.617 :: iducp-Test  332 mit (       fdec ,       cdef )
+     0.617 :: iducp-Test  333 mit (       fdec ,       dcef )
+     0.617 :: iducp-Test  334 mit (       feac ,       acef )
+     0.650 :: iducp-Test  335 mit (       feac ,       caef )
+     0.600 :: iducp-Test  336 mit (       feac ,       bedf )
+     0.650 :: iducp-Test  337 mit (       feac ,       aecf )
+     0.617 :: iducp-Test  338 mit (       feac ,       dbef )
+     0.600 :: iducp-Test  339 mit (       feac ,       bdef )
+     0.633 :: iducp-Test  340 mit (       feac ,       ceaf )
+     0.617 :: iducp-Test  341 mit (       fead ,       aedf )
+     0.617 :: iducp-Test  342 mit (       fead ,       daef )
+     0.633 :: iducp-Test  343 mit (       fead ,       adef )
+     0.617 :: iducp-Test  344 mit (       febd ,       acef )
+     0.617 :: iducp-Test  345 mit (       febd ,       bedf )
+     0.617 :: iducp-Test  346 mit (       febd ,       aecf )
+     0.600 :: iducp-Test  347 mit (       febd ,       caef )
+     0.650 :: iducp-Test  348 mit (       febd ,       bdef )
+     0.633 :: iducp-Test  349 mit (       feca ,       caef )
+     0.650 :: iducp-Test  350 mit (       feca ,       bedf )
+     0.633 :: iducp-Test  351 mit (       feca ,       aecf )
+     0.617 :: iducp-Test  352 mit (       feca ,       acef )
+     0.633 :: iducp-Test  353 mit (       feca ,       dbef )
+     0.633 :: iducp-Test  354 mit (       feca ,       ceaf )
+     0.600 :: iducp-Test  355 mit (       feca ,       bdef )
+     0.617 :: iducp-Test  356 mit (       fecd ,       cedf )
+     0.617 :: iducp-Test  357 mit (       fecd ,       cdef )
+     0.650 :: iducp-Test  358 mit (       fecd ,       dcef )
+     0.617 :: iducp-Test  359 mit (       feda ,       daef )
+     0.633 :: iducp-Test  360 mit (       feda ,       aedf )
+     0.633 :: iducp-Test  361 mit (       feda ,       adef )
+     0.633 :: iducp-Test  362 mit (       fedb ,       caef )
+     0.633 :: iducp-Test  363 mit (       fedb ,       aecf )
+     0.650 :: iducp-Test  364 mit (       fedb ,       acef )
+     0.667 :: iducp-Test  365 mit (       fedb ,       dbef )
+     0.633 :: iducp-Test  366 mit (       fedb ,       ceaf )
+     0.633 :: iducp-Test  367 mit (       fedc ,       cedf )
+     0.650 :: iducp-Test  368 mit (       fedc ,       cdef )
+     0.617 :: iducp-Test  369 mit (       fedc ,       dcef )
+     0.617 :: iducp-Test  370 mit (      acdbe ,        fbb )
+     0.733 :: iducp-Test  371 mit (      acdbf ,       fada )
+     0.633 :: iducp-Test  372 mit (      acdbf ,        fdc )
+     0.633 :: iducp-Test  373 mit (      acdef ,        ffb )
+     0.550 :: iducp-Test  374 mit (      acebe ,         fc )
+     0.633 :: iducp-Test  375 mit (      acebf ,        fec )
+     0.683 :: iducp-Test  376 mit (      acebf ,       faea )
+     0.633 :: iducp-Test  377 mit (      acede ,        feb )
+     0.733 :: iducp-Test  378 mit (      acede ,       fdac )
+     0.717 :: iducp-Test  379 mit (      acede ,       fdca )
+     0.750 :: iducp-Test  380 mit (      acede ,       fcda )
+     0.617 :: iducp-Test  381 mit (      acedf ,        ffb )
+     0.550 :: iducp-Test  382 mit (      adade ,         fc )
+     0.633 :: iducp-Test  383 mit (      adadf ,        fec )
+     0.717 :: iducp-Test  384 mit (      adadf ,       fdcd )
+     0.700 :: iducp-Test  385 mit (      adadf ,       faea )
+     0.567 :: iducp-Test  386 mit (      adaea ,         fb )
+     0.583 :: iducp-Test  387 mit (      adaea ,         bf )
+     0.550 :: iducp-Test  388 mit (      adaed ,         fc )
+     0.733 :: iducp-Test  389 mit (      adaef ,       fedc )
+     0.717 :: iducp-Test  390 mit (      adaef ,       fecd )
+     0.700 :: iducp-Test  391 mit (      adaef ,       fdec )
+     4.650 :: iducp-Test  392 mit (      adcdb ,         ce )
+
+   1:fbbbbbbbbbbbbbbbb --> *         
+
+     0.633 :: iducp-Test  393 mit (      adcde ,        fdb )
+     0.633 :: iducp-Test  394 mit (      adcde ,        fac )
+     0.617 :: iducp-Test  395 mit (      adcde ,        fca )
+     0.700 :: iducp-Test  396 mit (      adcdf ,       feac )
+     0.717 :: iducp-Test  397 mit (      adcdf ,       febd )
+     0.700 :: iducp-Test  398 mit (      adcdf ,       feca )
+     0.700 :: iducp-Test  399 mit (      adcdf ,       faec )
+     0.617 :: iducp-Test  400 mit (      adceb ,        bbf )
+     0.583 :: iducp-Test  401 mit (      adead ,         fc )
+     0.533 :: iducp-Test  402 mit (      adead ,         cf )
+     0.733 :: iducp-Test  403 mit (      adeae ,       fada )
+     0.633 :: iducp-Test  404 mit (      adeae ,        fdc )
+     0.683 :: iducp-Test  405 mit (      adeaf ,       fedc )
+     0.700 :: iducp-Test  406 mit (      adeaf ,       fecd )
+     0.717 :: iducp-Test  407 mit (      adeaf ,       fdec )
+     0.567 :: iducp-Test  408 mit (      adebe ,         fd )
+     0.717 :: iducp-Test  409 mit (      adebf ,       fcec )
+     0.617 :: iducp-Test  410 mit (      adebf ,        fed )
+     0.683 :: iducp-Test  411 mit (      adecd ,        fdb )
+     0.667 :: iducp-Test  412 mit (      adecd ,        fca )
+     0.617 :: iducp-Test  413 mit (      adece ,        feb )
+     0.717 :: iducp-Test  414 mit (      adece ,       fdac )
+     0.733 :: iducp-Test  415 mit (      adece ,       fdca )
+     0.733 :: iducp-Test  416 mit (      adece ,       fcda )
+     0.633 :: iducp-Test  417 mit (      adecf ,        ffb )
+     0.533 :: iducp-Test  418 mit (      aeace ,         fd )
+     0.717 :: iducp-Test  419 mit (      aeacf ,       fcec )
+     0.633 :: iducp-Test  420 mit (      aeacf ,        fed )
+     0.567 :: iducp-Test  421 mit (      aeada ,         fb )
+     0.550 :: iducp-Test  422 mit (      aeada ,         bf )
+     0.733 :: iducp-Test  423 mit (      aeade ,       fada )
+     0.633 :: iducp-Test  424 mit (      aeade ,        fdc )
+     0.733 :: iducp-Test  425 mit (      aeadf ,       fedc )
+     0.733 :: iducp-Test  426 mit (      aeadf ,       fecd )
+     0.700 :: iducp-Test  427 mit (      aeadf ,       fdec )
+     0.667 :: iducp-Test  428 mit (      aecac ,        fbb )
+     0.567 :: iducp-Test  429 mit (      aecae ,         fd )
+     0.683 :: iducp-Test  430 mit (      aecaf ,       fcec )
+     0.633 :: iducp-Test  431 mit (      aecaf ,        fed )
+     0.617 :: iducp-Test  432 mit (      aecde ,        feb )
+     0.733 :: iducp-Test  433 mit (      aecde ,       fdac )
+     0.717 :: iducp-Test  434 mit (      aecde ,       fdca )
+     0.717 :: iducp-Test  435 mit (      aecde ,       fcda )
+     0.617 :: iducp-Test  436 mit (      aecdf ,        ffb )
+     0.583 :: iducp-Test  437 mit (      aedad ,         fc )
+     0.583 :: iducp-Test  438 mit (      aedad ,         cf )
+     0.733 :: iducp-Test  439 mit (      aedae ,       fada )
+     0.617 :: iducp-Test  440 mit (      aedae ,        fdc )
+     0.717 :: iducp-Test  441 mit (      aedaf ,       fedc )
+     0.717 :: iducp-Test  442 mit (      aedaf ,       fecd )
+     0.683 :: iducp-Test  443 mit (      aedaf ,       fdec )
+     0.533 :: iducp-Test  444 mit (      aedbe ,         fd )
+     0.733 :: iducp-Test  445 mit (      aedbf ,       fcec )
+     0.633 :: iducp-Test  446 mit (      aedbf ,        fed )
+     0.667 :: iducp-Test  447 mit (      aedcd ,        fdb )
+     0.700 :: iducp-Test  448 mit (      aedcd ,        fca )
+     0.583 :: iducp-Test  449 mit (      aedce ,        feb )
+     0.733 :: iducp-Test  450 mit (      aedce ,       fdac )
+     0.767 :: iducp-Test  451 mit (      aedce ,       fdca )
+     0.750 :: iducp-Test  452 mit (      aedce ,       fcda )
+     0.617 :: iducp-Test  453 mit (      aedcf ,        ffb )
+     4.583 :: iducp-Test  454 mit (      bdcad ,         ec )
+     0.617 :: iducp-Test  455 mit (      bdcae ,        fbb )
+     0.783 :: iducp-Test  456 mit (      bdcae ,       eada )
+     0.633 :: iducp-Test  457 mit (      bdcae ,        edc )
+     0.733 :: iducp-Test  458 mit (      bdcaf ,       fada )
+     0.617 :: iducp-Test  459 mit (      bdcaf ,        fdc )
+     0.633 :: iducp-Test  460 mit (      bdcaf ,        fcd )
+     0.717 :: iducp-Test  461 mit (      bdcaf ,       edec )
+     4.533 :: iducp-Test  462 mit (      bdcda ,         ec )
+     0.567 :: iducp-Test  463 mit (      bdcde ,         fa )
+     0.733 :: iducp-Test  464 mit (      bdcdf ,       fdad )
+     0.650 :: iducp-Test  465 mit (      bdcdf ,        efa )
+     0.600 :: iducp-Test  466 mit (      bdcdf ,        fea )
+     0.717 :: iducp-Test  467 mit (      bdcdf ,       fbec )
+     0.617 :: iducp-Test  468 mit (      bdcea ,        fbb )
+     0.550 :: iducp-Test  469 mit (      bdced ,         fa )
+     0.717 :: iducp-Test  470 mit (      bdcef ,       feda )
+     0.700 :: iducp-Test  471 mit (      bdcef ,       fdea )
+     0.717 :: iducp-Test  472 mit (      bdcef ,       fead )
+     0.650 :: iducp-Test  473 mit (      bdeac ,        fbb )
+     0.550 :: iducp-Test  474 mit (      bdeae ,         fd )
+     0.700 :: iducp-Test  475 mit (      bdeaf ,       fcec )
+     0.617 :: iducp-Test  476 mit (      bdeaf ,        fed )
+     0.533 :: iducp-Test  477 mit (      bdebe ,         fc )
+     0.633 :: iducp-Test  478 mit (      bdebf ,        fec )
+     0.700 :: iducp-Test  479 mit (      bdebf ,       faea )
+     0.550 :: iducp-Test  480 mit (      bdecd ,         fa )
+     0.617 :: iducp-Test  481 mit (      bdece ,        fda )
+     0.717 :: iducp-Test  482 mit (      bdecf ,       feda )
+     0.700 :: iducp-Test  483 mit (      bdecf ,       fdea )
+     0.650 :: iducp-Test  484 mit (      becda ,        fbb )
+     0.733 :: iducp-Test  485 mit (      becde ,       fcdb )
+     0.733 :: iducp-Test  486 mit (      becde ,       fcac )
+     0.617 :: iducp-Test  487 mit (      becde ,        fda )
+     0.700 :: iducp-Test  488 mit (      becdf ,       fead )
+     0.700 :: iducp-Test  489 mit (      becdf ,       feda )
+     0.700 :: iducp-Test  490 mit (      becdf ,       fdea )
+     0.667 :: iducp-Test  491 mit (      bedac ,        fbb )
+     0.550 :: iducp-Test  492 mit (      bedae ,         fd )
+     0.683 :: iducp-Test  493 mit (      bedaf ,       fcec )
+     0.633 :: iducp-Test  494 mit (      bedaf ,        fed )
+     0.550 :: iducp-Test  495 mit (      bedbe ,         fc )
+     0.617 :: iducp-Test  496 mit (      bedbf ,        fec )
+     0.700 :: iducp-Test  497 mit (      bedbf ,       faea )
+     0.583 :: iducp-Test  498 mit (      bedcd ,         fa )
+     0.633 :: iducp-Test  499 mit (      bedce ,        fda )
+     0.717 :: iducp-Test  500 mit (      bedcf ,       feda )
+     0.700 :: iducp-Test  501 mit (      bedcf ,       fdea )
+     0.533 :: iducp-Test  502 mit (      cacde ,         fa )
+     0.733 :: iducp-Test  503 mit (      cacdf ,       fdad )
+     0.617 :: iducp-Test  504 mit (      cacdf ,        efa )
+     0.650 :: iducp-Test  505 mit (      cacea ,        fbb )
+     0.550 :: iducp-Test  506 mit (      cacec ,         fb )
+     0.550 :: iducp-Test  507 mit (      caced ,         fa )
+     0.717 :: iducp-Test  508 mit (      cacef ,       fead )
+     0.533 :: iducp-Test  509 mit (      cadce ,         fa )
+     0.617 :: iducp-Test  510 mit (      cadcf ,        fea )
+     0.717 :: iducp-Test  511 mit (      cadcf ,       fceb )
+     0.617 :: iducp-Test  512 mit (      cadeb ,        bbf )
+     0.550 :: iducp-Test  513 mit (      cadec ,         fa )
+     0.600 :: iducp-Test  514 mit (      cadef ,        ffb )
+     0.650 :: iducp-Test  515 mit (      caeac ,        fbb )
+     0.633 :: iducp-Test  516 mit (      caeac ,        bbf )
+     0.567 :: iducp-Test  517 mit (      caeae ,         fd )
+     0.683 :: iducp-Test  518 mit (      caeaf ,       fcec )
+     0.633 :: iducp-Test  519 mit (      caeaf ,        fed )
+     0.617 :: iducp-Test  520 mit (      caeca ,        bbf )
+     0.567 :: iducp-Test  521 mit (      caecd ,         fa )
+     0.617 :: iducp-Test  522 mit (      caece ,        fda )
+     0.717 :: iducp-Test  523 mit (      caecf ,       feda )
+     0.700 :: iducp-Test  524 mit (      caecf ,       fdea )
+     0.650 :: iducp-Test  525 mit (      caedb ,        bbf )
+     0.567 :: iducp-Test  526 mit (      caedc ,         fa )
+     0.617 :: iducp-Test  527 mit (      caede ,        feb )
+     0.717 :: iducp-Test  528 mit (      caede ,       fdac )
+     0.733 :: iducp-Test  529 mit (      caede ,       fdca )
+     0.717 :: iducp-Test  530 mit (      caede ,       fcda )
+     0.600 :: iducp-Test  531 mit (      caedf ,        ffb )
+     0.567 :: iducp-Test  532 mit (      cdace ,         fa )
+     0.650 :: iducp-Test  533 mit (      cdacf ,        fea )
+     0.683 :: iducp-Test  534 mit (      cdacf ,       fceb )
+     0.650 :: iducp-Test  535 mit (      cdade ,        fdb )
+     0.633 :: iducp-Test  536 mit (      cdade ,        fbd )
+     0.633 :: iducp-Test  537 mit (      cdade ,        fac )
+     0.650 :: iducp-Test  538 mit (      cdade ,        fca )
+     0.717 :: iducp-Test  539 mit (      cdadf ,       feca )
+     0.717 :: iducp-Test  540 mit (      cdadf ,       feac )
+     0.700 :: iducp-Test  541 mit (      cdadf ,       febd )
+     0.733 :: iducp-Test  542 mit (      cdadf ,       faec )
+     0.550 :: iducp-Test  543 mit (      cdaec ,         fa )
+     0.533 :: iducp-Test  544 mit (      cdaec ,         af )
+     0.650 :: iducp-Test  545 mit (      cdaed ,        fdb )
+     0.633 :: iducp-Test  546 mit (      cdaed ,        fca )
+     0.617 :: iducp-Test  547 mit (      cdaef ,        ffb )
+     0.550 :: iducp-Test  548 mit (      cdbde ,         fa )
+     0.633 :: iducp-Test  549 mit (      cdbdf ,        fea )
+     0.717 :: iducp-Test  550 mit (      cdbdf ,       fdad )
+     0.567 :: iducp-Test  551 mit (      cdbec ,         bf )
+     0.567 :: iducp-Test  552 mit (      cdeac ,         af )
+     0.633 :: iducp-Test  553 mit (      cdead ,        bdf )
+     0.633 :: iducp-Test  554 mit (      cdead ,        dbf )
+     0.567 :: iducp-Test  555 mit (      cdebd ,         af )
+     0.567 :: iducp-Test  556 mit (      ceacd ,         af )
+     0.583 :: iducp-Test  557 mit (      ceadc ,         fa )
+     0.567 :: iducp-Test  558 mit (      ceadc ,         af )
+     0.633 :: iducp-Test  559 mit (      ceade ,        feb )
+     0.700 :: iducp-Test  560 mit (      ceade ,       fdac )
+     0.700 :: iducp-Test  561 mit (      ceade ,       fdca )
+     0.717 :: iducp-Test  562 mit (      ceade ,       fcda )
+     0.633 :: iducp-Test  563 mit (      ceadf ,        ffb )
+     0.600 :: iducp-Test  564 mit (      cebdc ,         fb )
+     0.567 :: iducp-Test  565 mit (      cebdc ,         bf )
+     0.750 :: iducp-Test  566 mit (      cebde ,       fcdb )
+     0.633 :: iducp-Test  567 mit (      cebde ,        fda )
+     0.717 :: iducp-Test  568 mit (      cebdf ,       feda )
+     0.717 :: iducp-Test  569 mit (      cebdf ,       fead )
+     0.717 :: iducp-Test  570 mit (      cebdf ,       fdea )
+     0.567 :: iducp-Test  571 mit (      cecac ,         bf )
+     0.550 :: iducp-Test  572 mit (      cecad ,         af )
+     0.550 :: iducp-Test  573 mit (      cedac ,         af )
+     0.650 :: iducp-Test  574 mit (      cedad ,        bdf )
+     0.600 :: iducp-Test  575 mit (      cedad ,        dbf )
+     0.550 :: iducp-Test  576 mit (      cedbd ,         af )
+     4.916 :: iducp-Test  577 mit (      dacdb ,         ce )
+     0.633 :: iducp-Test  578 mit (      dacde ,        fdb )
+     0.617 :: iducp-Test  579 mit (      dacde ,        fac )
+     0.733 :: iducp-Test  580 mit (      dacdf ,       feac )
+     0.733 :: iducp-Test  581 mit (      dacdf ,       febd )
+     0.550 :: iducp-Test  582 mit (      dadae ,         fc )
+     0.583 :: iducp-Test  583 mit (      dadaf ,        fec )
+     0.717 :: iducp-Test  584 mit (      dadaf ,       faea )
+     4.500 :: iducp-Test  585 mit (      dadcd ,         fb )
+     4.550 :: iducp-Test  586 mit (      dadcd ,         bf )
+     0.633 :: iducp-Test  587 mit (      dadce ,        fdb )
+     0.650 :: iducp-Test  588 mit (      dadce ,        fca )
+     0.733 :: iducp-Test  589 mit (      dadcf ,       fedb )
+     0.717 :: iducp-Test  590 mit (      dadcf ,       feac )
+     0.700 :: iducp-Test  591 mit (      dadcf ,       feca )
+     0.733 :: iducp-Test  592 mit (      dadcf ,       fdeb )
+     0.567 :: iducp-Test  593 mit (      dadea ,         fc )
+     0.567 :: iducp-Test  594 mit (      dadea ,         cf )
+     0.633 :: iducp-Test  595 mit (      dadec ,        fdb )
+     0.633 :: iducp-Test  596 mit (      dadec ,        fbd )
+     0.617 :: iducp-Test  597 mit (      dadef ,        ffa )
+     0.583 :: iducp-Test  598 mit (      daead ,         fc )
+     0.550 :: iducp-Test  599 mit (      daead ,         cf )
+     0.733 :: iducp-Test  600 mit (      daeae ,       fada )
+     0.633 :: iducp-Test  601 mit (      daeae ,        fdc )
+     0.717 :: iducp-Test  602 mit (      daeaf ,       fedc )
+     0.700 :: iducp-Test  603 mit (      daeaf ,       fecd )
+     0.733 :: iducp-Test  604 mit (      daeaf ,       fdec )
+     0.667 :: iducp-Test  605 mit (      daecd ,        fdb )
+     0.667 :: iducp-Test  606 mit (      daecd ,        fca )
+     0.600 :: iducp-Test  607 mit (      daece ,        feb )
+     0.717 :: iducp-Test  608 mit (      daece ,       fdac )
+     0.750 :: iducp-Test  609 mit (      daece ,       fdca )
+     0.733 :: iducp-Test  610 mit (      daece ,       fcda )
+     0.617 :: iducp-Test  611 mit (      daecf ,        ffb )
+     0.583 :: iducp-Test  612 mit (      daeda ,         fc )
+     0.550 :: iducp-Test  613 mit (      daeda ,         cf )
+     0.667 :: iducp-Test  614 mit (      daedc ,        fdb )
+     0.633 :: iducp-Test  615 mit (      daedc ,        fbd )
+     0.617 :: iducp-Test  616 mit (      daede ,        fea )
+     0.617 :: iducp-Test  617 mit (      daedf ,        ffa )
+     0.533 :: iducp-Test  618 mit (      dbdce ,         fa )
+     0.600 :: iducp-Test  619 mit (      dbdcf ,        fea )
+     0.717 :: iducp-Test  620 mit (      dbdcf ,       fdad )
+     0.550 :: iducp-Test  621 mit (      dbdec ,         fa )
+     0.617 :: iducp-Test  622 mit (      dbdef ,        ffb )
+     0.550 :: iducp-Test  623 mit (      dbedc ,         fa )
+     0.633 :: iducp-Test  624 mit (      dbede ,        feb )
+     0.717 :: iducp-Test  625 mit (      dbede ,       fdac )
+     0.717 :: iducp-Test  626 mit (      dbede ,       fdca )
+     0.700 :: iducp-Test  627 mit (      dbede ,       fcda )
+     0.633 :: iducp-Test  628 mit (      dbedf ,        ffb )
+     0.650 :: iducp-Test  629 mit (      dcade ,        fdb )
+     0.633 :: iducp-Test  630 mit (      dcade ,        fbd )
+     0.550 :: iducp-Test  631 mit (      dcaec ,         fa )
+     0.650 :: iducp-Test  632 mit (      dcaed ,        fdb )
+     0.633 :: iducp-Test  633 mit (      dcaed ,        fca )
+     0.617 :: iducp-Test  634 mit (      dcaef ,        ffb )
+     4.500 :: iducp-Test  635 mit (      dcdad ,         fb )
+     4.516 :: iducp-Test  636 mit (      dcdad ,         bf )
+     0.633 :: iducp-Test  637 mit (      dcdae ,        fdb )
+     0.633 :: iducp-Test  638 mit (      dcdae ,        fbd )
+     0.650 :: iducp-Test  639 mit (      dcdae ,        fca )
+     0.717 :: iducp-Test  640 mit (      dcdaf ,       fedb )
+     0.733 :: iducp-Test  641 mit (      dcdaf ,       feac )
+     0.717 :: iducp-Test  642 mit (      dcdaf ,       feca )
+     0.700 :: iducp-Test  643 mit (      dcdaf ,       fdeb )
+     0.567 :: iducp-Test  644 mit (      dcdbe ,         fa )
+     0.617 :: iducp-Test  645 mit (      dcdbf ,        fea )
+     0.633 :: iducp-Test  646 mit (      dcdea ,        bdf )
+     0.617 :: iducp-Test  647 mit (      dcdea ,        acf )
+     0.550 :: iducp-Test  648 mit (      dceac ,         af )
+     0.550 :: iducp-Test  649 mit (      dcebd ,         af )
+     0.633 :: iducp-Test  650 mit (      dceda ,        bdf )
+     0.633 :: iducp-Test  651 mit (      dceda ,        acf )
+     0.650 :: iducp-Test  652 mit (      deacd ,        bdf )
+     0.633 :: iducp-Test  653 mit (      deacd ,        acf )
+     0.567 :: iducp-Test  654 mit (      deada ,         cf )
+     0.650 :: iducp-Test  655 mit (      deadc ,        bdf )
+     0.633 :: iducp-Test  656 mit (      deadc ,        acf )
+     0.583 :: iducp-Test  657 mit (      debdc ,         af )
+     0.567 :: iducp-Test  658 mit (      decac ,         af )
+     0.667 :: iducp-Test  659 mit (      decad ,        bdf )
+     0.633 :: iducp-Test  660 mit (      decad ,        acf )
+     0.633 :: iducp-Test  661 mit (      decda ,        bdf )
+     0.667 :: iducp-Test  662 mit (      decda ,        acf )
+     0.667 :: iducp-Test  663 mit (      eacdb ,        bbf )
+     0.833 :: iducp-Test  664 mit (      eacdb ,      bdcae )
+     0.733 :: iducp-Test  665 mit (      eacdb ,       adae )
+     0.650 :: iducp-Test  666 mit (      eacdb ,        cde )
+     0.550 :: iducp-Test  667 mit (      eadad ,         cf )
+     0.650 :: iducp-Test  668 mit (      eadcd ,        bdf )
+     0.667 :: iducp-Test  669 mit (      eadcd ,        dbf )
+     0.650 :: iducp-Test  670 mit (      eadcd ,        acf )
+     0.800 :: iducp-Test  671 mit (      eadea ,      bdcaf )
+     0.700 :: iducp-Test  672 mit (      eadea ,       adaf )
+     0.633 :: iducp-Test  673 mit (      eadea ,        cdf )
+     0.533 :: iducp-Test  674 mit (      eadeb ,         df )
+     0.550 :: iducp-Test  675 mit (      eaeac ,         df )
+     0.817 :: iducp-Test  676 mit (      eaead ,      bdcaf )
+     0.767 :: iducp-Test  677 mit (      eaead ,       adaf )
+     0.633 :: iducp-Test  678 mit (      eaead ,        cdf )
+     0.550 :: iducp-Test  679 mit (      eaeca ,         df )
+     0.817 :: iducp-Test  680 mit (      eaeda ,      bdcaf )
+     0.717 :: iducp-Test  681 mit (      eaeda ,       adaf )
+     0.650 :: iducp-Test  682 mit (      eaeda ,        cdf )
+     0.550 :: iducp-Test  683 mit (      eaedb ,         df )
+     0.650 :: iducp-Test  684 mit (      ebdca ,        bbf )
+     0.567 :: iducp-Test  685 mit (    

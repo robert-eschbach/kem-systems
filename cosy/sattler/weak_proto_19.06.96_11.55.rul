@@ -1,0 +1,84 @@
+
+R0 : 
+   1:      aacd --> *            2:        Aa --> *         
+   3:        aA --> *            4:        bB --> *         
+   5:        Bb --> *            6:      bbbb --> *         
+   7:      bbAA --> c            8:        BB --> d         
+
+     0.433 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:      acda --> *         
+
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.017 :: Test 2.4.8.1 mit Buchstabe A
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.017 :: Test 2.4.8.1 mit Buchstabe B
+
+
+verbrauchte CPU-Zeit :      0.517
+Anzahl der Daten     : 6  7  20000  2000  7  1  2000  16  25  
+
+     0.033 :: Test 2.4.9 mit a-Invers=acd
+     0.033 :: Test 2.4.9 mit c-Invers=daa
+     0.017 :: Test 2.4.9 mit A-Invers=a
+
+   1:       acd --> A         
+
+     0.017 :: Test 2.4.9 mit b-Invers=B
+     0.033 :: Test 2.4.9 mit d-Invers=aac
+     0.000 :: Test 2.4.9 mit B-Invers=b
+
+   1:       bbb --> B         
+
+
+
+verbrauchte CPU-Zeit :      0.650
+Anzahl der Daten     : 6  7  20000  2000  21  3  2000  18  28  
+
+
+R1 : 
+   1:       acd --> A            2:       bbb --> B         
+   3:        Aa --> *            4:        aA --> *         
+   5:        bB --> *            6:        Bb --> *         
+   7:      bbAA --> c            8:        BB --> d         
+
+     0.083 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:      cdaa --> *         
+
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.000 :: Test 2.4.8.1 mit Buchstabe A
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe d
+     0.017 :: Test 2.4.8.1 mit Buchstabe B
+
+
+verbrauchte CPU-Zeit :      0.783
+Anzahl der Daten     : 6  7  20000  2000  21  3  2000  18  28  
+
+     0.000 :: Test 2.4.9 mit a-Invers=A
+     0.017 :: Test 2.4.9 mit c-Invers=daa
+     0.017 :: Test 2.4.9 mit A-Invers=a
+
+   1:       cda --> A         
+
+     0.000 :: Test 2.4.9 mit b-Invers=B
+     0.033 :: Test 2.4.9 mit d-Invers=aac
+     0.000 :: Test 2.4.9 mit B-Invers=b
+
+
+verbrauchte CPU-Zeit :      0.850
+Anzahl der Daten     : 6  7  20000  2000  21  3  2000  18  28  
+
+
+R2 : 
+   1:       cda --> A            2:       acd --> A         
+   3:       bbb --> B            4:        Aa --> *         
+   5:        aA --> *            6:        bB --> *         
+   7:        Bb --> *            8:      bbAA --> c         
+   9:        BB --> d         
+
+     0.033 :: CPU-Zeit fuer Vorlauf

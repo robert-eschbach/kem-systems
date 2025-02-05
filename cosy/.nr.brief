@@ -1,0 +1,15 @@
+
+
+                   *          NEW_RULES         *
+
+
+                   The input of a new set of rules can  be  entered
+                   from both terminal and file.
+
+                   COMMANDS :  NR:<integer>       (== NR:<integer>\CR)
+
+                               NR:<integer>\CR    (reads <integer>
+                                                   'current_rules')
+
+                               NR:<integer>\RT    (reads <integer>
+                                                   'rules_to_reduce')

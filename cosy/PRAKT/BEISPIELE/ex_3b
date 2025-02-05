@@ -1,0 +1,32 @@
+# Die Darstellungen aus Beispiel 3a und 3b sind isomorph !
+# im Gegensatz zu der Darstellung aus Beispiel 3a erlaubt diese
+# Darstellung hier eine aequivalente endl. vollst. Darstellung;
+
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           1;
+
+np:sp;
+zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA9876543210-;
+
+xx:lr;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:       500; mp:      2000; 
+
+nr:         2\cr
+bab\
+aba;
+ba\
+c;
+

@@ -1,0 +1,2699 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Rr --> <eps>
+             2:  rR --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TTrtRR --> <eps>
+             8:  RRsrSS --> <eps>
+             9:  SStsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Rr --> <eps>
+             2:  rR --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TTrtRR --> <eps>
+             8:  RRsrSS --> <eps>
+             9:  SStsTT --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many rules !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Rr --> <eps>
+             2:  rR --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TTr --> rrT
+             8:  srS --> rrs
+             9:  tsT --> sst
+            10:  rrTR --> TT
+            11:  trrT --> Tr
+            12:  rrss --> sr
+            13:  sstt --> ts
+            14:  RTT --> rTR
+            15:  rrTrTR --> TTTT
+            16:  Trt --> trr
+            17:  trrrrT --> TrTr
+            18:  Rsr --> rss
+            19:  rrTrss --> TTsr
+            20:  rrsrrs --> srrS
+            21:  Srr --> rSS
+            22:  Sts --> stt
+            23:  sstsst --> tssT
+            24:  srtt --> rrts
+            25:  srstt --> rrsts
+            26:  Tss --> sTT
+            27:  tsrr --> ssrt
+            28:  RTrrT --> rTRTr
+            29:  rrTrTrTR --> TTTTTT
+            30:  Trsst --> trrsT
+            31:  tstrr --> sstrt
+            32:  trrtrr --> Trrt
+            33:  trrrrrrT --> TrTrTr
+            34:  trrrrtrr --> TrTrrt
+            35:  rrTrTrss --> TTTTsr
+            36:  rrTrsrrs --> TTsrrS
+            37:  srrSS --> rrsrr
+            38:  rrsrrrrs --> srrSrS
+            39:  rrsrrts --> srrtt
+            40:  tssTT --> sstss
+            41:  sstsssst --> tssTsT
+            42:  tssTrrT --> sstssTr
+            43:  srtsst --> rrtssT
+            44:  srstsst --> rrstssT
+            45:  tssTrrrrT --> sstssTrTr
+            46:  rrsrrrrts --> srrSrtt
+            47:  Tsrrs --> srrTS
+            48:  trrsTT --> Trss
+            49:  RTsTT --> rTRss
+            50:  trrrrsTT --> TrTrss
+            51:  ssrtR --> tsr
+            52:  ssrtrTR --> tsrTT
+            53:  ssrtss --> tssr
+            54:  ssrtrss --> tsrsr
+            55:  sstssrt --> tssrr
+            56:  ssrtrTrTR --> tsrTTTT
+            57:  ssrtrTrss --> tsrTTsr
+            58:  ssrtrsrrs --> tsrsrrS
+            59:  sstssssrt --> tssTsrr
+            60:  srtssrt --> rrtssrr
+            61:  srstssrt --> rrstssrr
+            62:  TRt --> RRT
+            63:  RTrrrrT --> rTRTrTr
+            64:  RTrrtrr --> rTRTrrt
+            65:  RTrrsTT --> rTRTrss
+            66:  rrTrTrTrTR --> TTTTTTTT
+            67:  rrTrTrTrss --> TTTTTTsr
+            68:  ssrtrTrTrTR --> tsrTTTTTT
+            69:  ttr --> rtR
+            70:  Strrs --> srtRS
+            71:  Strrts --> srtRtt
+            72:  Trsssst --> trrsTsT
+            73:  trrsTrrT --> TrssTr
+            74:  trrsTrrrrT --> TrssTrTr
+            75:  rrtrrsT --> TTsrt
+            76:  Trssssrt --> trrsTsrr
+            77:  sstrtR --> tstr
+            78:  sstrtrTR --> tstrTT
+            79:  sstrtss --> tstsr
+            80:  sstrtrss --> tstrsr
+            81:  sstrtrTrTR --> tstrTTTT
+            82:  sstrtrTrss --> tstrTTsr
+            83:  sstrssrts --> tsssrtS
+            84:  sstrtrsrrs --> tstrsrrS
+            85:  sstrtrTrTrTR --> tstrTTTTTT
+            86:  TrrtR --> trrtr
+            87:  TrrtrTR --> trrtrTT
+            88:  Trrtss --> trrtsr
+            89:  Trrtrss --> trrtrsr
+            90:  TrrtrTrTR --> trrtrTTTT
+            91:  TrrtrTrss --> trrtrTTsr
+            92:  Trrtrsrrs --> trrtrsrrS
+            93:  tssTrrtrr --> sstssTrrt
+            94:  TrrtrTrTrTR --> trrtrTTTTTT
+            95:  trrsTrrtrr --> TrssTrrt
+            96:  trrrrrrrrT --> TrTrTrTr
+            97:  trrrrrrtrr --> TrTrTrrt
+            98:  tssTrrrrrrT --> sstssTrTrTr
+            99:  trrrrrrsTT --> TrTrTrss
+           100:  trrsTrrrrrrT --> TrssTrTrTr
+           101:  tssTrrrrtrr --> sstssTrTrrt
+           102:  trrsTrrrrtrr --> TrssTrTrrt
+           103:  ssR --> RRs
+           104:  ssrTR --> RRsTT
+           105:  ssrss --> RRssr
+           106:  RRssrrts --> tssrrS
+           107:  ssrTrTR --> RRsTTTT
+           108:  rrTrTrsrrs --> TTTTsrrS
+           109:  rssrTrTrss --> RsTTTTsr
+           110:  rSSTrTrss --> STTTTsr
+           111:  rSSrTrTrss --> SrTTTTsr
+           112:  ssrtrTrTrss --> tsrTTTTsr
+           113:  rrtrrrrsT --> TTTTsrt
+           114:  sstrtrTrTrss --> tstrTTTTsr
+           115:  TrrtrTrTrss --> trrtrTTTTsr
+           116:  rrTrsrrrrs --> TTsrrSrS
+           117:  rssrTrsrrs --> RsTTsrrS
+           118:  rSSTrsrrs --> STTsrrS
+           119:  rSSrTrsrrs --> SrTTsrrS
+           120:  rrTrsrrrrts --> TTsrrSrtt
+           121:  ssrtrTrsrrs --> tsrTTsrrS
+           122:  sstrtrTrsrrs --> tstrTTsrrS
+           123:  TrrtrTrsrrs --> trrtrTTsrrS
+           124:  ssrTrss --> RRsTTsr
+           125:  srrSrSS --> rrsrrrr
+           126:  trrsrr --> ssrtSS
+           127:  Trssrt --> ssrtSS
+           128:  ssrtSStS --> Trsrrt
+           129:  rrsrrrrrrs --> srrSrSrS
+           130:  rssrsrrrrs --> RssrrSrS
+           131:  rSSrsrrrrs --> SrsrrSrS
+           132:  rrsrrrrrrts --> srrSrSrtt
+           133:  RRssrrtrrs --> tssrrSrS
+           134:  ssrtrsrrrrs --> tsrsrrSrS
+           135:  sstrssrtrrs --> tsssrtSrS
+           136:  sstrtrsrrrrs --> tstrsrrSrS
+           137:  Trrtrsrrrrs --> trrtrsrrSrS
+           138:  rrsrrtrrs --> srrrtRS
+           139:  rssrsrrts --> Rssrrtt
+           140:  rSSrsrrts --> Srsrrtt
+           141:  rrsrrtrrts --> srrrtRtt
+           142:  ssrtrsrrts --> tsrsrrtt
+           143:  sstrtrsrrts --> tstrsrrtt
+           144:  Trrtrsrrts --> trrtrsrrtt
+           145:  Trsrrtstt --> ssrtSSttt
+           146:  ssrsrrs --> RRssrrS
+           147:  SSR --> RSr
+           148:  SSTR --> RSTT
+           149:  SSrTR --> RSrTT
+           150:  SSrss --> RSrsr
+           151:  SSTrTR --> RSTTTT
+           152:  SSrTrTR --> RSrTTTT
+           153:  SSTrss --> RSTTsr
+           154:  SSrTrss --> RSrTTsr
+           155:  SSrsrrs --> RSrsrrS
+           156:  ttS --> SSt
+           157:  ttstt --> SStts
+           158:  tssrrT --> sstssr
+           159:  tssTsTT --> sstssss
+           160:  sstRRssrt --> tssrrsT
+           161:  sstsssssst --> tssTsTsT
+           162:  tssTsTrrT --> sstssssTr
+           163:  srtsssst --> rrtssTsT
+           164:  srstsssst --> rrstssTsT
+           165:  tssTsTrrrrT --> sstssssTrTr
+           166:  sttstsssst --> SttssTsT
+           167:  sTTstsssst --> TstssTsT
+           168:  sstssssssrt --> tssTsTsrr
+           169:  tssTsTrrtrr --> sstssssTrrt
+           170:  tssTsTrrrrrrT --> sstssssTrTrTr
+           171:  tssTsTrrrrtrr --> sstssssTrTrrt
+           172:  srrttstsssst --> rrsrrttssTsT
+           173:  tssTrrsTT --> sstssTrss
+           174:  srtssssrt --> rrtssTsrr
+           175:  srstssssrt --> rrstssTsrr
+           176:  tssTrrrrsTT --> sstssTrTrss
+           177:  ttstsst --> SSttssT
+           178:  rrTrsrrtts --> srrttttt
+           179:  rrsrrrrtrrs --> srrrSStRS
+           180:  rssrsrrrrts --> RssrrSrtt
+           181:  rSSrsrrrrts --> SrsrrSrtt
+           182:  rrsrrrrtrrts --> srrrSStRtt
+           183:  RRssrrtrrts --> tssrrSrtt
+           184:  ssrtrsrrrrts --> tsrsrrSrtt
+           185:  sstrssrtrrts --> tsssrtSrtt
+           186:  sstrtrsrrrrts --> tstrsrrSrtt
+           187:  Trrtrsrrrrts --> trrtrsrrSrtt
+           188:  srrSrttstsssst --> rrsrrrrttssTsT
+           189:  TTS --> STs
+           190:  srrTSS --> Tsrr
+           191:  Tsrrrrs --> srrTSrS
+           192:  Tsrrrrts --> srrTSrtt
+           193:  trrrrrrsrrTS --> TrTrTrsrrs
+           194:  tssTrrsrrTS --> sstssTrsrrs
+           195:  tssTrrrrsrrTS --> sstssTrTrsrrs
+           196:  ssrtSST --> Trssr
+           197:  trrsTsTT --> Trssss
+           198:  trrsTrrsTT --> TrssTrss
+           199:  tssTsTrrsTT --> sstssssTrss
+           200:  TTstt --> STsts
+           201:  RTsrrT --> rTRssr
+           202:  RTsTrrT --> rTRssTr
+           203:  RTsTsTT --> rTRssss
+           204:  RTsTsrrTS --> rTRsssrrs
+           205:  trrrrsTrrT --> TrTrssTr
+           206:  trrrrsrr --> ssrtSSSS
+           207:  ssrtSSSST --> TrTrssr
+           208:  trrrrsTsTT --> TrTrssss
+           209:  trrsTrrrrsTT --> TrssTrTrss
+           210:  tssTsTrrrrsTT --> sstssssTrTrss
+           211:  trrrrsTsrrTS --> TrTrsssrrs
+           212:  TTstsst --> STstssT
+           213:  Tsrrt --> srrtS
+           214:  rrTrsrrts --> srrtSSt
+           215:  rrTrTrsrrts --> srrtSSSSt
+           216:  rssrTrsrrts --> RssrrtSSt
+           217:  rSSTrsrrts --> rrtSSt
+           218:  rSSrTrsrrts --> SrsrrtSSt
+           219:  ssrtrTrsrrts --> tsrsrrtSSt
+           220:  sstrtrTrsrrts --> tstrsrrtSSt
+           221:  TrrtrTrsrrts --> trrtrsrrtSSt
+           222:  srrtR --> rrtsr
+           223:  srsrtR --> rrstsr
+           224:  sTTsrtR --> Tstsr
+           225:  TTsrrrtR --> srrtSStr
+           226:  rrTrsrrtrrs --> srrtSStrS
+           227:  rrTrsrrtrrts --> srrtSStrtt
+           228:  srrtrTR --> rrtsrTT
+           229:  srsrtrTR --> rrstsrTT
+           230:  sTTsrtrTR --> TstsrTT
+           231:  TTsrrrtrTR --> srrtSStrTT
+           232:  srrtss --> rrtssr
+           233:  sstrrrtssr --> tssrrtst
+           234:  srsrtss --> rrstssr
+           235:  srrrtsstR --> rrsrrrtss
+           236:  srrrtsstrTR --> rrrrstssr
+           237:  rrtsssTT --> Sttssr
+           238:  TTsrrrtss --> srrtrtR
+           239:  tssrrrSS --> RRsssrrt
+           240:  srrrtsstss --> rrsrrttssr
+           241:  tssrTT --> RRtssr
+           242:  rrtssrsTsT --> ttRRssrt
+           243:  tssrTrrT --> RRtssrTr
+           244:  rrtssrT --> tssrt
+           245:  tssrTrrrrT --> RRtssrTrTr
+           246:  rrsrrrrttssr --> srrrttstss
+           247:  srrtrss --> rrtsrsr
+           248:  srsrtrss --> rrstsrsr
+           249:  sTTsrtrss --> Tstsrsr
+           250:  TTsrrrtrss --> srrtSStrsr
+           251:  srrrtsstrss --> rrsrrrtsssr
+           252:  tssrrrrT --> sstssrTr
+           253:  tssrrrrrrT --> sstssrTrTr
+           254:  sttstssrt --> Sttssrr
+           255:  rrtssrrr --> tssrrt
+           256:  sTTstssrt --> Tstssrr
+           257:  sstRRssrrt --> tssrrsrr
+           258:  tssrrrrtrr --> sstssrTrrt
+           259:  tssrrrrrrrrT --> sstssrTrTrTr
+           260:  tssrrrrrrtrr --> sstssrTrTrrt
+           261:  srrttstssrt --> rrsrrttssrr
+           262:  sstRRtssr --> tsssrTT
+           263:  srrSrttstssrt --> srrrttstssr
+           264:  tssrrrrsTT --> sstRRsTTsr
+           265:  tssrrrrrrsTT --> sstssrTrTrss
+           266:  rrtssrsrr --> ttssrrt
+           267:  srrtrTrTR --> rrtsrTTTT
+           268:  srsrtrTrTR --> rrstsrTTTT
+           269:  sTTsrtrTrTR --> TstsrTTTT
+           270:  TTsrrrtrTrTR --> srrtSStrTTTT
+           271:  srrrtsstrTrTR --> rrsrsrsstss
+           272:  srrtrTrss --> rrtsrTTsr
+           273:  srsrtrTrss --> rrstsrTTsr
+           274:  sTTsrtrTrss --> TstsrTTsr
+           275:  ssrtrtrrsT --> tsrTTsrt
+           276:  TTsrrrtrTrss --> srrtSStrTTsr
+           277:  srrrtsstrTrss --> rrrrstssrsr
+           278:  srrtrsrrs --> rrtsrsrrS
+           279:  srsrtrsrrs --> rrstsrsrrS
+           280:  sTTsrtrsrrs --> TstsrsrrS
+           281:  TTsrrrtrsrrs --> srrtSStrsrrS
+           282:  srrrtsstrsrrs --> rrsrrrtsssrrS
+           283:  tssTsrrT --> sstssssr
+           284:  sstRRsRssrt --> tsssrrTST
+           285:  tssTsrrrrT --> sstssssrTr
+           286:  tssTsrrrrrrT --> sstssssrTrTr
+           287:  sttstssssrt --> SttssTsrr
+           288:  sstsssrrts --> tsssrrtS
+           289:  sTTstssssrt --> TstssTsrr
+           290:  sstRRsRssrrt --> tsssrrTrSS
+           291:  tssTsrrrrtrr --> sstssssrTrrt
+           292:  tssTsrrrrrrrrT --> sstssssrTrTrTr
+           293:  tssTsrrrrrrtrr --> sstssssrTrTrrt
+           294:  srrttstssssrt --> rrsrrttssTsrr
+           295:  sstRRsRtssr --> tsssrrTTT
+           296:  srrSrttstssssrt --> rrsrrrrttssTsrr
+           297:  tsssrrTSrSTT --> sstRRsRsTTsr
+           298:  tssTsrrrrrrsTT --> sstssssrTrTrss
+           299:  rrtssrsTsrr --> ttRRssrrt
+           300:  srrrtssr --> rrtssrrt
+           301:  tssrrtrtrr --> srtssrTrrt
+           302:  tssrrtrrrrrT --> srtssrTrTrTr
+           303:  tssrrtrrrtrr --> srtssrTrTrrt
+           304:  tssrrtrrrsTT --> srtssrTrTrss
+           305:  srstRRssrt --> rrstssrrsT
+           306:  rrtssrrtr --> rrstssrrt
+           307:  srstRRssrrt --> rrstssrrsrr
+           308:  srstRRtssr --> rrstsssrTT
+           309:  tRRT --> Rt
+           310:  TRsst --> RRTsT
+           311:  tsRRT --> sstRt
+           312:  RTRRT --> rTRRt
+           313:  ssrtST --> RRTsrr
+           314:  TRssrt --> RRTsrr
+           315:  tssTRRT --> sstRRst
+           316:  trrsTRRT --> TRst
+           317:  RTsTRRT --> rTRRRst
+           318:  trrrrsTRRT --> TrTRst
+           319:  RTrrrrrrT --> rTRTrTrTr
+           320:  RTrrrrtrr --> rTRTrTrrt
+           321:  RTrrrrsTT --> rTRTrTrss
+           322:  RTrrrrsrrTS --> rTRTrTrsrrs
+           323:  RTrrsrrT --> rTRTrssr
+           324:  RTrrsTrrT --> rTRTrssTr
+           325:  RTrrsTsTT --> rTRTrssss
+           326:  rTRRRTsrr --> RTsrrST
+           327:  RTrrsTsrrTS --> rTRTrsssrrs
+           328:  RTrrsTRRT --> rTRTRst
+           329:  rrTrTrTrTrTR --> TTTTTTTTTT
+           330:  rrTrTrTrTrss --> TTTTTTTTsr
+           331:  rssrTrTrTrTR --> RsTTTTTTTT
+           332:  rSSTrTrTrTR --> STTTTTTTT
+           333:  rSSrTrTrTrTR --> SrTTTTTTTT
+           334:  ssrtrTrTrTrTR --> tsrTTTTTTTT
+           335:  sstrtrTrTrTrTR --> tstrTTTTTTTT
+           336:  TrrtrTrTrTrTR --> trrtrTTTTTTTT
+           337:  rrTrTrTrsrrs --> TTTTTTsrrS
+           338:  rssrTrTrTrss --> RsTTTTTTsr
+           339:  rSSTrTrTrss --> STTTTTTsr
+           340:  rSSrTrTrTrss --> SrTTTTTTsr
+           341:  rrTrTrTrsrrts --> srrtSSSSSSt
+           342:  ssrtrTrTrTrss --> tsrTTTTTTsr
+           343:  rrtrrrrrrsT --> TTTTTTsrt
+           344:  sstrtrTrTrTrss --> tstrTTTTTTsr
+           345:  TrrtrTrTrTrss --> trrtrTTTTTTsr
+           346:  ssrTrTrTR --> RRsTTTTTT
+           347:  SSTrTrTR --> RSTTTTTT
+           348:  SSrTrTrTR --> RSrTTTTTT
+           349:  srrtrTrTrTR --> rrtsrTTTTTT
+           350:  srsrtrTrTrTR --> rrstsrTTTTTT
+           351:  sTTsrtrTrTrTR --> TstsrTTTTTT
+           352:  TTsrrrtrTrTrTR --> srrtSStrTTTTTT
+           353:  srrrtsstrTrTrTR --> rrsrsrsssstss
+           354:  rtRR --> tt
+           355:  rrtssrrsT --> sttssrt
+           356:  rrtssrrsrr --> sttssrrt
+           357:  rrtsssrTT --> stttssr
+           358:  tssrrtrsTT --> stsssr
+           359:  ttsr --> rtss
+           360:  rrtssTR --> Srtss
+           361:  rrtssTrTR --> Srsstss
+           362:  rrsrrrrrtss --> srrrttstR
+           363:  rrtssTrss --> Srtsssr
+           364:  rrtssTrTrTR --> Srsssstss
+           365:  rrtssTrTrss --> Srsstsssr
+           366:  rrtssTrsrrs --> SrtsssrrS
+           367:  rrtssTrTrTrTR --> Srsssssstss
+           368:  tssrtS --> rssrts
+           369:  srtrtR --> rrtstr
+           370:  srstrtR --> rrststr
+           371:  rrtssrt --> rrrtssr
+           372:  rrstssrrtr --> srtssrrt
+           373:  srtRSS --> Strr
+           374:  Strrrrs --> srtRSrS
+           375:  Strrrrts --> srtRSrtt
+           376:  srtRSTT --> STrss
+           377:  STrrts --> rrtsRS
+           378:  STrrtts --> rrtsRtt
+           379:  srtRttstsssst --> StrrttssTsT
+           380:  Strrrtss --> rrtssstR
+           381:  rrtssstrTR --> Strsrtss
+           382:  Strrttssr --> rrtssstss
+           383:  srtRttstssrt --> rrtssstssr
+           384:  rrtssstrTrTR --> Strsrsstss
+           385:  rrtssstrTrss --> Strsrtsssr
+           386:  srtRttstssssrt --> StrrttssTsrr
+           387:  rrtssstrTrTrTR --> Strsrsssstss
+           388:  Trsssssst --> trrsTsTsT
+           389:  trrsTsTrrT --> TrssssTr
+           390:  trrsTsTrrrrT --> TrssssTrTr
+           391:  Trssssssrt --> trrsTsTsrr
+           392:  trrsTsTrrtrr --> TrssssTrrt
+           393:  trrsTsTrrrrrrT --> TrssssTrTrTr
+           394:  trrsTsTrrrrtrr --> TrssssTrTrrt
+           395:  sstRRRRssrt --> tssrrsTsT
+           396:  trrsTsTrrsTT --> TrssssTrss
+           397:  TRRRssrt --> ssrTST
+           398:  rTRRRRRssrt --> rssrTSTsT
+           399:  trrsTsTrrrrsTT --> TrssssTrTrss
+           400:  ssrtSSSTsT --> TrssrTST
+           401:  RTsrrSTsT --> rTRssrTST
+           402:  tssTrrsTrrT --> sstssTrssTr
+           403:  trrsTrrsTrrT --> TrssTrssTr
+           404:  tssTsTrrsTrrT --> sstssssTrssTr
+           405:  trrsTrrsrrTS --> TrssTrsrrs
+           406:  tssrrrrsTrrT --> sstRRsTTsrTr
+           407:  tsssrrTSrSTrrT --> sstRRsRsTTsrTr
+           408:  tssrrtrsTrrT --> stsssrTr
+           409:  srtRSTrrT --> STrssTr
+           410:  trrsTsTrrsTrrT --> TrssssTrssTr
+           411:  trrrrsTrrrrT --> TrTrssTrTr
+           412:  tssTrrsTrrrrT --> sstssTrssTrTr
+           413:  trrsTrrsTrrrrT --> TrssTrssTrTr
+           414:  tssTsTrrsTrrrrT --> sstssssTrssTrTr
+           415:  trrsTrrrrsrrTS --> TrssTrTrsrrs
+           416:  tssrrrrsTrrrrT --> sstRRsTTsrTrTr
+           417:  tsssrrTSrSTrrrrT --> sstRRsRsTTsrTrTr
+           418:  tssrrtrsTrrrrT --> stsssrTrTr
+           419:  RRTrrsTrrrrT --> TRTrssTrTr
+           420:  srtRSTrrrrT --> STrssTrTr
+           421:  trrsTsTrrsTrrrrT --> TrssssTrssTrTr
+           422:  srrtSST --> TTsrr
+           423:  rrtrrstrr --> TTsrtrt
+           424:  rssrtrrsT --> RsTTsrt
+           425:  STTsrt --> rrtRST
+           426:  rSSrtrrsT --> SrTTsrt
+           427:  TTsrtss --> rrtsrTT
+           428:  srrtsrTT --> Tstssr
+           429:  sstrtrtrrsT --> tstrTTsrt
+           430:  TrrtrtrrsT --> trrtrTTsrt
+           431:  TTsrssrts --> srrtrTS
+           432:  rrtrrsRRT --> TTsrtRt
+           433:  trrsTsrrT --> Trssssr
+           434:  TRsRssrt --> ssrtrTST
+           435:  trrsTsrrrrT --> TrssssrTr
+           436:  trrsTsrrrrrrT --> TrssssrTrTr
+           437:  Trsssrrts --> ssrtrtS
+           438:  TRsRssrrt --> ssrtrTrSS
+           439:  trrsTsrrrrtrr --> TrssssrTrrt
+           440:  trrsTsrrrrrrrrT --> TrssssrTrTrTr
+           441:  trrsTsrrrrrrtrr --> TrssssrTrTrrt
+           442:  TRsRtssr --> ssrtrTTT
+           443:  sstRRRRssrrt --> tssrrsTsrr
+           444:  ssrtrTSrSTT --> TRsRsTTsr
+           445:  TRRRssrrt --> ssrTrSS
+           446:  rTRRRRRssrrt --> rssrTSTsrr
+           447:  trrsTsrrrrrrsTT --> TrssssrTrTrss
+           448:  ssrtSSSTsrr --> TrssrTrSS
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1667 |          6 |      501 |    17.432 |     4.163 |     8.358 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Rr --> <eps>
+             2:  rR --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TTrtRR --> <eps>
+             8:  RRsrSS --> <eps>
+             9:  SStsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  Rr --> <eps>
+             2:  rR --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TTrtRR --> <eps>
+             8:  RRsrSS --> <eps>
+             9:  SStsTT --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  Rr --> <eps>
+             2:  rR --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TTr --> rrT
+             8:  srS --> rrs
+             9:  tsT --> sst
+            10:  rrTR --> TT
+            11:  trrT --> Tr
+            12:  rrss --> sr
+            13:  sstt --> ts
+            14:  RTT --> rTR
+            15:  rrTrTR --> TTTT
+            16:  Trt --> trr
+            17:  trrrrT --> TrTr
+            18:  Rsr --> rss
+            19:  rrTrss --> TTsr
+            20:  rrsrrs --> srrS
+            21:  Srr --> rSS
+            22:  Sts --> stt
+            23:  sstsst --> tssT
+            24:  srtt --> rrts
+            25:  srstt --> rrsts
+            26:  Tss --> sTT
+            27:  tsrr --> ssrt
+            28:  RTrrT --> rTRTr
+            29:  rrTrTrTR --> TTTTTT
+            30:  Trsst --> trrsT
+            31:  tstrr --> sstrt
+            32:  trrtrr --> Trrt
+            33:  trrrrrrT --> TrTrTr
+            34:  trrrrtrr --> TrTrrt
+            35:  rrTrTrss --> TTTTsr
+            36:  rrTrsrrs --> TTsrrS
+            37:  srrSS --> rrsrr
+            38:  rrsrrrrs --> srrSrS
+            39:  rrsrrts --> srrtt
+            40:  tssTT --> sstss
+            41:  sstsssst --> tssTsT
+            42:  tssTrrT --> sstssTr
+            43:  srtsst --> rrtssT
+            44:  srstsst --> rrstssT
+            45:  tssTrrrrT --> sstssTrTr
+            46:  sttstsst --> SttssT
+            47:  rrTrsrrts --> TTsrrtt
+            48:  rrsrrrrts --> srrSrtt
+            49:  sTTS --> Ts
+            50:  Tsrrs --> srrTS
+            51:  trrsTT --> Trss
+            52:  sTTstt --> Tsts
+            53:  RTsTT --> rTRss
+            54:  trrrrsTT --> TrTrss
+            55:  sTTstsst --> TstssT
+            56:  Tsrrts --> srrt
+            57:  ssrtR --> tsr
+            58:  ssrtrTR --> tsrTT
+            59:  ssrtss --> tssr
+            60:  ssrtrss --> tsrsr
+            61:  sstssrt --> tssrr
+            62:  ssrtrTrTR --> tsrTTTT
+            63:  ssrtrTrss --> tsrTTsr
+            64:  ssrtrsrrs --> tsrsrrS
+            65:  sstssssrt --> tssTsrr
+            66:  srtssrt --> rrtssrr
+            67:  srstssrt --> rrstssrr
+            68:  TRt --> RRT
+            69:  RTrrrrT --> rTRTrTr
+            70:  RTrrtrr --> rTRTrrt
+            71:  RTrrsTT --> rTRTrss
+            72:  rrTrTrTrTR --> TTTTTTTT
+            73:  rrTrTrTrss --> TTTTTTsr
+            74:  rssrTrTrTR --> RsTTTTTT
+            75:  rSSTrTrTR --> STTTTTT
+            76:  rSSrTrTrTR --> SrTTTTTT
+            77:  ssrtrTrTrTR --> tsrTTTTTT
+            78:  ttr --> rtR
+            79:  Strrs --> srtRS
+            80:  Strrts --> srtRtt
+            81:  Trsssst --> trrsTsT
+            82:  trrsTrrT --> TrssTr
+            83:  trrsTrrrrT --> TrssTrTr
+            84:  rrtrrsT --> TTsrt
+            85:  Trssssrt --> trrsTsrr
+            86:  sstrtR --> tstr
+            87:  sstrtrTR --> tstrTT
+            88:  sstrtss --> tstsr
+            89:  sstrtrss --> tstrsr
+            90:  sstrtrTrTR --> tstrTTTT
+            91:  sstrtrTrss --> tstrTTsr
+            92:  sstrssrts --> tsssrtS
+            93:  sstrtrsrrs --> tstrsrrS
+            94:  sstrtrTrTrTR --> tstrTTTTTT
+            95:  TrrtR --> trrtr
+            96:  TrrtrTR --> trrtrTT
+            97:  Trrtss --> trrtsr
+            98:  Trrtrss --> trrtrsr
+            99:  TrrtrTrTR --> trrtrTTTT
+           100:  TrrtrTrss --> trrtrTTsr
+           101:  Trrtrsrrs --> trrtrsrrS
+           102:  tssTrrtrr --> sstssTrrt
+           103:  TrrtrTrTrTR --> trrtrTTTTTT
+           104:  trrsTrrtrr --> TrssTrrt
+           105:  trrrrrrrrT --> TrTrTrTr
+           106:  trrrrrrtrr --> TrTrTrrt
+           107:  tssTrrrrrrT --> sstssTrTrTr
+           108:  trrrrrrsTT --> TrTrTrss
+           109:  trrsTrrrrrrT --> TrssTrTrTr
+           110:  tssTrrrrtrr --> sstssTrTrrt
+           111:  trrsTrrrrtrr --> TrssTrTrrt
+           112:  ssR --> RRs
+           113:  ssrTR --> RRsTT
+           114:  ssrss --> RRssr
+           115:  RRssrrts --> tssrrS
+           116:  ssrTrTR --> RRsTTTT
+           117:  rrTrTrsrrs --> TTTTsrrS
+           118:  rssrTrTrss --> RsTTTTsr
+           119:  rSSTrTrss --> STTTTsr
+           120:  rSSrTrTrss --> SrTTTTsr
+           121:  rrTrTrsrrts --> TTTTsrrtt
+           122:  ssrtrTrTrss --> tsrTTTTsr
+           123:  rrtrrrrsT --> TTTTsrt
+           124:  sstrtrTrTrss --> tstrTTTTsr
+           125:  TrrtrTrTrss --> trrtrTTTTsr
+           126:  rrTrsrrrrs --> TTsrrSrS
+           127:  rssrTrsrrs --> RsTTsrrS
+           128:  rSSTrsrrs --> STTsrrS
+           129:  rSSrTrsrrs --> SrTTsrrS
+           130:  rrTrsrrrrts --> TTsrrSrtt
+           131:  ssrtrTrsrrs --> tsrTTsrrS
+           132:  sstrtrTrsrrs --> tstrTTsrrS
+           133:  TrrtrTrsrrs --> trrtrTTsrrS
+           134:  ssrTrss --> RRsTTsr
+           135:  srrSrSS --> rrsrrrr
+           136:  trrsrr --> ssrtSS
+           137:  Trssrt --> ssrtSS
+           138:  ssrtSStS --> Trsrrt
+           139:  rrsrrrrrrs --> srrSrSrS
+           140:  rssrsrrrrs --> RssrrSrS
+           141:  rSSrsrrrrs --> SrsrrSrS
+           142:  rrsrrrrrrts --> srrSrSrtt
+           143:  RRssrrtrrs --> tssrrSrS
+           144:  ssrtrsrrrrs --> tsrsrrSrS
+           145:  sstrssrtrrs --> tsssrtSrS
+           146:  sstrtrsrrrrs --> tstrsrrSrS
+           147:  Tsrrtrrs --> srrtrS
+           148:  Trrtrsrrrrs --> trrtrsrrSrS
+           149:  rrsrrtrrs --> srrrtRS
+           150:  rssrsrrts --> Rssrrtt
+           151:  rSSrsrrts --> Srsrrtt
+           152:  srrttstsst --> rrsrrttssT
+           153:  rrsrrtrrts --> srrrtRtt
+           154:  ssrsrrtss --> tssrrtt
+           155:  ssrtrsrrts --> tsrsrrtt
+           156:  sstrsrrtss --> tssrrtst
+           157:  sstrtrsrrts --> tstrsrrtt
+           158:  Tsrrtts --> srrtstt
+           159:  Trrtrsrrts --> trrtrsrrtt
+           160:  Trsrrtstt --> ssrtSSttt
+           161:  ssrsrrs --> RRssrrS
+           162:  SSR --> RSr
+           163:  SSTR --> RSTT
+           164:  SSrTR --> RSrTT
+           165:  SSrss --> RSrsr
+           166:  SSTrTR --> RSTTTT
+           167:  SSrTrTR --> RSrTTTT
+           168:  SSTrss --> RSTTsr
+           169:  SSrTrss --> RSrTTsr
+           170:  SSrsrrs --> RSrsrrS
+           171:  ttS --> SSt
+           172:  ttstt --> SStts
+           173:  tssrrT --> sstssr
+           174:  tssTsTT --> sstssss
+           175:  sstRRssrt --> tssrrsT
+           176:  sstsssssst --> tssTsTsT
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        462 |          6 |      200 |     2.800 |     0.402 |     1.320 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many rules !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  Trt --> rr
+             8:  srS --> rs
+             9:  tsT --> st
+            10:  rrT --> Tr
+            11:  trr --> rt
+            12:  rss --> sr
+            13:  Srs --> rS
+            14:  stt --> ts
+            15:  Tst --> sT
+            16:  tsrr --> strt
+            17:  Trst --> rrsT
+            18:  RTr --> rT
+            19:  Trrt --> rrrr
+            20:  rtR --> tr
+            21:  trTr --> rtrT
+            22:  Rsr --> ss
+            23:  srrS --> rsrs
+            24:  trsr --> rtss
+            25:  rSS --> Sr
+            26:  Srrs --> rSrS
+            27:  Sts --> tt
+            28:  tssT --> stst
+            29:  srtt --> rsts
+            30:  Srts --> rStt
+            31:  sTT --> Ts
+            32:  Tsst --> sTsT
+            33:  Tsrt --> sTrr
+            34:  strtss --> tsrsr
+            35:  ststrt --> tssrr
+            36:  rrsTsT --> sTrr
+            37:  rrrrsT --> Trrst
+            38:  rrsTrr --> Trsrt
+            39:  rrsTsrr --> sTrrrt
+            40:  rTR --> RT
+            41:  RTTr --> rTrT
+            42:  RTsr --> rTss
+            43:  rrrrrr --> Trrrt
+            44:  Trrstrt --> rrrrsrr
+            45:  Rtr --> tR
+            46:  trtr --> rttR
+            47:  rstsRT --> tsrTr
+            48:  strttR --> tsrtr
+            49:  rrtrTT --> trTTr
+            50:  rtrTss --> trTsr
+            51:  TrsrtrT --> rrsTrTr
+            52:  ssR --> Rs
+            53:  ssrT --> RsTr
+            54:  ssss --> Rssr
+            55:  sstR --> Rstr
+            56:  rsrsrs --> srrrS
+            57:  strtS --> rtsss
+            58:  Trsrtss --> rrsTrsr
+            59:  Trrrtss --> rrrrrsr
+            60:  RSr --> SS
+            61:  trSr --> rtSS
+            62:  RTSr --> rTSS
+            63:  rtrTSS --> trTSr
+            64:  rSrSrS --> Srrrs
+            65:  rSrStt --> Srrts
+            66:  Srrrsrs --> rSrSrrS
+            67:  srrrSrS --> rsrsrrs
+            68:  ttS --> St
+            69:  ttrS --> Strs
+            70:  tttt --> Stts
+            71:  rsrsts --> srrtt
+            72:  ststst --> tsssT
+            73:  tssrrsT --> ststrst
+            74:  rrsTssT --> sTrrst
+            75:  Trrstst --> rrrsrT
+            76:  srtstrt --> rstssrr
+            77:  srrttRT --> rstsrTr
+            78:  srtrtss --> rstsrsr
+            79:  Srrrsts --> rSrSrtt
+            80:  Strsts --> ttrtt
+            81:  srtstst --> rstsssT
+            82:  Srrtsss --> rStrtS
+            83:  srrrStt --> rsrsrts
+            84:  Srtrsts --> rSttrtt
+            85:  STs --> TT
+            86:  srTT --> rsTs
+            87:  SrTs --> rSTT
+            88:  sTrrsT --> Tsrst
+            89:  sTrrrr --> Tsrrt
+            90:  rSrSTT --> STrs
+            91:  sTsTsT --> Tssst
+            92:  sTsTrr --> Tssrt
+            93:  Tssstrt --> sTsTsrr
+            94:  TssrtrT --> sTsTrTr
+            95:  Tssrtss --> sTsTrsr
+            96:  Tssstst --> sTsTssT
+            97:  tsssTsT --> ststsst
+            98:  Tsrstrt --> sTrrsrr
+            99:  TsrrtrT --> sTrTrr
+           100:  Tsrrtss --> sTrrrsr
+           101:  Tsrstst --> sTrsrT
+           102:  tsssTrr --> ststsrt
+           103:  srrrr --> rrsTs
+           104:  strtsrsrs --> tsrsrrrS
+           105:  rSrStrtss --> Srrtsrsr
+           106:  tttrtss --> Sttsrsr
+           107:  strstst --> tsrsrT
+           108:  strtsrsts --> tsrsrrtt
+           109:  ststrstrt --> tssrrsrr
+           110:  tssrrrsr --> strstsss
+           111:  Srrtssrr --> rSrtttrt
+           112:  RsTrr --> rsTsT
+           113:  strstsrT --> trsTsTr
+           114:  rtrsTsT --> trsTrr
+           115:  rstsRsTsT --> tsrsTrr
+           116:  rTrsTsT --> RTsTrr
+           117:  rrtrTsTsT --> trTsTrr
+           118:  rrrrsrrsT --> Trrstrst
+           119:  rrrrtrTsT --> trTTrrst
+           120:  ssrrrsT --> rsTssT
+           121:  trsTrrst --> rtrsTssT
+           122:  Trrstsst --> rrrsrTsT
+           123:  Trrstsrt --> rrrsrTrr
+           124:  TrrstsR --> rrsrrr
+           125:  rrtrTsTrr --> trTTrsrt
+           126:  ssrsTrr --> RsTrsrt
+           127:  TrsrtSS --> rrsTrSr
+           128:  rSrSTrr --> STrsrt
+           129:  rrsTrTrrst --> TrsrrtrsT
+           130:  TrsrtrsTrr --> rrsTrTrsrt
+           131:  rrsTsrTr --> srTrrr
+           132:  rstsRsTsrr --> tsrsTrrrt
+           133:  RTsTrrrt --> rTrsTsrr
+           134:  rrtrTsTsrr --> trTsTrrrt
+           135:  rrsTrsrs --> sTrrrtS
+           136:  rrsTsrsTrr --> srTrrsrt
+           137:  RRT --> TR
+           138:  RTRT --> rTTR
+           139:  rtrTTR --> tRTT
+           140:  ssTR --> RsRT
+           141:  rststR --> trsRT
+           142:  rTrTrT --> RTTTr
+           143:  rTrTss --> RTTsr
+           144:  rTrTrrrsT --> RTTTrrst
+           145:  rTrTrsTrr --> RTTTrsrt
+           146:  rTrTrsTsrr --> RTTsTrrrt
+           147:  rTrTTR --> RTTRT
+           148:  rsTsTR --> RsTr
+           149:  RTsTrrst --> rTrsTssT
+           150:  TrrrttR --> rrrrrtr
+           151:  TrrrttrT --> trTTrrrt
+           152:  srrsTsr --> rsTsrr
+           153:  rtrsTsrr --> rstrstsr
+           154:  trsTrrrt --> rstrstsr
+           155:  TrrrtSS --> rrrrrSr
+           156:  rrsTrTrrrt --> Trsrrrtr
+           157:  Trrrstrstsr --> rTrrsrtrt
+           158:  rTrTrrrrr --> RTTTrrrt
+           159:  Trrrtr --> rTrrrt
+           160:  Trrrrtr --> rTrrrrt
+           161:  Trrrrrtr --> rTrrrrrt
+           162:  Trrstrstrt --> rrrrsrrsrr
+           163:  TrrrstsrT --> rrrrsrTrr
+           164:  rrrrsrrrsr --> Trrrstsss
+           165:  tRR --> Rt
+           166:  tRss --> Rtsr
+           167:  tRtR --> Rttr
+           168:  tRSS --> RtSr
+           169:  tRTR --> RtRT
+           170:  rrsTsR --> srrr
+           171:  srtrttR --> rstsrtr
+           172:  TsrstsR --> sTsrrr
+           173:  TsrrttR --> srTrrrt
+           174:  strstsR --> tssrrr
+           175:  TrrrstsR --> rrrrsrrr
+           176:  rrrrsrrrtr --> rrrrrsRT
+           177:  RtsrTr --> stsRT
+           178:  trtsrTr --> rtstsRT
+           179:  strtstsRT --> tsrtsrTr
+           180:  tsrTrr --> rstsrT
+           181:  rsTsRT --> ssTr
+           182:  ssstsRT --> RstsrTr
+           183:  TrsrtstsRT --> rrsrrsrTr
+           184:  rstsrTrT --> tsrTrTr
+           185:  rstsrTss --> tsrTrsr
+           186:  TrrrtstsRT --> rrrrrtsrTr
+           187:  tRstsRT --> RttsrTr
+           188:  rSrStrttR --> Srrtsrtr
+           189:  tttrttR --> Sttsrtr
+           190:  tsrtrTTr --> trsRTTT
+           191:  strttrTss --> tsrtrTsr
+           192:  ttrTTr --> rttrTT
+           193:  strttrTT --> tstrTTr
+           194:  ssrtrTT --> RstrTTr
+           195:  TrrstrsTs --> rrrsTsr
+           196:  strTTrrr --> rsrTrTTr
+           197:  TsrrtttRTT --> rsRTTTrr
+           198:  rsTsTrTrT --> RsTrTTr
+           199:  TrrrrttRTT --> rtrTTrrr
+           200:  sstrTss --> RstrTsr
+           201:  rtrTsrsrs --> trTsrrrS
+           202:  rtrTsrsts --> trTsrrtt
+           203:  rtrsTsrsr --> rstrstssr
+           204:  rstrstsssr --> rtrsTssrr
+           205:  rsTsTrTss --> RsTrTsr
+           206:  RttrTsr --> ttRTss
+           207:  rttRTss --> ttrTsr
+           208:  trttrTsr --> rtttRTss
+           209:  rtsrsrTr --> rrstsrTr
+           210:  TrsrrtrT --> rrsTrTrr
+           211:  rrsTrTrrrstrt --> TrrsrTssr
+           212:  rrsTrTrrsrtrT --> TrsrrtrsTrTr
+           213:  SRs --> sR
+           214:  srsR --> rsRs
+           215:  tssrrrtr --> trsRsT
+           216:  ttsR --> StRs
+           217:  rsRsTr --> srsrT
+           218:  StRsTr --> ttsrT
+           219:  rSttsrT --> StrsTr
+           220:  strtsRsTr --> tsrsrsrT
+           221:  rtrTsRsTr --> trTsrsrT
+           222:  sssrsrs --> RssrrrS
+           223:  ttsss --> stRt
+           224:  sssrsts --> Rssrrtt
+           225:  RRsTrT --> sssTs
+           226:  RssrsrT --> sRssTr
+           227:  sRssr --> Rssrs
+           228:  sRsssr --> Rsssrs
+           229:  rsRstr --> srstR
+           230:  StRstr --> ttstR
+           231:  rSttstR --> Strstr
+           232:  TRstr --> sTsTR
+           233:  strtsRstr --> tsrsrstR
+           234:  rtrTsRstr --> trTsrstR
+           235:  RssrstR --> sRsstr
+           236:  rsrsrrsrs --> srrrSrrS
+           237:  rsrsrrsts --> srrrSrtt
+           238:  srrrSTT --> rsrsrTs
+           239:  srrrStrtss --> rsrsrtsrsr
+           240:  rsrsrtssrr --> srrrtttrt
+           241:  Trsrtsrsrs --> rrsTrsrrrS
+           242:  rTrTsrsrs --> RTTsrrrS
+           243:  Trrrtsrsrs --> rrrrrsrrrS
+           244:  tsssrs --> stsRS
+           245:  rtstsRS --> rtsRs
+           246:  srrrStrttR --> rsrsrtsrtr
+           247:  rsrtsss --> srtrtS
+           248:  rtsssrrs --> rstSS
+           249:  Srrrtsss --> rSrStrtS
+           250:  rtsssts --> strttt
+           251:  Strtsss --> tttrtS
+           252:  rtsssrts --> rstsRStt
+           253:  Srtrtsss --> rStttrtS
+           254:  strtsrtsss --> tsrsrtrtS
+           255:  rtrsTrsrs --> rstrstrs
+           256:  sssrtsss --> RssrtrtS
+           257:  rsrsrrtsss --> srrrStrtS
+           258:  rrsTrsrT --> Tsrrttt
+           259:  Trsrtsrsts --> rrsTrsrrtt
+           260:  rrsTrTrrsrtss --> TrsrrtrsTrsr
+           261:  TrsrtsRs --> sTrrrtSR
+           262:  Trsrtsrtsss --> rrsTrsrtrtS
+           263:  Trrrstst --> rrrrrsrT
+           264:  Trrrtsrsts --> rrrrrsrrtt
+           265:  TrrrrttrTss --> trTTrrrrtss
+           266:  rrsTrTrrrrtss --> TrrsrTsr
+           267:  TrrrtsRsTr --> rrrrrsrsrT
+           268:  ssTrrrtsr --> rTsrstsss
+           269:  TrrrtsRstr --> rrrrrsrstR
+           270:  Trrrtsrtsss --> rrrrrsrtrtS
+           271:  SSR --> RS
+           272:  SSrT --> RSTr
+           273:  SStR --> RStr
+           274:  SSSS --> RSSr
+           275:  SrTTT --> rTr
+           276:  SSrrrsT --> RSTrrst
+           277:  RSTrsrt --> SrSTrr
+           278:  SrTTrr --> rrrrr
+           279:  SSTR --> RSRT
+           280:  SSrrrrr --> RSTrrrt
+           281:  SSrtrTT --> RStrTTr
+           282:  SStrTss --> RStrTsr
+           283:  TssrtSS --> sTsTrSr
+           284:  TsrrtSS --> sTrrrSr
+           285:  tssrrrSr --> strstS
+           286:  trSTrsrt --> rtSrSTrr
+           287:  rrrrsrrrSr --> TrrrstS
+           288:  RTSTrsrt --> rTSrSTrr
+           289:  rstsrTSS --> tsrTrSr
+           290:  strttrTSS --> tsrtrTSr
+           291:  sstrTSS --> RstrTSr
+           292:  rtrTSrSrS --> trTSrrrs
+           293:  rtrTSrStt --> trTSrrts
+           294:  rsTsTrTSS --> RsTrTSr
+           295:  RttrTSr --> ttRTSS
+           296:  rttRTSS --> ttrTSr
+           297:  trttrTSr --> rtttRTSS
+           298:  SStrTSS --> RStrTSr
+           299:  rSrSrrSrS --> Srrrsrrs
+           300:  rSrSrrStt --> Srrrsrts
+           301:  TrsrtSrSrS --> rrsTrSrrrs
+           302:  TrrrtSrSrS --> rrrrrSrrrs
+           303:  RtSrrrs --> tSSSrS
+           304:  trtSrrrs --> rStSSrS
+           305:  SSSrSrS --> RSSrrrs
+           306:  rtSSSrS --> tSrrrs
+           307:  rSrSrttRT --> SrrtsrTr
+           308:  rSrtttst --> rStrtST
+           309:  TrsrtSrStt --> rrsTrSrrts
+           310:  TrrrtSrStt --> rrrrrSrrts
+           311:  RtSrrts --> tSSStt
+           312:  trtSrrts --> rStSStt
+           313:  SSSrStt --> RSSrrts
+           314:  rtSSStt --> tSrrts
+           315:  Srrrsrrsrs --> rSrSrrSrrS
+           316:  Srrrsrrsts --> rSrSrrSrtt
+           317:  rSrSrrSTT --> SrrrsrTs
+           318:  rSrSrrStrtss --> Srrrsrtsrsr
+           319:  Srrrsrtssrr --> rSrSrrtttrt
+           320:  rSrSrrStrttR --> Srrrsrtsrtr
+           321:  Srrrsrrtsss --> rSrSrrStrtS
+           322:  rtsssrrrsrs --> rstSSrrS
+           323:  srrrSrrSrS --> rsrsrrsrrs
+           324:  srrrSrrStt --> rsrsrrsrts
+           325:  TSt --> tS
+           326:  TrSt --> rrtS
+           327:  tstS --> stSt
+           328:  rrrrtS --> TrrSt
+           329:  tssrrtS --> ststrSt
+           330:  rrrrsrrtS --> TrrstrSt
+           331:  stStrs --> tstrS
+           332:  TrrStrs --> rrrrtrS
+           333:  rSttsrs --> trtSrS
+           334:  srtStrs --> rststrS
+           335:  rSttsts --> trtStt
+           336:  ststrStrs --> tssrrtrS
+           337:  TrrstrStrs --> rrrrsrrtrS
+           338:  trtSS --> rStts
+           339:  rSrStStrs --> SrrtstrS
+           340:  trtSrSrrS --> rtttrtsrs
+           341:  TrrStts --> rrrrttt
+           342:  ttrttRT --> SttsrTr
+           343:  tttstst --> tR
+           344:  ststrStts --> tssrrttt
+           345:  TrrstrStts --> rrrrsrrttt
+           346:  SttstrS --> tSttrs
+           347:  tStts --> Sttst
+           348:  tSttts --> Stttst
+           349:  Sttss --> tRtS
+           350:  tttstrt --> tRtSrr
+           351:  rsrstrsts --> srrttrtt
+           352:  rrsTrsTrrrt --> Tsrrttrttr
+           353:  srrtttrt --> rsrtssrr
+           354:  rTrTsrsts --> RTTsrrtt
+           355:  Rstrttt --> tsssts
+           356:  trstrttt --> rstRtts
+           357:  rsrstRsTr --> srrttsrT
+           358:  rrsRsstrt --> srrstRt
+           359:  rsrstRstr --> srrttstR
+           360:  ststsstrt --> tsssTsrr
+           361:  ststsrtrT --> tsssTrTr
+           362:  ststsrtss --> tsssTrsr
+           363:  ststsstst --> tsssTssT
+           364:  rtssrrsrT --> rtrsTsssT
+           365:  srrrtttst --> srrtrtST
+           366:  ststsrtSS --> tsssTrSr
+           367:  rSrSrrtttst --> rSrSrtrtST
+           368:  srrtttst --> srtrtST
+           369:  tssrrsrrsT --> ststrstrst
+           370:  rrsTssrrsT --> sTrrstrst
+           371:  ststrstsst --> tssrsrTsT
+           372:  ststrstsrt --> tssrsrTrr
+           373:  rrsTrsrrrsT --> Tsrrtttrst
+           374:  rrsTsssT --> srrrsrT
+           375:  rstsRsTssT --> tsrsTrrst
+           376:  rrtrTsTssT --> trTsTrrst
+           377:  TrsrtrsTssT --> rrsTrsTrrst
+           378:  rTrTrsTssT --> RTTsTrrst
+           379:  SrTTsT --> rrrsT
+           380:  Tsrrstst --> sTrrrsrT
+           381:  TrrstsssT --> rrsrrrsrT
+           382:  srrsTRsTr --> rsTsrsrT
+           383:  tssrrsrrrsrT --> stsrtstsssT
+           384:  rrsTssrrrsrT --> sTrrrstsssT
+           385:  srtstrstrt --> rstssrrsrr
+           386:  srtrstsrT --> rstrsTsTr
+           387:  srtrstsR --> rstssrrr
+           388:  srtstrStrs --> rstssrrtrS
+           389:  srtstrStts --> rstssrrttt
+           390:  trstsrTr --> strtttRT
+           391:  srrttRsTsT --> rstsrsTrr
+           392:  srrttrsTsT --> rstsrTrsrt
+           393:  sTrrrtttRT --> rTsrrt
+           394:  srrrttRTT --> tsrTrTrr
+           395:  srrttrTss --> rstsrTrsr
+           396:  srrttrTSS --> rstsrTrSr
+           397:  srrtrtttRT --> rstrTsrrt
+           398:  srtrtsrsrs --> rstsrsrrrS
+           399:  srtrstst --> rstsrsrT
+           400:  srtrtsrsts --> rstsrsrrtt
+           401:  srtrtsRsTr --> rstsrsrsrT
+           402:  srtrtsRstr --> rstsrsrstR
+           403:  srtrtsrtsss --> rstsrsrtrtS
+           404:  Srrrstrsts --> rSrSrttrtt
+           405:  rSrSrtttrt --> Srrrtssrr
+           406:  SrrrstRsTr --> rSrSrttsrT
+           407:  SrrrstRstr --> rSrSrttstR
+           408:  rtsssrrrsts --> rstSSrtt
+           409:  trtSrSrtt --> rtttrtsts
+           410:  rSrSrtrtttRT --> SrrtrTsrrt
+           411:  ttrtStt --> trttRtS
+           412:  Strstrsts --> ttrttrtt
+           413:  ttrtttrt --> Strtssrr
+           414:  StrstRsTr --> ttrttsrT
+           415:  StrstRstr --> ttrttstR
+           416:  rtssstrsts --> strtttrtt
+           417:  ttrtStrts --> trtStSS
+           418:  rsrsrrstrsts --> srrrSrttrtt
+           419:  ttrtttst --> tttrtST
+           420:  trttRtttRT --> SttrTsrrt
+           421:  srtstsstrt --> rstsssTsrr
+           422:  srtstsrtrT --> rstsssTrTr
+           423:  srtstsrtss --> rstsssTrsr
+           424:  srtstsstst --> rstsssTssT
+           425:  srtstsrtSS --> rstsssTrSr
+           426:  Srrtssrs --> rStrtSrS
+           427:  Srrtssts --> rStrtStt
+           428:  rStrtSTT --> rSrttts
+           429:  SrrtsRs --> rStrtSR
+           430:  Srrtssrtsss --> rStrtStrtS
+           431:  rtsssrrtsss --> rstsRStrtS
+           432:  rsrsrrsrrtsss --> srrrSrrStrtS
+           433:  rSttsrtsss --> trtStrtS
+           434:  srrrSrttRT --> rsrsrtsrTr
+           435:  srrrStStrs --> rsrsrtstrS
+           436:  Srtrstrsts --> rSttrttrtt
+           437:  SrtrstRsTr --> rSttrttsrT
+           438:  SrtrstRstr --> rSttrttstR
+           439:  rtsssrtrsts --> rstsRSttrtt
+           440:  rSttstrsts --> trtSttrtt
+           441:  TTS --> ST
+           442:  rTrTSS --> RSTr
+           443:  rTrTSrSrS --> RSTrrrs
+           444:  rTrTSrStt --> SSrrrs
+           445:  TTrS --> STrs
+           446:  STrsrs --> TTrrS
+           447:  rSrTT --> rrrr
+           448:  TTTT --> STTs
+           449:  TTsR --> STRs
+           450:  STRsTr --> TTsrT
+           451:  STRssr --> TTsss
+           452:  rtsssTs --> strT
+           453:  SrrrsTs --> rSrrrr
+           454:  rsrsrrsTs --> sTrrrt
+           455:  StrsTs --> ttrTT
+           456:  srTrrsT --> rsTsrst
+           457:  srTrrrr --> rsTsrrt
+           458:  TsrrttrsT --> rsTsrrtst
+           459:  rsTsrrtrt --> TsrrrttR
+           460:  SrtrsTs --> rSttrTT
+           461:  srTsTsT --> rsTssst
+           462:  srTsTrr --> rsTssrt
+           463:  srsTs --> RsTrT
+           464:  sRsTrTT --> RssTrr
+           465:  rstRsTrTT --> tsrTrsrt
+           466:  sRsTrTrr --> RssTrrrt
+           467:  sRsTrTsT --> RssTrrst
+           468:  SrrrsrrsTs --> rSrSrrrrr
+           469:  rsrstrsTs --> srrttrTT
+           470:  SrrrstrsTs --> rSrSrttrTT
+           471:  StrstrsTs --> ttrttrTT
+           472:  SrtrstrsTs --> rSttrttrTT
+           473:  STrsTs --> TTrTT
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1752 |          6 |      501 |    16.783 |     4.027 |     8.677 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    250   5000   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  Trt --> rr
+             8:  srS --> rs
+             9:  tsT --> st
+            10:  rrT --> Tr
+            11:  trr --> rt
+            12:  rss --> sr
+            13:  Srs --> rS
+            14:  stt --> ts
+            15:  Tst --> sT
+            16:  tsrr --> strt
+            17:  Trst --> rrsT
+            18:  RTr --> rT
+            19:  Trrt --> rrrr
+            20:  rtR --> tr
+            21:  trTr --> rtrT
+            22:  Rsr --> ss
+            23:  srrS --> rsrs
+            24:  trsr --> rtss
+            25:  rSS --> Sr
+            26:  Srrs --> rSrS
+            27:  Sts --> tt
+            28:  tssT --> stst
+            29:  srtt --> rsts
+            30:  Srts --> rStt
+            31:  sTT --> Ts
+            32:  Tsst --> sTsT
+            33:  Tsrt --> sTrr
+            34:  strtss --> tsrsr
+            35:  ststrt --> tssrr
+            36:  rrsTsT --> sTrr
+            37:  rrrrsT --> Trrst
+            38:  rrsTrr --> Trsrt
+            39:  rrsTsrr --> sTrrrt
+            40:  rTR --> RT
+            41:  RTTr --> rTrT
+            42:  RTsr --> rTss
+            43:  rrrrrr --> Trrrt
+            44:  Trrstrt --> rrrrsrr
+            45:  Rtr --> tR
+            46:  trtr --> rttR
+            47:  rstsRT --> tsrTr
+            48:  strttR --> tsrtr
+            49:  rrtrTT --> trTTr
+            50:  rtrTss --> trTsr
+            51:  TrsrtrT --> rrsTrTr
+            52:  ssR --> Rs
+            53:  ssrT --> RsTr
+            54:  ssss --> Rssr
+            55:  sstR --> Rstr
+            56:  rsrsrs --> srrrS
+            57:  strtS --> rtsss
+            58:  Trsrtss --> rrsTrsr
+            59:  Trrrtss --> rrrrrsr
+            60:  RSr --> SS
+            61:  trSr --> rtSS
+            62:  RTSr --> rTSS
+            63:  rtrTSS --> trTSr
+            64:  rSrSrS --> Srrrs
+            65:  rSrStt --> Srrts
+            66:  Srrrsrs --> rSrSrrS
+            67:  srrrSrS --> rsrsrrs
+            68:  ttS --> St
+            69:  ttrS --> Strs
+            70:  tttt --> Stts
+            71:  rsrsts --> srrtt
+            72:  ststst --> tsssT
+            73:  tssrrsT --> ststrst
+            74:  rrsTssT --> sTrrst
+            75:  Trrstst --> rrrsrT
+            76:  srtstrt --> rstssrr
+            77:  srrttRT --> rstsrTr
+            78:  srtrtss --> rstsrsr
+            79:  Srrrsts --> rSrSrtt
+            80:  Strsts --> ttrtt
+            81:  srtstst --> rstsssT
+            82:  Srrtsss --> rStrtS
+            83:  srrrStt --> rsrsrts
+            84:  Srtrsts --> rSttrtt
+            85:  STs --> TT
+            86:  srTT --> rsTs
+            87:  SrTs --> rSTT
+            88:  sTrrsT --> Tsrst
+            89:  sTrrrr --> Tsrrt
+            90:  sTsTsT --> Tssst
+            91:  sTsTrr --> Tssrt
+            92:  Tssstrt --> sTsTsrr
+            93:  TssrtrT --> sTsTrTr
+            94:  Tssrtss --> sTsTrsr
+            95:  Tssstst --> sTsTssT
+            96:  tsssTsT --> ststsst
+            97:  Tsrstrt --> sTrrsrr
+            98:  TsrrtrT --> sTrTrr
+            99:  Tsrrtss --> sTrrrsr
+           100:  Tsrstst --> sTrsrT
+           101:  tsssTrr --> ststsrt
+           102:  srrrr --> rrsTs
+           103:  strtsrsrs --> tsrsrrrS
+           104:  rSrStrtss --> Srrtsrsr
+           105:  tttrtss --> Sttsrsr
+           106:  strstst --> tsrsrT
+           107:  strtsrsts --> tsrsrrtt
+           108:  ststrstrt --> tssrrsrr
+           109:  tssrrrsr --> strstsss
+           110:  Srrtssrr --> rSrtttrt
+           111:  RsTrr --> rsTsT
+           112:  strstsrT --> trsTsTr
+           113:  rtrsTsT --> trsTrr
+           114:  rstsRsTsT --> tsrsTrr
+           115:  rTrsTsT --> RTsTrr
+           116:  rrtrTsTsT --> trTsTrr
+           117:  rrrrsrrsT --> Trrstrst
+           118:  rrrrtrTsT --> trTTrrst
+           119:  ssrrrsT --> rsTssT
+           120:  trsTrrst --> rtrsTssT
+           121:  Trrstsst --> rrrsrTsT
+           122:  Trrstsrt --> rrrsrTrr
+           123:  TrrstsR --> rrsrrr
+           124:  rrtrTsTrr --> trTTrsrt
+           125:  ssrsTrr --> RsTrsrt
+           126:  TrsrtSS --> rrsTrSr
+           127:  rSrSTrr --> STrsrt
+           128:  rrsTrTrrst --> TrsrrtrsT
+           129:  TrsrtrsTrr --> rrsTrTrsrt
+           130:  rrsTsrTr --> srTrrr
+           131:  rstsRsTsrr --> tsrsTrrrt
+           132:  RTsTrrrt --> rTrsTsrr
+           133:  rrtrTsTsrr --> trTsTrrrt
+           134:  rrsTrsrs --> sTrrrtS
+           135:  rrsTsrsTrr --> srTrrsrt
+           136:  RRT --> TR
+           137:  RTRT --> rTTR
+           138:  rtrTTR --> tRTT
+           139:  ssTR --> RsRT
+           140:  rststR --> trsRT
+           141:  rTrTrT --> RTTTr
+           142:  rTrTss --> RTTsr
+           143:  rTrTrrrsT --> RTTTrrst
+           144:  rTrTrsTrr --> RTTTrsrt
+           145:  rTrTrsTsrr --> RTTsTrrrt
+           146:  rTrTTR --> RTTRT
+           147:  rsTsTR --> RsTr
+           148:  RTsTrrst --> rTrsTssT
+           149:  TrrrttR --> rrrrrtr
+           150:  TrrrttrT --> trTTrrrt
+           151:  srrsTsr --> rsTsrr
+           152:  rtrsTsrr --> rstrstsr
+           153:  trsTrrrt --> rstrstsr
+           154:  TrrrtSS --> rrrrrSr
+           155:  Trrrstrstsr --> rTrrsrtrt
+           156:  rTrTrrrrr --> RTTTrrrt
+           157:  Trrrtr --> rTrrrt
+           158:  Trrrrtr --> rTrrrrt
+           159:  Trrrrrtr --> rTrrrrrt
+           160:  Trrstrstrt --> rrrrsrrsrr
+           161:  TrrrstsrT --> rrrrsrTrr
+           162:  rrrrsrrrsr --> Trrrstsss
+           163:  tRR --> Rt
+           164:  tRss --> Rtsr
+           165:  tRtR --> Rttr
+           166:  tRSS --> RtSr
+           167:  tRTR --> RtRT
+           168:  rrsTsR --> srrr
+           169:  srtrttR --> rstsrtr
+           170:  TsrstsR --> sTsrrr
+           171:  TsrrttR --> srTrrrt
+           172:  strstsR --> tssrrr
+           173:  TrrrstsR --> rrrrsrrr
+           174:  rrrrsrrrtr --> rrrrrsRT
+           175:  RtsrTr --> stsRT
+           176:  trtsrTr --> rtstsRT
+           177:  strtstsRT --> tsrtsrTr
+           178:  tsrTrr --> rstsrT
+           179:  rsTsRT --> ssTr
+           180:  ssstsRT --> RstsrTr
+           181:  TrsrtstsRT --> rrsrrsrTr
+           182:  rstsrTrT --> tsrTrTr
+           183:  rstsrTss --> tsrTrsr
+           184:  TrrrtstsRT --> rrrrrtsrTr
+           185:  tRstsRT --> RttsrTr
+           186:  rSrStrttR --> Srrtsrtr
+           187:  tttrttR --> Sttsrtr
+           188:  tsrtrTTr --> trsRTTT
+           189:  strttrTss --> tsrtrTsr
+           190:  ttrTTr --> rttrTT
+           191:  strttrTT --> tstrTTr
+           192:  ssrtrTT --> RstrTTr
+           193:  TrrstrsTs --> rrrsTsr
+           194:  strTTrrr --> rsrTrTTr
+           195:  TsrrtttRTT --> rsRTTTrr
+           196:  rsTsTrTrT --> RsTrTTr
+           197:  TrrrrttRTT --> rtrTTrrr
+           198:  sstrTss --> RstrTsr
+           199:  rtrTsrsrs --> trTsrrrS
+           200:  rtrTsrsts --> trTsrrtt
+           201:  rtrsTsrsr --> rstrstssr
+           202:  rstrstsssr --> rtrsTssrr
+           203:  rsTsTrTss --> RsTrTsr
+           204:  RttrTsr --> ttRTss
+           205:  rttRTss --> ttrTsr
+           206:  trttrTsr --> rtttRTss
+           207:  rtsrsrTr --> rrstsrTr
+           208:  TrsrrtrT --> rrsTrTrr
+           209:  rrsTrTrrrstrt --> TrrsrTssr
+           210:  rrsTrTrrsrtrT --> TrsrrtrsTrTr
+           211:  SRs --> sR
+           212:  srsR --> rsRs
+           213:  tssrrrtr --> trsRsT
+           214:  ttsR --> StRs
+           215:  rsRsTr --> srsrT
+           216:  StRsTr --> ttsrT
+           217:  rSttsrT --> StrsTr
+           218:  strtsRsTr --> tsrsrsrT
+           219:  rtrTsRsTr --> trTsrsrT
+           220:  sssrsrs --> RssrrrS
+           221:  ttsss --> stRt
+           222:  sssrsts --> Rssrrtt
+           223:  RRsTrT --> sssTs
+           224:  RssrsrT --> sRssTr
+           225:  sRssr --> Rssrs
+           226:  sRsssr --> Rsssrs
+           227:  rsRstr --> srstR
+           228:  StRstr --> ttstR
+           229:  rSttstR --> Strstr
+           230:  TRstr --> sTsTR
+           231:  strtsRstr --> tsrsrstR
+           232:  rtrTsRstr --> trTsrstR
+           233:  RssrstR --> sRsstr
+           234:  rsrsrrsrs --> srrrSrrS
+           235:  rsrsrrsts --> srrrSrtt
+           236:  srrrSTT --> rsrsrTs
+           237:  srrrStrtss --> rsrsrtsrsr
+           238:  rsrsrtssrr --> srrrtttrt
+           239:  Trsrtsrsrs --> rrsTrsrrrS
+           240:  rTrTsrsrs --> RTTsrrrS
+           241:  Trrrtsrsrs --> rrrrrsrrrS
+           242:  tsssrs --> stsRS
+           243:  rtstsRS --> rtsRs
+           244:  srrrStrttR --> rsrsrtsrtr
+           245:  rsrtsss --> srtrtS
+           246:  rtsssrrs --> rstSS
+           247:  Srrrtsss --> rSrStrtS
+           248:  rtsssts --> strttt
+           249:  Strtsss --> tttrtS
+           250:  rtsssrts --> rstsRStt
+           251:  Srtrtsss --> rStttrtS
+           252:  strtsrtsss --> tsrsrtrtS
+           253:  rtrsTrsrs --> rstrstrs
+           254:  sssrtsss --> RssrtrtS
+           255:  rsrsrrtsss --> srrrStrtS
+           256:  rrsTrsrT --> Tsrrttt
+           257:  Trsrtsrsts --> rrsTrsrrtt
+           258:  rrsTrTrrsrtss --> TrsrrtrsTrsr
+           259:  TrsrtsRs --> sTrrrtSR
+           260:  Trsrtsrtsss --> rrsTrsrtrtS
+           261:  Trrrstst --> rrrrrsrT
+           262:  Trrrtsrsts --> rrrrrsrrtt
+           263:  TrrrrttrTss --> trTTrrrrtss
+           264:  TrrrtsRsTr --> rrrrrsrsrT
+           265:  ssTrrrtsr --> rTsrstsss
+           266:  TrrrtsRstr --> rrrrrsrstR
+           267:  Trrrtsrtsss --> rrrrrsrtrtS
+           268:  SSR --> RS
+           269:  SSrT --> RSTr
+           270:  SStR --> RStr
+           271:  SSSS --> RSSr
+           272:  SrTTT --> rTr
+           273:  SSrrrsT --> RSTrrst
+           274:  RSTrsrt --> SrSTrr
+           275:  SrTTrr --> rrrrr
+           276:  SSTR --> RSRT
+           277:  SSrrrrr --> RSTrrrt
+           278:  SSrtrTT --> RStrTTr
+           279:  SStrTss --> RStrTsr
+           280:  TssrtSS --> sTsTrSr
+           281:  TsrrtSS --> sTrrrSr
+           282:  tssrrrSr --> strstS
+           283:  trSTrsrt --> rtSrSTrr
+           284:  rrrrsrrrSr --> TrrrstS
+           285:  RTSTrsrt --> rTSrSTrr
+           286:  rstsrTSS --> tsrTrSr
+           287:  strttrTSS --> tsrtrTSr
+           288:  sstrTSS --> RstrTSr
+           289:  rtrTSrSrS --> trTSrrrs
+           290:  rtrTSrStt --> trTSrrts
+           291:  rsTsTrTSS --> RsTrTSr
+           292:  RttrTSr --> ttRTSS
+           293:  rttRTSS --> ttrTSr
+           294:  trttrTSr --> rtttRTSS
+           295:  SStrTSS --> RStrTSr
+           296:  rSrSrrSrS --> Srrrsrrs
+           297:  rSrSrrStt --> Srrrsrts
+           298:  TrsrtSrSrS --> rrsTrSrrrs
+           299:  TrrrtSrSrS --> rrrrrSrrrs
+           300:  RtSrrrs --> tSSSrS
+           301:  trtSrrrs --> rStSSrS
+           302:  SSSrSrS --> RSSrrrs
+           303:  rtSSSrS --> tSrrrs
+           304:  rSrSrttRT --> SrrtsrTr
+           305:  rSrtttst --> rStrtST
+           306:  TrsrtSrStt --> rrsTrSrrts
+           307:  TrrrtSrStt --> rrrrrSrrts
+           308:  RtSrrts --> tSSStt
+           309:  trtSrrts --> rStSStt
+           310:  SSSrStt --> RSSrrts
+           311:  rtSSStt --> tSrrts
+           312:  Srrrsrrsrs --> rSrSrrSrrS
+           313:  Srrrsrrsts --> rSrSrrSrtt
+           314:  rSrSrrSTT --> SrrrsrTs
+           315:  rSrSrrStrtss --> Srrrsrtsrsr
+           316:  Srrrsrtssrr --> rSrSrrtttrt
+           317:  rSrSrrStrttR --> Srrrsrtsrtr
+           318:  Srrrsrrtsss --> rSrSrrStrtS
+           319:  rtsssrrrsrs --> rstSSrrS
+           320:  srrrSrrSrS --> rsrsrrsrrs
+           321:  srrrSrrStt --> rsrsrrsrts
+           322:  TSt --> tS
+           323:  TrSt --> rrtS
+           324:  tstS --> stSt
+           325:  rrrrtS --> TrrSt
+           326:  tssrrtS --> ststrSt
+           327:  rrrrsrrtS --> TrrstrSt
+           328:  stStrs --> tstrS
+           329:  TrrStrs --> rrrrtrS
+           330:  rSttsrs --> trtSrS
+           331:  srtStrs --> rststrS
+           332:  rSttsts --> trtStt
+           333:  ststrStrs --> tssrrtrS
+           334:  TrrstrStrs --> rrrrsrrtrS
+           335:  trtSS --> rStts
+           336:  rSrStStrs --> SrrtstrS
+           337:  trtSrSrrS --> rtttrtsrs
+           338:  TrrStts --> rrrrttt
+           339:  ttrttRT --> SttsrTr
+           340:  tttstst --> tR
+           341:  ststrStts --> tssrrttt
+           342:  TrrstrStts --> rrrrsrrttt
+           343:  SttstrS --> tSttrs
+           344:  tStts --> Sttst
+           345:  tSttts --> Stttst
+           346:  Sttss --> tRtS
+           347:  tttstrt --> tRtSrr
+           348:  rsrstrsts --> srrttrtt
+           349:  rrsTrsTrrrt --> Tsrrttrttr
+           350:  srrtttrt --> rsrtssrr
+           351:  rTrTsrsts --> RTTsrrtt
+           352:  Rstrttt --> tsssts
+           353:  trstrttt --> rstRtts
+           354:  rsrstRsTr --> srrttsrT
+           355:  rrsRsstrt --> srrstRt
+           356:  rsrstRstr --> srrttstR
+           357:  ststsstrt --> tsssTsrr
+           358:  ststsrtrT --> tsssTrTr
+           359:  ststsrtss --> tsssTrsr
+           360:  ststsstst --> tsssTssT
+           361:  rtssrrsrT --> rtrsTsssT
+           362:  srrrtttst --> srrtrtST
+           363:  ststsrtSS --> tsssTrSr
+           364:  rSrSrrtttst --> rSrSrtrtST
+           365:  srrtttst --> srtrtST
+           366:  tssrrsrrsT --> ststrstrst
+           367:  rrsTssrrsT --> sTrrstrst
+           368:  ststrstsst --> tssrsrTsT
+           369:  ststrstsrt --> tssrsrTrr
+           370:  rrsTrsrrrsT --> Tsrrtttrst
+           371:  rrsTsssT --> srrrsrT
+           372:  rstsRsTssT --> tsrsTrrst
+           373:  rrtrTsTssT --> trTsTrrst
+           374:  TrsrtrsTssT --> rrsTrsTrrst
+           375:  rTrTrsTssT --> RTTsTrrst
+           376:  SrTTsT --> rrrsT
+           377:  Tsrrstst --> sTrrrsrT
+           378:  TrrstsssT --> rrsrrrsrT
+           379:  srrsTRsTr --> rsTsrsrT
+           380:  tssrrsrrrsrT --> stsrtstsssT
+           381:  rrsTssrrrsrT --> sTrrrstsssT
+           382:  srtstrstrt --> rstssrrsrr
+           383:  srtrstsrT --> rstrsTsTr
+           384:  srtrstsR --> rstssrrr
+           385:  srtstrStrs --> rstssrrtrS
+           386:  srtstrStts --> rstssrrttt
+           387:  trstsrTr --> strtttRT
+           388:  srrttRsTsT --> rstsrsTrr
+           389:  srrttrsTsT --> rstsrTrsrt
+           390:  sTrrrtttRT --> rTsrrt
+           391:  srrrttRTT --> tsrTrTrr
+           392:  srrttrTss --> rstsrTrsr
+           393:  srrttrTSS --> rstsrTrSr
+           394:  srrtrtttRT --> rstrTsrrt
+           395:  srtrtsrsrs --> rstsrsrrrS
+           396:  srtrstst --> rstsrsrT
+           397:  srtrtsrsts --> rstsrsrrtt
+           398:  srtrtsRsTr --> rstsrsrsrT
+           399:  srtrtsRstr --> rstsrsrstR
+           400:  srtrtsrtsss --> rstsrsrtrtS
+           401:  Srrrstrsts --> rSrSrttrtt
+           402:  rSrSrtttrt --> Srrrtssrr
+           403:  SrrrstRsTr --> rSrSrttsrT
+           404:  SrrrstRstr --> rSrSrttstR
+           405:  rtsssrrrsts --> rstSSrtt
+           406:  trtSrSrtt --> rtttrtsts
+           407:  rSrSrtrtttRT --> SrrtrTsrrt
+           408:  ttrtStt --> trttRtS
+           409:  Strstrsts --> ttrttrtt
+           410:  ttrtttrt --> Strtssrr
+           411:  StrstRsTr --> ttrttsrT
+           412:  StrstRstr --> ttrttstR
+           413:  rtssstrsts --> strtttrtt
+           414:  ttrtStrts --> trtStSS
+           415:  rsrsrrstrsts --> srrrSrttrtt
+           416:  ttrtttst --> tttrtST
+           417:  trttRtttRT --> SttrTsrrt
+           418:  srtstsstrt --> rstsssTsrr
+           419:  srtstsrtrT --> rstsssTrTr
+           420:  srtstsrtss --> rstsssTrsr
+           421:  srtstsstst --> rstsssTssT
+           422:  srtstsrtSS --> rstsssTrSr
+           423:  Srrtssrs --> rStrtSrS
+           424:  Srrtssts --> rStrtStt
+           425:  SrrtsRs --> rStrtSR
+           426:  Srrtssrtsss --> rStrtStrtS
+           427:  rtsssrrtsss --> rstsRStrtS
+           428:  rsrsrrsrrtsss --> srrrSrrStrtS
+           429:  rSttsrtsss --> trtStrtS
+           430:  srrrSrttRT --> rsrsrtsrTr
+           431:  srrrStStrs --> rsrsrtstrS
+           432:  Srtrstrsts --> rSttrttrtt
+           433:  SrtrstRsTr --> rSttrttsrT
+           434:  SrtrstRstr --> rSttrttstR
+           435:  rtsssrtrsts --> rstsRSttrtt
+           436:  rSttstrsts --> trtSttrtt
+           437:  TTS --> ST
+           438:  rTrTSS --> RSTr
+           439:  rTrTSrSrS --> RSTrrrs
+           440:  rTrTSrStt --> SSrrrs
+           441:  TTrS --> STrs
+           442:  STrsrs --> TTrrS
+           443:  rSrTT --> rrrr
+           444:  TTTT --> STTs
+           445:  TTsR --> STRs
+           446:  STRsTr --> TTsrT
+           447:  STRssr --> TTsss
+           448:  rtsssTs --> strT
+           449:  SrrrsTs --> rSrrrr
+           450:  rsrsrrsTs --> sTrrrt
+           451:  StrsTs --> ttrTT
+           452:  srTrrsT --> rsTsrst
+           453:  srTrrrr --> rsTsrrt
+           454:  TsrrttrsT --> rsTsrrtst
+           455:  rsTsrrtrt --> TsrrrttR
+           456:  SrtrsTs --> rSttrTT
+           457:  srTsTsT --> rsTssst
+           458:  srTsTrr --> rsTssrt
+           459:  srsTs --> RsTrT
+           460:  sRsTrTT --> RssTrr
+           461:  rstRsTrTT --> tsrTrsrt
+           462:  sRsTrTrr --> RssTrrrt
+           463:  sRsTrTsT --> RssTrrst
+           464:  SrrrsrrsTs --> rSrSrrrrr
+           465:  rsrstrsTs --> srrttrTT
+           466:  SrrrstrsTs --> rSrSrttrTT
+           467:  StrstrsTs --> ttrttrTT
+           468:  SrtrstrsTs --> rSttrttrTT
+           469:  STrsTs --> TTrTT
+           470:  SrTrsrs --> rSTTrrS
+           471:  rSTTsrT --> SRTsTr
+           472:  rSTTsss --> SRTssr
+           473:  rTTTR --> srT
+           474:  rtsRsTrs --> rstsRSTT
+           475:  srrrSrrSTT --> rsrsrrsrTs
+           476:  trtSTT --> rttts
+           477:  SrTrsTs --> rSTTrTT
+           478:  sTrrsrrsT --> Tsrstrst
+           479:  Tsrstsst --> sTrsrTsT
+           480:  Tsrstsrt --> sTrsrTrr
+           481:  sssTsrst --> sTsTrsT
+           482:  srrrSTrrsT --> rsrsrTsrst
+           483:  rSrSrrSTrrsT --> SrrrsrTsrst
+           484:  sTrrsrrrsrT --> TsrrstsssT
+           485:  rStrtSTrrsT --> rSrtttsrst
+           486:  TTTrrsT --> STTsrst
+           487:  TsrrtrsT --> sTrTrrst
+           488:  TsrrrtrsT --> sTrTrrrst
+           489:  Tsrrstrstsr --> sTrTrsrtrt
+           490:  sTrTrrrt --> Tsrrrtr
+           491:  sTrTrrrrt --> TrsrTr
+           492:  TsrrtstsRT --> sTrrrtsrTr
+           493:  TsrrttrTT --> rsTsrr
+           494:  sssTsrrt --> Tssrtr
+           495:  Tsrrtsrsrs --> sTrrrsrrrS
+           496:  srrrSTrrrr --> rsrsrTsrrt
+           497:  TsrrtSrSrS --> sTrrrSrrrs
+           498:  TsrrtSrStt --> sTrrrSrrts
+           499:  rSrSrrSTrrrr --> SrrrsrTsrrt
+           500:  Tsrrtsrsts --> sTrrrsrrtt
+           501:  rStrtSTrrrr --> rSrttstrtt
+           502:  TTTrrrr --> STTsrrt
+           503:  SrSTT --> RSTrs
+           504:  sTsTsrrsT --> Tssstrst
+           505:  sTsTssTsT --> Tssstsst
+           506:  sTsTssTrr --> Tssstsrt
+           507:  RRsTrsTsT --> sssTssst
+           508:  rsrsrTssst --> srTrTTsT
+           509:  SrrrsrTssst --> rSrSTrTTsT
+           510:  sTsTsrrrsrT --> TssrstsssT
+           511:  rrStttRtt --> rStrTTsT
+           512:  TTTsTsT --> STTssst
+           513:  sTsTrTrrst --> TssrrtrsT
+           514:  TssrtrsTrr --> sTsTrTrsrt
+           515:  Tssrstrstsr --> sTsTrsTrrrt
+           516:  TssrtstsRT --> sTsrrsrTr
+           517:  TsrstrsTs --> sTrsTsr
+           518:  RRsTrsTrr --> sssTssrt
+           519:  Tssrtsrsrs --> sTsTrsrrrS
+           520:  rsrsrTssrt --> srTrTTrr
+           521:  TssrtSrSrS --> sTsTrSrrrs
+           522:  TssrtSrStt --> sTsTrSrrts
+           523:  SrrrsrTssrt --> rSrSTrTTrr
+           524:  Tssrtsrsts --> sTsTrsrrtt
+           525:  TssrtrsTssT --> sTsTrsTrrst
+           526:  TsrstsssT --> sTsrrrsrT
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          6 |      559 |    20.149 |     5.011 |    10.940 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +   1000 100000   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  Trt --> rr
+             8:  srS --> rs
+             9:  tsT --> st
+            10:  rrT --> Tr
+            11:  trr --> rt
+            12:  rss --> sr
+            13:  Srs --> rS
+            14:  stt --> ts
+            15:  Tst --> sT
+            16:  tsrr --> strt
+            17:  Trst --> rrsT
+            18:  RTr --> rT
+            19:  Trrt --> rrrr
+            20:  rtR --> tr
+            21:  trTr --> rtrT
+            22:  Rsr --> ss
+            23:  srrS --> rsrs
+            24:  trsr --> rtss
+            25:  rSS --> Sr
+            26:  Srrs --> rSrS
+            27:  Sts --> tt
+            28:  tssT --> stst
+            29:  srtt --> rsts
+            30:  Srts --> rStt
+            31:  sTT --> Ts
+            32:  Tsst --> sTsT
+            33:  Tsrt --> sTrr
+            34:  strtss --> tsrsr
+            35:  ststrt --> tssrr
+            36:  rrsTsT --> sTrr
+            37:  rrrrsT --> Trrst
+            38:  rrsTrr --> Trsrt
+            39:  rrsTsrr --> sTrrrt
+            40:  rTR --> RT
+            41:  RTTr --> rTrT
+            42:  RTsr --> rTss
+            43:  rrrrrr --> Trrrt
+            44:  Trrstrt --> rrrrsrr
+            45:  Rtr --> tR
+            46:  trtr --> rttR
+            47:  rstsRT --> tsrTr
+            48:  strttR --> tsrtr
+            49:  rrtrTT --> trTTr
+            50:  rtrTss --> trTsr
+            51:  TrsrtrT --> rrsTrTr
+            52:  ssR --> Rs
+            53:  ssrT --> RsTr
+            54:  ssss --> Rssr
+            55:  sstR --> Rstr
+            56:  rsrsrs --> srrrS
+            57:  strtS --> rtsss
+            58:  Trsrtss --> rrsTrsr
+            59:  Trrrtss --> rrrrrsr
+            60:  RSr --> SS
+            61:  trSr --> rtSS
+            62:  RTSr --> rTSS
+            63:  rtrTSS --> trTSr
+            64:  rSrSrS --> Srrrs
+            65:  rSrStt --> Srrts
+            66:  Srrrsrs --> rSrSrrS
+            67:  srrrSrS --> rsrsrrs
+            68:  ttS --> St
+            69:  ttrS --> Strs
+            70:  tttt --> Stts
+            71:  rsrsts --> srrtt
+            72:  ststst --> tsssT
+            73:  tssrrsT --> ststrst
+            74:  rrsTssT --> sTrrst
+            75:  Trrstst --> rrrsrT
+            76:  srtstrt --> rstssrr
+            77:  srrttRT --> rstsrTr
+            78:  srtrtss --> rstsrsr
+            79:  Srrrsts --> rSrSrtt
+            80:  Strsts --> ttrtt
+            81:  srtstst --> rstsssT
+            82:  Srrtsss --> rStrtS
+            83:  srrrStt --> rsrsrts
+            84:  Srtrsts --> rSttrtt
+            85:  STs --> TT
+            86:  srTT --> rsTs
+            87:  SrTs --> rSTT
+            88:  sTrrsT --> Tsrst
+            89:  sTrrrr --> Tsrrt
+            90:  sTsTsT --> Tssst
+            91:  sTsTrr --> Tssrt
+            92:  Tssstrt --> sTsTsrr
+            93:  TssrtrT --> sTsTrTr
+            94:  Tssrtss --> sTsTrsr
+            95:  Tssstst --> sTsTssT
+            96:  tsssTsT --> ststsst
+            97:  Tsrstrt --> sTrrsrr
+            98:  TsrrtrT --> sTrTrr
+            99:  Tsrrtss --> sTrrrsr
+           100:  Tsrstst --> sTrsrT
+           101:  tsssTrr --> ststsrt
+           102:  srrrr --> rrsTs
+           103:  strtsrsrs --> tsrsrrrS
+           104:  rSrStrtss --> Srrtsrsr
+           105:  tttrtss --> Sttsrsr
+           106:  strstst --> tsrsrT
+           107:  strtsrsts --> tsrsrrtt
+           108:  ststrstrt --> tssrrsrr
+           109:  tssrrrsr --> strstsss
+           110:  Srrtssrr --> rSrtttrt
+           111:  RsTrr --> rsTsT
+           112:  strstsrT --> trsTsTr
+           113:  rtrsTsT --> trsTrr
+           114:  rstsRsTsT --> tsrsTrr
+           115:  rTrsTsT --> RTsTrr
+           116:  rrtrTsTsT --> trTsTrr
+           117:  rrrrsrrsT --> Trrstrst
+           118:  rrrrtrTsT --> trTTrrst
+           119:  ssrrrsT --> rsTssT
+           120:  trsTrrst --> rtrsTssT
+           121:  Trrstsst --> rrrsrTsT
+           122:  Trrstsrt --> rrrsrTrr
+           123:  TrrstsR --> rrsrrr
+           124:  rrtrTsTrr --> trTTrsrt
+           125:  ssrsTrr --> RsTrsrt
+           126:  TrsrtSS --> rrsTrSr
+           127:  rSrSTrr --> STrsrt
+           128:  rrsTrTrrst --> TrsrrtrsT
+           129:  TrsrtrsTrr --> rrsTrTrsrt
+           130:  rrsTsrTr --> srTrrr
+           131:  rstsRsTsrr --> tsrsTrrrt
+           132:  RTsTrrrt --> rTrsTsrr
+           133:  rrtrTsTsrr --> trTsTrrrt
+           134:  rrsTrsrs --> sTrrrtS
+           135:  rrsTsrsTrr --> srTrrsrt
+           136:  RRT --> TR
+           137:  RTRT --> rTTR
+           138:  rtrTTR --> tRTT
+           139:  ssTR --> RsRT
+           140:  rststR --> trsRT
+           141:  rTrTrT --> RTTTr
+           142:  rTrTss --> RTTsr
+           143:  rTrTrrrsT --> RTTTrrst
+           144:  rTrTrsTrr --> RTTTrsrt
+           145:  rTrTrsTsrr --> RTTsTrrrt
+           146:  rTrTTR --> RTTRT
+           147:  rsTsTR --> RsTr
+           148:  RTsTrrst --> rTrsTssT
+           149:  TrrrttR --> rrrrrtr
+           150:  TrrrttrT --> trTTrrrt
+           151:  srrsTsr --> rsTsrr
+           152:  rtrsTsrr --> rstrstsr
+           153:  trsTrrrt --> rstrstsr
+           154:  TrrrtSS --> rrrrrSr
+           155:  Trrrstrstsr --> rTrrsrtrt
+           156:  rTrTrrrrr --> RTTTrrrt
+           157:  Trrrtr --> rTrrrt
+           158:  Trrrrtr --> rTrrrrt
+           159:  Trrrrrtr --> rTrrrrrt
+           160:  Trrstrstrt --> rrrrsrrsrr
+           161:  TrrrstsrT --> rrrrsrTrr
+           162:  rrrrsrrrsr --> Trrrstsss
+           163:  tRR --> Rt
+           164:  tRss --> Rtsr
+           165:  tRtR --> Rttr
+           166:  tRSS --> RtSr
+           167:  tRTR --> RtRT
+           168:  rrsTsR --> srrr
+           169:  srtrttR --> rstsrtr
+           170:  TsrstsR --> sTsrrr
+           171:  TsrrttR --> srTrrrt
+           172:  strstsR --> tssrrr
+           173:  TrrrstsR --> rrrrsrrr
+           174:  rrrrsrrrtr --> rrrrrsRT
+           175:  RtsrTr --> stsRT
+           176:  trtsrTr --> rtstsRT
+           177:  strtstsRT --> tsrtsrTr
+           178:  tsrTrr --> rstsrT
+           179:  rsTsRT --> ssTr
+           180:  ssstsRT --> RstsrTr
+           181:  TrsrtstsRT --> rrsrrsrTr
+           182:  rstsrTrT --> tsrTrTr
+           183:  rstsrTss --> tsrTrsr
+           184:  TrrrtstsRT --> rrrrrtsrTr
+           185:  tRstsRT --> RttsrTr
+           186:  rSrStrttR --> Srrtsrtr
+           187:  tttrttR --> Sttsrtr
+           188:  tsrtrTTr --> trsRTTT
+           189:  strttrTss --> tsrtrTsr
+           190:  ttrTTr --> rttrTT
+           191:  strttrTT --> tstrTTr
+           192:  ssrtrTT --> RstrTTr
+           193:  TrrstrsTs --> rrrsTsr
+           194:  strTTrrr --> rsrTrTTr
+           195:  TsrrtttRTT --> rsRTTTrr
+           196:  rsTsTrTrT --> RsTrTTr
+           197:  TrrrrttRTT --> rtrTTrrr
+           198:  sstrTss --> RstrTsr
+           199:  rtrTsrsrs --> trTsrrrS
+           200:  rtrTsrsts --> trTsrrtt
+           201:  rtrsTsrsr --> rstrstssr
+           202:  rstrstsssr --> rtrsTssrr
+           203:  rsTsTrTss --> RsTrTsr
+           204:  RttrTsr --> ttRTss
+           205:  rttRTss --> ttrTsr
+           206:  trttrTsr --> rtttRTss
+           207:  rtsrsrTr --> rrstsrTr
+           208:  TrsrrtrT --> rrsTrTrr
+           209:  rrsTrTrrrstrt --> TrrsrTssr
+           210:  rrsTrTrrsrtrT --> TrsrrtrsTrTr
+           211:  SRs --> sR
+           212:  srsR --> rsRs
+           213:  tssrrrtr --> trsRsT
+           214:  ttsR --> StRs
+           215:  rsRsTr --> srsrT
+           216:  StRsTr --> ttsrT
+           217:  rSttsrT --> StrsTr
+           218:  strtsRsTr --> tsrsrsrT
+           219:  rtrTsRsTr --> trTsrsrT
+           220:  sssrsrs --> RssrrrS
+           221:  ttsss --> stRt
+           222:  sssrsts --> Rssrrtt
+           223:  RRsTrT --> sssTs
+           224:  RssrsrT --> sRssTr
+           225:  sRssr --> Rssrs
+           226:  sRsssr --> Rsssrs
+           227:  rsRstr --> srstR
+           228:  StRstr --> ttstR
+           229:  rSttstR --> Strstr
+           230:  TRstr --> sTsTR
+           231:  strtsRstr --> tsrsrstR
+           232:  rtrTsRstr --> trTsrstR
+           233:  RssrstR --> sRsstr
+           234:  rsrsrrsrs --> srrrSrrS
+           235:  rsrsrrsts --> srrrSrtt
+           236:  srrrSTT --> rsrsrTs
+           237:  srrrStrtss --> rsrsrtsrsr
+           238:  rsrsrtssrr --> srrrtttrt
+           239:  Trsrtsrsrs --> rrsTrsrrrS
+           240:  rTrTsrsrs --> RTTsrrrS
+           241:  Trrrtsrsrs --> rrrrrsrrrS
+           242:  tsssrs --> stsRS
+           243:  rtstsRS --> rtsRs
+           244:  srrrStrttR --> rsrsrtsrtr
+           245:  rsrtsss --> srtrtS
+           246:  rtsssrrs --> rstSS
+           247:  Srrrtsss --> rSrStrtS
+           248:  rtsssts --> strttt
+           249:  Strtsss --> tttrtS
+           250:  rtsssrts --> rstsRStt
+           251:  Srtrtsss --> rStttrtS
+           252:  strtsrtsss --> tsrsrtrtS
+           253:  rtrsTrsrs --> rstrstrs
+           254:  sssrtsss --> RssrtrtS
+           255:  rsrsrrtsss --> srrrStrtS
+           256:  rrsTrsrT --> Tsrrttt
+           257:  Trsrtsrsts --> rrsTrsrrtt
+           258:  rrsTrTrrsrtss --> TrsrrtrsTrsr
+           259:  TrsrtsRs --> sTrrrtSR
+           260:  Trsrtsrtsss --> rrsTrsrtrtS
+           261:  Trrrstst --> rrrrrsrT
+           262:  Trrrtsrsts --> rrrrrsrrtt
+           263:  TrrrrttrTss --> trTTrrrrtss
+           264:  TrrrtsRsTr --> rrrrrsrsrT
+           265:  ssTrrrtsr --> rTsrstsss
+           266:  TrrrtsRstr --> rrrrrsrstR
+           267:  Trrrtsrtsss --> rrrrrsrtrtS
+           268:  SSR --> RS
+           269:  SSrT --> RSTr
+           270:  SStR --> RStr
+           271:  SSSS --> RSSr
+           272:  SrTTT --> rTr
+           273:  SSrrrsT --> RSTrrst
+           274:  RSTrsrt --> SrSTrr
+           275:  SrTTrr --> rrrrr
+           276:  SSTR --> RSRT
+           277:  SSrrrrr --> RSTrrrt
+           278:  SSrtrTT --> RStrTTr
+           279:  SStrTss --> RStrTsr
+           280:  TssrtSS --> sTsTrSr
+           281:  TsrrtSS --> sTrrrSr
+           282:  tssrrrSr --> strstS
+           283:  trSTrsrt --> rtSrSTrr
+           284:  rrrrsrrrSr --> TrrrstS
+           285:  RTSTrsrt --> rTSrSTrr
+           286:  rstsrTSS --> tsrTrSr
+           287:  strttrTSS --> tsrtrTSr
+           288:  sstrTSS --> RstrTSr
+           289:  rtrTSrSrS --> trTSrrrs
+           290:  rtrTSrStt --> trTSrrts
+           291:  rsTsTrTSS --> RsTrTSr
+           292:  RttrTSr --> ttRTSS
+           293:  rttRTSS --> ttrTSr
+           294:  trttrTSr --> rtttRTSS
+           295:  SStrTSS --> RStrTSr
+           296:  rSrSrrSrS --> Srrrsrrs
+           297:  rSrSrrStt --> Srrrsrts
+           298:  TrsrtSrSrS --> rrsTrSrrrs
+           299:  TrrrtSrSrS --> rrrrrSrrrs
+           300:  RtSrrrs --> tSSSrS
+           301:  trtSrrrs --> rStSSrS
+           302:  SSSrSrS --> RSSrrrs
+           303:  rtSSSrS --> tSrrrs
+           304:  rSrSrttRT --> SrrtsrTr
+           305:  rSrtttst --> rStrtST
+           306:  TrsrtSrStt --> rrsTrSrrts
+           307:  TrrrtSrStt --> rrrrrSrrts
+           308:  RtSrrts --> tSSStt
+           309:  trtSrrts --> rStSStt
+           310:  SSSrStt --> RSSrrts
+           311:  rtSSStt --> tSrrts
+           312:  Srrrsrrsrs --> rSrSrrSrrS
+           313:  Srrrsrrsts --> rSrSrrSrtt
+           314:  rSrSrrSTT --> SrrrsrTs
+           315:  rSrSrrStrtss --> Srrrsrtsrsr
+           316:  Srrrsrtssrr --> rSrSrrtttrt
+           317:  rSrSrrStrttR --> Srrrsrtsrtr
+           318:  Srrrsrrtsss --> rSrSrrStrtS
+           319:  rtsssrrrsrs --> rstSSrrS
+           320:  srrrSrrSrS --> rsrsrrsrrs
+           321:  srrrSrrStt --> rsrsrrsrts
+           322:  TSt --> tS
+           323:  TrSt --> rrtS
+           324:  tstS --> stSt
+           325:  rrrrtS --> TrrSt
+           326:  tssrrtS --> ststrSt
+           327:  rrrrsrrtS --> TrrstrSt
+           328:  stStrs --> tstrS
+           329:  TrrStrs --> rrrrtrS
+           330:  rSttsrs --> trtSrS
+           331:  srtStrs --> rststrS
+           332:  rSttsts --> trtStt
+           333:  ststrStrs --> tssrrtrS
+           334:  TrrstrStrs --> rrrrsrrtrS
+           335:  trtSS --> rStts
+           336:  rSrStStrs --> SrrtstrS
+           337:  trtSrSrrS --> rtttrtsrs
+           338:  TrrStts --> rrrrttt
+           339:  ttrttRT --> SttsrTr
+           340:  tttstst --> tR
+           341:  ststrStts --> tssrrttt
+           342:  TrrstrStts --> rrrrsrrttt
+           343:  SttstrS --> tSttrs
+           344:  tStts --> Sttst
+           345:  tSttts --> Stttst
+           346:  Sttss --> tRtS
+           347:  tttstrt --> tRtSrr
+           348:  rsrstrsts --> srrttrtt
+           349:  rrsTrsTrrrt --> Tsrrttrttr
+           350:  srrtttrt --> rsrtssrr
+           351:  rTrTsrsts --> RTTsrrtt
+           352:  Rstrttt --> tsssts
+           353:  trstrttt --> rstRtts
+           354:  rsrstRsTr --> srrttsrT
+           355:  rrsRsstrt --> srrstRt
+           356:  rsrstRstr --> srrttstR
+           357:  ststsstrt --> tsssTsrr
+           358:  ststsrtrT --> tsssTrTr
+           359:  ststsrtss --> tsssTrsr
+           360:  ststsstst --> tsssTssT
+           361:  rtssrrsrT --> rtrsTsssT
+           362:  srrrtttst --> srrtrtST
+           363:  ststsrtSS --> tsssTrSr
+           364:  rSrSrrtttst --> rSrSrtrtST
+           365:  srrtttst --> srtrtST
+           366:  tssrrsrrsT --> ststrstrst
+           367:  rrsTssrrsT --> sTrrstrst
+           368:  ststrstsst --> tssrsrTsT
+           369:  ststrstsrt --> tssrsrTrr
+           370:  rrsTrsrrrsT --> Tsrrtttrst
+           371:  rrsTsssT --> srrrsrT
+           372:  rstsRsTssT --> tsrsTrrst
+           373:  rrtrTsTssT --> trTsTrrst
+           374:  TrsrtrsTssT --> rrsTrsTrrst
+           375:  rTrTrsTssT --> RTTsTrrst
+           376:  SrTTsT --> rrrsT
+           377:  Tsrrstst --> sTrrrsrT
+           378:  TrrstsssT --> rrsrrrsrT
+           379:  srrsTRsTr --> rsTsrsrT
+           380:  tssrrsrrrsrT --> stsrtstsssT
+           381:  rrsTssrrrsrT --> sTrrrstsssT
+           382:  srtstrstrt --> rstssrrsrr
+           383:  srtrstsrT --> rstrsTsTr
+           384:  srtrstsR --> rstssrrr
+           385:  srtstrStrs --> rstssrrtrS
+           386:  srtstrStts --> rstssrrttt
+           387:  trstsrTr --> strtttRT
+           388:  srrttRsTsT --> rstsrsTrr
+           389:  srrttrsTsT --> rstsrTrsrt
+           390:  sTrrrtttRT --> rTsrrt
+           391:  srrrttRTT --> tsrTrTrr
+           392:  srrttrTss --> rstsrTrsr
+           393:  srrttrTSS --> rstsrTrSr
+           394:  srrtrtttRT --> rstrTsrrt
+           395:  srtrtsrsrs --> rstsrsrrrS
+           396:  srtrstst --> rstsrsrT
+           397:  srtrtsrsts --> rstsrsrrtt
+           398:  srtrtsRsTr --> rstsrsrsrT
+           399:  srtrtsRstr --> rstsrsrstR
+           400:  srtrtsrtsss --> rstsrsrtrtS
+           401:  Srrrstrsts --> rSrSrttrtt
+           402:  rSrSrtttrt --> Srrrtssrr
+           403:  SrrrstRsTr --> rSrSrttsrT
+           404:  SrrrstRstr --> rSrSrttstR
+           405:  rtsssrrrsts --> rstSSrtt
+           406:  trtSrSrtt --> rtttrtsts
+           407:  rSrSrtrtttRT --> SrrtrTsrrt
+           408:  ttrtStt --> trttRtS
+           409:  Strstrsts --> ttrttrtt
+           410:  ttrtttrt --> Strtssrr
+           411:  StrstRsTr --> ttrttsrT
+           412:  StrstRstr --> ttrttstR
+           413:  rtssstrsts --> strtttrtt
+           414:  ttrtStrts --> trtStSS
+           415:  rsrsrrstrsts --> srrrSrttrtt
+           416:  ttrtttst --> tttrtST
+           417:  trttRtttRT --> SttrTsrrt
+           418:  srtstsstrt --> rstsssTsrr
+           419:  srtstsrtrT --> rstsssTrTr
+           420:  srtstsrtss --> rstsssTrsr
+           421:  srtstsstst --> rstsssTssT
+           422:  srtstsrtSS --> rstsssTrSr
+           423:  Srrtssrs --> rStrtSrS
+           424:  Srrtssts --> rStrtStt
+           425:  SrrtsRs --> rStrtSR
+           426:  Srrtssrtsss --> rStrtStrtS
+           427:  rtsssrrtsss --> rstsRStrtS
+           428:  rsrsrrsrrtsss --> srrrSrrStrtS
+           429:  rSttsrtsss --> trtStrtS
+           430:  srrrSrttRT --> rsrsrtsrTr
+           431:  srrrStStrs --> rsrsrtstrS
+           432:  Srtrstrsts --> rSttrttrtt
+           433:  SrtrstRsTr --> rSttrttsrT
+           434:  SrtrstRstr --> rSttrttstR
+           435:  rtsssrtrsts --> rstsRSttrtt
+           436:  rSttstrsts --> trtSttrtt
+           437:  TTS --> ST
+           438:  rTrTSS --> RSTr
+           439:  rTrTSrSrS --> RSTrrrs
+           440:  rTrTSrStt --> SSrrrs
+           441:  TTrS --> STrs
+           442:  STrsrs --> TTrrS
+           443:  rSrTT --> rrrr
+           444:  TTTT --> STTs
+           445:  TTsR --> STRs
+           446:  STRsTr --> TTsrT
+           447:  STRssr --> TTsss
+           448:  rtsssTs --> strT
+           449:  SrrrsTs --> rSrrrr
+           450:  rsrsrrsTs --> sTrrrt
+           451:  StrsTs --> ttrTT
+           452:  srTrrsT --> rsTsrst
+           453:  srTrrrr --> rsTsrrt
+           454:  TsrrttrsT --> rsTsrrtst
+           455:  rsTsrrtrt --> TsrrrttR
+           456:  SrtrsTs --> rSttrTT
+           457:  srTsTsT --> rsTssst
+           458:  srTsTrr --> rsTssrt
+           459:  srsTs --> RsTrT
+           460:  sRsTrTT --> RssTrr
+           461:  rstRsTrTT --> tsrTrsrt
+           462:  sRsTrTrr --> RssTrrrt
+           463:  sRsTrTsT --> RssTrrst
+           464:  SrrrsrrsTs --> rSrSrrrrr
+           465:  rsrstrsTs --> srrttrTT
+           466:  SrrrstrsTs --> rSrSrttrTT
+           467:  StrstrsTs --> ttrttrTT
+           468:  SrtrstrsTs --> rSttrttrTT
+           469:  STrsTs --> TTrTT
+           470:  SrTrsrs --> rSTTrrS
+           471:  rSTTsrT --> SRTsTr
+           472:  rSTTsss --> SRTssr
+           473:  rTTTR --> srT
+           474:  rtsRsTrs --> rstsRSTT
+           475:  srrrSrrSTT --> rsrsrrsrTs
+           476:  trtSTT --> rttts
+           477:  SrTrsTs --> rSTTrTT
+           478:  sTrrsrrsT --> Tsrstrst
+           479:  Tsrstsst --> sTrsrTsT
+           480:  Tsrstsrt --> sTrsrTrr
+           481:  sssTsrst --> sTsTrsT
+           482:  srrrSTrrsT --> rsrsrTsrst
+           483:  rSrSrrSTrrsT --> SrrrsrTsrst
+           484:  sTrrsrrrsrT --> TsrrstsssT
+           485:  rStrtSTrrsT --> rSrtttsrst
+           486:  TTTrrsT --> STTsrst
+           487:  TsrrtrsT --> sTrTrrst
+           488:  TsrrrtrsT --> sTrTrrrst
+           489:  Tsrrstrstsr --> sTrTrsrtrt
+           490:  sTrTrrrt --> Tsrrrtr
+           491:  sTrTrrrrt --> TrsrTr
+           492:  TsrrtstsRT --> sTrrrtsrTr
+           493:  TsrrttrTT --> rsTsrr
+           494:  sssTsrrt --> Tssrtr
+           495:  Tsrrtsrsrs --> sTrrrsrrrS
+           496:  srrrSTrrrr --> rsrsrTsrrt
+           497:  TsrrtSrSrS --> sTrrrSrrrs
+           498:  TsrrtSrStt --> sTrrrSrrts
+           499:  rSrSrrSTrrrr --> SrrrsrTsrrt
+           500:  Tsrrtsrsts --> sTrrrsrrtt
+           501:  rStrtSTrrrr --> rSrttstrtt
+           502:  TTTrrrr --> STTsrrt
+           503:  SrSTT --> RSTrs
+           504:  sTsTsrrsT --> Tssstrst
+           505:  sTsTssTsT --> Tssstsst
+           506:  sTsTssTrr --> Tssstsrt
+           507:  RRsTrsTsT --> sssTssst
+           508:  rsrsrTssst --> srTrTTsT
+           509:  SrrrsrTssst --> rSrSTrTTsT
+           510:  sTsTsrrrsrT --> TssrstsssT
+           511:  rrStttRtt --> rStrTTsT
+           512:  TTTsTsT --> STTssst
+           513:  sTsTrTrrst --> TssrrtrsT
+           514:  TssrtrsTrr --> sTsTrTrsrt
+           515:  Tssrstrstsr --> sTsTrsTrrrt
+           516:  TssrtstsRT --> sTsrrsrTr
+           517:  TsrstrsTs --> sTrsTsr
+           518:  RRsTrsTrr --> sssTssrt
+           519:  Tssrtsrsrs --> sTsTrsrrrS
+           520:  rsrsrTssrt --> srTrTTrr
+           521:  TssrtSrSrS --> sTsTrSrrrs
+           522:  TssrtSrStt --> sTsTrSrrts
+           523:  SrrrsrTssrt --> rSrSTrTTrr
+           524:  Tssrtsrsts --> sTsTrsrrtt
+           525:  TssrtrsTssT --> sTsTrsTrrst
+           526:  TsrstsssT --> sTsrrrsrT
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          6 |      559 |    20.282 |     4.431 |    11.376 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +   1000  10000  10000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  s --> <eps>
+             2:  R --> <eps>
+             3:  t --> <eps>
+             4:  S --> <eps>
+             5:  r --> <eps>
+             6:  T --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       5519 |          6 |     1468 |   145.294 |    35.600 |    95.942 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  V
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    200  10000  10000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 T.>t.>S.>s.>R.>r                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  rR --> <eps>
+             2:  Rr --> <eps>
+             3:  sS --> <eps>
+             4:  Ss --> <eps>
+             5:  tT --> <eps>
+             6:  Tt --> <eps>
+             7:  TrtRR --> <eps>
+             8:  RsrSS --> <eps>
+             9:  StsTT --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  s --> <eps>
+             2:  R --> <eps>
+             3:  t --> <eps>
+             4:  S --> <eps>
+             5:  r --> <eps>
+             6:  T --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       5519 |          6 |     1468 |   148.794 |    37.042 |    95.970 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

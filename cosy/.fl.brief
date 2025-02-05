@@ -1,0 +1,19 @@
+
+
+                   *            FLAGS           *
+
+
+                   The following flags are available:
+
+                   PR    (protocol)
+                   PL    (pair_listing)
+                   NL    (norm_listing)
+                   MS    (minimize_statistic)
+                   OS    (overlap_statistic)
+                   RT    (reduction_test)
+                   HI    (history)
+
+                   COMMANDS:      <flag_name>    switches <flag_name> on
+                                 -<flag_name>    switches <flag_name> off
+
+                   DEFAULTS:     -<flag_name>

@@ -1,0 +1,127 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 X.>x.>Y.>y                                *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  xX --> <eps>
+             2:  Xx --> <eps>
+             3:  yY --> <eps>
+             4:  Yy --> <eps>
+             5:  xyyXXYYY --> <eps>
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  xX --> <eps>
+             2:  Xx --> <eps>
+             3:  yY --> <eps>
+             4:  Yy --> <eps>
+             5:  xyyXXYYY --> <eps>
+       **********************************************
+
+
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  xX --> <eps>
+             2:  Xx --> <eps>
+             3:  yY --> <eps>
+             4:  Yy --> <eps>
+             5:  yyXXY --> Xyy
+             6:  Xyyy --> yyXX
+             7:  YXyy --> yXXY
+             8:  yyXXXXY --> XyXyy
+             9:  yyXXyXXY --> XyyXyy
+            10:  YXyXyy --> yXXXXY
+            11:  xyyX --> yyyx
+            12:  yyXXXXXXY --> XyXyXyy
+            13:  yyXXyXXXXY --> XyyXyXyy
+            14:  yyXXXXyXXY --> XyXyyXyy
+            15:  YXyXyXyy --> yXXXXXXY
+            16:  yyXXyXXyXXY --> XyyXyyXyy
+            17:  yXXYXXyXXY --> YXXyyXyy
+            18:  XXYY --> YYXy
+            19:  XXYXXY --> YYXXyy
+            20:  YXyXyXyXyy --> yXXXXXXXXY
+            21:  yyXXXXyXXXXY --> XyXyyXyXyy
+            22:  yXXXXYXXyXXY --> YXyXXyyXyy
+            23:  yyXXyXXyXXXXY --> XyyXyyXyXyy
+            24:  yyyxx --> xyy
+            25:  xyyyyXX --> yyyxyyy
+            26:  yyXXXXXXXXY --> XyXyXyXyy
+            27:  yyXXyXXXXXXY --> XyyXyXyXyy
+            28:  yyXXXXXXyXXY --> XyXyXyyXyy
+            29:  yXXYXXXXXXY --> YXXyXyXyy
+            30:  yyXXXXXXyXXXXY --> XyXyXyyXyXyy
+            31:  yXXXXYXXXXXXY --> YXyXXyXyXyy
+            32:  YXyXyXyXyXyy --> yXXXXXXXXXXY
+            33:  yyXXyXXXXyXXY --> XyyXyXyyXyy
+            34:  yXXYXXyXXXXY --> YXXyyXyXyy
+            35:  yyXXyXXXXyXXXXY --> XyyXyXyyXyXyy
+            36:  yXXXXYXXyXXXXY --> YXyXXyyXyXyy
+            37:  yyXXXXyXXyXXY --> XyXyyXyyXyy
+            38:  yXXYXXXXyXXY --> YXXyXyyXyy
+            39:  yyXXXXyXXyXXXXY --> XyXyyXyyXyXyy
+            40:  yXXXXYXXXXyXXY --> YXyXXyXyyXyy
+            41:  XXYXXXXY --> YYXXyXyy
+            42:  yyXXXXyXXXXXXY --> XyXyyXyXyXyy
+            43:  yXXXXXXYXXyXXY --> YXyXyXXyyXyy
+            44:  yyXXyXXyXXXXXXY --> XyyXyyXyXyXyy
+            45:  yXXXXXXYXXXXXXY --> YXyXyXXyXyXyy
+            46:  YXyXyXyXyXyXyy --> yXXXXXXXXXXXXY
+            47:  yyXXXXXXyXXXXXXY --> XyXyXyyXyXyXyy
+            48:  yXXXXXXYXXyXXXXY --> YXyXyXXyyXyXyy
+            49:  yyXXyXXXXyXXXXXXY --> XyyXyXyyXyXyXyy
+            50:  yXXXXXXYXXXXyXXY --> YXyXyXXyXyyXyy
+            51:  yyXXXXyXXyXXXXXXY --> XyXyyXyyXyXyXyy
+            52:  yyXXyXXyXXyXXY --> XyyXyyXyyXyy
+            53:  yXXYXXyXXyXXY --> YXXyyXyyXyy
+            54:  yyXXyXXyXXyXXXXY --> XyyXyyXyyXyXyy
+            55:  yXXXXYXXyXXyXXY --> YXyXXyyXyyXyy
+            56:  yyXXyXXyXXyXXXXXXY --> XyyXyyXyyXyXyXyy
+            57:  yXXXXXXYXXyXXyXXY --> YXyXyXXyyXyyXyy
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        121 |          4 |       60 |     0.484 |     0.050 |     0.166 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+

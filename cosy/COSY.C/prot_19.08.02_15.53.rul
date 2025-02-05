@@ -1,0 +1,1031 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  3  -  - oo  - sf no bf  - fc no pe au  +  -  -  +  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ3: Knuth- Bendix- ordering with weighting-function G    *
+            *      X < Y <==> G(X) < G(Y) or                            *
+            *                 (G(X) = G(Y) and X <. Y)                  *
+            *           with: G(<eps>) = 0                              *
+            *                 G  (X)   = sum of G(x[i]) ;  0 < i < n+1  *
+            *                                    X = x[1]..x[n]         *
+            *                 a.>b                                      *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Weighting-function G:
+            =====================
+ 
+ 
+                 A|  G(A)          A|  G(A)          A|  G(A)
+            ------|-------      ----|-------      ----|-------
+                 a|     1          b|     1
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> ba
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aba --> ba
+       **********************************************
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              baba
+              abba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbaba
+              abbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbabba
+              abbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbabba
+              abbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbabbba
+              abbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbabbba
+              abbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbabbbba
+              abbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbabbbba
+              abbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbabbbbba
+              abbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbabbbbba
+              abbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbabbbbbba
+              abbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbabbbbbba
+              abbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbabbbbbbba
+              abbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbabbbbbbba
+              abbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbabbbbbbbba
+              abbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbabbbbbbbba
+              abbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbabbbbbbbbba
+              abbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbabbbbbbbbba
+              abbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbabbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbabbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbabbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbabbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbabbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbabbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbabbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbabbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbabbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbabbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbabbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbabbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+ 
+       //////////////////////////////////////////////
+                       CRITICAL_PAIR
+       //////////////////////////////////////////////
+              bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+              abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       //////////////////////////////////////////////
+ 
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> ba
+             2:  abba --> bba
+             3:  abbba --> bbba
+             4:  abbbba --> bbbba
+             5:  abbbbba --> bbbbba
+             6:  abbbbbba --> bbbbbba
+             7:  abbbbbbba --> bbbbbbba
+             8:  abbbbbbbba --> bbbbbbbba
+             9:  abbbbbbbbba --> bbbbbbbbba
+            10:  abbbbbbbbbba --> bbbbbbbbbba
+            11:  abbbbbbbbbbba --> bbbbbbbbbbba
+            12:  abbbbbbbbbbbba --> bbbbbbbbbbbba
+            13:  abbbbbbbbbbbbba --> bbbbbbbbbbbbba
+            14:  abbbbbbbbbbbbbba --> bbbbbbbbbbbbbba
+            15:  abbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbba
+            16:  abbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbba
+            17:  abbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbba
+            18:  abbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbba
+            19:  abbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbba
+            20:  abbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbba
+            21:  abbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbba
+            22:  abbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbba
+            23:  abbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbba
+            24:  abbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbba
+            25:  abbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbba
+            26:  abbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbba
+            27:  abbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbba
+            28:  abbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            29:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            30:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            31:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            32:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            33:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            34:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            35:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            36:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            37:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            38:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            39:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            40:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            41:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            42:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            43:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            44:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            45:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            46:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            47:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            48:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            49:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            50:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            51:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            52:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            53:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            54:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            55:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            56:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            57:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            58:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            59:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            60:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            61:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            62:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            63:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            64:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            65:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            66:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            67:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            68:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            69:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            70:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            71:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            72:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            73:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            74:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            75:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            76:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            77:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            78:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            79:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            80:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            81:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            82:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            83:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            84:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            85:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            86:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            87:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+            88:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       | cr.pairs | el.pairs | |Ni| > 1 | |Ni| > 2 | fail. |   hit   |  add.co.  |  time   |
+       |----------|----------|----------|----------|-------|---------|-----------|---------|
+       |     2001 |        0 |        0 |        0 |     0 |     0   |       0   |   1.19  |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

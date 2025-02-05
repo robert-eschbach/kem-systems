@@ -1,0 +1,1650 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  +  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    400 100000000 100000000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 A.>B.>C.>D.>a.>b.>c.>d                    *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bcdaa --> ab
+             3:  bbbbbbbbbbbb --> aa
+             4:  cbbbbbbbbbbbbbb --> abbcda
+             5:  Aa --> <eps>
+             6:  aA --> <eps>
+             7:  bB --> <eps>
+             8:  Bb --> <eps>
+             9:  cC --> <eps>
+            10:  Cc --> <eps>
+            11:  dD --> <eps>
+            12:  Dd --> <eps>
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbbbbbbbbb --> aa
+             3:  Aa --> <eps>
+             4:  aA --> <eps>
+             5:  bB --> <eps>
+             6:  Bb --> <eps>
+             7:  cC --> <eps>
+             8:  Cc --> <eps>
+             9:  dD --> <eps>
+            10:  Dd --> <eps>
+            11:  bcb --> ab
+            12:  abbcda --> caabb
+       **********************************************
+
+
+       **********************************************
+       Sorted set of rules :
+       **********************************************
+             1:  Dd --> <eps>
+             2:  dD --> <eps>
+             3:  Cc --> <eps>
+             4:  cC --> <eps>
+             5:  Bb --> <eps>
+             6:  bB --> <eps>
+             7:  aA --> <eps>
+             8:  Aa --> <eps>
+             9:  bcb --> ab
+            10:  cdaa --> cb
+            11:  abbcda --> caabb
+            12:  bbbbbbbbbbbb --> aa
+       **********************************************
+
+             *
+             *
+             *
+              *
+              *
+               *
+                *
+                 *
+                  *
+                   *
+                    *
+                     *
+                      *
+                       *
+                        *
+                        *
+                         *
+                          *
+                           *
+                            *
+                             *
+                              *
+                              *
+                               *
+                                *
+                             *
+                              *
+                              *
+                               *
+                                *
+                                 *
+                                  *
+                                   *
+                                   *
+                                   *
+                                    *
+                                     *
+                                     *
+                                     *
+                                      *
+                                       *
+                                        *
+                                         *
+                                          *
+                                           *
+                                            *
+                                             *
+                                              *
+                                               *
+                                                *
+                                                 *
+                                                  *
+                                                  *
+                                                   *
+                                                    *
+                                                     *
+                                                      *
+                                                       *
+                                                        *
+                                                         *
+                                                          *
+                                                           *
+                                                            *
+                                                             *
+                                                              *
+                                                               *
+                                                                *
+                                                                 *
+                                                                  *
+                                                                   *
+                                                                    *
+                                                                     *
+                                                                      *
+                                                                      *
+                                                                      *
+                                                                      *
+                                                                       *
+                                                                        *
+                                                                         *
+                                                                          *
+                                                                           *
+                                                                            *
+                                                                             *
+                                                                              *
+                                                                               *
+                                                                                *
+                                                                                 *
+                                                                                  *
+                                                                                   *
+                                                                                    *
+                                                                                     *
+                                                                                     *
+            86
+            87
+            88
+            89
+            90
+            91
+            92
+            93
+            94
+            95
+            96
+            97
+            98
+            99
+            93
+            94
+            95
+            96
+            97
+            98
+            99
+           100
+           101
+           102
+           103
+           104
+           105
+           106
+           107
+           107
+           107
+           108
+           109
+           110
+           111
+           111
+           112
+           113
+           114
+           115
+           114
+           115
+           116
+           117
+           118
+           119
+           120
+           121
+           122
+           123
+           124
+           125
+           126
+           127
+           128
+           129
+           129
+           130
+           131
+           132
+           132
+           131
+           132
+           133
+           134
+           135
+           136
+           137
+           138
+           138
+           139
+           139
+           140
+           141
+           142
+           143
+           144
+           143
+           144
+           145
+           146
+           147
+           148
+           148
+           149
+           150
+           151
+           152
+           153
+           153
+           154
+           155
+           156
+           157
+           158
+           159
+           160
+           161
+           162
+           163
+           164
+           164
+           165
+           166
+           167
+           168
+           169
+           170
+           171
+           172
+           173
+           174
+           175
+           176
+           177
+           177
+           177
+           178
+           179
+           180
+           181
+           182
+           183
+           184
+           185
+           186
+           187
+           188
+           189
+           190
+           191
+           192
+           192
+           193
+           194
+           195
+           195
+           195
+           196
+           197
+           198
+           198
+           199
+           200
+           201
+           202
+           203
+           202
+           203
+           204
+           205
+           206
+           207
+           208
+           209
+           210
+           211
+           212
+           213
+           214
+           215
+           216
+           217
+           218
+           219
+           220
+           221
+           222
+           223
+           224
+           225
+           226
+           227
+           227
+           228
+           228
+           229
+           230
+           231
+           232
+           233
+           232
+           233
+           234
+           233
+           234
+           235
+           236
+           237
+           238
+           239
+           240
+           241
+           242
+           243
+           243
+           244
+           245
+           246
+           247
+           248
+           249
+           250
+           249
+           249
+           248
+           249
+           250
+           251
+           252
+           245
+           244
+           245
+           244
+           245
+           246
+           247
+           248
+           247
+           246
+           245
+           244
+           244
+           245
+           246
+           247
+           248
+           249
+           250
+           251
+           252
+           253
+           254
+           255
+           254
+           253
+           254
+           255
+           256
+           256
+           257
+           254
+           252
+           253
+           254
+           255
+           256
+           256
+           257
+           257
+           256
+           257
+           258
+           259
+           260
+           261
+           262
+           263
+           264
+           262
+           263
+           264
+           264
+           262
+           261
+           260
+           259
+           258
+           258
+           257
+           258
+           259
+           260
+           261
+           262
+           263
+           264
+           265
+           266
+           267
+           267
+           263
+           264
+           265
+           265
+           266
+           263
+           264
+           265
+           266
+           267
+           268
+           269
+           270
+           271
+           272
+           273
+           274
+           274
+           275
+           276
+           276
+           277
+           278
+           279
+           280
+           281
+           282
+           283
+           284
+           285
+           286
+           286
+           287
+           288
+           286
+           284
+           285
+           285
+           285
+           286
+           287
+           288
+           289
+           290
+           291
+           292
+           292
+           293
+           291
+           292
+           293
+           293
+           294
+           295
+           296
+           296
+           297
+           298
+           299
+           300
+           301
+           302
+           303
+           304
+           305
+           306
+           307
+           308
+           309
+           310
+           311
+           312
+           313
+           314
+           315
+           316
+           317
+           318
+           319
+           320
+           318
+           319
+           320
+           321
+           322
+           323
+           324
+           325
+           326
+           327
+           328
+           329
+           330
+           331
+           332
+           333
+           334
+           335
+           336
+           337
+           338
+           339
+           340
+           341
+           342
+           343
+           344
+           345
+           346
+           346
+           345
+           345
+           346
+           347
+           348
+           348
+           348
+           349
+           350
+           351
+           352
+           353
+           354
+           355
+           356
+           357
+           358
+           359
+           360
+           361
+           362
+           363
+           364
+           365
+           366
+           367
+           368
+           369
+           370
+           371
+           372
+           373
+           374
+           375
+           376
+           377
+           378
+           379
+           371
+           372
+           372
+           373
+           372
+           373
+           374
+           375
+           374
+           374
+           375
+           376
+           377
+           378
+           379
+           380
+           379
+           380
+           381
+           382
+           383
+           382
+           383
+           384
+           385
+           385
+           384
+           385
+           386
+           387
+           388
+           388
+           388
+           389
+           390
+           391
+           392
+           393
+           394
+           395
+           395
+           395
+           396
+           397
+           398
+           399
+           400
+           401
+           402
+           403
+           404
+           405
+           406
+           407
+           405
+           403
+           404
+           405
+           406
+           407
+           408
+           409
+           410
+           411
+           412
+           413
+           414
+           415
+           416
+           414
+           414
+           415
+           416
+           416
+           416
+           417
+           418
+           419
+           420
+           421
+           422
+           423
+           424
+           425
+           426
+           427
+           428
+           429
+           430
+           431
+           432
+           433
+           433
+           434
+           435
+           435
+           435
+           436
+           435
+           435
+           432
+           433
+           434
+           435
+           436
+           437
+           438
+           439
+           440
+           441
+           441
+           431
+           432
+           433
+           434
+           435
+           435
+           436
+           437
+           438
+           437
+           438
+           439
+           440
+           441
+           442
+           443
+           444
+           445
+           446
+           447
+           448
+           449
+           450
+           451
+           451
+           432
+           433
+           427
+           428
+           429
+           427
+           427
+           424
+           422
+           423
+           424
+           425
+           419
+           420
+           419
+           419
+           413
+           413
+           414
+           415
+           415
+           415
+           415
+           416
+           415
+           413
+           414
+           415
+           414
+           415
+           416
+           417
+           418
+           418
+           419
+           420
+           421
+           420
+           421
+           421
+           422
+           418
+           419
+           420
+           420
+           417
+           417
+           417
+           418
+           418
+           419
+           420
+           421
+           422
+           423
+           424
+           425
+           422
+           421
+           422
+           423
+           424
+           425
+           426
+           425
+           426
+           425
+           426
+           427
+           428
+           428
+           429
+           429
+           430
+           431
+           432
+           433
+           434
+           434
+           433
+           434
+           433
+           434
+           435
+           436
+           435
+           435
+           435
+           436
+           437
+           437
+           435
+           436
+           437
+           436
+           435
+           436
+           437
+           438
+           439
+           435
+           434
+           435
+           436
+           435
+           436
+           437
+           438
+           439
+           440
+           441
+           442
+           443
+           444
+           445
+           446
+           447
+           442
+           443
+           444
+           445
+           446
+           446
+           447
+           448
+           449
+           450
+           451
+           451
+           452
+           452
+           453
+           453
+           454
+           455
+           456
+           457
+           458
+           459
+           460
+           461
+           462
+           463
+           464
+           465
+           466
+           467
+           467
+           468
+           469
+           469
+           468
+           468
+           468
+           469
+           469
+           470
+           471
+           471
+           465
+           466
+           467
+           467
+           465
+           466
+           466
+           467
+           464
+           462
+           462
+           462
+           463
+           463
+           464
+           464
+           465
+           466
+           467
+           463
+           464
+           462
+           463
+           464
+           465
+           466
+           466
+           467
+           468
+           469
+           469
+           469
+           469
+           470
+           471
+           472
+           473
+           473
+           473
+           474
+           475
+           476
+           477
+           478
+           479
+           480
+           481
+           480
+           481
+           478
+           477
+           478
+           479
+           480
+           481
+           482
+           480
+           475
+           476
+           476
+           477
+           477
+           477
+           477
+           478
+           478
+           479
+           480
+           481
+           478
+           479
+           480
+           481
+           481
+           482
+           481
+           481
+           482
+           483
+           484
+           485
+           486
+           487
+           488
+           489
+           487
+           488
+           489
+           488
+           489
+           490
+           491
+           492
+           493
+           494
+           495
+           496
+           495
+           496
+           497
+           498
+           492
+           492
+           493
+           494
+           495
+           495
+           496
+           496
+           496
+           497
+           498
+           498
+           499
+           500
+           501
+           502
+           503
+           503
+           504
+           493
+           494
+           494
+           492
+           491
+           490
+           491
+           492
+           492
+           479
+           478
+           479
+           479
+           480
+           481
+           481
+           481
+           480
+           479
+           480
+           480
+           479
+           480
+           481
+           480
+           481
+           482
+           480
+           480
+           480
+           481
+           482
+           483
+           484
+           485
+           484
+           484
+           484
+           471
+           470
+           469
+           470
+           471
+           470
+           470
+           471
+           471
+           472
+           472
+           473
+           473
+           474
+           475
+           473
+           474
+           475
+           476
+           477
+           478
+           479
+           479
+           479
+           478
+           479
+           477
+           477
+           478
+           478
+           477
+           475
+           472
+           465
+           466
+           466
+           467
+           468
+           469
+           470
+           470
+           471
+           471
+           471
+           472
+           473
+           474
+           475
+           476
+           477
+           478
+           479
+           477
+           477
+           478
+           477
+           478
+           478
+           479
+           478
+           479
+           480
+           481
+           482
+           481
+           482
+           483
+           484
+           484
+           484
+           485
+           486
+           487
+           487
+           488
+           489
+           490
+           491
+           492
+           490
+           491
+           492
+           491
+           491
+           491
+           492
+
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  Dd --> <eps>
+             2:  dD --> <eps>
+             3:  Cc --> <eps>
+             4:  cC --> <eps>
+             5:  Bb --> <eps>
+             6:  bB --> <eps>
+             7:  aA --> <eps>
+             8:  Aa --> <eps>
+             9:  bc --> a
+            10:  Ba --> c
+            11:  aC --> b
+            12:  bA --> da
+            13:  cA --> B
+            14:  Ab --> C
+            15:  dab --> bC
+            16:  ca --> D
+            17:  CB --> A
+            18:  Cab --> abC
+            19:  aa --> bD
+            20:  dbD --> b
+            21:  Db --> bD
+            22:  CbD --> ab
+            23:  bDB --> D
+            24:  bDc --> Da
+            25:  Ada --> CA
+            26:  bCA --> dCa
+            27:  CD --> a
+            28:  DA --> c
+            29:  DC --> cb
+            30:  ad --> C
+            31:  cbba --> abC
+            32:  cbD --> Da
+            33:  abD --> bDa
+            34:  bd --> db
+            35:  dbbD --> bb
+            36:  CbbD --> abb
+            37:  BD --> DB
+            38:  AD --> aB
+            39:  baB --> daD
+            40:  bDDB --> DD
+            41:  bDDc --> DDa
+            42:  dc --> A
+            43:  DabC --> cbab
+            44:  cbbD --> Dab
+            45:  AC --> d
+            46:  Adb --> Cd
+            47:  BC --> cd
+            48:  AdC --> CAd
+            49:  cbbb --> bba
+            50:  abCa --> bbaD
+            51:  abCC --> bba
+            52:  ababC --> bbbDa
+            53:  bbaDc --> Daba
+            54:  CCa --> cbb
+            55:  abba --> babC
+            56:  DaB --> cD
+            57:  Dac --> cDa
+            58:  abbD --> bDab
+            59:  dbab --> bbC
+            60:  bCd --> dCb
+            61:  cbbC --> CCb
+            62:  dbbbD --> bbb
+            63:  Dabb --> bbaD
+            64:  DBA --> Bc
+            65:  aBA --> Ac
+            66:  Acb --> acd
+            67:  DaDB --> cDD
+            68:  Bd --> dB
+            69:  AA --> dB
+            70:  cdB --> BA
+            71:  AdB --> dBA
+            72:  Cba --> bCC
+            73:  abbC --> bCCb
+            74:  bbbDDa --> cbabab
+            75:  Dababb --> bbabaD
+            76:  CdB --> Ad
+            77:  Adda --> CdA
+            78:  Addb --> Cdd
+            79:  Cbba --> bbb
+            80:  dbaD --> cbb
+            81:  ccbb --> Ca
+            82:  abbb --> bbba
+            83:  dbba --> Cbb
+            84:  cbCa --> baD
+            85:  abCbCa --> bbabaD
+            86:  bbDaD --> cbaba
+            87:  cbCC --> ba
+            88:  abCbCC --> bbaba
+            89:  cbabC --> bbDa
+            90:  Dcba --> baDc
+            91:  acba --> bCac
+            92:  cdba --> CC
+            93:  acbb --> bCa
+            94:  Dcbb --> baD
+            95:  acdb --> dCa
+            96:  Cbbb --> bbbC
+            97:  CCA --> cdb
+            98:  BcD --> DcB
+            99:  AcD --> acB
+           100:  baDa --> cbab
+           101:  dbbba --> bCbb
+           102:  dbCCb --> bCbC
+           103:  CbbC --> dbbb
+           104:  CbCCb --> abCbC
+           105:  abCbb --> bbbCa
+           106:  dCCb --> CbC
+           107:  bCCd --> CbC
+           108:  CCbCa --> cbabb
+           109:  dbbbbD --> bbbb
+           110:  dbbCa --> CCbb
+           111:  dBc --> BA
+           112:  DBBA --> BBc
+           113:  BAc --> cBA
+           114:  cDab --> CaD
+           115:  cddB --> BAd
+           116:  AddB --> dBAd
+           117:  CCC --> dba
+           118:  ddba --> Cdb
+           119:  Cdba --> dbb
+           120:  cdbb --> dba
+           121:  dbbCCb --> bbCbC
+           122:  dbbbbCC --> bCbCbb
+           123:  CCbCbb --> bbCbCa
+           124:  cdbC --> CCd
+           125:  CddB --> Add
+           126:  dCdCC --> CdCa
+           127:  CaB --> ccb
+           128:  dCaD --> acb
+           129:  ccba --> Cac
+           130:  CaDB --> cDa
+           131:  CaDc --> DaD
+           132:  bac --> cbC
+           133:  daDa --> cbC
+           134:  CaDa --> acbC
+           135:  dacD --> cda
+           136:  dbbbba --> bbCbb
+           137:  Cdbb --> dbbC
+           138:  dbbbCa --> bCCbb
+           139:  dbbbbba --> bbbCbb
+           140:  CCbCbC --> bbDaba
+           141:  cbCbCa --> babaD
+           142:  cbCbCC --> baba
+           143:  bbCaD --> cbabb
+           144:  CCbCC --> bbCa
+           145:  daDD --> Dcb
+           146:  baDB --> Dcb
+           147:  DDab --> baDD
+           148:  aDab --> bCaD
+           149:  dCacb --> acbC
+           150:  Cda --> dCC
+           151:  cbCbb --> bbCa
+           152:  bbbbaDD --> cbababb
+           153:  bbCac --> CCbC
+           154:  acda --> dCac
+           155:  ccdb --> CA
+           156:  CCdCa --> cbCb
+           157:  acdd --> dCA
+           158:  Acdb --> dCA
+           159:  cdda --> CAd
+           160:  CAdA --> cdd
+           161:  DcBA --> Bcc
+           162:  DcBBA --> BcBc
+           163:  acBBA --> AcBc
+           164:  DcbC --> aDa
+           165:  dbbbbCa --> bbCCbb
+           166:  dbCaD --> cbCb
+           167:  ddbbbCb --> bCbCbC
+           168:  dbCbCC --> bCbCa
+           169:  dbbCbCC --> bbCbCa
+           170:  dbbbbbD --> bbbbb
+           171:  CdbC --> ddbb
+           172:  abCbCbC --> dbbCbCb
+           173:  CbCbCC --> bbabaD
+           174:  dbbbCC --> CbCbb
+           175:  dCdCa --> Cacb
+           176:  dCbCC --> CbCa
+           177:  ddbbCb --> CbCbC
+           178:  CCdCb --> cbCbC
+           179:  baDDa --> CdCb
+           180:  acbCb --> dCbCa
+           181:  dbbbCbCa --> babCbCb
+           182:  dbbCbCa --> abCbCb
+           183:  dBBc --> BBA
+           184:  ccda --> CAc
+           185:  ddaD --> cdb
+           186:  DBBc --> cDBB
+           187:  bbbbCCb --> BcBBAB
+           188:  aDBB --> DBc
+           189:  ABBc --> BBB
+           190:  bbbabCb --> BBcBcB
+           191:  dacc --> cd
+           192:  DBcBA --> BBcc
+           193:  cddCC --> ddCac
+           194:  acdA --> dCAc
+           195:  Acda --> dCAc
+           196:  dCdCb --> Daba
+           197:  CacbC --> Daba
+           198:  ccbCb --> CdCa
+           199:  Dababa --> CbCbC
+           200:  Dccb --> cdaD
+           201:  accb --> daD
+           202:  cccb --> aB
+           203:  DaDa --> aDcb
+           204:  CaDD --> aDcb
+           205:  CacD --> dCac
+           206:  dbCac --> CCdC
+           207:  ddac --> CAd
+           208:  ddbCa --> CCdb
+           209:  Cdda --> ddb
+           210:  cddb --> dda
+           211:  dCAd --> CdA
+           212:  Cddb --> ddbC
+           213:  BBBc --> cBBB
+           214:  bbbbCbb --> BcBBB
+           215:  CbCbCa --> dCbCbb
+           216:  AcdA --> CAcB
+           217:  cddCa --> CCdA
+           218:  dCCd --> CdC
+           219:  CAdd --> cddC
+           220:  CCdCA --> dacb
+           221:  CCdCC --> dbCa
+           222:  cbaD --> dCdC
+           223:  CdCac --> dCdC
+           224:  DDaD --> dCd
+           225:  abaDc --> ddCb
+           226:  cdC --> dac
+           227:  Bcdb --> daB
+           228:  accd --> daB
+           229:  Cacd --> ccbC
+           230:  dCdCA --> ccbC
+           231:  Dccd --> cdaB
+           232:  Bccb --> cdaB
+           233:  CbCaD --> dCbCa
+           234:  cdacb --> CdCA
+           235:  ccDa --> aDB
+           236:  baDcc --> CdCA
+           237:  CdCAc --> cdaD
+           238:  acDa --> Dcb
+           239:  cDaD --> aDc
+           240:  Dcd --> acc
+           241:  Bcb --> acc
+           242:  Bcda --> acB
+           243:  daDB --> acc
+           244:  daDc --> acD
+           245:  aDaD --> baDc
+           246:  dacbC --> bCac
+           247:  DabaD --> dCbC
+           248:  CbCac --> dCbC
+           249:  Cacc --> acd
+           250:  CacB --> dCAc
+           251:  dCAcB --> cDcc
+           252:  CAcBc --> cDcB
+           253:  BBcd --> ABB
+           254:  ABc --> ccB
+           255:  BccB --> cBBA
+           256:  BcdA --> AcB
+           257:  ddbCbC --> babaD
+           258:  dCbCbC --> ababa
+           259:  dddbbbC --> bbbaDD
+           260:  DDcb --> aDD
+           261:  accc --> DB
+           262:  aDDB --> DDc
+           263:  ddCbC --> abaD
+           264:  CdAc --> dAd
+           265:  cbCbCb --> dbCbCa
+           266:  cbababa --> dddbbbb
+           267:  dddbbbbb --> abababa
+           268:  CAB --> ccd
+           269:  AdAc --> ccdA
+           270:  aDcB --> ccDD
+           271:  ccdd --> AdA
+           272:  bbbCCbb --> ccBBBB
+           273:  CdCbC --> cbaba
+           274:  CddC --> dddb
+           275:  CdCd --> baDc
+           276:  AcBBB --> BBcBA
+           277:  bbbCbCb --> BBcBAB
+           278:  ddda --> Cdd
+           279:  CddA --> ddd
+           280:  Acdd --> dAdA
+           281:  cdAcd --> acBc
+           282:  DcBcBA --> BcBcc
+           283:  DDcD --> Add
+           284:  DBcBBA --> BBcBc
+           285:  DcBcBBA --> BcBcBc
+           286:  CAcd --> cdac
+           287:  ddBABA --> cDcBB
+           288:  ddaB --> cdd
+           289:  ababaD --> ddbbbC
+           290:  cbabaD --> ddbbC
+           291:  dddbbC --> bbaDD
+           292:  ddbbCC --> CdCbb
+           293:  dddbbbbC --> cbababb
+           294:  CAcBB --> cBcc
+           295:  DcDc --> dAdA
+           296:  CbCbCbC --> abababa
+           297:  Bcdd --> dAB
+           298:  DcBcc --> ccdAB
+           299:  CCdd --> aDDa
+           300:  cddCb --> aDDa
+           301:  dddbC --> baDD
+           302:  cdABA --> dAcBc
+           303:  dbCbCbC --> bababa
+           304:  cBcd --> Bcc
+           305:  ABBB --> BBBA
+           306:  ABBA --> cBAB
+           307:  AcBA --> dABB
+           308:  bbbababa --> ddBBBAB
+           309:  cBBBA --> BBBB
+           310:  AcBBc --> BBcB
+           311:  BBcBBB --> bbbCbb
+           312:  BcBBABB --> bbbbCC
+           313:  bbCbCbb --> cBBBBA
+           314:  cBcBBAB --> bbbbab
+           315:  bbbbabb --> cBcBBA
+           316:  bbababb --> ccBcBBA
+           317:  DcBBB --> cBBcc
+           318:  DcDBB --> cDBcc
+           319:  cBBcBcB --> bbbabb
+           320:  DDBc --> cDDB
+           321:  ccDcB --> AcBc
+           322:  bbbDabab --> dBBBABA
+           323:  ccBcBc --> dABABB
+           324:  ccBcc --> AcBB
+           325:  aBc --> ccD
+           326:  DBBB --> cBBc
+           327:  bbbbbb --> cBBcBB
+           328:  bbbbbab --> ccBBcB
+           329:  DBcBBB --> cBBcBc
+           330:  cBBcBA --> BcBBB
+           331:  BcBBc --> cBBcB
+           332:  DDBB --> cDBc
+           333:  aDBc --> DDB
+           334:  acBBB --> BBcc
+           335:  Bccc --> cBB
+           336:  DcBBc --> cDBcB
+           337:  CbCbCbb --> dBBBABB
+           338:  BcBcBBA --> bbbabb
+           339:  BcBBABA --> bbbCbCa
+           340:  bbbbbC --> cBBBBB
+           341:  bbbbabC --> BcBcBB
+           342:  BcBcBBB --> bbbbCa
+           343:  BcBcBAB --> babCbCb
+           344:  bbabCbC --> cBcBABB
+           345:  bbbCCbC --> ccBBABB
+           346:  AcBBA --> ccBcB
+           347:  BcBcBcB --> bbbbDab
+           348:  bbbbCbC --> BcBABB
+           349:  dddBBA --> cDBcc
+           350:  ddBBBABB --> abababb
+           351:  aDcD --> cddC
+           352:  bbCCbCb --> cBBABAB
+           353:  acDBB --> DBcc
+           354:  aBB --> ccc
+           355:  cccB --> BBc
+           356:  DBcd --> ccc
+           357:  cccc --> DBB
+           358:  BBcBcBB --> bbbabC
+           359:  BBcBcBc --> bbbbbaD
+           360:  BcBBBB --> bbbbCb
+           361:  DBcBcBB --> bbbabab
+           362:  BBcBBA --> ccBBBB
+           363:  ccBBBBB --> bbbCCb
+           364:  AcBcBc --> DBcBcB
+           365:  ddBBABA --> DcBcBB
+           366:  BBBBABA --> dbCbCbb
+           367:  acBcB --> dAcBc
+           368:  AcBcc --> dAcBB
+           369:  ddAcBB --> BABAd
+           370:  AcBcBA --> dABABB
+           371:  dddBBBBB --> cBcBcBc
+           372:  dddBA --> cDDB
+           373:  Acc --> Bcd
+           374:  acBA --> Bcd
+           375:  accB --> Bc
+           376:  dddBBBA --> cDBcBc
+           377:  dacB --> cdA
+           378:  cccd --> AB
+           379:  cDcBc --> ddBAB
+           380:  DcBcBBB --> cBcBcBA
+           381:  cddCA --> aDcc
+           382:  dddC --> aDD
+           383:  dddd --> DD
+           384:  Addd --> DDc
+           385:  ddAd --> cDD
+           386:  Cddd --> aDD
+           387:  AddA --> DDcc
+           388:  ccDBcB --> dABABA
+           389:  Dccc --> cDB
+           390:  ddBAd --> DcDB
+           391:  DccD --> cDc
+           392:  CdAd --> acDD
+           393:  AddC --> acDD
+           394:  accD --> Dc
+           395:  cccD --> DBc
+           396:  ccDcc --> acBB
+           397:  cdAd --> dAc
+           398:  cddA --> ddAc
+           399:  AdAd --> ddAc
+           400:  ddAcd --> ccDD
+           401:  ABABAd --> cBcBc
+           402:  ddCd --> DaD
+           403:  BAdA --> dAcB
+           404:  DDcBc --> ddAcB
+           405:  cDDa --> ddCA
+           406:  DaDc --> ddCA
+           407:  DDD --> ddd
+           408:  aDDc --> ddd
+           409:  cddd --> ddA
+           410:  BAdd --> ddAB
+           411:  ccDBcc --> dABAB
+           412:  ddABAB --> DBcBc
+           413:  bbCbCbC --> dBBBBAB
+           414:  CdAB --> dAdA
+           415:  ccdAc --> ABAd
+           416:  bbbbaba --> cBcBcBA
+           417:  ccBBABA --> dBABABB
+           418:  bbbbbDa --> cBcBcBB
+           419:  DcBcBc --> ddBBAB
+           420:  babababa --> ddBBBBB
+           421:  abababab --> ddBBBBB
+           422:  bbbCbCC --> ccBcBBB
+           423:  abCbCbb --> ccBcBBB
+           424:  BBcBcBA --> ccBcBBB
+           425:  dABAd --> cDcB
+           426:  cBcBcc --> dBABAB
+           427:  cDDc --> dddB
+           428:  DcDBc --> dddBB
+           429:  ccBBBBA --> BBBABB
+           430:  BcBAd --> dAcBB
+           431:  cdAcBB --> BcBcc
+           432:  cdacd --> acDc
+           433:  abaDD --> ddbCC
+           434:  ddAcBc --> cdAcB
+           435:  cDcb --> dCdA
+           436:  DcDa --> dCdA
+           437:  dAdd --> DcD
+           438:  cDcD --> dAcd
+           439:  DaDD --> ddC
+           440:  dCdd --> DDa
+           441:  DcDD --> dAd
+           442:  BBAd --> dABB
+           443:  cdABB --> BcBA
+           444:  cBABA --> dBABB
+           445:  Bccd --> cdAB
+           446:  DccB --> cBc
+           447:  BccD --> cBc
+           448:  dBABAd --> DcBcB
+           449:  cdAcBc --> DcBcB
+           450:  dbbbbCb --> BBBBAB
+           451:  acDcc --> cdaB
+           452:  acDDB --> DDcc
+           453:  acDcB --> cdAc
+           454:  acBcc --> cdAB
+           455:  acDBc --> DDcB
+           456:  ccDDB --> ddABA
+           457:  acBBc --> DBcB
+           458:  ccBA --> ABB
+           459:  ddBABB --> ABABA
+           460:  bbbbDaba --> dBBABAB
+           461:  ddBBBBBA --> bababab
+           462:  bCbCbCb --> dBBBBBA
+           463:  dbbbCbb --> BBBBBA
+           464:  AdAB --> cBAd
+           465:  BBABAd --> dABABB
+           466:  DBcBcc --> dAcBcB
+           467:  dddA --> DDc
+           468:  cBBBBBA --> bbCCbb
+           469:  BBBABAB --> dbbCbCb
+           470:  cBBcBcc --> BcBcBB
+           471:  BBBBBB --> dbbbbb
+           472:  ccBBcBB --> bbbbba
+           473:  cDBcBcB --> BcBcBc
+           474:  BBABABB --> dbbbCbC
+           475:  cBBBBAB --> bbCbCb
+           476:  BBcBABB --> bbbCbC
+           477:  ddBBBBA --> ABABAB
+           478:  ABABABB --> bbababa
+           479:  bbababab --> ABABAB
+           480:  BABABAB --> bababab
+           481:  DBcBcBA --> BBcBcc
+           482:  DBcBcBc --> ddBBBAB
+           483:  dBABABA --> cBcBcB
+           484:  ccBcBA --> ABABB
+           485:  ddBBABB --> BABABA
+           486:  babababb --> BABABA
+           487:  ddBBBABA --> bbbabab
+           488:  AcBcBB --> BBcBcc
+           489:  BBBBBAB --> dbbbCb
+           490:  BBBBABB --> dbbbbC
+           491:  BBABABA --> abababb
+           492:  ABABABA --> cBcBcBc
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |      40910 |          8 |     1060 |    11.520 |     6.320 |     2.290 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
