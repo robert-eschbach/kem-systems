@@ -1,0 +1,5 @@
+#!/bin/sh
+for i in `ls *.lsp`
+do
+  mv $i `basename $i .lsp`.lisp
+done

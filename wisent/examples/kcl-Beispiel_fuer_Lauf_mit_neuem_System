@@ -1,0 +1,140 @@
+sohns@sayers (examples) [11] kcl
+AKCL (Austin Kyoto Common Lisp)  Version(1.600) Wed Aug 28 18:28:57 MET DST 1991
+Contains Enhancements by W. Schelter
+
+>(load "../system/scpa-load")
+Loading ../system/scpa-load.lsp
+start address -T 26d8a8 loading the general-input-interface (v3.0.1)...start add
+ress -T 274000 done
+loading the scanner-generator...start address -T 277000 done
+You are using the scanner-generator v3.0.1 from 92/08/16.
+start address -T 26d588 loading files for fast-parse...
+start address -T 26e000
+start address -T 2723f4
+start address -T 27f000
+start address -T 282000
+start address -T 286118
+start address -T 270000
+start address -T 289000
+start address -T 2901a8
+start address -T 270fa0
+start address -T 292000
+start address -T 297000
+start address -T 2999e0
+Compiling gazonk0.lsp.
+End of Pass 1.
+End of Pass 2.
+...
+Compiling gazonk0.lsp.
+End of Pass 1.
+End of Pass 2.
+OPTIMIZE levels: Safety=0 (No runtime error checking), Space=0, Speed=3
+Finished compiling gazonk0.lsp.
+Loading gazonk0.o
+start address -T 281cec Finished loading gazonk0.o
+start address -T 272dd4
+start address -T 29b800
+start address -T 281dec
+start address -T 29c000
+done
+loading extensions...start address -T 29f000 start address -T 2a2000 done
+You are using fast-parse v4.0.9 from 92/08/17.
+start address -T 27df70 Finished loading ../system/scpa-load.lsp
+T
+;;
+;;  Testbeispiel (Grammatikdefinition laden)
+;;
+>(load "new-modified-prakt-grammar-def")
+Loading /usr/users/sohns/parse-gen/examples/new-modified-prakt-grammar-def.lsp
+Loading /usr/users/sohns/parse-gen/examples/new-modified-prakt-grammar-scanner.l
+sp
+Finished loading /usr/users/sohns/parse-gen/examples/new-modified-prakt-grammar-
+scanner.lsp
+Ok, read is next...200...400...reading done
+starting grammar transformation...
+There are 52 rules
+making rules with one single right side...done
+Now there are 65 rules
+transforming all special expressions...done
+After expansion: 168 rules
+merging rules with the same head...done
+After the merging: 109 rules
+sorting the right-sides...done
+trying to improve the grammar...done
+After improvement: 100 rules
+transformation done
+Warning: Nonterminal KL-TERM-LIST isn't reachable from your start-sym. Deleting
+corresponding rule!Trying to improve grammar...Your grammar seems to be improved
+.
+done
+starting translation of the rule-base into fast-rules...done
+starting calculation of states and actions...done
+starting calculation of deterministic states&actions-tab...done
+starting reduction of the state space...done
+starting expansion of reduce actions & conflict detection...done
+starting renaming of the states...done
+making parse-tab...done
+Finished loading new-modified-prakt-grammar-def.lsp
+T
+;;
+;;  Parsebeispiel (mit der eben erstellten Grammatik)
+;;
+>(fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+PARSE-ERROR
+
+>(scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" FAST-PARSER::VAL NIL)
+;;
+;;  Laufzeit feststellen
+;;
+>(time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+real time : 0.817 secs
+run time  : 0.733 secs
+PARSE-ERROR
+
+>(time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+real time : 0.783 secs
+run time  : 0.750 secs
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" FAST-PARSER::VAL NIL)
+;;
+;;  Grammar compilieren
+;;
+>(compile-grammar *modified-prakt-grammar :local nil)
+Compiling gazonk0.lsp.
+End of Pass 1.
+End of Pass 2.
+...
+MODIFIED-PRAKT-GRAMMAR-SCAN
+;;
+;;  Laufzeit feststellen
+;;
+>(time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+real time : 0.367 secs
+run time  : 0.283 secs
+PARSE-ERROR
+
+>(time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+real time : 0.367 secs
+run time  : 0.283 secs
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" FAST-PARSER::VAL NIL)

@@ -59,7 +59,11 @@
 ;;early in his init file.  Note use of the string to avoid interning 'sloop
 ;;in some other package.
 
-(in-package "SLOOP"  :use '(LISP))  
+(defpackage "SLOOP"
+  (:use "COMMON-LISP")
+  ;; Local helper. The name is also a Common Lisp condition type.
+  (:shadow "TYPE-ERROR"))
+(in-package "SLOOP")
 (eval-when (compile eval load)
 	   (provide "SLOOP")
 	   (export '(loop-return sloop def-loop-collect def-loop-map 

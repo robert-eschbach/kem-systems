@@ -1,0 +1,140 @@
+sohns@sayers (examples) 6:07pm [4] /usr/local/CMU-LISP/bin/lisp
+CMU Common Lisp 16d, running on sayers
+Send bug reports and questions to your local CMU CL maintainer, or to
+cmucl-bugs@cs.cmu.edu.
+Loaded subsystems:
+    Python 1.0, target SPARCstation/Sun 4
+    CLOS based on PCL version:  5/1/90  May Day PCL (REV 4b)
+* (load "../system/scpa-load")
+
+; Loading "/usr/users/sohns/parse-gen/system/scpa-load.lisp".
+
+Warning: This function is undefined:
+  PROVIDE
+loading the general-input-interface (v3.0.1)...done
+loading the scanner-generator...done
+You are using the scanner-generator v3.0.1 from 92/08/16.
+loading files for fast-parse................done
+loading extensions...done
+You are using fast-parse v4.0.9 from 92/08/17.
+T
+;;
+;;  Testbeispiel (Grammatikdefinition laden)
+;;
+* (load "new-modified-prakt-grammar-def")
+
+; Loading "/usr/users/sohns/parse-gen/examples/new-modified-prakt-grammar-def.li
+sp".
+;; Loading "/usr/users/sohns/parse-gen/examples/new-modified-prakt-grammar-scann
+er.lisp".
+Warning:  Declaring *KEYWORDS special.
+Ok, read is next...200...400...reading done
+starting grammar transformation...
+There are 52 rules
+making rules with one single right side...done
+Now there are 65 rules
+transforming all special expressions...done
+After expansion: 168 rules
+merging rules with the same head...done
+After the merging: 109 rules
+sorting the right-sides...done
+trying to improve the grammar...done
+After improvement: 100 rules
+transformation done
+Warning:
+   Nonterminal KL-TERM-LIST isn't reachable from your start-sym. Deleting corres
+ponding rule!
+Trying to improve grammar...Your grammar seems to be improved.
+done
+starting translation of the rule-base into fast-rules...done
+starting calculation of states and actions...done
+starting calculation of deterministic states&actions-tab...done
+
+[GC threshold exceeded with 2,514,952 bytes in use.  Commencing GC.]
+[GC completed with 1,205,880 bytes retained and 1,309,072 bytes freed.]
+[GC will next occur when at least 3,205,880 bytes are in use.]
+starting reduction of the state space...done
+starting expansion of reduce actions & conflict detection...done
+starting renaming of the states...done
+making parse-tab...done
+T
+;;
+;;  Parsebeispiel (mit der eben erstellten Grammatik)
+;;
+* (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+PARSE-ERROR
+* (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+
+NIL
+#S(TOKEN :TYPE SPECIFICATION-DEF :STRING "" :VAL NIL)
+;;
+;;  Laufzeit feststellen
+;;
+* (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Compiling LAMBDA NIL:
+Compiling Top-Level Form:
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+Evaluation took:
+  1.67 seconds of real time
+  1.51 seconds of user run time
+  0.12 seconds of system run time
+  0 page faults and
+  209120 bytes consed.
+PARSE-ERROR
+* (time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Compiling LAMBDA NIL:
+Compiling Top-Level Form:
+
+Evaluation took:
+  1.77 seconds of real time
+  1.56 seconds of user run time
+  0.12 seconds of system run time
+  0 page faults and
+  207712 bytes consed.
+NIL
+#S(TOKEN :TYPE SPECIFICATION-DEF :STRING "" :VAL NIL)
+;;
+;;  Grammar compilieren
+;;
+* (compile-grammar *modified-prakt-grammar :local nil)
+...
+MODIFIED-PRAKT-GRAMMAR-SCAN
+* (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Compiling LAMBDA NIL:
+Compiling Top-Level Form:
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+Evaluation took:
+  0.42 seconds of real time
+  0.37 seconds of user run time
+  0.04 seconds of system run time
+  0 page faults and
+  72720 bytes consed.
+PARSE-ERROR
+* (time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Compiling LAMBDA NIL:
+Compiling Top-Level Form:
+
+Evaluation took:
+  0.45 seconds of real time
+  0.35 seconds of user run time
+  0.09 seconds of system run time
+  0 page faults and
+  71184 bytes consed.
+NIL
+#S(TOKEN :TYPE SPECIFICATION-DEF :STRING "" :VAL NIL)

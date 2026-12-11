@@ -1,0 +1,48 @@
+23.8 kcl, load verbose Problem
+
+(with-open-file (*standard-output* "/dev/null" :direction :output)
+  (load "../kcl-system/gii4_1" :verbose t)
+)
+; klappt nicht
+
+(with-open-file (*terminal-io* "/dev/null" :direction :output)
+  (load "../kcl-system/gii4_1" :verbose t)
+)
+; ebenfalls nicht (!)
+
+
+23.8 closures (getestet unter kcl)
+
+(let ((a 5))
+  (defun fn () (incf a))
+)
+; klappt
+
+(let ((*default-pathname-defaults* 
+         #+(and sparc kcl)
+          (pathname "/usr/local/parse-gen/kcl-system/")
+      )
+     )
+  (defun fn () *default-pathname-defaults*)
+  *default-pathname-defaults*
+)
+; klappt nicht
+
+(let ((*default-pathname-default* 
+         #+(and sparc kcl)
+          (pathname "/usr/local/parse-gen/kcl-system/")
+      )
+     )
+  (defun fn () *default-pathname-default*)
+  *default-pathname-default*
+)
+; w"ahrend das wieder klappt
+
+
+23.8 gii4_1-optim
+
+Die Zeitgewinne durch Verwendung von gii4_1-optim sind, wenn "uberhaupt vorhanden
+minimal. Daf"ur werden allerdings Einschr"ankungen in der m"oglichen Dateil"ange 
+(nur noch <= most-positive-fixnum) in Kauf genommen.
+
+

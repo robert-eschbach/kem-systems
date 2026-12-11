@@ -1,0 +1,62 @@
+(describe 'load)
+
+LOAD is an external symbol in the COMMON-LISP package.
+...
+
+   :IF-SOURCE-NEWER <keyword>
+        If the file type is not specified, and both source and object files
+        exist, then this argument controls which is loaded:
+            :LOAD-OBJECT - load object file (default),
+            :LOAD-SOURCE - load the source file,
+            :COMPILE - compile the source and then load the object file, or
+            :QUERY - ask the user which to load.
+...
+   The variables *LOAD-VERBOSE*, *LOAD-PRINT* and EXT:*LOAD-IF-SOURCE-NEWER*
+   determine the defaults for the corresponding keyword arguments.  These
+   variables are also bound to the specified argument values, so specifying a
+   keyword affects nested loads.  The variables EXT:*LOAD-SOURCE-TYPES* and
+   EXT:*LOAD-OBJECT-TYPES* determine the file types that we use for defaulting
+   when none is specified.
+
+-----
+0] (setq EXT:*LOAD-IF-SOURCE-NEWER* :QUERY)
+
+:QUERY
+0] (load "dum")
+
+Error in function COMMON-LISP::INTERNAL-LOAD-DEFAULT-TYPE:
+   Object file /usr/users/sohns/parse-gen/sources/dum.sparcf is
+older than the presumed source:
+  /usr/users/sohns/parse-gen/sources/dum.lisp.
+Error flushed ...
+--
+0] (load "dum" :IF-SOURCE-NEWER :QUERY)
+
+Error in function COMMON-LISP::INTERNAL-LOAD-DEFAULT-TYPE:
+   Object file /usr/users/sohns/parse-gen/sources/dum.sparcf is
+older than the presumed source:
+  /usr/users/sohns/parse-gen/sources/dum.lisp.
+Error flushed ...
+--
+0] (load "dum" :IF-SOURCE-NEWER 'query)
+Type-error in LOAD:
+      QUERY is not of type (MEMBER :COMPILE
+                                   :QUERY
+                                   :LOAD-OBJECT
+                                   :LOAD-SOURCE
+                                   NIL)
+Error flushed ...
+0] (load "dum" :IF-SOURCE-NEWER nil)
+NIL fell through ECASE expression.
+   Wanted one of (:QUERY :COMPILE :LOAD-SOURCE :LOAD-OBJECT).
+Error flushed ...
+
+
+-----
+
+0] EXT:*LOAD-SOURCE-TYPES*
+
+("lisp" "l" "cl" "lsp" NIL)
+0] EXT:*LOAD-OBJECT-TYPES*
+
+("sparcf" "fasl")

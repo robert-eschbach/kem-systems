@@ -1,4 +1,4 @@
-(in-package 'user)
+(in-package "USER")
 
 (defvar $debug nil)
 (defvar $x_choose_term nil)  ; flag for user to choose induction term

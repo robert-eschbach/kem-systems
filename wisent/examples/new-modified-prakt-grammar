@@ -1,0 +1,129 @@
+% This is a modified version of the context-free-grammar for the Praktikum "SPEZIFIKATION und VERIFIKATION"
+
+specification-def 
+              ::= specification spec-ident
+                  begin
+                    [ exports-def ]
+                    [ imports-def ]
+                    [ sorts-def   ]
+                    [ functions-def ]
+                    [ variables-def ]
+                    [ equations-def ]
+                    [ properties-def ]
+                  end ;  
+
+spec-ident    ::= ident ;
+
+exports-def   ::= exports
+                  begin
+                    [ sorts-def ]
+                    [ functions-def ] 
+                  end;
+
+imports-def   ::= imports { spec-expression "," }; 
+
+spec-expression ::= spec-ident ;
+
+sorts-def     ::= sorts sort-list ; 
+
+sort-list     ::= { sort "," };
+
+sort          ::= ident ;
+
+functions-def ::= functions function+ ;
+
+function      ::= fun-ident-list ":" input-type &-> output-type |
+                  operator "_" ":" sort &-> output-type |
+                  "_" operator "_" ":" sort "#" sort &-> output-type ;   
+
+fun-ident-list ::= { fun-ident "," } ;
+
+fun-ident     ::= ident ;
+
+fun-op-list   ::= fun-ident [ fun-op-list ] | operator [ fun-op-list ] ;
+% changed 8.4.1991
+input-type    ::= [ product ] ;
+
+output-type   ::= product ;  
+
+product       ::= { sort "#" } ;
+
+variables-def ::= variables variable-list  ;
+
+variable-list ::= variable-list-elem+  ;
+
+variable-list-elem ::= var-ident-list ":" &-> sort ;
+
+var-ident-list ::= { var-ident "," } ;
+
+var-ident ::= ident ;
+
+equations-def ::= equations cond-equation1+ ;
+
+cond-equation1 ::= [ tag ] equation1 [ when-condition ] ";"  ; 
+                                                        % inserted 8.4.1991
+cond-equation2 ::= [ tag ] equation2 [ when-condition ] ";"  ;  
+                                                        % inserted 8.4.1991
+when-condition ::= when condition ; 
+
+equation1 ::= term &:= term | term &== term | term &--> term ;
+
+equation2 ::= term &== term | term &--> term ;   
+
+condition ::= { condition-equation "," } ;   
+
+condition-equation ::= term &== term ;
+
+term      ::= [ term_and_operator ] primary ;  
+
+term_and_operator ::= term operator ;
+
+primary   ::= ident "(" [ term-list ] ")" | tuple | "(" term ")" | operator primary | var-ident ;  
+% changed 8.4.1991 
+kl-term-list ::= "(" term-list ")" ;
+                
+term-list ::= { term "," } ;
+
+tuple     ::= "<" term "," term-list ">" ;
+
+properties-def ::= properties
+               begin
+                 [ constructors-def ]
+                 [ ac-operators-def ]
+                 [ c-operators-def ]
+                 [ ordering-def ]
+                 [ theorems-def ]
+               end ; 
+
+constructors-def ::= constructors const-list ;
+
+const-list ::= const-list-elem* ;
+           
+const-list-elem ::= (fun-ident | operator) [ dp-f ] ;
+                    % fun-op instead of fun-op-list  
+
+ac-operators-def ::= ac-operators fun-op-list ;
+
+c-operators-def  ::= c-operators fun-op-list ;
+
+ordering-def ::= ordering [ ord-ident-def ] [ precedence-def ] [ status-def ] ;
+
+ord-ident-def ::= lrpo ;
+
+precedence-def ::= precedence [ { fun-op-list "," } ] ;
+
+status-def ::= status single-status-def* ;
+
+single-status-def ::= fun-op-list ":" stat-ident ;
+
+stat-ident ::= "|" | "r" | "m" ;
+
+theorems-def ::= theorems theorem* ;
+
+theorem ::= cond-equation2 [ ekl-flag-list ]  ;
+
+ekl-flag-list ::= "[" flag-list "]" ;
+
+flag-list ::= { flag "," } ;
+
+flag ::= "e" | "o" ; 

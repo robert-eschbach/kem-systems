@@ -1,0 +1,15 @@
+File: /tools/local/parse-gen/sources/fast-p-little-patch.lisp
+
+In: DEFUN CALC-DETERMIN-ST+AC-LIST
+  (STATES-IN ACT-ST+AC ERG-TAB)
+Warning: Function called with two arguments, but wants exactly one.
+
+In: DEFUN STATES-IN
+  (DEFUN STATES-IN (ST+AC &OPTIONAL (ERG-TAB #) &AUX ERG)
+    "alle Zustaende in st+ac"
+    (CLRHASH ERG-TAB)
+    ...)
+Warning: Definition has one optional arg, but previous definition has zero.
+
+
+

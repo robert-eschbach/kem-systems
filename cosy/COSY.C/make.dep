@@ -1,5 +1,5 @@
 ableitung.o: ableitung.c p2c.h /usr/include/stdio.h \
- /usr/include/features.h /usr/include/sys/cdefs.h \
+ /usr/include/features.h \
  /usr/include/gnu/stubs.h \
  /usr/lib/gcc-lib/i486-suse-linux/2.95.3/include/stddef.h \
  /usr/include/bits/types.h /usr/include/bits/pthreadtypes.h \

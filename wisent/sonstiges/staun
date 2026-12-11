@@ -1,0 +1,32 @@
+(defun compile-object (object &optional (local nil))
+  (if (compiled-function-p object)
+    object
+    (let ()
+      (if (symbolp object)
+        (if (fboundp object)
+          (if (compiled-function-p (symbol-function object))
+            object
+            (if local
+              (if (symbol-function object)
+                (compile nil (symbol-function object))
+                (progn (warn "There is no source-code for ~a." object) object)
+              )
+              (progn (compile object) object)
+            )
+          )
+          (progn (warn "~a has no global function definition." object) object)
+        )
+        (if object
+          (compile nil object)
+          (progn (warn "~a is not compilable" object) object)
+        )
+      )
+    )
+  )
+)
+
+File: /usr/users/sohns/parse-gen/sources/general-tools.lisp
+
+In: DEFUN COMPILE-OBJECT
+  (WARN "~a is not compilable" OBJECT)
+Note: Deleting unreachable code.

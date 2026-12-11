@@ -1,0 +1,12 @@
+Eschbach, Thu Dec 10 15:04:55 MET 1998
+cmu-system, cmucl 18b, installed
+
+Eschbach, Thu Jan 16 11:11:06 MET 1997
+cmu-system, cmucl 17f, installed
+(load "source-scpa-load.lisp")
+(load "compile-fast-p.lisp")
+(load "fast-p-little-patch")
+(compile-file "fast-p-little-patch")
+(load "fast-p-little-patch1")
+(compile-file "fast-p-little-patch1")
+mv /home/systeme/wisent/sources/*.sparcf /home/systeme/wisent/cmu-system/

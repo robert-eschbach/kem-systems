@@ -1,0 +1,84 @@
+sohns@post 8:58pm [examples] lisp
+;;; Sun Common Lisp, Development Environment 2.1.1, 13-Jan-89
+;;;
+;;; Copyright (c) 1987 by Sun Microsystems, Inc.  All Rights Reserved
+;;; Copyright (c) 1985, 1986, 1987 by Lucid Inc.,  All Rights Reserved
+;;;
+;;; This software product contains confidential and trade secret
+;;; information belonging to Sun Microsystems.  It may not be copied
+;;; for any reason other than for archival and backup purposes.
+
+;;
+;;  Scanner- & Parsergenerator laden
+;;
+> (load "../system/scpa-load")
+;;; Loading source file "../system/scpa-load.lisp"
+loading the general-input-interface...done
+loading files for the scanner-generator...done
+You are using the scanner-generator from 91/05/17.
+loading files for fast-parse........done
+You are using fast-parse from 91/05/17.
+#P"../system/scpa-load.lisp"
+;;
+;;  Testbeispiel (Grammatikdefinition laden)
+;;
+> (load "new-modified-prakt-grammar-def")
+;;; Loading source file "new-modified-prakt-grammar-def.lisp"
+;;; Loading binary file "new-modified-prakt-grammar-scanner.lbin"
+Ok, read is next...200...400...reading done
+starting grammar transformation...
+There are 52 rules
+making rules with one single right side...done
+Now there are 65 rules
+transforming all special expressions...done
+After expansion: 168 rules
+merging rules with the same head...done
+After the merging: 109 rules
+sorting the right-sides...done
+trying to improve the grammar...done
+After improvement: 100 rules
+transformation done
+;;; GC: 46156 words [184624 bytes] of dynamic storage in use.
+;;; 281272 words [1125088 bytes] of free storage available before a GC.
+;;; 608700 words [2434800 bytes] of free storage available if GC is disabled.
+;;; Warning: Nonterminal KL-TERM-LIST isn't reachable from your start-sym. Delet
+ing corresponding rule!
+    ; Beispiel fuer eine moegliche Warnung aufgrund von checks
+Trying to improve grammar...Your grammar seems to be improved.
+done
+starting translation of the rule-base into fast-rules...done
+starting calculation of states and actions...done
+starting calculation of deterministic states&actions-tab...done
+starting reduction of the state space...done
+starting expansion of reduce actions & conflict detection...done
+starting renaming of the states...done
+making parse-tab...done
+#P"/usr1/parse-gen/examples/new-modified-prakt-grammar-def.lisp"
+;;
+;;  Parsebeispiel (mit der eben erstellten Grammatik)
+;;
+> (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+PARSE-ERROR
+;;
+;;  Laufzeit feststellen
+;;
+> (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+Elapsed real time = 1480 milliseconds
+User cpu time = 1360 milliseconds
+System cpu time = 40 milliseconds
+Total cpu time = 1400 milliseconds
+PARSE-ERROR
+
+

@@ -1,0 +1,37 @@
+; 17.8.92 aus scpa-load.lisp
+#+cmu
+(defun cd (str &aux hv)
+  (setq hv
+      (typecase str
+        (string (pathname str))
+        (symbol (pathname (symbol-name str)))
+        (pathname str)
+        (t (error "~a is not of type (OR PATHNAME STRING SYMBOL)" str))
+      )
+  )
+  (truename hv)
+  (setq *CD hv)
+)
+; inserted 16.8.92
+; zun"achst eine primitive Version
+; ../abc functioniert z.B. nicht
+
+;@ 24.8.92 aus anpassungen.lisp
+
+#+cmu
+(defun provide (arg) 
+  (if (symbolp arg) (setq arg (string arg)))
+  (unless (stringp arg) (error "provide>> ~a isn't a string or symbol." arg))
+  (push arg *modules*)
+)
+; inserted 16.8.92
+
+#+cmu
+(defun require (arg)
+  (if (symbolp arg) (setq arg (string arg)))
+  (unless (stringp arg) (error "provide>> ~a isn't a string or symbol." arg))
+  (unless (member arg *modules* :test #'string=)
+    (load arg)
+  )
+)
+; inserted 16.8.92

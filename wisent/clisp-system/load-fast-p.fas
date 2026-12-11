@@ -1,0 +1,36 @@
+(SYSTEM::VERSION '(SYSTEM::CLISP3 9. LISP:T 101293.))
+#Y(#:TOP-LEVEL-FORM-1 #15Y(00 00 00 00 00 00 00 01 D8 37 02 30 E1 19 01) USER)
+#Y(#:TOP-LEVEL-FORM-2 #13Y(00 00 00 00 00 00 00 01 D8 2E 01 19 01)
+   "fast-p-test" PROVIDE
+  )
+#Y(#:TOP-LEVEL-FORM-3 #14Y(00 00 00 00 00 00 00 01 63 D8 2F 01 19 01)
+   "loading files for fast-parse" FORMAT
+  )
+#Y(#:TOP-LEVEL-FORM-4
+   #40Y(00 00 00 00 00 00 00 01 D8 1A 15 93 00 AA D9 62 2C 03 02 DB 37 01 30 86
+        37 01 30 90 16 01 82 00 9B 20 68 16 01 C3 19 01
+       )
+   ("general-tools" "fast-p-grammar1" "fast-p-grammar-trans"
+    "keyword-functions" "fast-p-grammar-support" "fast-p" "fast-p-little-patch"
+    "fast-p-little-patch1" "fast-p-grammar-tools" "fast-p-run"
+    "grammar-reader-scanner" "fast-p-grammar-reader-defs1"
+    "fast-p-grammar-reader"
+   )
+   :VERBOSE LOAD "."
+  )
+#Y(#:TOP-LEVEL-FORM-5 #14Y(00 00 00 00 00 00 00 01 63 D8 2F 01 19 01)
+   "done~%loading extensions..." FORMAT
+  )
+#Y(#:TOP-LEVEL-FORM-6
+   #22Y(00 00 00 00 00 00 00 01 D8 D9 62 2C 03 02 DB D9 62 2C 03 02 19 01)
+   "reducer" :VERBOSE LOAD "scpa-run"
+  )
+#Y(#:TOP-LEVEL-FORM-7 #14Y(00 00 00 00 00 00 00 01 63 D8 2F 01 19 01) "done~%"
+   FORMAT
+  )
+#Y(#:TOP-LEVEL-FORM-8 #14Y(00 00 00 00 00 00 00 01 63 D8 2F 01 19 01)
+   "You are using fast-parse v4.1.3 from 92/08/24.~%" FORMAT
+  )
+#Y(#:TOP-LEVEL-FORM-9 #15Y(00 00 00 00 00 00 00 01 D8 37 01 30 DD 19 01)
+   FAST-PARSER
+  )

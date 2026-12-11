@@ -1,0 +1,108 @@
+In diesem Directory findet sich ein neuer Parsergenerator, n"amlich Version 4.1.2
+vom 23.8.92. Dieser neue Parsergenerator stellt eine wesentliche "Uberarbeitung und
+Erweiterung der vorigen Version dar. Die wesentlichen highlights sind:
+
+ * Grammatiken k"onnen nachtr"aglich kompiliert werden. Dabei werden insbesondere auch
+   einzelne Datenstrukturen in effizientere umgewandelt. (4.0)
+
+ * In 4.0.8 wurde der Grammatikcompiler nochmals etwas verbessert. Es ist jetzt auch
+   m"oglich nur die Datenstrukturen der Grammatik zu optimieren.
+
+ * Die Grammatik des Grammar-Readers ist jetzt effizienter, was zu leicht verbesserten
+   Zeiten f"ur das Einlesen von Regeldateien f"uhrt. (4.0)
+
+ * Die Generierung der Parse-Tabelle selbst kann jetzt je nach Gr"o"se der Grammatik
+   gegen"uber den Parserversionen 3.* um mehr als 50% schneller sein. (4.0.3?)
+
+ * Das Errorchecking wurde nochmals verbessert. (4.0)
+
+ * Die Zahl der Zust"ande der Parsetabelle kann nachtr"aglich minimiert werden. (4.0)
+
+ * Alle Konfliktarten werden jetzt "uber dynamische Aktionen beschrieben. (4.0)
+
+ * Die Meldungen "uber Konflikte wurden wesentlich modifiziert und sind jetzt
+   hoffentlich klarer, konsistenter und aussagekr"aftiger. (4.0)
+
+ * Konflikte k"onnen nachtr"aglich willk"urlich mit solve-parse-tab gel"ost werden.
+   (4.0)
+
+ * Eine zweite Parsershell (scpa-parse) bietet die M"oglichkeit beliebige Konflikte
+   automatisch zu verarbeiten. Durch die Backtrackingf"ahigkeit dieser Parseshell und
+   die neuen Konfliktbeschreibungsfeatures k"onnen daher vom System jetzt BELIEBIGE
+   kontextfreie Grammatiken bearbeitet werden. (4.0.4)
+
+ * Bei konfliktfreien Grammatiken ist die Geschwindigkeit des Parsens mit der zweiten
+   Parseshell mit der der bisherigen vergleichbar. (4.0.4)
+
+ * Die alte Parseshell ist jetzt etwas schneller als bisher. (4.0.4)
+
+ * Die Fehlermeldung bei unexpected end of file wurde verst"andlicher gestaltet. (4.1)
+
+ * Neben semantischen Fehlern k"onnen jetzt auch semantische Warnings ausgegeben werden.
+   Diese werden "uber die Variable *semantic-warning getriggert. (4.0)
+
+ * Die Behandlung semantischer Fehler wurde in ihren M"oglichkeiten erheblich
+   verbessert. (4.0?)
+
+ * Die Erstellung von 'print-eval-loops' "ahnlich wie in Lisp bzw. von Kommandointer-
+   pretern unter Verwendung der Parseshell mit der gleichen M"achtigkeit wie bei Dateien
+   und Strings wurde erm"oglicht. (4.1)
+
+ * Es gibt die neuen Makros: simple-semantic-action, compiled-simple-semantic-action,
+   complex-semantic-action, compiled-complex-semantic-action, action-next-sym,
+   action-on-stack und action-actions, sowie die neuen Funktionen get-shift-action und 
+   get-reduce-action, die das Schreiben semantischer Aktionen und von
+   Konfliktresolutionsfunktionen erleichtern sollen. (4.0.3?)
+
+ * F"ur die komfortablere Bearbeitung von keywords und keyword-Klassen wurden die
+   Funktionen add-grammar-keyword-class, add-to-grammar-keyword-class,
+   delete-from-grammar-keyword-class, delete-grammar-keyword-class,
+   get-grammar-keyword-class, set-grammar-keywords, delete-grammar-keywords,
+   add-grammar-keywords, get-grammar-keywords, set-grammar-keyword-trans-tab,
+   get-grammar-keyword-trans-tab eingef"uhrt. Sie erlauben es Informationen "uber
+   keywords im wesentlichen vom System verwalten zu lassen und integrieren diese
+   Informationen in die Grammatikstruktur. (4.0.7)
+
+ * Das Makro default-keyword-trans bietet eine komfortablere Schnittstelle zu
+   default-keyword-translation. (4.0.4)
+
+ * Die Funktion default-keyword-translation wurde "uberarbeitet. (4.0.4)
+
+ * Die Makros compiled-semantic-action und compiled-token-eval-action wurden
+   "uberarbeitet. (4.0.3?)
+
+ * pgen1 und tpgen2 haben den neuen keyword-Parameter compile-grammar. Wird er auf t
+   gesetzt, wird nach Erzeugung der Parsetabelle die gesamte Grammatik compiliert. 
+   Steht ein Aufruf mit auf t gesetztem Parameter unter kcl in einer Datei kann
+   es allerdings compile-Probleme geben. (4.0)
+
+ * fast-parse hat den neuen keyword-Parameter environment. In ihm kann ein environment
+   f"ur semantische Aktionen "ubergeben werden. Ist environment /= nil erhalten die
+   semantischen Aktionen diesen Parameter in der Argumentliste. Sogenannte komplexe
+   semantische Aktionen (s. Makro complex-semantic-action) k"onnen diesen Parameter
+   modifizieren und als zweiten Wert zur"uckgeben. "Uber den Parameter ENVIRON-COPY-FN
+   kann scpa-parse eine Funktion zum Kopieren von environments mitgegeben werden (Ein
+   solches Kopieren geschieht im backtracking-Fall). (4.0.3?)
+
+ * Diverse bugs wurden korrigiert.
+
+ * Die Dateistruktur wurde "uberarbeitet.
+
+ * Das System ist jetzt auch unter lucid und kcl auf sun3 lauff"ahig. (4.0.8)
+
+ * Ab Version 4.0.9 l"auft das System auch auf Sparc unter lucid, kcl und cmu.
+
+ * Version 4.1.1 ist speziell f"ur kcl optimiert. Damit ist die Generierung von
+   Parsetabellen unter kcl zwischen vier- und achtmal schneller als in 4.1. Die
+   Ladezeiten f"ur das System konnten sogar noch st"arker reduziert werden.
+
+ * Unter Lucid konnte die Zahl der 'Ephemeral Bytes Consed' mit der Version 4.1.1 in
+   einigen F"allen gegen"uber 4.1 auf fast die H"alfte reduziert werden.
+
+Falls es noch Fragen gibt oder bugs auftreten:
+  email an sohns@thue (lokal) oder sohns@informatik.uni-kl.de (global)
+
+(Stand 23.8.92)
+
+
+  

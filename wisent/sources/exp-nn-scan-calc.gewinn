@@ -1,0 +1,50 @@
+> (time (load "kleine-sprache-grammar-def")) ; neue Version
+...
+
+Lauf1
+
+Elapsed Real Time = 2.50 seconds
+Total Run Time    = 2.07 seconds
+User Run Time     = 1.95 seconds
+System Run Time   = 0.12 seconds
+Process Page Faults    =         22
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =    482,424
+There was 1 ephemeral GC
+
+Lauf2
+
+Elapsed Real Time = 2.00 seconds
+Total Run Time    = 1.83 seconds
+User Run Time     = 1.80 seconds
+System Run Time   = 0.03 seconds
+Process Page Faults    =          0
+Dynamic Bytes Consed   =          0
+nn-scan-calc (optimiert):
+Ephemeral Bytes Consed =    336,152
+(nicht optimiert):
+Ephemeral Bytes Consed =    480,120
+exp-nn-scan-calc (nicht optimiert):
+Ephemeral Bytes Consed =    460,328
+exp-nn-scan-calc (optimiert):
+Ephemeral Bytes Consed =    316,360
+
+Elapsed Real Time = 3.01 seconds
+Total Run Time    = 2.85 seconds
+User Run Time     = 2.82 seconds
+System Run Time   = 0.03 seconds
+Process Page Faults    =         25
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =    316,360
+
+Elapsed Real Time = 3.05 seconds
+Total Run Time    = 2.91 seconds
+User Run Time     = 2.85 seconds
+System Run Time   = 0.06 seconds
+Process Page Faults    =          0
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =    336,152
+
+
+
+

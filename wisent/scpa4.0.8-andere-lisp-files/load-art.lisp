@@ -1,0 +1,17 @@
+(in-package 'user)
+(defvar *old-directory* nil)
+(defvar *scapa-directory* nil)
+(defvar *compile-asf-directory* nil)
+(defvar *save-rrl-directory* nil)
+(defvar *default-baum-dir* nil)
+
+(setq *old-directory* (pwd))
+(setq *scapa-directory* #P"/usr/local/parse-gen/system2/")             
+(setq *compile-asf-directory* #P"/usr/users/eschbach/compile-asf/")
+(setq *save-rrl-directory* #P"/usr/users/eschbach/save-rrl/")
+(setq *default-baum-dir* '("usr" "users" "eschbach" "specs"))
+
+;(cd *scapa-directory*)       (load "scpa-load.lisp")
+(cd *compile-asf-directory*) (load "compile-asf")
+;(cd *save-rrl-directory*)    (load "save-rrl")
+(cd *old-directory*)

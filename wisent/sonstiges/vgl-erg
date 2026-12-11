@@ -1,0 +1,6 @@
+#!/bin/sh
+for i in `ls *.lisp`
+do
+  echo "comparing" $i "with" ../scpa3.0.11/$i
+  diff $i ../scpa3.0.11/$i
+done

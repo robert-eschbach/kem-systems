@@ -98,4 +98,5 @@ cosy: $(OBJECTS)
 clean:
 	rm -f $(OBJECTS) cosy
 
--include make.dep
+#-include make.dep
+# /usr/include/sys/cdefs.h

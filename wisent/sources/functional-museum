@@ -1,0 +1,26 @@
+;@ 24.8.92 aus gii4_1.lisp
+
+(defun input-pop1 (inp-state &aux hv)
+  (setq hv (input-first1 inp-state))
+  (case (inp-kennung-kennung inp-state)
+    (0
+      (incf (str-inp-state-pos inp-state))
+      (when (char= hv #\Newline)
+        (setf (str-inp-state-act-line-start inp-state)
+              (str-inp-state-pos inp-state)
+        )
+        (incf (str-inp-state-act-line-nr inp-state))
+      )           
+    )
+    ((1 2)
+      (if (= (inp-state-local-pos inp-state)
+             (inp-block-string-length (inp-state-act-block inp-state))
+          )
+        (nachlesen1 inp-state)
+        (incf (inp-state-local-pos inp-state))
+      )
+    )
+  )
+  hv
+)
+

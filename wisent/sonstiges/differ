@@ -1,0 +1,6 @@
+#!/bin/sh
+for i in `ls *.lisp`
+do
+  echo "comparing" $i "with" ../old-sources/$i
+  diff $i ../old-sources/$i
+done
