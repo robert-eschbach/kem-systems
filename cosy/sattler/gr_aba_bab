@@ -1,0 +1,44 @@
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+ABCDEabcde;
+
+wo:           4;
+
+np:sp;
+aABbcde-;
+
+xx:lr;
+
+ss:sp;
+;
+ABCDabcd;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:    100000; mp:    100000; 
+
+nr:         8\cr
+aA\
+;
+Aa\
+;
+bB\
+;
+Bb\
+;
+aba\
+bab;
+abA\
+c;
+cBBA\
+d;
+cb\
+e;
+

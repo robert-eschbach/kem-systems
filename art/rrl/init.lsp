@@ -1,31 +1,30 @@
-;; Copy this file to the directory where you like to run RRL, then
-;; invoke AKCL (or any other Common Lisp) in that directory.
-;; If your common lisp cannot automatically load the file "init.lsp",
-;; type the lisp command (load "init.lsp").
+;; Load this file to build RRL under the running Lisp.
+;; The directory of this file is the RRL root, so the tree can live anywhere.
 
-(in-package 'user)
+;; SBCL no longer provides a USER package. RRL's sources live there, and that
+;; package must be distinct from CL-USER so its definitions do not hit the
+;; locked COMMON-LISP symbols CL-USER inherits.
+(unless (find-package "USER")
+  (defpackage "USER" (:use "COMMON-LISP")))
 
-(defconstant *rrl-directory* "/home/systems/systeme-musik/art/rrl/")
-(defconstant *code-directory* "code/") 
+(in-package "USER")
+
+(defvar *rrl-directory*
+  (namestring (make-pathname :name nil :type nil :defaults *load-truename*)))
+(defvar *code-directory* "code/")
 (defvar $example-directory (concatenate 'string *rrl-directory* "induc/"))
-(defun rrlload (file) (load (concatenate 'string *rrl-directory* *code-directory* file)))
 
-(rrlload "rrl")
+(defun rrlload (file)
+  (load (concatenate 'string *rrl-directory* *code-directory* file)))
 
-;; Eschbach Wed Jan 29 21:10:20 MET 1997
-;; switch is parsed into the command-line-switches
-#+:cmu (ext:defswitch "-file")
+(defun rrl-file-argument ()
+  "Return the pathname after -file on the process command line, or NIL."
+  #+sbcl
+  (let* ((argv sb-ext:*posix-argv*)
+         (pos (position "-file" argv :test #'string=)))
+    (when (and pos (< (1+ pos) (length argv)))
+      (nth (1+ pos) argv)))
+  #-sbcl
+  nil)
 
-#|
-#+:cmu
-;; Eschbach Wed Jan 29 22:09:30 MET 1997
-;; sieht zwar gut aus, klappt aber nicht :-(
-(save-lisp "rrl.core" :init-function 
-	   #'cmu-init-function)
-|#
-
-#+:cmu
-;; Eschbach Wed Jan 29 22:09:42 MET 1997
-(defun cmu-init-function ()
-  (start) 
-  (first (get-command-line-switch "-file")))
+(rrlload "rrl.lsp")

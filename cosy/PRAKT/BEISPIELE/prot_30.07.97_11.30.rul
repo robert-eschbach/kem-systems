@@ -1,0 +1,771 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 u.>h.>D.>e.>o.>g.>G.>y.>A.>F.>b.>C.>f.>c.>*
+            *                 a                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  fC --> cf
+             2:  baf --> afC
+             3:  FA --> aF
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aDa --> aaf
+            10:  aDa --> aaD
+            11:  baD --> abh
+            12:  Ca --> aC
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccccge --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  fC --> cf
+             2:  FA --> aF
+             3:  yA --> ay
+             4:  yG --> g
+             5:  of --> o
+             6:  gefff --> fFcGe
+             7:  ycG --> cg
+             8:  baD --> abh
+             9:  Ca --> aC
+            10:  hC --> bh
+            11:  hF --> y
+            12:  uabaaaaccccge --> o
+            13:  baf --> acf
+            14:  aaD --> aaf
+            15:  aDa --> aaf
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  fC --> cf
+             2:  FA --> aF
+             3:  yA --> ay
+             4:  yG --> g
+             5:  of --> o
+             6:  gefff --> fFcGe
+             7:  ycG --> cg
+             8:  baD --> abh
+             9:  Ca --> aC
+            10:  hC --> bh
+            11:  hF --> y
+            12:  uabaaaaccccge --> o
+            13:  baf --> acf
+            14:  aaD --> aaf
+            15:  aDa --> aaf
+            16:  ocf --> oC
+            17:  geffcf --> fFcGeC
+            18:  faC --> cfa
+            19:  haC --> bha
+            20:  haF --> ay
+            21:  uabaaaaccccfFcGe --> o
+            22:  bacf --> accf
+            23:  aaCD --> aaCf
+            24:  baaf --> abha
+            25:  aCDa --> aaCf
+            26:  aafa --> aaaf
+            27:  aaafD --> aaaff
+            28:  aafDa --> aaaff
+            29:  occf --> oCC
+            30:  geffccf --> fFcGeCC
+            31:  faaC --> cfaa
+            32:  haaC --> bhaa
+            33:  haaF --> aay
+            34:  baccf --> acccf
+            35:  aaCCD --> aaCCf
+            36:  baacf --> abbha
+            37:  aCCDa --> aaCCf
+            38:  aaCfa --> aaaCf
+            39:  aaaCfD --> aaaCff
+            40:  aaCfDa --> aaaCff
+            41:  aaaffa --> aaaaff
+            42:  aacfa --> aaacf
+            43:  aaacfD --> aaacff
+            44:  aacfDa --> aaacff
+            45:  baaaf --> abhaa
+            46:  aaacffa --> aaaacff
+            47:  aaaCffa --> aaaaCff
+            48:  aaaaffD --> aaaafff
+            49:  aaaaCffD --> aaaaCfff
+            50:  aaaffDa --> aaaafff
+            51:  aaaCffDa --> aaaaCfff
+            52:  aaaafffa --> aaaaafff
+            53:  aaaaafffD --> aaaaaffff
+            54:  aaaafffDa --> aaaaaffff
+            55:  occcf --> oCCC
+            56:  geffcccf --> fFcGeCCC
+            57:  faaaC --> cfaaa
+            58:  haaaC --> bhaaa
+            59:  haaaF --> aaay
+            60:  bacccf --> accccf
+            61:  aaCCCD --> aaCCCf
+            62:  aaCccfaD --> aaCccfaf
+            63:  aaafccfaD --> aaafccfaf
+            64:  baaccf --> abbbha
+            65:  aCCCDa --> aaCCCf
+            66:  aaCCcfaD --> aaCCcfaf
+            67:  aaCCcfDa --> aaCCcfaf
+            68:  aaCccfDa --> aaCccfaf
+            69:  aaafccfDa --> aaafccfaf
+            70:  aaCCccfaD --> aaCCccfaf
+            71:  aaCCfa --> aaaCCf
+            72:  aaaCCfD --> aaaCCff
+            73:  aaCCfDa --> aaaCCff
+            74:  aaaCCffa --> aaaaCCff
+            75:  aaaaCCffD --> aaaaCCfff
+            76:  aaaCCffDa --> aaaaCCfff
+            77:  aaCCccfDa --> aaCCccfaf
+            78:  aaCCcfacfaD --> aaCCcfacfaf
+            79:  aaCcfa --> aaaCcf
+            80:  aaaCcfD --> aaaCcff
+            81:  aaCcfDa --> aaaCcff
+            82:  aaaCcffa --> aaaaCcff
+            83:  aaaCcfcfaD --> aaaCcfcfaf
+            84:  aaaaCfffa --> aaaaaCfff
+            85:  aaCccfaaf --> aaaCccfaf
+            86:  aaCCcfafa --> aaCCcfaaf
+            87:  aaaacffD --> aaaacfff
+            88:  aaaaCcffD --> aaaaCcfff
+            89:  aaCCcfaafD --> aaCCcfaaff
+            90:  aaacffDa --> aaaacfff
+            91:  aaaCcffDa --> aaaaCcfff
+            92:  aaaacfffa --> aaaaacfff
+            93:  aaaaaCfffD --> aaaaaCffff
+            94:  aaaaCfffDa --> aaaaaCffff
+            95:  aaaCfccfaD --> aaaCfccfaf
+            96:  aaaCfccfDa --> aaaCfccfaf
+            97:  aaCCcfafDa --> aaCCcfaaff
+            98:  aaaaCcfffa --> aaaaaCcfff
+            99:  aaafcfa --> aaaafcf
+           100:  aaaafcfD --> aaaafcff
+           101:  aaafcfDa --> aaaafcff
+           102:  aaaafcfcfaD --> aaaafcfcfaf
+           103:  aaaafcffa --> aaaaafcff
+           104:  aaaaafcffD --> aaaaafcfff
+           105:  aaaafcffDa --> aaaaafcfff
+           106:  aaaaaffffa --> aaaaaaffff
+           107:  aaafccfaaf --> aaaafccfaf
+           108:  aaaaCCfffa --> aaaaaCCfff
+           109:  aaaaafcfffa --> aaaaaafcfff
+           110:  aaaaaCffffa --> aaaaaaCffff
+           111:  aaccfa --> aaaccf
+           112:  aaaccfD --> aaaccff
+           113:  aaccfDa --> aaaccff
+           114:  aaaccffa --> aaaaccff
+           115:  aaaCfcfa --> aaaaCfcf
+           116:  aaaaCfcfD --> aaaaCfcff
+           117:  aaaCfcfDa --> aaaaCfcff
+           118:  aaaaCfcffa --> aaaaaCfcff
+           119:  aaaaaCfcffD --> aaaaaCfcfff
+           120:  aaaaCfcffDa --> aaaaaCfcfff
+           121:  aaaaffcfa --> aaaaaffcf
+           122:  aacccfaaf --> aaacccfaD
+           123:  baaacf --> abbhaa
+           124:  aaacccfDa --> aaacccfaD
+           125:  aaaCCfcfa --> aaaaCCfcf
+           126:  aaaaaccffD --> aaaaaccfff
+           127:  aaaaccffDa --> aaaaaccfff
+           128:  aaaaCffcfa --> aaaaaCffcf
+           129:  aaaaaffcfD --> aaaaaffcff
+           130:  aaaaCCfcfD --> aaaaCCfcff
+           131:  aaaaaCffcfD --> aaaaaCffcff
+           132:  aaaaacfffD --> aaaaacffff
+           133:  aaaacfffDa --> aaaaacffff
+           134:  aaaaffcfDa --> aaaaaffcff
+           135:  aaacfccfaD --> aaacfccfaf
+           136:  aaacfccfDa --> aaacfccfaf
+           137:  aaaCCfcfDa --> aaaaCCfcff
+           138:  aaaaCffcfDa --> aaaaaCffcff
+           139:  aaaaacffffa --> aaaaaacffff
+           140:  aaaaaffcffa --> aaaaaaffcff
+           141:  aaaacffcfa --> aaaaacffcf
+           142:  aaaaacffcfD --> aaaaacffcff
+           143:  aaaacffcfDa --> aaaaacffcff
+           144:  baaaacf --> abbhaaa
+           145:  baaaaf --> abhaaa
+           146:  baaaaacf --> abhaaaaC
+           147:  aaacfcfa --> aaaacfcf
+           148:  aaaacfcfD --> aaaacfcff
+           149:  aaacfcfDa --> aaaacfcff
+           150:  aaaacfcffa --> aaaaacfcff
+           151:  aaaaacfcffD --> aaaaacfcfff
+           152:  aaaacfcffDa --> aaaaacfcfff
+           153:  aaacfccfaaf --> aaaacfccfaf
+           154:  aaaaCCfcffa --> aaaaaCCfcff
+           155:  aaaaacfcfffa --> aaaaaacfcfff
+           156:  aaaaaCffcffa --> aaaaaaCffcff
+           157:  aaaaacffcffa --> aaaaaacffcff
+           158:  aaaCfccfaaf --> aaaaCfccfaf
+           159:  aaCCcfaaffa --> aaCCcfaaaff
+           160:  aaaaaCfcfffa --> aaaaaaCfcfff
+           161:  aaaaaccfffa --> aaaaaaccfff
+           162:  aaaaaaffffD --> aaaaaafffff
+           163:  aaaaaCCfffD --> aaaaaCCffff
+           164:  aaaaaaCffffD --> aaaaaaCfffff
+           165:  aaaaaacffffD --> aaaaaacfffff
+           166:  aaaaaCcfffD --> aaaaaCcffff
+           167:  aaaaaafcfffD --> aaaaaafcffff
+           168:  aaCCcfaaaffD --> aaCCcfaaafff
+           169:  aaaaaaCfcfffD --> aaaaaaCfcffff
+           170:  aaaaaaccfffD --> aaaaaaccffff
+           171:  aaaaaacfcfffD --> aaaaaacfcffff
+           172:  aaaaaffffDa --> aaaaaafffff
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        371 |          0 |      160 |     3.216 |     1.035 |     1.071 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  -     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 u.>h.>D.>e.>o.>g.>G.>y.>A.>F.>b.>C.>f.>c.>*
+            *                 a                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  fC --> cf
+             2:  baf --> afC
+             3:  FA --> aF
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aDa --> aaf
+            10:  aDa --> aaD
+            11:  baD --> abh
+            12:  Ca --> aC
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccccge --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  fC --> cf
+             2:  FA --> aF
+             3:  yA --> ay
+             4:  yG --> g
+             5:  of --> o
+             6:  gefff --> fFcGe
+             7:  ycG --> cg
+             8:  baD --> abh
+             9:  Ca --> aC
+            10:  hC --> bh
+            11:  hF --> y
+            12:  uabaaaaccccge --> o
+            13:  baf --> acf
+            14:  aaD --> aaf
+            15:  aDa --> aaf
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many rules !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  fC --> cf
+             2:  FA --> aF
+             3:  yA --> ay
+             4:  yG --> g
+             5:  of --> o
+             6:  gefff --> fFcGe
+             7:  ycG --> cg
+             8:  baD --> abh
+             9:  Ca --> aC
+            10:  hC --> bh
+            11:  hF --> y
+            12:  uabaaaaccccge --> o
+            13:  baf --> acf
+            14:  aaD --> aaf
+            15:  aDa --> aaf
+            16:  ocf --> oC
+            17:  geffcf --> fFcGeC
+            18:  faC --> cfa
+            19:  haC --> bha
+            20:  haF --> ay
+            21:  uabaaaaccccfFcGe --> o
+            22:  bacf --> accf
+            23:  aaCD --> aaCf
+            24:  baaf --> abha
+            25:  aCDa --> aaCf
+            26:  aafa --> aaaf
+            27:  aaafD --> aaaff
+            28:  aafDa --> aaaff
+            29:  occf --> oCC
+            30:  geffccf --> fFcGeCC
+            31:  faaC --> cfaa
+            32:  haaC --> bhaa
+            33:  haaF --> aay
+            34:  baccf --> acccf
+            35:  aaCCD --> aaCCf
+            36:  baacf --> abbha
+            37:  aCCDa --> aaCCf
+            38:  aaCfa --> aaaCf
+            39:  aaaCfD --> aaaCff
+            40:  aaCfDa --> aaaCff
+            41:  aaaffa --> aaaaff
+            42:  aacfa --> aaacf
+            43:  aaacfD --> aaacff
+            44:  aacfDa --> aaacff
+            45:  baaaf --> abhaa
+            46:  aaacffa --> aaaacff
+            47:  aaaCffa --> aaaaCff
+            48:  aaaaffD --> aaaafff
+            49:  aaaaCffD --> aaaaCfff
+            50:  aaaffDa --> aaaafff
+            51:  aaaCffDa --> aaaaCfff
+            52:  aaaafffa --> aaaaafff
+            53:  aaaaafffD --> aaaaaffff
+            54:  aaaafffDa --> aaaaaffff
+            55:  occcf --> oCCC
+            56:  geffcccf --> fFcGeCCC
+            57:  faaaC --> cfaaa
+            58:  haaaC --> bhaaa
+            59:  haaaF --> aaay
+            60:  bacccf --> accccf
+            61:  aaCCCD --> aaCCCf
+            62:  aaCccfaD --> aaCccfaf
+            63:  aaafccfaD --> aaafccfaf
+            64:  baaccf --> abbbha
+            65:  aCCCDa --> aaCCCf
+            66:  aaCccfDa --> aaCccfaf
+            67:  aaafccfDa --> aaafccfaf
+            68:  aaCCccfaD --> aaCCccfaf
+            69:  aaCCfa --> aaaCCf
+            70:  aaaCCfD --> aaaCCff
+            71:  aaCCfDa --> aaaCCff
+            72:  aaaCCffa --> aaaaCCff
+            73:  aaaaCCffD --> aaaaCCfff
+            74:  aaaCCffDa --> aaaaCCfff
+            75:  aaCCccfDa --> aaCCccfaf
+            76:  aaCcfa --> aaaCcf
+            77:  aaaCcfD --> aaaCcff
+            78:  aaCcfDa --> aaaCcff
+            79:  aaaCcffa --> aaaaCcff
+            80:  aaaCcfcfaD --> aaaCcfcfaf
+            81:  aaaaCfffa --> aaaaaCfff
+            82:  aaCccfaaf --> aaaCccfaf
+            83:  aaaacffD --> aaaacfff
+            84:  aaaaCcffD --> aaaaCcfff
+            85:  aaacffDa --> aaaacfff
+            86:  aaaCcffDa --> aaaaCcfff
+            87:  aaaacfffa --> aaaaacfff
+            88:  aaaaaCfffD --> aaaaaCffff
+            89:  aaaaCfffDa --> aaaaaCffff
+            90:  aaaCfccfaD --> aaaCfccfaf
+            91:  aaaCfccfDa --> aaaCfccfaf
+            92:  aaaaCcfffa --> aaaaaCcfff
+            93:  aaafcfa --> aaaafcf
+            94:  aaaafcfD --> aaaafcff
+            95:  aaafcfDa --> aaaafcff
+            96:  aaaafcfcfaD --> aaaafcfcfaf
+            97:  aaaafcffa --> aaaaafcff
+            98:  aaaaafcffD --> aaaaafcfff
+            99:  aaaafcffDa --> aaaaafcfff
+           100:  aaaaaffffa --> aaaaaaffff
+           101:  aaafccfaaf --> aaaafccfaf
+           102:  aaaaCCfffa --> aaaaaCCfff
+           103:  aaaaafcfffa --> aaaaaafcfff
+           104:  aaaaaCffffa --> aaaaaaCffff
+           105:  aaccfa --> aaaccf
+           106:  aaaccfD --> aaaccff
+           107:  aaccfDa --> aaaccff
+           108:  aaaccffa --> aaaaccff
+           109:  aaaCfcfa --> aaaaCfcf
+           110:  aaaaCfcfD --> aaaaCfcff
+           111:  aaaCfcfDa --> aaaaCfcff
+           112:  aaaaCfcffa --> aaaaaCfcff
+           113:  aaaaaCfcffD --> aaaaaCfcfff
+           114:  aaaaCfcffDa --> aaaaaCfcfff
+           115:  aaaaffcfa --> aaaaaffcf
+           116:  baaacf --> abbhaa
+           117:  aaaCCfcfa --> aaaaCCfcf
+           118:  aaaaCffcfa --> aaaaaCffcf
+           119:  aaaaaffcfD --> aaaaaffcff
+           120:  aaaaCCfcfD --> aaaaCCfcff
+           121:  aaaaaCffcfD --> aaaaaCffcff
+           122:  aaaaacfffD --> aaaaacffff
+           123:  aaaacfffDa --> aaaaacffff
+           124:  aaaaffcfDa --> aaaaaffcff
+           125:  aaacfccfaD --> aaacfccfaf
+           126:  aaacfccfDa --> aaacfccfaf
+           127:  aaaCCfcfDa --> aaaaCCfcff
+           128:  aaaaCffcfDa --> aaaaaCffcff
+           129:  aaaaacffffa --> aaaaaacffff
+           130:  aaaaaffcffa --> aaaaaaffcff
+           131:  aaaacffcfa --> aaaaacffcf
+           132:  aaaaacffcfD --> aaaaacffcff
+           133:  aaaacffcfDa --> aaaaacffcff
+           134:  baaaacf --> abbhaaa
+           135:  baaaaf --> abhaaa
+           136:  aaacfcfa --> aaaacfcf
+           137:  aaaacfcfD --> aaaacfcff
+           138:  aaacfcfDa --> aaaacfcff
+           139:  aaaacfcffa --> aaaaacfcff
+           140:  aaaaacfcffD --> aaaaacfcfff
+           141:  aaaacfcffDa --> aaaaacfcfff
+           142:  aaacfccfaaf --> aaaacfccfaf
+           143:  aaaaCCfcffa --> aaaaaCCfcff
+           144:  aaaaacfcfffa --> aaaaaacfcfff
+           145:  aaaaaCffcffa --> aaaaaaCffcff
+           146:  aaaaacffcffa --> aaaaaacffcff
+           147:  aaaCfccfaaf --> aaaaCfccfaf
+           148:  aaaaaCfcfffa --> aaaaaaCfcfff
+           149:  aaaaaaffffD --> aaaaaafffff
+           150:  aaaaaCCfffD --> aaaaaCCffff
+           151:  aaaaaaCffffD --> aaaaaaCfffff
+           152:  aaaaaacffffD --> aaaaaacfffff
+           153:  aaaaaCcfffD --> aaaaaCcffff
+           154:  aaaaaafcfffD --> aaaaaafcffff
+           155:  aaaaaaCfcfffD --> aaaaaaCfcffff
+           156:  aaaaaaccfffD --> aaaaaaccffff
+           157:  aaaaaacfcfffD --> aaaaaacfcffff
+           158:  aaaaaffffDa --> aaaaaafffff
+           159:  aaaaffccfaD --> aaaaffccfaf
+           160:  aaaaffccfDa --> aaaaffccfaf
+           161:  aaaaCCfffDa --> aaaaaCCffff
+           162:  aaaaaaffcffD --> aaaaaaffcfff
+           163:  aaaaaffcffDa --> aaaaaaffcfff
+           164:  aaaaaCffffDa --> aaaaaaCfffff
+           165:  aaaaaafffffa --> aaaaaaafffff
+           166:  aaaaafffcfa --> aaaaaafffcf
+           167:  aaaaaafffcfD --> aaaaaafffcff
+           168:  aaaaafffcfDa --> aaaaaafffcff
+           169:  aaaaacffffDa --> aaaaaacfffff
+           170:  aaaaaafffcffa --> aaaaaaafffcff
+           171:  aaaaaacfffffa --> aaaaaaacfffff
+           172:  aaaaaaffcfffa --> aaaaaaaffcfff
+           173:  aaaaaaCfffffa --> aaaaaaaCfffff
+           174:  aaaaaaafffffD --> aaaaaaaffffff
+           175:  aaaaaaaffcfffD --> aaaaaaaffcffff
+           176:  aaaaaafffffDa --> aaaaaaaffffff
+           177:  aaaaCcfffDa --> aaaaaCcffff
+           178:  aaaaafcfffDa --> aaaaaafcffff
+           179:  aaaaCffccfaD --> aaaaCffccfaf
+           180:  aaaaCffccfDa --> aaaaCffccfaf
+           181:  aaaaaCcffffa --> aaaaaaCcffff
+           182:  aaaaaaCffcffD --> aaaaaaCffcfff
+           183:  aaaaaCffcffDa --> aaaaaaCffcfff
+           184:  aaaaaCfcfffDa --> aaaaaaCfcffff
+           185:  aaaaaafcffffa --> aaaaaaafcffff
+           186:  aaaaaCfffcfa --> aaaaaaCfffcf
+           187:  aaaaaccfffDa --> aaaaaaccffff
+           188:  aaaaaaCfffcfD --> aaaaaaCfffcff
+           189:  aaaaaCfffcfDa --> aaaaaaCfffcff
+           190:  aaaaacfcfffDa --> aaaaaacfcffff
+           191:  aaaaaaCfffcffa --> aaaaaaaCfffcff
+           192:  aaaaaacfcffffa --> aaaaaaacfcffff
+           193:  aaaaaaCffcfffa --> aaaaaaaCffcfff
+           194:  aaaaaaCfcffffa --> aaaaaaaCfcffff
+           195:  aaaaaaaCfffffD --> aaaaaaaCffffff
+           196:  aaaaaaaCffcfffD --> aaaaaaaCffcffff
+           197:  aaaaaaCfffffDa --> aaaaaaaCffffff
+           198:  aaaaaaffcfffDa --> aaaaaaaffcffff
+           199:  aaaaaaCffcfffDa --> aaaaaaaCffcffff
+           200:  aaaaffccfaaf --> aaaaaffccfaf
+           201:  aaaaaCCffffa --> aaaaaaCCffff
+           202:  aaaaaaaffffffa --> aaaaaaaaffffff
+           203:  aaaaaaaffcffffa --> aaaaaaaaffcffff
+           204:  aaaaaaaCffffffa --> aaaaaaaaCffffff
+           205:  aaaaaaCCffffD --> aaaaaaCCfffff
+           206:  aaaaaaacfffffD --> aaaaaaacffffff
+           207:  aaaaaaaaffffffD --> aaaaaaaafffffff
+           208:  aaaaaaaaCffffffD --> aaaaaaaaCfffffff
+           209:  aaaaafffccfaD --> aaaaafffccfaf
+           210:  aaaaafffccfDa --> aaaaafffccfaf
+           211:  aaaaaCCffffDa --> aaaaaaCCfffff
+           212:  aaaaaaafffcffD --> aaaaaaafffcfff
+           213:  aaaaaafffcffDa --> aaaaaaafffcfff
+           214:  aaaaaaffffcfa --> aaaaaaaffffcf
+           215:  aaaaaaaffffcfD --> aaaaaaaffffcff
+           216:  aaaaaaffffcfDa --> aaaaaaaffffcff
+           217:  aaaaaacfffffDa --> aaaaaaacffffff
+           218:  aaaaaaaffffcffa --> aaaaaaaaffffcff
+           219:  aaaaaaacffffffa --> aaaaaaaacffffff
+           220:  aaaaaaafffcfffa --> aaaaaaaafffcfff
+           221:  aaaaaaaafffcfffD --> aaaaaaaafffcffff
+           222:  aaaaaaaffffffDa --> aaaaaaaafffffff
+           223:  aaaaaaafffcfffDa --> aaaaaaaafffcffff
+           224:  aaaaaaaCffffffDa --> aaaaaaaaCfffffff
+           225:  aaaaaaaafffffffa --> aaaaaaaaafffffff
+           226:  aaaaaaaaafffffffD --> aaaaaaaaaffffffff
+           227:  aaaaaaaafffffffDa --> aaaaaaaaaffffffff
+           228:  occccf --> oCCCC
+           229:  geffccccf --> fFcGeCCCC
+           230:  faaaaC --> cfaaaa
+           231:  baaaaacf --> abbhaaaa
+           232:  baaaaaacf --> abhaaaaaC
+           233:  haaaaC --> bhaaaa
+           234:  haaaaF --> aaaay
+           235:  baccccf --> acccccf
+           236:  aaCCCCD --> aaCCCCf
+           237:  aacccfaD --> aacccfaf
+           238:  aacccfaaf --> aaacccfaf
+           239:  aaCcccfaD --> aaCcccfaf
+           240:  aaafcccfaD --> aaafcccfaf
+           241:  aaCCcccfaD --> aaCCcccfaf
+           242:  aaCcccfaaf --> aaaCcccfaf
+           243:  aaaCfcccfaD --> aaaCfcccfaf
+           244:  aaafcccfaaf --> aaaafcccfaf
+           245:  aaccccfaaf --> aaaccccfaD
+           246:  aaacfcccfaD --> aaacfcccfaf
+           247:  aaacfcccfaaf --> aaaacfcccfaf
+           248:  aaaCfcccfaaf --> aaaaCfcccfaf
+           249:  aaaaffcccfaD --> aaaaffcccfaf
+           250:  aaaaCffcccfaD --> aaaaCffcccfaf
+           251:  aaaaffcccfaaf --> aaaaaffcccfaf
+           252:  aaaaafffcccfaD --> aaaaafffcccfaf
+           253:  aaCccfafa --> aaaCccfaf
+           254:  aaaCcfccfaD --> aaaCcfccfaf
+           255:  aaaafcfccfaD --> aaaafcfccfaf
+           256:  aaaaCfcfccfaD --> aaaaCfcfccfaf
+           257:  aaaacfcfccfaD --> aaaacfcfccfaf
+           258:  aaaaacfcfccfaf --> aaaaaacfcfccff
+           259:  aaaaaCfcfccfaf --> aaaaaaCfcfccff
+           260:  aaaaaffcfccfaD --> aaaaaffcfccfaf
+           261:  aaaaaCffcfccfaD --> aaaaaCffcfccfaf
+           262:  aaaaaaffcfccfaf --> aaaaaaaffcfccff
+           263:  aaaaaafffcfccfaD --> aaaaaafffcfccfaf
+           264:  aaafccfafa --> aaaafccfaf
+           265:  aaaaCCffccfaD --> aaaaCCffccfaf
+           266:  aaaaaCfffccfaD --> aaaaaCfffccfaf
+           267:  aaaaacffccfaD --> aaaaacffccfaf
+           268:  aaaaacfffccfaD --> aaaaacfffccfaf
+           269:  aaaaaaffffccfaD --> aaaaaaffffccfaf
+           270:  aaaaaaCffffccfaD --> aaaaaaCffffccfaf
+           271:  aaaaaaafffffccfaD --> aaaaaaafffffccfaf
+           272:  baacccf --> abbbbha
+           273:  aCCCCDa --> aaCCCCf
+           274:  aacccfDa --> aacccfaf
+           275:  aaCCCcfaD --> aaCCCcfaf
+           276:  aaCCCcfDa --> aaCCCcfaf
+           277:  aaCcccfDa --> aaCcccfaf
+           278:  aaafcccfDa --> aaafcccfaf
+           279:  aaCCCccfaD --> aaCCCccfaf
+           280:  aaCCCccfDa --> aaCCCccfaf
+           281:  aaCCcccfDa --> aaCCcccfaf
+           282:  aaCCCcfafa --> aaCCCcfaaf
+           283:  aaCCCcfaafD --> aaCCCcfaaff
+           284:  aaCCCcfafDa --> aaCCCcfaaff
+           285:  aaaCfcccfDa --> aaaCfcccfaf
+           286:  aaaccccfDa --> aaaccccfaD
+           287:  aaacfcccfDa --> aaacfcccfaf
+           288:  aaCCCcfaaffa --> aaCCCcfaaaff
+           289:  aaCCCcfaaaffD --> aaCCCcfaaafff
+           290:  aaaaffcccfDa --> aaaaffcccfaf
+           291:  aaCCCcfaaffDa --> aaCCCcfaaafff
+           292:  aaaaCffcccfDa --> aaaaCffcccfaf
+           293:  aaaaafffcccfDa --> aaaaafffcccfaf
+           294:  aaCCCcccfaD --> aaCCCcccfaf
+           295:  aaCCCfa --> aaaCCCf
+           296:  aaaCCCfD --> aaaCCCff
+           297:  aaCCCfDa --> aaaCCCff
+           298:  aaaCCCffa --> aaaaCCCff
+           299:  aaaaCCCffD --> aaaaCCCfff
+           300:  aaaCCCffDa --> aaaaCCCfff
+           301:  aaaaCCCfffa --> aaaaaCCCfff
+           302:  aaaCCCfcfa --> aaaaCCCfcf
+           303:  aaaaCCCfcfD --> aaaaCCCfcff
+           304:  aaaCCCfcfDa --> aaaaCCCfcff
+           305:  aaaaCCCfcffa --> aaaaaCCCfcff
+           306:  aaaaaCCCfffD --> aaaaaCCCffff
+           307:  aaaaCCCfffDa --> aaaaaCCCffff
+           308:  aaaaaCCCffffa --> aaaaaaCCCffff
+           309:  aaaaaaCCCffffD --> aaaaaaCCCfffff
+           310:  aaaaaCCCffffDa --> aaaaaaCCCfffff
+           311:  aaCCCcfaccfaD --> aaCCCcfaccfaf
+           312:  aaaaCCCffccfaD --> aaaaCCCffccfaf
+           313:  aaCCCcccfDa --> aaCCCcccfaf
+           314:  aaaccfcfaD --> aaaccfcfaf
+           315:  aaCccfacfaD --> aaCccfacfaf
+           316:  aaafccfacfaD --> aaafccfacfaf
+           317:  aaCCccfacfaD --> aaCCccfacfaf
+           318:  aaCccfaaacff --> aaaCccfacfaf
+           319:  aaaCfccfacfaD --> aaaCfccfacfaf
+           320:  aaafccfaaacff --> aaaafccfacfaf
+           321:  aacccfaaacff --> aaacccfacfaD
+           322:  aaacfccfacfaD --> aaacfccfacfaf
+           323:  aaacfccfaaacff --> aaaacfccfacfaf
+           324:  aaaCfccfaaacff --> aaaaCfccfacfaf
+           325:  aaaaffccfacfaD --> aaaaffccfacfaf
+           326:  aaaaCffccfacfaD --> aaaaCffccfacfaf
+           327:  aaaaffccfaaacff --> aaaaaffccfacfaf
+           328:  aaaaafffccfacfaD --> aaaaafffccfacfaf
+           329:  aaCCCccfacfaD --> aaCCCccfacfaf
+           330:  aaaccfcfDa --> aaaccfcfaf
+           331:  aaCccfacfDa --> aaCccfacfaf
+           332:  aaafccfacfDa --> aaafccfacfaf
+           333:  aaCCccfacfDa --> aaCCccfacfaf
+           334:  aaaCfccfacfDa --> aaaCfccfacfaf
+           335:  aaacccfacfDa --> aaacccfacfaD
+           336:  aaacfccfacfDa --> aaacfccfacfaf
+           337:  aaaaffccfacfDa --> aaaaffccfacfaf
+           338:  aaaaCffccfacfDa --> aaaaCffccfacfaf
+           339:  aaaaafffccfacfDa --> aaaaafffccfacfaf
+           340:  aaCCCccfacfDa --> aaCCCccfacfaf
+           341:  aaaCccfafD --> aaaCccfaff
+           342:  aaCccfafDa --> aaaCccfaff
+           343:  aaaCcfccfDa --> aaaCcfccfaf
+           344:  aaaCccfaffa --> aaaaCccfaff
+           345:  aaaaCccfaffD --> aaaaCccfafff
+           346:  aaaCccfaffDa --> aaaaCccfafff
+           347:  aaaafcfccfDa --> aaaafcfccfaf
+           348:  aaCccfaccfaD --> aaCccfaccfaf
+           349:  aaCccfaccfDa --> aaCccfaccfaf
+           350:  aaCccfacfafa --> aaCccfacfaaf
+           351:  aaCccfacfaafD --> aaCccfacfaaff
+           352:  aaCccfacfafDa --> aaCccfacfaaff
+           353:  aaaaCfcfccfDa --> aaaaCfcfccfaf
+           354:  aaaaCccfafffa --> aaaaaCccfafff
+           355:  aaaCccfafcfa --> aaaaCccfafcf
+           356:  aaaaccfccfDa --> aaaaccfccfaf
+           357:  aaaaCccfafcfD --> aaaaCccfafcff
+           358:  aaaCccfafcfDa --> aaaaCccfafcff
+           359:  aaaacfcfccfDa --> aaaacfcfccfaf
+           360:  aaaaCccfafcffa --> aaaaaCccfafcff
+           361:  aaCccfacfaaffa --> aaCccfacfaaaff
+           362:  aaaaaCccfafffD --> aaaaaCccfaffff
+           363:  aaCccfacfaaaffD --> aaCccfacfaaafff
+           364:  aaaaCccfafffDa --> aaaaaCccfaffff
+           365:  aaaaaffcfccfDa --> aaaaaffcfccfaf
+           366:  aaCccfacfaaffDa --> aaCccfacfaaafff
+           367:  aaaaaCffcfccfDa --> aaaaaCffcfccfaf
+           368:  aaaaaCccfaffffa --> aaaaaaCccfaffff
+           369:  aaaaaaCccfaffffD --> aaaaaaCccfafffff
+           370:  aaaaaCccfaffffDa --> aaaaaaCccfafffff
+           371:  aaaaaafffcfccfDa --> aaaaaafffcfccfaf
+           372:  aaCccfacccfaD --> aaCccfacccfaf
+           373:  aaCccfacfaccfaD --> aaCccfacfaccfaf
+           374:  aaaaCccfaffccfaD --> aaaaCccfaffccfaf
+           375:  aaCccfacccfDa --> aaCccfacccfaf
+           376:  aaCCCcfaccfDa --> aaCCCcfaccfaf
+           377:  aaCccfaccfacfaD --> aaCccfaccfacfaf
+           378:  aaCccfaccfacfDa --> aaCccfaccfacfaf
+           379:  aaCccfacfaccfDa --> aaCccfacfaccfaf
+           380:  aaaafccfafD --> aaaafccfaff
+           381:  aaafccfafDa --> aaaafccfaff
+           382:  aaaafccfaffa --> aaaaafccfaff
+           383:  aaaaafccfaffD --> aaaaafccfafff
+           384:  aaaafccfaffDa --> aaaaafccfafff
+           385:  aaafccfaccfaD --> aaafccfaccfaf
+           386:  aaafccfaccfDa --> aaafccfaccfaf
+           387:  aaaaCCffccfDa --> aaaaCCffccfaf
+           388:  aaafccfacfafa --> aaafccfacfaaf
+           389:  aaafccfacfaafD --> aaafccfacfaaff
+           390:  aaafccfacfafDa --> aaafccfacfaaff
+           391:  aaaaaCfffccfDa --> aaaaaCfffccfaf
+           392:  aaaaafccfafffa --> aaaaaafccfafff
+           393:  aaaafccfafcfa --> aaaaafccfafcf
+           394:  aaaaacffccfDa --> aaaaacffccfaf
+           395:  aaaaafccfafcfD --> aaaaafccfafcff
+           396:  aaaafccfafcfDa --> aaaaafccfafcff
+           397:  aaaaacfffccfDa --> aaaaacfffccfaf
+           398:  aaaaafccfafcffa --> aaaaaafccfafcff
+           399:  aaafccfacfaaffa --> aaafccfacfaaaff
+           400:  aaaaaafccfafffD --> aaaaaafccfaffff
+           401:  aaafccfacfaaaffD --> aaafccfacfaaafff
+           402:  aaaaafccfafffDa --> aaaaaafccfaffff
+           403:  aaaaaaffffccfDa --> aaaaaaffffccfaf
+           404:  aaafccfacfaaffDa --> aaafccfacfaaafff
+           405:  aaaaaaCffffccfDa --> aaaaaaCffffccfaf
+           406:  aaaaaafccfaffffa --> aaaaaaafccfaffff
+           407:  aaaaaaafccfaffffD --> aaaaaaafccfafffff
+           408:  aaaaaafccfaffffDa --> aaaaaaafccfafffff
+           409:  aaaaaaafffffccfDa --> aaaaaaafffffccfaf
+           410:  aaafccfacccfaD --> aaafccfacccfaf
+           411:  aaafccfacfaccfaD --> aaafccfacfaccfaf
+           412:  aaaaafccfaffccfaD --> aaaaafccfaffccfaf
+           413:  aaafccfacccfDa --> aaafccfacccfaf
+           414:  aaaaCCCffccfDa --> aaaaCCCffccfaf
+           415:  aaafccfaccfacfaD --> aaafccfaccfacfaf
+           416:  aaafccfaccfacfDa --> aaafccfaccfacfaf
+           417:  aaafccfacfaccfDa --> aaafccfacfaccfaf
+           418:  aaaaCccfaffccfDa --> aaaaCccfaffccfaf
+           419:  aaaaafccfaffccfDa --> aaaaafccfaffccfaf
+           420:  aaaccfccfaD --> aaaccfccfaf
+           421:  aaCCccfaccfaD --> aaCCccfaccfaf
+           422:  aaCccfaaaccff --> aaaCccfaccfaf
+           423:  aaaCfccfaccfaD --> aaaCfccfaccfaf
+           424:  aaafccfaaaccff --> aaaafccfaccfaf
+           425:  aacccfaaaccff --> aaacccfaccfaD
+           426:  aaacfccfaccfaD --> aaacfccfaccfaf
+           427:  aaacfccfaaaccff --> aaaacfccfaccfaf
+           428:  aaaCfccfaaaccff --> aaaaCfccfaccfaf
+           429:  aaaaffccfaccfaD --> aaaaffccfaccfaf
+           430:  aaaaCffccfaccfaD --> aaaaCffccfaccfaf
+           431:  aaaaffccfaaaccff --> aaaaaffccfaccfaf
+           432:  aaaaafffccfaccfaD --> aaaaafffccfaccfaf
+           433:  aaCCCccfac

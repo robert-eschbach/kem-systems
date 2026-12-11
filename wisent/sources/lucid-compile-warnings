@@ -1,0 +1,15 @@
+;;; Reading source file "fast-p-grammar-support.lisp"
+;;; Writing binary file "fast-p-grammar-support.sbin"
+;;; Warning: The following functions are not known to be defined:
+;;;          GET-FN-FROM-MARK-TYPE was referenced by CHECK-PARSE-TAB
+;;;          PGEN1 was referenced by GET-PARSE-TAB
+
+
+;;; Reading source file "fast-p-run.lisp"
+;;; While compiling FAST-PARSE
+;;; Warning: Variable HV1 is bound but not referenced
+
+;;; Reading source file "scpa-run.lisp"
+;;; While compiling SCPA-PARSE
+;;; Warning: Variable HV1 is bound but not referenced
+

@@ -1,0 +1,230 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 g.>f.>u                                   *
+            *                 h.>b.>a.>D                                *
+            *                 h.>b.>a.>F                                *
+            *                 h.>b.>a.>d                                *
+            *                 h.>b.>a.>x.>C.>c.>e.>f.>u                 *
+            *                 y.>a.>D                                   *
+            *                 y.>a.>F                                   *
+            *                 y.>a.>d                                   *
+            *                 y.>a.>x.>C.>c.>e.>f.>u                    *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccccge --> o
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccccge --> o
+       **********************************************
+
+
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> afC
+             3:  aF --> FA
+             4:  yA --> ay
+             5:  yG --> g
+             6:  of --> o
+             7:  gefff --> fFcGe
+             8:  ycG --> cg
+             9:  aaf --> aDa
+            10:  aaD --> aDa
+            11:  baD --> abh
+            12:  aC --> Ca
+            13:  hC --> bh
+            14:  hF --> y
+            15:  uabaaaaccccge --> o
+            16:  uaabbbbbaaacge --> o
+            17:  uaabbbbabbaacge --> o
+            18:  uaabbbbababbacge --> o
+            19:  uaabbbbaabbbbacge --> o
+            20:  uaabbbabbbbbbaacge --> o
+            21:  uaabbbabbbbbabbacge --> o
+            22:  uaabbbabbbbabbbbacge --> o
+            23:  uaabbbabbbabbbbbbacge --> o
+            24:  uaabbbabbabbbbbbbbacge --> o
+            25:  uaabbbababbbbbbbbbbacge --> o
+            26:  uaabbbaabbbbbbbbbbbbacge --> o
+            27:  uaabbabbbbbbbbbbbbbbaacge --> o
+            28:  uaabbabbbbbbbbbbbbbabbacge --> o
+            29:  uaabbabbbbbbbbbbbbabbbbacge --> o
+            30:  uaabbabbbbbbbbbbbabbbbbbacge --> o
+            31:  uaabbabbbbbbbbbbabbbbbbbbacge --> o
+            32:  uaabbabbbbbbbbbabbbbbbbbbbacge --> o
+            33:  uaabbabbbbbbbbabbbbbbbbbbbbacge --> o
+            34:  uaabbabbbbbbbabbbbbbbbbbbbbbacge --> o
+            35:  uaabbabbbbbbabbbbbbbbbbbbbbbbacge --> o
+            36:  uaabbabbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            37:  uaabbabbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            38:  uaabbabbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            39:  uaabbabbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            40:  uaabbababbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            41:  uaabbaabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            42:  uaababbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaacge --> o
+            43:  uaababbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbacge --> o
+            44:  uaababbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbacge --> o
+            45:  uaababbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbacge --> o
+            46:  uaababbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbacge --> o
+            47:  uaababbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbacge --> o
+            48:  uaababbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbacge --> o
+            49:  uaababbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbacge --> o
+            50:  uaababbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbacge --> o
+            51:  uaababbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            52:  uaababbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            53:  uaababbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            54:  uaababbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            55:  uaababbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            56:  uaababbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            57:  uaababbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            58:  uaababbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            59:  uaababbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            60:  uaababbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            61:  uaababbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            62:  uaababbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            63:  uaababbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            64:  uaababbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            65:  uaababbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            66:  uaababbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            67:  uaababbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            68:  uaababbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            69:  uaababbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            70:  uaababbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            71:  uaabababbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            72:  uaabaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            73:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaacge --> o
+            74:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbacge --> o
+            75:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbacge --> o
+            76:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbacge --> o
+            77:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbacge --> o
+            78:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbacge --> o
+            79:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbacge --> o
+            80:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbacge --> o
+            81:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbacge --> o
+            82:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbacge --> o
+            83:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbacge --> o
+            84:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbacge --> o
+            85:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            86:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            87:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            88:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            89:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            90:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            91:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            92:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            93:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            94:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            95:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            96:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            97:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            98:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+            99:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           100:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           101:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           102:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           103:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           104:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           105:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           106:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           107:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           108:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           109:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           110:  uaaabbbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           111:  uaaabbbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           112:  uaaabbbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           113:  uaaabbbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           114:  uaaabbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           115:  uaaabbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           116:  uaaabbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           117:  uaaabbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           118:  uaaabbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           119:  uaaabbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           120:  uaaabbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           121:  uaaabbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           122:  uaaabbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           123:  uaaabbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           124:  uaaabbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           125:  uaaabbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           126:  uaaabbbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           127:  uaaabbbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           128:  uaaabbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           129:  uaaabbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           130:  uaaabbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           131:  uaaabbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           132:  uaaabbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           133:  uaaabbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           134:  uaaababbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           135:  uaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacge --> o
+           136:  uaDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCFAAAAcGe --> o
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        121 |          0 |      121 |    14.299 |     9.758 |     0.631 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+

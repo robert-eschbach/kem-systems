@@ -1,0 +1,18 @@
+
+
+                   *     REDUCTION_STRATEGIES    *
+
+
+                   COMMANDS :     RS:<rs_name>
+                                  RR           same as RR\CR
+                                  RR\CR        reduce_rules\ 'current_rules' 
+                                  RR\GR        reduce_rules\ 'generated_rules'
+ 
+                   <ns_name>:     BF           brute_force
+                                  LM           left_most
+                                  PA           parallel
+                                  SM           smallest_match
+                                  SR           strongest_reduction
+                                  SS           step_by_step
+
+                   DEFAULT  :     RS:BF

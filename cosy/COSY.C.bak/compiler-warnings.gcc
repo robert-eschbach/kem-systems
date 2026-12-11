@@ -1,0 +1,2625 @@
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c ableitung.c 
+ableitung.c:23: warning: return-type defaults to `int'
+ableitung.c: In function `einfuege':
+ableitung.c:36: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:110: warning: return-type defaults to `int'
+ableitung.c: In function `einfuegen_sortiert':
+ableitung.c:160: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:177: warning: return-type defaults to `int'
+ableitung.c: In function `sort':
+ableitung.c:213: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:217: warning: return-type defaults to `int'
+ableitung.c: In function `quicksort':
+ableitung.c:248: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:252: warning: return-type defaults to `int'
+ableitung.c: In function `sort_durch_einf':
+ableitung.c:266: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:273: warning: return-type defaults to `int'
+ableitung.c: In function `sortieren':
+ableitung.c:301: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:305: warning: return-type defaults to `int'
+ableitung.c: In function `schrift_1':
+ableitung.c:344: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:348: warning: return-type defaults to `int'
+ableitung.c: In function `schrift_2':
+ableitung.c:354: warning: control reaches end of non-void function
+ableitung.c: In function `input_ableitungsmethode':
+ableitung.c:374: warning: implicit declaration of function `_filbuf'
+ableitung.c: At top level:
+ableitung.c:393: warning: return-type defaults to `int'
+ableitung.c: In function `preproc_fuer_ableiten':
+ableitung.c:412: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:582: warning: return-type defaults to `int'
+ableitung.c: In function `zuruecksetzen':
+ableitung.c:587: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:605: warning: return-type defaults to `int'
+ableitung.c: In function `getregel':
+ableitung.c:620: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:624: warning: return-type defaults to `int'
+ableitung.c: In function `ableiten_1':
+ableitung.c:655: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:661: warning: return-type defaults to `int'
+ableitung.c: In function `ableiten_1mb':
+ableitung.c:716: warning: `return' with no value, in function returning non-void
+ableitung.c:671: warning: `d' might be used uninitialized in this function
+ableitung.c:755: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:763: warning: return-type defaults to `int'
+ableitung.c: In function `parallel':
+ableitung.c:793: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:796: warning: return-type defaults to `int'
+ableitung.c: In function `left_most':
+ableitung.c:805: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:815: warning: return-type defaults to `int'
+ableitung.c: In function `auswahl':
+ableitung.c:835: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:843: warning: return-type defaults to `int'
+ableitung.c: In function `ableiten_4':
+ableitung.c:865: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:878: warning: return-type defaults to `int'
+ableitung.c: In function `init_treematcher':
+ableitung.c:909: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1059: warning: return-type defaults to `int'
+ableitung.c: In function `insert_in_avl':
+ableitung.c:1206: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1209: warning: return-type defaults to `int'
+ableitung.c: In function `insert_gototreematcher':
+ableitung.c:1245: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1248: warning: return-type defaults to `int'
+ableitung.c: In function `enter_gototreematcher':
+ableitung.c:1357: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1360: warning: return-type defaults to `int'
+ableitung.c: In function `make_gototreematcher':
+ableitung.c:1399: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1407: warning: return-type defaults to `int'
+ableitung.c: In function `einfuege_in_s':
+ableitung.c:1443: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1446: warning: return-type defaults to `int'
+ableitung.c: In function `insert_ftreematcher':
+ableitung.c:1499: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1503: warning: return-type defaults to `int'
+ableitung.c: In function `make_ftreematcher':
+ableitung.c:1531: warning: unused variable `help'
+ableitung.c:1634: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1637: warning: return-type defaults to `int'
+ableitung.c: In function `tmatch':
+ableitung.c:1662: warning: `hilfm2' might be used uninitialized in this function
+ableitung.c:1707: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1713: warning: return-type defaults to `int'
+ableitung.c: In function `ableiten_7':
+ableitung.c:1764: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:1779: warning: return-type defaults to `int'
+ableitung.c: In function `init_x':
+ableitung.c:1812: warning: array subscript has type `char'
+ableitung.c:1814: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2048: warning: return-type defaults to `int'
+ableitung.c: In function `insert_in_avl_x':
+ableitung.c:2196: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2199: warning: return-type defaults to `int'
+ableitung.c: In function `enter_abl':
+ableitung.c:2235: warning: unused variable `set'
+ableitung.c:2327: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2330: warning: return-type defaults to `int'
+ableitung.c: In function `make_g_x':
+ableitung.c:2360: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2363: warning: return-type defaults to `int'
+ableitung.c: In function `einfuege_in_s_x':
+ableitung.c:2399: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2403: warning: return-type defaults to `int'
+ableitung.c: In function `make_f_x':
+ableitung.c:2430: warning: unused variable `ghilf'
+ableitung.c:2501: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2504: warning: return-type defaults to `int'
+ableitung.c: In function `killhilf':
+ableitung.c:2527: warning: array subscript has type `char'
+ableitung.c:2532: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2535: warning: return-type defaults to `int'
+ableitung.c: In function `aufbau':
+ableitung.c:2562: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2565: warning: return-type defaults to `int'
+ableitung.c: In function `fmatch':
+ableitung.c:2584: warning: unused variable `hilfm2'
+ableitung.c:2635: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2638: warning: return-type defaults to `int'
+ableitung.c: In function `linksfmatch':
+ableitung.c:2657: warning: unused variable `hilfm2'
+ableitung.c:2708: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2714: warning: return-type defaults to `int'
+ableitung.c: In function `ableiten_6':
+ableitung.c:2770: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2781: warning: return-type defaults to `int'
+ableitung.c: In function `ableiten':
+ableitung.c:2816: warning: control reaches end of non-void function
+ableitung.c: At top level:
+ableitung.c:2842: warning: return-type defaults to `int'
+ableitung.c: In function `einfuegen':
+ableitung.c:2876: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c criteria.c 
+criteria.c:34: warning: return-type defaults to `int'
+criteria.c: In function `print_crit':
+criteria.c:42: warning: control reaches end of non-void function
+criteria.c: At top level:
+criteria.c:46: warning: return-type defaults to `int'
+criteria.c: In function `print_treffer':
+criteria.c:83: warning: control reaches end of non-void function
+criteria.c: At top level:
+criteria.c:88: warning: return-type defaults to `int'
+criteria.c: In function `mark_rule_pc_po':
+criteria.c:121: warning: control reaches end of non-void function
+criteria.c: At top level:
+criteria.c:125: warning: return-type defaults to `int'
+criteria.c: In function `mark_rules_pc_po':
+criteria.c:136: warning: control reaches end of non-void function
+criteria.c: In function `criteria_mod':
+criteria.c:188: warning: `result' might be used uninitialized in this function
+criteria.c: In function `criteria_kb_overlap':
+criteria.c:409: warning: `result' might be used uninitialized in this function
+criteria.c: In function `criteria_kb_in':
+criteria.c:709: warning: `result' might be used uninitialized in this function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c critwords.c 
+critwords.c:21: warning: return-type defaults to `int'
+critwords.c: In function `take_new_packet':
+critwords.c:62: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:77: warning: return-type defaults to `int'
+critwords.c: In function `adapt_left_rule':
+critwords.c:129: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:134: warning: return-type defaults to `int'
+critwords.c: In function `adapt_right_rule':
+critwords.c:185: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:190: warning: return-type defaults to `int'
+critwords.c: In function `search_right_place':
+critwords.c:268: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:275: warning: return-type defaults to `int'
+critwords.c: In function `insert_crit_word':
+critwords.c:364: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:369: warning: return-type defaults to `int'
+critwords.c: In function `delete_left_part':
+critwords.c:441: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:446: warning: return-type defaults to `int'
+critwords.c: In function `delete_right_part':
+critwords.c:521: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:526: warning: return-type defaults to `int'
+critwords.c: In function `delete_crit_word':
+critwords.c:591: warning: control reaches end of non-void function
+critwords.c: At top level:
+critwords.c:599: warning: return-type defaults to `int'
+critwords.c: In function `generate_all_overlap':
+critwords.c:656: warning: `compare1' might be used uninitialized in this function
+critwords.c:913: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c faktor.c 
+faktor.c:33: warning: return-type defaults to `int'
+faktor.c: In function `print_max_fakt_liste':
+faktor.c:55: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:105: warning: return-type defaults to `int'
+faktor.c: In function `print_str_max_fakt_listen':
+faktor.c:157: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:279: warning: return-type defaults to `int'
+faktor.c: In function `mische':
+faktor.c:596: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:924: warning: return-type defaults to `int'
+faktor.c: In function `print_rule_not_exists2':
+faktor.c:929: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:935: warning: return-type defaults to `int'
+faktor.c: In function `print_not_existing_rules':
+faktor.c:942: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:948: warning: return-type defaults to `int'
+faktor.c: In function `add_number':
+faktor.c:982: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1023: warning: return-type defaults to `int'
+faktor.c: In function `p_wort_nach_str_wort':
+faktor.c:1087: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1096: warning: return-type defaults to `int'
+faktor.c: In function `maxl_nach_maxfl':
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1128: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1194: warning: return-type defaults to `int'
+faktor.c: In function `fakt_rules':
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1289: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1296: warning: return-type defaults to `int'
+faktor.c: In function `versch_potenzen':
+faktor.c:1322: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1364: warning: return-type defaults to `int'
+faktor.c: In function `vergl_faktoren':
+faktor.c:1376: warning: `hilf' might be used uninitialized in this function
+faktor.c:1404: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1467: warning: return-type defaults to `int'
+faktor.c: In function `comp_fakt_strukt':
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1617: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1701: warning: return-type defaults to `int'
+faktor.c: In function `hinzufuegen':
+faktor.c:1726: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1732: warning: return-type defaults to `int'
+faktor.c: In function `zeige_mischform':
+faktor.c:1812: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1819: warning: return-type defaults to `int'
+faktor.c: In function `zeige_exponenten':
+faktor.c:1892: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1898: warning: return-type defaults to `int'
+faktor.c: In function `zeige_array_exp':
+faktor.c:1926: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:1934: warning: return-type defaults to `int'
+faktor.c: In function `str_exp_nach_array_exp':
+faktor.c:2007: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2011: warning: return-type defaults to `int'
+faktor.c: In function `speichere_exponenten':
+faktor.c:2049: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2056: warning: return-type defaults to `int'
+faktor.c: In function `zeige_exponenten1':
+faktor.c:2133: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2143: warning: return-type defaults to `int'
+faktor.c: In function `bearbeite_a_regel':
+faktor.c:2159: warning: `ende1' might be used uninitialized in this function
+faktor.c:2160: warning: `ende2' might be used uninitialized in this function
+faktor.c:2238: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2244: warning: return-type defaults to `int'
+faktor.c: In function `untersuche_regel':
+faktor.c:2258: warning: `ende1' might be used uninitialized in this function
+faktor.c:2259: warning: `ende2' might be used uninitialized in this function
+faktor.c:2314: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2322: warning: return-type defaults to `int'
+faktor.c: In function `create_next_mf_block':
+faktor.c:2336: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2341: warning: return-type defaults to `int'
+faktor.c: In function `show_exp_struktur':
+faktor.c:2362: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2366: warning: return-type defaults to `int'
+faktor.c: In function `vgl_faktoren':
+faktor.c:2630: warning: control reaches end of non-void function
+faktor.c: At top level:
+faktor.c:2694: warning: return-type defaults to `int'
+faktor.c: In function `comp_fakt':
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:1106: warning: `hilf' might be used uninitialized in this function
+faktor.c:2968: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c handle_tietze.c 
+handle_tietze.c:165: warning: return-type defaults to `int'
+handle_tietze.c: In function `max_elems':
+handle_tietze.c:196: warning: unused variable `set'
+handle_tietze.c:231: warning: control reaches end of non-void function
+handle_tietze.c: At top level:
+handle_tietze.c:236: warning: return-type defaults to `int'
+handle_tietze.c: In function `print_precedence_extended':
+handle_tietze.c:263: warning: control reaches end of non-void function
+handle_tietze.c: At top level:
+handle_tietze.c:270: warning: return-type defaults to `int'
+handle_tietze.c: In function `s_buchst':
+handle_tietze.c:301: warning: control reaches end of non-void function
+handle_tietze.c: At top level:
+handle_tietze.c:305: warning: return-type defaults to `int'
+handle_tietze.c: In function `lese_buchst':
+handle_tietze.c:343: warning: control reaches end of non-void function
+handle_tietze.c: At top level:
+handle_tietze.c:348: warning: return-type defaults to `int'
+handle_tietze.c: In function `lese_zahl':
+handle_tietze.c:391: warning: control reaches end of non-void function
+handle_tietze.c: At top level:
+handle_tietze.c:400: warning: return-type defaults to `int'
+handle_tietze.c: In function `handle_tietze':
+handle_tietze.c:634: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c hauptprogramm.c 
+hauptprogramm.c: In function `main':
+hauptprogramm.c:12: warning: implicit declaration of function `hauptprogramm'
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c help.c 
+help.c: In function `put_help_bo_brief':
+help.c:11: warning: implicit declaration of function `system'
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c hypo_gen.c 
+hypo_gen.c:32: warning: return-type defaults to `int'
+hypo_gen.c: In function `scan_number_hypo':
+hypo_gen.c:69: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:76: warning: return-type defaults to `int'
+hypo_gen.c: In function `standardize_input_hypo':
+hypo_gen.c:109: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:114: warning: return-type defaults to `int'
+hypo_gen.c: In function `search_block':
+hypo_gen.c:136: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:140: warning: return-type defaults to `int'
+hypo_gen.c: In function `mark_rules':
+hypo_gen.c:199: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:204: warning: return-type defaults to `int'
+hypo_gen.c: In function `delete_all_other_blocks':
+hypo_gen.c:264: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:273: warning: return-type defaults to `int'
+hypo_gen.c: In function `expect_ei':
+hypo_gen.c:307: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:371: warning: return-type defaults to `int'
+hypo_gen.c: In function `scan_function_type':
+hypo_gen.c:394: warning: `h_nr' might be used uninitialized in this function
+hypo_gen.c:490: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:520: warning: return-type defaults to `int'
+hypo_gen.c: In function `kuerze':
+hypo_gen.c:544: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:549: warning: return-type defaults to `int'
+hypo_gen.c: In function `zwei_punkte_gleichung':
+hypo_gen.c:570: warning: `x2' might be used uninitialized in this function
+hypo_gen.c:572: warning: `y2' might be used uninitialized in this function
+hypo_gen.c:645: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:652: warning: return-type defaults to `int'
+hypo_gen.c: In function `test_zwei_punkte_gleichung':
+hypo_gen.c:709: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:713: warning: return-type defaults to `int'
+hypo_gen.c: In function `schreibe_bruch':
+hypo_gen.c:720: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:725: warning: return-type defaults to `int'
+hypo_gen.c: In function `zeige_gerade':
+hypo_gen.c:748: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:768: warning: return-type defaults to `int'
+hypo_gen.c: In function `suche_max':
+hypo_gen.c:809: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:813: warning: return-type defaults to `int'
+hypo_gen.c: In function `loese_lgs':
+hypo_gen.c:913: warning: `return' with no value, in function returning non-void
+hypo_gen.c:934: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:939: warning: return-type defaults to `int'
+hypo_gen.c: In function `mache_lgs':
+hypo_gen.c:978: warning: `return' with no value, in function returning non-void
+hypo_gen.c:996: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1001: warning: return-type defaults to `int'
+hypo_gen.c: In function `zeige_lsg_lgs':
+hypo_gen.c:1035: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1040: warning: return-type defaults to `int'
+hypo_gen.c: In function `interpoliere':
+hypo_gen.c:1138: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1142: warning: return-type defaults to `int'
+hypo_gen.c: In function `zeige_polynom':
+hypo_gen.c:1175: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1180: warning: return-type defaults to `int'
+hypo_gen.c: In function `hypo_test_li_1':
+hypo_gen.c:1225: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1229: warning: return-type defaults to `int'
+hypo_gen.c: In function `hypo_test_li_n':
+hypo_gen.c:1261: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1265: warning: return-type defaults to `int'
+hypo_gen.c: In function `hypo_test_po_1':
+hypo_gen.c:1298: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1304: warning: return-type defaults to `int'
+hypo_gen.c: In function `test_hypothesis':
+hypo_gen.c:1360: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1369: warning: return-type defaults to `int'
+hypo_gen.c: In function `next_hypo':
+hypo_gen.c:1389: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1394: warning: return-type defaults to `int'
+hypo_gen.c: In function `delete_hypothesis':
+hypo_gen.c:1411: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1416: warning: return-type defaults to `int'
+hypo_gen.c: In function `new_hypothesis':
+hypo_gen.c:1563: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1568: warning: return-type defaults to `int'
+hypo_gen.c: In function `make_args':
+hypo_gen.c:1631: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1637: warning: return-type defaults to `int'
+hypo_gen.c: In function `show_args':
+hypo_gen.c:1665: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1674: warning: return-type defaults to `int'
+hypo_gen.c: In function `next_hypothesis':
+hypo_gen.c:1686: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1690: warning: return-type defaults to `int'
+hypo_gen.c: In function `all_hypothesis':
+hypo_gen.c:1734: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1738: warning: return-type defaults to `int'
+hypo_gen.c: In function `show_function':
+hypo_gen.c:1774: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1778: warning: return-type defaults to `int'
+hypo_gen.c: In function `show_hypothesis':
+hypo_gen.c:1854: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1858: warning: return-type defaults to `int'
+hypo_gen.c: In function `show_all_hypothesis':
+hypo_gen.c:1876: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:1883: warning: return-type defaults to `int'
+hypo_gen.c: In function `bearbeite_regel':
+hypo_gen.c:2008: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2014: warning: return-type defaults to `int'
+hypo_gen.c: In function `check_hypothesis':
+hypo_gen.c:2125: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2130: warning: return-type defaults to `int'
+hypo_gen.c: In function `fuege_in_exp_str':
+hypo_gen.c:2157: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2161: warning: return-type defaults to `int'
+hypo_gen.c: In function `take_example':
+hypo_gen.c:2271: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2275: warning: return-type defaults to `int'
+hypo_gen.c: In function `choose_act_hypo':
+hypo_gen.c:2390: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2394: warning: return-type defaults to `int'
+hypo_gen.c: In function `show_act_hypo':
+hypo_gen.c:2400: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2404: warning: return-type defaults to `int'
+hypo_gen.c: In function `show_act_examples':
+hypo_gen.c:2424: warning: control reaches end of non-void function
+hypo_gen.c: At top level:
+hypo_gen.c:2429: warning: return-type defaults to `int'
+hypo_gen.c: In function `generate_hypothesis':
+hypo_gen.c:2505: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c inout.c 
+inout.c:272: warning: return-type defaults to `int'
+inout.c: In function `inttostring':
+inout.c:322: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:366: warning: return-type defaults to `int'
+inout.c: In function `print_diagramm':
+inout.c:428: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:445: warning: return-type defaults to `int'
+inout.c: In function `copy_file':
+inout.c:460: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:481: warning: return-type defaults to `int'
+inout.c: In function `plus_minus_terminal':
+inout.c:488: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:493: warning: return-type defaults to `int'
+inout.c: In function `print_status_terminal':
+inout.c:703: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:708: warning: return-type defaults to `int'
+inout.c: In function `plus_minus':
+inout.c:715: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:719: warning: return-type defaults to `int'
+inout.c: In function `print_status':
+inout.c:929: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:933: warning: return-type defaults to `int'
+inout.c: In function `enter':
+inout.c:962: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:966: warning: return-type defaults to `int'
+inout.c: In function `leave':
+inout.c:997: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1010: warning: return-type defaults to `int'
+inout.c: In function `print_strat':
+inout.c:1031: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1035: warning: return-type defaults to `int'
+inout.c: In function `print_fail':
+inout.c:1042: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1046: warning: return-type defaults to `int'
+inout.c: In function `print_hit':
+inout.c:1053: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1059: warning: return-type defaults to `int'
+inout.c: In function `print_end':
+inout.c:1081: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1090: warning: return-type defaults to `int'
+inout.c: In function `print_status_changed':
+inout.c:1097: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1110: warning: return-type defaults to `int'
+inout.c: In function `print_deleted':
+inout.c:1116: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1120: warning: return-type defaults to `int'
+inout.c: In function `print_rules_added':
+inout.c:1127: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1131: warning: return-type defaults to `int'
+inout.c: In function `print_stop':
+inout.c:1149: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1153: warning: return-type defaults to `int'
+inout.c: In function `print_pairs_number':
+inout.c:1159: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1165: warning: return-type defaults to `int'
+inout.c: In function `print_rules':
+inout.c:1302: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1312: warning: return-type defaults to `int'
+inout.c: In function `print_all_pairs':
+inout.c:1376: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1389: warning: return-type defaults to `int'
+inout.c: In function `print_all_pairs_sorted':
+inout.c:1447: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1452: warning: return-type defaults to `int'
+inout.c: In function `print_wrong_rule':
+inout.c:1455: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1462: warning: return-type defaults to `int'
+inout.c: In function `print_rl_status':
+inout.c:1507: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1515: warning: return-type defaults to `int'
+inout.c: In function `print_weights':
+inout.c:1562: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1570: warning: return-type defaults to `int'
+inout.c: In function `print_ro':
+inout.c:1615: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1627: warning: return-type defaults to `int'
+inout.c: In function `print_precedence_in':
+inout.c:1683: warning: control reaches end of non-void function
+inout.c: In function `forts_in':
+inout.c:1692: warning: unused variable `result'
+inout.c: At top level:
+inout.c:1749: warning: return-type defaults to `int'
+inout.c: In function `w_prec_in':
+inout.c:1779: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1784: warning: return-type defaults to `int'
+inout.c: In function `print_ordering':
+inout.c:1907: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1914: warning: return-type defaults to `int'
+inout.c: In function `print_start':
+inout.c:1975: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:1984: warning: return-type defaults to `int'
+inout.c: In function `print_overlap':
+inout.c:2019: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2023: warning: return-type defaults to `int'
+inout.c: In function `print_pairs':
+inout.c:2054: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2058: warning: return-type defaults to `int'
+inout.c: In function `print_list':
+inout.c:2102: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2108: warning: return-type defaults to `int'
+inout.c: In function `print_norms':
+inout.c:2145: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2151: warning: return-type defaults to `int'
+inout.c: In function `print_iter_numb':
+inout.c:2159: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2163: warning: return-type defaults to `int'
+inout.c: In function `print_iter_end':
+inout.c:2173: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2177: warning: return-type defaults to `int'
+inout.c: In function `print_interrupt':
+inout.c:2180: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2184: warning: return-type defaults to `int'
+inout.c: In function `print_no_start':
+inout.c:2195: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2199: warning: return-type defaults to `int'
+inout.c: In function `print_set_nil':
+inout.c:2202: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2206: warning: return-type defaults to `int'
+inout.c: In function `print_no_statistics':
+inout.c:2211: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2215: warning: return-type defaults to `int'
+inout.c: In function `print_not_completed':
+inout.c:2220: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2224: warning: return-type defaults to `int'
+inout.c: In function `print_illegal_letters':
+inout.c:2227: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2231: warning: return-type defaults to `int'
+inout.c: In function `print_weights_not_def':
+inout.c:2234: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2238: warning: return-type defaults to `int'
+inout.c: In function `print_ro_not_def':
+inout.c:2241: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2245: warning: return-type defaults to `int'
+inout.c: In function `print_precedence_incorrect':
+inout.c:2248: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2252: warning: return-type defaults to `int'
+inout.c: In function `print_precedence_not_total':
+inout.c:2255: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2259: warning: return-type defaults to `int'
+inout.c: In function `print_precedence_not_total1':
+inout.c:2262: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2266: warning: return-type defaults to `int'
+inout.c: In function `print_symbols_not_def':
+inout.c:2270: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2274: warning: return-type defaults to `int'
+inout.c: In function `print_rl_status_problems':
+inout.c:2277: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2281: warning: return-type defaults to `int'
+inout.c: In function `print_rule_not_exists':
+inout.c:2286: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2290: warning: return-type defaults to `int'
+inout.c: In function `print_number_changed':
+inout.c:2293: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2297: warning: return-type defaults to `int'
+inout.c: In function `cut_blanks':
+inout.c:2343: warning: control reaches end of non-void function
+inout.c: In function `find_file':
+inout.c:2357: warning: unused variable `status'
+inout.c:2355: warning: unused variable `j'
+inout.c: At top level:
+inout.c:2404: warning: return-type defaults to `int'
+inout.c: In function `show_special_pairs':
+inout.c:2534: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2598: warning: return-type defaults to `int'
+inout.c: In function `delete_rules':
+inout.c:2681: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2685: warning: return-type defaults to `int'
+inout.c: In function `rtest_lis':
+inout.c:2767: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2771: warning: return-type defaults to `int'
+inout.c: In function `red_stat':
+inout.c:2791: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2795: warning: return-type defaults to `int'
+inout.c: In function `short_stat':
+inout.c:2815: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2821: warning: return-type defaults to `int'
+inout.c: In function `over_stat':
+inout.c:2879: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2885: warning: return-type defaults to `int'
+inout.c: In function `mini_stat':
+inout.c:2924: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:2930: warning: return-type defaults to `int'
+inout.c: In function `summary':
+inout.c:3101: warning: control reaches end of non-void function
+inout.c: At top level:
+inout.c:3105: warning: return-type defaults to `int'
+inout.c: In function `print_statistic':
+inout.c:3155: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c ip_handling.c 
+ip_handling.c:27: warning: return-type defaults to `int'
+ip_handling.c: In function `inc_symbols':
+ip_handling.c:65: warning: control reaches end of non-void function
+ip_handling.c: At top level:
+ip_handling.c:70: warning: return-type defaults to `int'
+ip_handling.c: In function `print_inc_pairs':
+ip_handling.c:99: warning: control reaches end of non-void function
+ip_handling.c: At top level:
+ip_handling.c:109: warning: return-type defaults to `int'
+ip_handling.c: In function `handle_inc_pairs':
+ip_handling.c:247: warning: implicit declaration of function `_filbuf'
+ip_handling.c:411: warning: control reaches end of non-void function
+ip_handling.c: At top level:
+ip_handling.c:419: warning: return-type defaults to `int'
+ip_handling.c: In function `print_status_extended':
+ip_handling.c:450: warning: control reaches end of non-void function
+ip_handling.c: At top level:
+ip_handling.c:457: warning: return-type defaults to `int'
+ip_handling.c: In function `handle_no_status':
+ip_handling.c:559: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c knuthbend.c 
+knuthbend.c:102: warning: return-type defaults to `int'
+knuthbend.c: In function `compute_new_rules':
+knuthbend.c:120: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:129: warning: return-type defaults to `int'
+knuthbend.c: In function `next_step':
+knuthbend.c:187: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:195: warning: return-type defaults to `int'
+knuthbend.c: In function `step_by_step':
+knuthbend.c:333: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:347: warning: return-type defaults to `int'
+knuthbend.c: In function `init_files':
+knuthbend.c:450: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:460: warning: return-type defaults to `int'
+knuthbend.c: In function `init_strategies':
+knuthbend.c:517: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:531: warning: return-type defaults to `int'
+knuthbend.c: In function `init_statistic':
+knuthbend.c:578: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:582: warning: return-type defaults to `int'
+knuthbend.c: In function `init_tot_statistic':
+knuthbend.c:615: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:619: warning: return-type defaults to `int'
+knuthbend.c: In function `sum_up':
+knuthbend.c:652: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:698: warning: return-type defaults to `int'
+knuthbend.c: In function `make_rules':
+knuthbend.c:794: warning: `return' with no value, in function returning non-void
+knuthbend.c:854: warning: `return' with no value, in function returning non-void
+knuthbend.c:893: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:907: warning: return-type defaults to `int'
+knuthbend.c: In function `all_norms1':
+knuthbend.c:972: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:978: warning: return-type defaults to `int'
+knuthbend.c: In function `test_length':
+knuthbend.c:1009: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:1013: warning: return-type defaults to `int'
+knuthbend.c: In function `read_norm':
+knuthbend.c:1048: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:1061: warning: return-type defaults to `int'
+knuthbend.c: In function `minimize':
+knuthbend.c:1149: warning: `return' with no value, in function returning non-void
+knuthbend.c:1236: warning: `return' with no value, in function returning non-void
+knuthbend.c:1299: warning: `return' with no value, in function returning non-void
+knuthbend.c:1398: warning: `return' with no value, in function returning non-void
+knuthbend.c:1453: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:1457: warning: return-type defaults to `int'
+knuthbend.c: In function `take_all_rules':
+knuthbend.c:1529: warning: `return' with no value, in function returning non-void
+knuthbend.c:1550: warning: `return' with no value, in function returning non-void
+knuthbend.c:1561: warning: `return' with no value, in function returning non-void
+knuthbend.c:1570: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:1590: warning: return-type defaults to `int'
+knuthbend.c: In function `smallest_norms':
+knuthbend.c:1732: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:1739: warning: return-type defaults to `int'
+knuthbend.c: In function `largest_norms':
+knuthbend.c:1881: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:1891: warning: return-type defaults to `int'
+knuthbend.c: In function `norm_meth1':
+knuthbend.c:1982: warning: `return' with no value, in function returning non-void
+knuthbend.c:2050: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2056: warning: return-type defaults to `int'
+knuthbend.c: In function `norm_meth2':
+knuthbend.c:2187: warning: suggest parentheses around && within ||
+knuthbend.c:2194: warning: `return' with no value, in function returning non-void
+knuthbend.c:2239: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2253: warning: return-type defaults to `int'
+knuthbend.c: In function `select_norms':
+knuthbend.c:2346: warning: `return' with no value, in function returning non-void
+knuthbend.c:2400: warning: `return' with no value, in function returning non-void
+knuthbend.c:2411: warning: `return' with no value, in function returning non-void
+knuthbend.c:2461: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2469: warning: return-type defaults to `int'
+knuthbend.c: In function `normalize':
+knuthbend.c:2542: warning: `return' with no value, in function returning non-void
+knuthbend.c:2548: warning: suggest parentheses around && within ||
+knuthbend.c:2589: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2594: warning: return-type defaults to `int'
+knuthbend.c: In function `normalize_mod':
+knuthbend.c:2669: warning: `return' with no value, in function returning non-void
+knuthbend.c:2677: warning: suggest parentheses around && within ||
+knuthbend.c:2720: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2734: warning: return-type defaults to `int'
+knuthbend.c: In function `remove_knuth':
+knuthbend.c:2770: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2783: warning: return-type defaults to `int'
+knuthbend.c: In function `norm':
+knuthbend.c:2856: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:2881: warning: return-type defaults to `int'
+knuthbend.c: In function `insert_rules':
+knuthbend.c:3004: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:3014: warning: return-type defaults to `int'
+knuthbend.c: In function `ende_fkt':
+knuthbend.c:3074: warning: implicit declaration of function `inttostring'
+knuthbend.c:3140: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:3144: warning: return-type defaults to `int'
+knuthbend.c: In function `search':
+knuthbend.c:3193: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:3201: warning: return-type defaults to `int'
+knuthbend.c: In function `minimize_mod':
+knuthbend.c:3720: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:3736: warning: return-type defaults to `int'
+knuthbend.c: In function `anpassen':
+knuthbend.c:3761: warning: `swapped' might be used uninitialized in this function
+knuthbend.c:3992: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:4006: warning: return-type defaults to `int'
+knuthbend.c: In function `test_bound':
+knuthbend.c:4018: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:4022: warning: return-type defaults to `int'
+knuthbend.c: In function `test_numb':
+knuthbend.c:4039: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:4048: warning: return-type defaults to `int'
+knuthbend.c: In function `new_rules_x':
+knuthbend.c:4315: warning: suggest parentheses around && within ||
+knuthbend.c:4511: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:4522: warning: return-type defaults to `int'
+knuthbend.c: In function `test_bound_x':
+knuthbend.c:4534: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:4546: warning: return-type defaults to `int'
+knuthbend.c: In function `new_rules_pp':
+knuthbend.c:4634: warning: suggest parentheses around && within ||
+knuthbend.c:4799: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:4817: warning: return-type defaults to `int'
+knuthbend.c: In function `strategie_mod':
+knuthbend.c:4874: warning: unused variable `modified'
+knuthbend.c:4868: warning: unused variable `pt1'
+knuthbend.c:5171: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:5186: warning: return-type defaults to `int'
+knuthbend.c: In function `mod_rules1':
+knuthbend.c:5231: warning: `return' with no value, in function returning non-void
+knuthbend.c:5288: warning: `return' with no value, in function returning non-void
+knuthbend.c:5191: warning: `swapped' might be used uninitialized in this function
+knuthbend.c:5310: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:5327: warning: return-type defaults to `int'
+knuthbend.c: In function `search_x':
+knuthbend.c:5370: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:5378: warning: return-type defaults to `int'
+knuthbend.c: In function `minimize_mod_x':
+knuthbend.c:5958: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:5962: warning: return-type defaults to `int'
+knuthbend.c: In function `insert_rules_x':
+knuthbend.c:6053: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:6064: warning: return-type defaults to `int'
+knuthbend.c: In function `ende_x':
+knuthbend.c:6162: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:6168: warning: return-type defaults to `int'
+knuthbend.c: In function `test_bound_x_x':
+knuthbend.c:6180: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:6189: warning: return-type defaults to `int'
+knuthbend.c: In function `strategy_smallest_overlap':
+knuthbend.c:6392: warning: suggest parentheses around && within ||
+knuthbend.c:6425: warning: implicit declaration of function `_filbuf'
+knuthbend.c:6199: warning: unused variable `count2'
+knuthbend.c:6644: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:6654: warning: return-type defaults to `int'
+knuthbend.c: In function `test_bound_x_x_x':
+knuthbend.c:6666: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:6678: warning: return-type defaults to `int'
+knuthbend.c: In function `strategie_kb':
+knuthbend.c:6779: warning: unused variable `count2'
+knuthbend.c:6773: warning: unused variable `answer'
+knuthbend.c:6772: warning: unused variable `pairs2'
+knuthbend.c:7399: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:7408: warning: return-type defaults to `int'
+knuthbend.c: In function `run_kb':
+knuthbend.c:7539: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:7544: warning: return-type defaults to `int'
+knuthbend.c: In function `vary_criteria':
+knuthbend.c:7580: warning: suggest parentheses around && within ||
+knuthbend.c:7596: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:7610: warning: return-type defaults to `int'
+knuthbend.c: In function `vary_red_strat':
+knuthbend.c:7659: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:7664: warning: return-type defaults to `int'
+knuthbend.c: In function `vary_norm_strat':
+knuthbend.c:7802: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:7812: warning: return-type defaults to `int'
+knuthbend.c: In function `vary_strat':
+knuthbend.c:7972: warning: control reaches end of non-void function
+knuthbend.c: At top level:
+knuthbend.c:7977: warning: return-type defaults to `int'
+knuthbend.c: In function `hauptprogramm':
+knuthbend.c:8247: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c kommando.c 
+kommando.c:428: warning: `/*' within comment
+kommando.c:429: warning: `/*' within comment
+kommando.c:430: warning: `/*' within comment
+kommando.c:431: warning: `/*' within comment
+kommando.c:432: warning: `/*' within comment
+kommando.c:433: warning: `/*' within comment
+kommando.c:434: warning: `/*' within comment
+kommando.c:435: warning: `/*' within comment
+kommando.c:436: warning: `/*' within comment
+kommando.c:437: warning: `/*' within comment
+kommando.c:438: warning: `/*' within comment
+kommando.c:439: warning: `/*' within comment
+kommando.c:440: warning: `/*' within comment
+kommando.c:441: warning: `/*' within comment
+kommando.c:477: warning: `/*' within comment
+kommando.c:478: warning: `/*' within comment
+kommando.c:479: warning: `/*' within comment
+kommando.c:480: warning: `/*' within comment
+kommando.c:481: warning: `/*' within comment
+kommando.c:482: warning: `/*' within comment
+kommando.c:483: warning: `/*' within comment
+kommando.c:484: warning: `/*' within comment
+kommando.c:485: warning: `/*' within comment
+kommando.c:486: warning: `/*' within comment
+kommando.c:487: warning: `/*' within comment
+kommando.c:488: warning: `/*' within comment
+kommando.c:489: warning: `/*' within comment
+kommando.c:490: warning: `/*' within comment
+kommando.c:528: warning: `/*' within comment
+kommando.c:529: warning: `/*' within comment
+kommando.c:530: warning: `/*' within comment
+kommando.c:531: warning: `/*' within comment
+kommando.c:532: warning: `/*' within comment
+kommando.c:533: warning: `/*' within comment
+kommando.c:534: warning: `/*' within comment
+kommando.c:535: warning: `/*' within comment
+kommando.c:536: warning: `/*' within comment
+kommando.c:537: warning: `/*' within comment
+kommando.c:538: warning: `/*' within comment
+kommando.c:539: warning: `/*' within comment
+kommando.c:540: warning: `/*' within comment
+kommando.c:541: warning: `/*' within comment
+kommando.c:542: warning: `/*' within comment
+kommando.c:543: warning: `/*' within comment
+kommando.c:544: warning: `/*' within comment
+kommando.c:545: warning: `/*' within comment
+kommando.c:546: warning: `/*' within comment
+kommando.c:547: warning: `/*' within comment
+kommando.c:548: warning: `/*' within comment
+kommando.c:549: warning: `/*' within comment
+kommando.c:550: warning: `/*' within comment
+kommando.c:551: warning: `/*' within comment
+kommando.c:830: warning: `/*' within comment
+kommando.c:831: warning: `/*' within comment
+kommando.c:832: warning: `/*' within comment
+kommando.c:833: warning: `/*' within comment
+kommando.c:834: warning: `/*' within comment
+kommando.c:835: warning: `/*' within comment
+kommando.c:836: warning: `/*' within comment
+kommando.c:837: warning: `/*' within comment
+kommando.c:838: warning: `/*' within comment
+kommando.c:839: warning: `/*' within comment
+kommando.c:840: warning: `/*' within comment
+kommando.c:841: warning: `/*' within comment
+kommando.c:842: warning: `/*' within comment
+kommando.c:843: warning: `/*' within comment
+kommando.c:844: warning: `/*' within comment
+kommando.c:845: warning: `/*' within comment
+kommando.c:846: warning: `/*' within comment
+kommando.c:847: warning: `/*' within comment
+kommando.c:941: warning: `/*' within comment
+kommando.c:942: warning: `/*' within comment
+kommando.c:943: warning: `/*' within comment
+kommando.c:944: warning: `/*' within comment
+kommando.c:945: warning: `/*' within comment
+kommando.c:946: warning: `/*' within comment
+kommando.c:947: warning: `/*' within comment
+kommando.c:948: warning: `/*' within comment
+kommando.c:949: warning: `/*' within comment
+kommando.c:950: warning: `/*' within comment
+kommando.c:951: warning: `/*' within comment
+kommando.c:952: warning: `/*' within comment
+kommando.c:953: warning: `/*' within comment
+kommando.c:954: warning: `/*' within comment
+kommando.c:955: warning: `/*' within comment
+kommando.c:956: warning: `/*' within comment
+kommando.c:957: warning: `/*' within comment
+kommando.c:958: warning: `/*' within comment
+kommando.c:981: warning: `/*' within comment
+kommando.c:982: warning: `/*' within comment
+kommando.c:983: warning: `/*' within comment
+kommando.c:984: warning: `/*' within comment
+kommando.c:985: warning: `/*' within comment
+kommando.c:986: warning: `/*' within comment
+kommando.c:987: warning: `/*' within comment
+kommando.c:988: warning: `/*' within comment
+kommando.c:989: warning: `/*' within comment
+kommando.c:990: warning: `/*' within comment
+kommando.c:991: warning: `/*' within comment
+kommando.c:992: warning: `/*' within comment
+kommando.c:993: warning: `/*' within comment
+kommando.c:994: warning: `/*' within comment
+kommando.c:995: warning: `/*' within comment
+kommando.c:996: warning: `/*' within comment
+kommando.c:997: warning: `/*' within comment
+kommando.c:998: warning: `/*' within comment
+kommando.c:1772: warning: `/*' within comment
+kommando.c:1773: warning: `/*' within comment
+kommando.c:1774: warning: `/*' within comment
+kommando.c:1775: warning: `/*' within comment
+kommando.c:1776: warning: `/*' within comment
+kommando.c:1777: warning: `/*' within comment
+kommando.c:1778: warning: `/*' within comment
+kommando.c:1779: warning: `/*' within comment
+kommando.c:1780: warning: `/*' within comment
+kommando.c:1781: warning: `/*' within comment
+kommando.c:1782: warning: `/*' within comment
+kommando.c:1783: warning: `/*' within comment
+kommando.c:1784: warning: `/*' within comment
+kommando.c:1785: warning: `/*' within comment
+kommando.c:1786: warning: `/*' within comment
+kommando.c:1787: warning: `/*' within comment
+kommando.c:1912: warning: `/*' within comment
+kommando.c:1913: warning: `/*' within comment
+kommando.c:1914: warning: `/*' within comment
+kommando.c:1915: warning: `/*' within comment
+kommando.c:1916: warning: `/*' within comment
+kommando.c:1917: warning: `/*' within comment
+kommando.c:1918: warning: `/*' within comment
+kommando.c:1919: warning: `/*' within comment
+kommando.c:1920: warning: `/*' within comment
+kommando.c:1921: warning: `/*' within comment
+kommando.c:1922: warning: `/*' within comment
+kommando.c:1923: warning: `/*' within comment
+kommando.c:1924: warning: `/*' within comment
+kommando.c:1925: warning: `/*' within comment
+kommando.c:1926: warning: `/*' within comment
+kommando.c:1927: warning: `/*' within comment
+kommando.c:1928: warning: `/*' within comment
+kommando.c:1929: warning: `/*' within comment
+kommando.c:1930: warning: `/*' within comment
+kommando.c:1931: warning: `/*' within comment
+kommando.c:2034: warning: `/*' within comment
+kommando.c:2035: warning: `/*' within comment
+kommando.c:2036: warning: `/*' within comment
+kommando.c:2037: warning: `/*' within comment
+kommando.c:2038: warning: `/*' within comment
+kommando.c:2039: warning: `/*' within comment
+kommando.c:2040: warning: `/*' within comment
+kommando.c:2041: warning: `/*' within comment
+kommando.c:2042: warning: `/*' within comment
+kommando.c:2043: warning: `/*' within comment
+kommando.c:2044: warning: `/*' within comment
+kommando.c:2045: warning: `/*' within comment
+kommando.c:2046: warning: `/*' within comment
+kommando.c:2047: warning: `/*' within comment
+kommando.c:2048: warning: `/*' within comment
+kommando.c:2049: warning: `/*' within comment
+kommando.c:2109: warning: `/*' within comment
+kommando.c:2110: warning: `/*' within comment
+kommando.c:2111: warning: `/*' within comment
+kommando.c:2112: warning: `/*' within comment
+kommando.c:2113: warning: `/*' within comment
+kommando.c:2114: warning: `/*' within comment
+kommando.c:2115: warning: `/*' within comment
+kommando.c:2116: warning: `/*' within comment
+kommando.c:2117: warning: `/*' within comment
+kommando.c:2118: warning: `/*' within comment
+kommando.c:2119: warning: `/*' within comment
+kommando.c:2120: warning: `/*' within comment
+kommando.c:2121: warning: `/*' within comment
+kommando.c:2122: warning: `/*' within comment
+kommando.c:2123: warning: `/*' within comment
+kommando.c:2124: warning: `/*' within comment
+kommando.c:2125: warning: `/*' within comment
+kommando.c:2224: warning: `/*' within comment
+kommando.c:2225: warning: `/*' within comment
+kommando.c:2226: warning: `/*' within comment
+kommando.c:2227: warning: `/*' within comment
+kommando.c:2228: warning: `/*' within comment
+kommando.c:2229: warning: `/*' within comment
+kommando.c:2230: warning: `/*' within comment
+kommando.c:2231: warning: `/*' within comment
+kommando.c:2232: warning: `/*' within comment
+kommando.c:2233: warning: `/*' within comment
+kommando.c:2234: warning: `/*' within comment
+kommando.c:2235: warning: `/*' within comment
+kommando.c:2236: warning: `/*' within comment
+kommando.c:2237: warning: `/*' within comment
+kommando.c:2238: warning: `/*' within comment
+kommando.c:2239: warning: `/*' within comment
+kommando.c:2240: warning: `/*' within comment
+kommando.c:2241: warning: `/*' within comment
+kommando.c:2334: warning: `/*' within comment
+kommando.c:2335: warning: `/*' within comment
+kommando.c:2336: warning: `/*' within comment
+kommando.c:2337: warning: `/*' within comment
+kommando.c:2338: warning: `/*' within comment
+kommando.c:2339: warning: `/*' within comment
+kommando.c:2340: warning: `/*' within comment
+kommando.c:2341: warning: `/*' within comment
+kommando.c:2342: warning: `/*' within comment
+kommando.c:2343: warning: `/*' within comment
+kommando.c:2344: warning: `/*' within comment
+kommando.c:2345: warning: `/*' within comment
+kommando.c:2346: warning: `/*' within comment
+kommando.c:2347: warning: `/*' within comment
+kommando.c:2348: warning: `/*' within comment
+kommando.c:2349: warning: `/*' within comment
+kommando.c:2350: warning: `/*' within comment
+kommando.c:2351: warning: `/*' within comment
+kommando.c:2448: warning: `/*' within comment
+kommando.c:2449: warning: `/*' within comment
+kommando.c:2450: warning: `/*' within comment
+kommando.c:2451: warning: `/*' within comment
+kommando.c:2452: warning: `/*' within comment
+kommando.c:2453: warning: `/*' within comment
+kommando.c:2454: warning: `/*' within comment
+kommando.c:2455: warning: `/*' within comment
+kommando.c:2456: warning: `/*' within comment
+kommando.c:2457: warning: `/*' within comment
+kommando.c:2458: warning: `/*' within comment
+kommando.c:2459: warning: `/*' within comment
+kommando.c:2460: warning: `/*' within comment
+kommando.c:2461: warning: `/*' within comment
+kommando.c:2462: warning: `/*' within comment
+kommando.c:2463: warning: `/*' within comment
+kommando.c:2464: warning: `/*' within comment
+kommando.c:2465: warning: `/*' within comment
+kommando.c:2466: warning: `/*' within comment
+kommando.c:2560: warning: `/*' within comment
+kommando.c:2561: warning: `/*' within comment
+kommando.c:2562: warning: `/*' within comment
+kommando.c:2563: warning: `/*' within comment
+kommando.c:2564: warning: `/*' within comment
+kommando.c:2565: warning: `/*' within comment
+kommando.c:2566: warning: `/*' within comment
+kommando.c:2567: warning: `/*' within comment
+kommando.c:2568: warning: `/*' within comment
+kommando.c:2569: warning: `/*' within comment
+kommando.c:2570: warning: `/*' within comment
+kommando.c:2571: warning: `/*' within comment
+kommando.c:2572: warning: `/*' within comment
+kommando.c:2573: warning: `/*' within comment
+kommando.c:2574: warning: `/*' within comment
+kommando.c:2575: warning: `/*' within comment
+kommando.c:2576: warning: `/*' within comment
+kommando.c:2577: warning: `/*' within comment
+kommando.c:2578: warning: `/*' within comment
+kommando.c:2579: warning: `/*' within comment
+kommando.c:2685: warning: `/*' within comment
+kommando.c:2686: warning: `/*' within comment
+kommando.c:2687: warning: `/*' within comment
+kommando.c:2688: warning: `/*' within comment
+kommando.c:2689: warning: `/*' within comment
+kommando.c:2690: warning: `/*' within comment
+kommando.c:2691: warning: `/*' within comment
+kommando.c:2692: warning: `/*' within comment
+kommando.c:2693: warning: `/*' within comment
+kommando.c:2694: warning: `/*' within comment
+kommando.c:2695: warning: `/*' within comment
+kommando.c:2696: warning: `/*' within comment
+kommando.c:2697: warning: `/*' within comment
+kommando.c:2698: warning: `/*' within comment
+kommando.c:2699: warning: `/*' within comment
+kommando.c:2700: warning: `/*' within comment
+kommando.c:2701: warning: `/*' within comment
+kommando.c:2702: warning: `/*' within comment
+kommando.c:2703: warning: `/*' within comment
+kommando.c:2863: warning: `/*' within comment
+kommando.c:2864: warning: `/*' within comment
+kommando.c:2865: warning: `/*' within comment
+kommando.c:2866: warning: `/*' within comment
+kommando.c:2867: warning: `/*' within comment
+kommando.c:2868: warning: `/*' within comment
+kommando.c:2869: warning: `/*' within comment
+kommando.c:2870: warning: `/*' within comment
+kommando.c:2871: warning: `/*' within comment
+kommando.c:2872: warning: `/*' within comment
+kommando.c:2873: warning: `/*' within comment
+kommando.c:2874: warning: `/*' within comment
+kommando.c:2875: warning: `/*' within comment
+kommando.c:2876: warning: `/*' within comment
+kommando.c:2877: warning: `/*' within comment
+kommando.c:2878: warning: `/*' within comment
+kommando.c:2879: warning: `/*' within comment
+kommando.c:2880: warning: `/*' within comment
+kommando.c:2881: warning: `/*' within comment
+kommando.c:3044: warning: `/*' within comment
+kommando.c:3045: warning: `/*' within comment
+kommando.c:3046: warning: `/*' within comment
+kommando.c:3047: warning: `/*' within comment
+kommando.c:3048: warning: `/*' within comment
+kommando.c:3049: warning: `/*' within comment
+kommando.c:3050: warning: `/*' within comment
+kommando.c:3051: warning: `/*' within comment
+kommando.c:3052: warning: `/*' within comment
+kommando.c:3053: warning: `/*' within comment
+kommando.c:3054: warning: `/*' within comment
+kommando.c:3055: warning: `/*' within comment
+kommando.c:3056: warning: `/*' within comment
+kommando.c:3057: warning: `/*' within comment
+kommando.c:3058: warning: `/*' within comment
+kommando.c:3059: warning: `/*' within comment
+kommando.c:3060: warning: `/*' within comment
+kommando.c:3061: warning: `/*' within comment
+kommando.c:3062: warning: `/*' within comment
+kommando.c:3146: warning: `/*' within comment
+kommando.c:3147: warning: `/*' within comment
+kommando.c:3148: warning: `/*' within comment
+kommando.c:3149: warning: `/*' within comment
+kommando.c:3150: warning: `/*' within comment
+kommando.c:3151: warning: `/*' within comment
+kommando.c:3152: warning: `/*' within comment
+kommando.c:3153: warning: `/*' within comment
+kommando.c:3154: warning: `/*' within comment
+kommando.c:3155: warning: `/*' within comment
+kommando.c:3156: warning: `/*' within comment
+kommando.c:3157: warning: `/*' within comment
+kommando.c:3158: warning: `/*' within comment
+kommando.c:3159: warning: `/*' within comment
+kommando.c:3160: warning: `/*' within comment
+kommando.c:3161: warning: `/*' within comment
+kommando.c:3162: warning: `/*' within comment
+kommando.c:3163: warning: `/*' within comment
+kommando.c:3164: warning: `/*' within comment
+kommando.c:3237: warning: `/*' within comment
+kommando.c:3238: warning: `/*' within comment
+kommando.c:3239: warning: `/*' within comment
+kommando.c:3240: warning: `/*' within comment
+kommando.c:3241: warning: `/*' within comment
+kommando.c:3242: warning: `/*' within comment
+kommando.c:3243: warning: `/*' within comment
+kommando.c:3244: warning: `/*' within comment
+kommando.c:3245: warning: `/*' within comment
+kommando.c:3246: warning: `/*' within comment
+kommando.c:3247: warning: `/*' within comment
+kommando.c:3248: warning: `/*' within comment
+kommando.c:3249: warning: `/*' within comment
+kommando.c:3250: warning: `/*' within comment
+kommando.c:3251: warning: `/*' within comment
+kommando.c:3252: warning: `/*' within comment
+kommando.c:3253: warning: `/*' within comment
+kommando.c:3254: warning: `/*' within comment
+kommando.c:3255: warning: `/*' within comment
+kommando.c:3346: warning: `/*' within comment
+kommando.c:3347: warning: `/*' within comment
+kommando.c:3348: warning: `/*' within comment
+kommando.c:3349: warning: `/*' within comment
+kommando.c:3350: warning: `/*' within comment
+kommando.c:3351: warning: `/*' within comment
+kommando.c:3352: warning: `/*' within comment
+kommando.c:3353: warning: `/*' within comment
+kommando.c:3354: warning: `/*' within comment
+kommando.c:3355: warning: `/*' within comment
+kommando.c:3356: warning: `/*' within comment
+kommando.c:3357: warning: `/*' within comment
+kommando.c:3358: warning: `/*' within comment
+kommando.c:3359: warning: `/*' within comment
+kommando.c:3360: warning: `/*' within comment
+kommando.c:3361: warning: `/*' within comment
+kommando.c:3362: warning: `/*' within comment
+kommando.c:3363: warning: `/*' within comment
+kommando.c:3364: warning: `/*' within comment
+kommando.c:3545: warning: `/*' within comment
+kommando.c:3546: warning: `/*' within comment
+kommando.c:3547: warning: `/*' within comment
+kommando.c:3548: warning: `/*' within comment
+kommando.c:3549: warning: `/*' within comment
+kommando.c:3550: warning: `/*' within comment
+kommando.c:3551: warning: `/*' within comment
+kommando.c:3552: warning: `/*' within comment
+kommando.c:3553: warning: `/*' within comment
+kommando.c:3554: warning: `/*' within comment
+kommando.c:3555: warning: `/*' within comment
+kommando.c:3556: warning: `/*' within comment
+kommando.c:3557: warning: `/*' within comment
+kommando.c:3558: warning: `/*' within comment
+kommando.c:3559: warning: `/*' within comment
+kommando.c:3560: warning: `/*' within comment
+kommando.c:3561: warning: `/*' within comment
+kommando.c:3562: warning: `/*' within comment
+kommando.c:3563: warning: `/*' within comment
+kommando.c:3643: warning: `/*' within comment
+kommando.c:3644: warning: `/*' within comment
+kommando.c:3645: warning: `/*' within comment
+kommando.c:3646: warning: `/*' within comment
+kommando.c:3647: warning: `/*' within comment
+kommando.c:3648: warning: `/*' within comment
+kommando.c:3649: warning: `/*' within comment
+kommando.c:3650: warning: `/*' within comment
+kommando.c:3651: warning: `/*' within comment
+kommando.c:3652: warning: `/*' within comment
+kommando.c:3653: warning: `/*' within comment
+kommando.c:3654: warning: `/*' within comment
+kommando.c:3655: warning: `/*' within comment
+kommando.c:3656: warning: `/*' within comment
+kommando.c:3657: warning: `/*' within comment
+kommando.c:3658: warning: `/*' within comment
+kommando.c:3659: warning: `/*' within comment
+kommando.c:3660: warning: `/*' within comment
+kommando.c:3661: warning: `/*' within comment
+kommando.c:3662: warning: `/*' within comment
+kommando.c:3757: warning: `/*' within comment
+kommando.c:3758: warning: `/*' within comment
+kommando.c:3759: warning: `/*' within comment
+kommando.c:3760: warning: `/*' within comment
+kommando.c:3761: warning: `/*' within comment
+kommando.c:3762: warning: `/*' within comment
+kommando.c:3763: warning: `/*' within comment
+kommando.c:3764: warning: `/*' within comment
+kommando.c:3765: warning: `/*' within comment
+kommando.c:3766: warning: `/*' within comment
+kommando.c:3767: warning: `/*' within comment
+kommando.c:3768: warning: `/*' within comment
+kommando.c:3769: warning: `/*' within comment
+kommando.c:3770: warning: `/*' within comment
+kommando.c:3771: warning: `/*' within comment
+kommando.c:3772: warning: `/*' within comment
+kommando.c:3773: warning: `/*' within comment
+kommando.c:3774: warning: `/*' within comment
+kommando.c:3775: warning: `/*' within comment
+kommando.c:3776: warning: `/*' within comment
+kommando.c:3913: warning: `/*' within comment
+kommando.c:3914: warning: `/*' within comment
+kommando.c:3915: warning: `/*' within comment
+kommando.c:3916: warning: `/*' within comment
+kommando.c:3917: warning: `/*' within comment
+kommando.c:3918: warning: `/*' within comment
+kommando.c:3919: warning: `/*' within comment
+kommando.c:3920: warning: `/*' within comment
+kommando.c:3921: warning: `/*' within comment
+kommando.c:3922: warning: `/*' within comment
+kommando.c:3923: warning: `/*' within comment
+kommando.c:3924: warning: `/*' within comment
+kommando.c:3925: warning: `/*' within comment
+kommando.c:3926: warning: `/*' within comment
+kommando.c:3927: warning: `/*' within comment
+kommando.c:3928: warning: `/*' within comment
+kommando.c:3929: warning: `/*' within comment
+kommando.c:3930: warning: `/*' within comment
+kommando.c:3931: warning: `/*' within comment
+kommando.c:3932: warning: `/*' within comment
+kommando.c:3987: warning: `/*' within comment
+kommando.c:3988: warning: `/*' within comment
+kommando.c:3989: warning: `/*' within comment
+kommando.c:3990: warning: `/*' within comment
+kommando.c:3991: warning: `/*' within comment
+kommando.c:3992: warning: `/*' within comment
+kommando.c:3993: warning: `/*' within comment
+kommando.c:3994: warning: `/*' within comment
+kommando.c:3995: warning: `/*' within comment
+kommando.c:3996: warning: `/*' within comment
+kommando.c:3997: warning: `/*' within comment
+kommando.c:3998: warning: `/*' within comment
+kommando.c:3999: warning: `/*' within comment
+kommando.c:4000: warning: `/*' within comment
+kommando.c:4001: warning: `/*' within comment
+kommando.c:4002: warning: `/*' within comment
+kommando.c:4003: warning: `/*' within comment
+kommando.c:4055: warning: `/*' within comment
+kommando.c:4056: warning: `/*' within comment
+kommando.c:4057: warning: `/*' within comment
+kommando.c:4058: warning: `/*' within comment
+kommando.c:4059: warning: `/*' within comment
+kommando.c:4060: warning: `/*' within comment
+kommando.c:4061: warning: `/*' within comment
+kommando.c:4062: warning: `/*' within comment
+kommando.c:4063: warning: `/*' within comment
+kommando.c:4064: warning: `/*' within comment
+kommando.c:4065: warning: `/*' within comment
+kommando.c:4066: warning: `/*' within comment
+kommando.c:4067: warning: `/*' within comment
+kommando.c:4068: warning: `/*' within comment
+kommando.c:4069: warning: `/*' within comment
+kommando.c:4070: warning: `/*' within comment
+kommando.c:4071: warning: `/*' within comment
+kommando.c:4072: warning: `/*' within comment
+kommando.c:4073: warning: `/*' within comment
+kommando.c:4074: warning: `/*' within comment
+kommando.c:4253: warning: `/*' within comment
+kommando.c:4254: warning: `/*' within comment
+kommando.c:4255: warning: `/*' within comment
+kommando.c:4256: warning: `/*' within comment
+kommando.c:4257: warning: `/*' within comment
+kommando.c:4258: warning: `/*' within comment
+kommando.c:4259: warning: `/*' within comment
+kommando.c:4260: warning: `/*' within comment
+kommando.c:4261: warning: `/*' within comment
+kommando.c:4262: warning: `/*' within comment
+kommando.c:4263: warning: `/*' within comment
+kommando.c:4264: warning: `/*' within comment
+kommando.c:4265: warning: `/*' within comment
+kommando.c:4266: warning: `/*' within comment
+kommando.c:4267: warning: `/*' within comment
+kommando.c:4268: warning: `/*' within comment
+kommando.c:4269: warning: `/*' within comment
+kommando.c:4270: warning: `/*' within comment
+kommando.c:4271: warning: `/*' within comment
+kommando.c:4272: warning: `/*' within comment
+kommando.c:4386: warning: `/*' within comment
+kommando.c:4387: warning: `/*' within comment
+kommando.c:4388: warning: `/*' within comment
+kommando.c:4389: warning: `/*' within comment
+kommando.c:4390: warning: `/*' within comment
+kommando.c:4391: warning: `/*' within comment
+kommando.c:4392: warning: `/*' within comment
+kommando.c:4393: warning: `/*' within comment
+kommando.c:4394: warning: `/*' within comment
+kommando.c:4395: warning: `/*' within comment
+kommando.c:4396: warning: `/*' within comment
+kommando.c:4397: warning: `/*' within comment
+kommando.c:4398: warning: `/*' within comment
+kommando.c:4399: warning: `/*' within comment
+kommando.c:4400: warning: `/*' within comment
+kommando.c:4401: warning: `/*' within comment
+kommando.c:4402: warning: `/*' within comment
+kommando.c:4403: warning: `/*' within comment
+kommando.c:4404: warning: `/*' within comment
+kommando.c:4405: warning: `/*' within comment
+kommando.c:4468: warning: `/*' within comment
+kommando.c:4469: warning: `/*' within comment
+kommando.c:4470: warning: `/*' within comment
+kommando.c:4471: warning: `/*' within comment
+kommando.c:4472: warning: `/*' within comment
+kommando.c:4473: warning: `/*' within comment
+kommando.c:4474: warning: `/*' within comment
+kommando.c:4475: warning: `/*' within comment
+kommando.c:4476: warning: `/*' within comment
+kommando.c:4477: warning: `/*' within comment
+kommando.c:4478: warning: `/*' within comment
+kommando.c:4479: warning: `/*' within comment
+kommando.c:4480: warning: `/*' within comment
+kommando.c:4481: warning: `/*' within comment
+kommando.c:4482: warning: `/*' within comment
+kommando.c:4483: warning: `/*' within comment
+kommando.c:4484: warning: `/*' within comment
+kommando.c:4485: warning: `/*' within comment
+kommando.c:4486: warning: `/*' within comment
+kommando.c:4487: warning: `/*' within comment
+kommando.c:4547: warning: `/*' within comment
+kommando.c:4548: warning: `/*' within comment
+kommando.c:4549: warning: `/*' within comment
+kommando.c:4550: warning: `/*' within comment
+kommando.c:4551: warning: `/*' within comment
+kommando.c:4552: warning: `/*' within comment
+kommando.c:4553: warning: `/*' within comment
+kommando.c:4554: warning: `/*' within comment
+kommando.c:4555: warning: `/*' within comment
+kommando.c:4556: warning: `/*' within comment
+kommando.c:4557: warning: `/*' within comment
+kommando.c:4558: warning: `/*' within comment
+kommando.c:4559: warning: `/*' within comment
+kommando.c:4560: warning: `/*' within comment
+kommando.c:4561: warning: `/*' within comment
+kommando.c:4562: warning: `/*' within comment
+kommando.c:4563: warning: `/*' within comment
+kommando.c:4564: warning: `/*' within comment
+kommando.c:4565: warning: `/*' within comment
+kommando.c:4566: warning: `/*' within comment
+kommando.c:4693: warning: `/*' within comment
+kommando.c:4694: warning: `/*' within comment
+kommando.c:4695: warning: `/*' within comment
+kommando.c:4696: warning: `/*' within comment
+kommando.c:4697: warning: `/*' within comment
+kommando.c:4698: warning: `/*' within comment
+kommando.c:4699: warning: `/*' within comment
+kommando.c:4700: warning: `/*' within comment
+kommando.c:4701: warning: `/*' within comment
+kommando.c:4702: warning: `/*' within comment
+kommando.c:4703: warning: `/*' within comment
+kommando.c:4704: warning: `/*' within comment
+kommando.c:4705: warning: `/*' within comment
+kommando.c:4706: warning: `/*' within comment
+kommando.c:4707: warning: `/*' within comment
+kommando.c:4708: warning: `/*' within comment
+kommando.c:4709: warning: `/*' within comment
+kommando.c:4710: warning: `/*' within comment
+kommando.c:4711: warning: `/*' within comment
+kommando.c:4712: warning: `/*' within comment
+kommando.c:4713: warning: `/*' within comment
+kommando.c:4714: warning: `/*' within comment
+kommando.c:4715: warning: `/*' within comment
+kommando.c:4716: warning: `/*' within comment
+kommando.c:4754: warning: `/*' within comment
+kommando.c:4755: warning: `/*' within comment
+kommando.c:4756: warning: `/*' within comment
+kommando.c:4757: warning: `/*' within comment
+kommando.c:4758: warning: `/*' within comment
+kommando.c:4759: warning: `/*' within comment
+kommando.c:4760: warning: `/*' within comment
+kommando.c:4761: warning: `/*' within comment
+kommando.c:4762: warning: `/*' within comment
+kommando.c:4763: warning: `/*' within comment
+kommando.c:4764: warning: `/*' within comment
+kommando.c:4765: warning: `/*' within comment
+kommando.c:4766: warning: `/*' within comment
+kommando.c:4767: warning: `/*' within comment
+kommando.c:4768: warning: `/*' within comment
+kommando.c:4769: warning: `/*' within comment
+kommando.c:4770: warning: `/*' within comment
+kommando.c:4771: warning: `/*' within comment
+kommando.c:4772: warning: `/*' within comment
+kommando.c:4773: warning: `/*' within comment
+kommando.c:4774: warning: `/*' within comment
+kommando.c:4775: warning: `/*' within comment
+kommando.c:4776: warning: `/*' within comment
+kommando.c:4777: warning: `/*' within comment
+kommando.c:4778: warning: `/*' within comment
+kommando.c:4779: warning: `/*' within comment
+kommando.c:4780: warning: `/*' within comment
+kommando.c:4781: warning: `/*' within comment
+kommando.c:6233: warning: `/*' within comment
+kommando.c:6234: warning: `/*' within comment
+kommando.c:6235: warning: `/*' within comment
+kommando.c:6236: warning: `/*' within comment
+kommando.c:6237: warning: `/*' within comment
+kommando.c:6238: warning: `/*' within comment
+kommando.c:6239: warning: `/*' within comment
+kommando.c:6240: warning: `/*' within comment
+kommando.c:6241: warning: `/*' within comment
+kommando.c:6242: warning: `/*' within comment
+kommando.c:6243: warning: `/*' within comment
+kommando.c:6244: warning: `/*' within comment
+kommando.c:6245: warning: `/*' within comment
+kommando.c:6246: warning: `/*' within comment
+kommando.c:6247: warning: `/*' within comment
+kommando.c:6248: warning: `/*' within comment
+kommando.c:6249: warning: `/*' within comment
+kommando.c:6250: warning: `/*' within comment
+kommando.c:6251: warning: `/*' within comment
+kommando.c:6252: warning: `/*' within comment
+kommando.c:6253: warning: `/*' within comment
+kommando.c:6254: warning: `/*' within comment
+kommando.c:6255: warning: `/*' within comment
+kommando.c:6402: warning: `/*' within comment
+kommando.c:6403: warning: `/*' within comment
+kommando.c:6404: warning: `/*' within comment
+kommando.c:6405: warning: `/*' within comment
+kommando.c:6406: warning: `/*' within comment
+kommando.c:6407: warning: `/*' within comment
+kommando.c:6408: warning: `/*' within comment
+kommando.c:6409: warning: `/*' within comment
+kommando.c:6410: warning: `/*' within comment
+kommando.c:6411: warning: `/*' within comment
+kommando.c:6412: warning: `/*' within comment
+kommando.c:6413: warning: `/*' within comment
+kommando.c:6414: warning: `/*' within comment
+kommando.c:6415: warning: `/*' within comment
+kommando.c:6416: warning: `/*' within comment
+kommando.c:6417: warning: `/*' within comment
+kommando.c:6611: warning: `/*' within comment
+kommando.c:6612: warning: `/*' within comment
+kommando.c:6613: warning: `/*' within comment
+kommando.c:6614: warning: `/*' within comment
+kommando.c:6615: warning: `/*' within comment
+kommando.c:6616: warning: `/*' within comment
+kommando.c:6617: warning: `/*' within comment
+kommando.c:6618: warning: `/*' within comment
+kommando.c:6619: warning: `/*' within comment
+kommando.c:6620: warning: `/*' within comment
+kommando.c:6621: warning: `/*' within comment
+kommando.c:6622: warning: `/*' within comment
+kommando.c:6623: warning: `/*' within comment
+kommando.c:6624: warning: `/*' within comment
+kommando.c:6625: warning: `/*' within comment
+kommando.c:6626: warning: `/*' within comment
+kommando.c:6714: warning: `/*' within comment
+kommando.c:6715: warning: `/*' within comment
+kommando.c:6716: warning: `/*' within comment
+kommando.c:6717: warning: `/*' within comment
+kommando.c:6718: warning: `/*' within comment
+kommando.c:6719: warning: `/*' within comment
+kommando.c:6720: warning: `/*' within comment
+kommando.c:6721: warning: `/*' within comment
+kommando.c:6722: warning: `/*' within comment
+kommando.c:6723: warning: `/*' within comment
+kommando.c:6724: warning: `/*' within comment
+kommando.c:6725: warning: `/*' within comment
+kommando.c:6726: warning: `/*' within comment
+kommando.c:6727: warning: `/*' within comment
+kommando.c:6728: warning: `/*' within comment
+kommando.c:6729: warning: `/*' within comment
+kommando.c:7516: warning: `/*' within comment
+kommando.c:7517: warning: `/*' within comment
+kommando.c:7518: warning: `/*' within comment
+kommando.c:7519: warning: `/*' within comment
+kommando.c:7520: warning: `/*' within comment
+kommando.c:7521: warning: `/*' within comment
+kommando.c:7522: warning: `/*' within comment
+kommando.c:7523: warning: `/*' within comment
+kommando.c:7524: warning: `/*' within comment
+kommando.c:7525: warning: `/*' within comment
+kommando.c:7526: warning: `/*' within comment
+kommando.c:7527: warning: `/*' within comment
+kommando.c:7528: warning: `/*' within comment
+kommando.c:7529: warning: `/*' within comment
+kommando.c:7530: warning: `/*' within comment
+kommando.c:7531: warning: `/*' within comment
+kommando.c:7532: warning: `/*' within comment
+kommando.c:7533: warning: `/*' within comment
+kommando.c:7534: warning: `/*' within comment
+kommando.c:46: warning: return-type defaults to `int'
+kommando.c: In function `save_status':
+kommando.c:207: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:212: warning: return-type defaults to `int'
+kommando.c: In function `restore_status':
+kommando.c:333: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:358: warning: return-type defaults to `int'
+kommando.c: In function `standardize_input':
+kommando.c:418: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:473: warning: return-type defaults to `int'
+kommando.c: In function `extend_akt_alphabet':
+kommando.c:493: warning: unused variable `set'
+kommando.c:506: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:522: warning: return-type defaults to `int'
+kommando.c: In function `build_rule':
+kommando.c:588: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:603: warning: return-type defaults to `int'
+kommando.c: In function `get_rules':
+kommando.c:804: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:823: warning: return-type defaults to `int'
+kommando.c: In function `get_file':
+kommando.c:902: warning: implicit declaration of function `scan'
+kommando.c:916: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:920: warning: return-type defaults to `int'
+kommando.c: In function `print_error':
+kommando.c:925: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:934: warning: return-type defaults to `int'
+kommando.c: In function `scan_new':
+kommando.c:966: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:973: warning: return-type defaults to `int'
+kommando.c: In function `scan_end':
+kommando.c:1007: warning: suggest parentheses around && within ||
+kommando.c:1014: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1019: warning: return-type defaults to `int'
+kommando.c: In function `scan_slash':
+kommando.c:1040: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1053: warning: return-type defaults to `int'
+kommando.c: In function `scan_slash_only':
+kommando.c:1070: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1076: warning: return-type defaults to `int'
+kommando.c: In function `scan_optional_char':
+kommando.c:1096: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1110: warning: return-type defaults to `int'
+kommando.c: In function `put_rules_only':
+kommando.c:1196: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1204: warning: return-type defaults to `int'
+kommando.c: In function `put_switch':
+kommando.c:1230: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1236: warning: return-type defaults to `int'
+kommando.c: In function `put_rules':
+kommando.c:1291: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1301: warning: return-type defaults to `int'
+kommando.c: In function `put_alphabet':
+kommando.c:1332: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1401: warning: return-type defaults to `int'
+kommando.c: In function `w_prec_komm':
+kommando.c:1438: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1442: warning: return-type defaults to `int'
+kommando.c: In function `put_precedence':
+kommando.c:1473: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1487: warning: return-type defaults to `int'
+kommando.c: In function `put_rl_status':
+kommando.c:1531: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1543: warning: return-type defaults to `int'
+kommando.c: In function `put_values':
+kommando.c:1569: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1581: warning: return-type defaults to `int'
+kommando.c: In function `put_ro':
+kommando.c:1606: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1616: warning: return-type defaults to `int'
+kommando.c: In function `put_norm_strat':
+kommando.c:1693: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1701: warning: return-type defaults to `int'
+kommando.c: In function `put_red_strat':
+kommando.c:1755: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1769: warning: return-type defaults to `int'
+kommando.c: In function `put_file':
+kommando.c:1898: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:1906: warning: return-type defaults to `int'
+kommando.c: In function `scan_strat':
+kommando.c:2017: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2026: warning: return-type defaults to `int'
+kommando.c: In function `scan_number':
+kommando.c:2074: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2100: warning: return-type defaults to `int'
+kommando.c: In function `scan_all_numbers':
+kommando.c:2203: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2219: warning: return-type defaults to `int'
+kommando.c: In function `get_value':
+kommando.c:2250: warning: unused variable `set'
+kommando.c:2323: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2329: warning: return-type defaults to `int'
+kommando.c: In function `get_ro_value':
+kommando.c:2360: warning: unused variable `set'
+kommando.c:2432: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2443: warning: return-type defaults to `int'
+kommando.c: In function `get_alphabet':
+kommando.c:2471: warning: unused variable `set'
+kommando.c:2547: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2553: warning: return-type defaults to `int'
+kommando.c: In function `get_precedence':
+kommando.c:2668: warning: `return' with no value, in function returning non-void
+kommando.c:2671: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2678: warning: return-type defaults to `int'
+kommando.c: In function `get_rl_status':
+kommando.c:2714: warning: unused variable `set'
+kommando.c:2845: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:2857: warning: return-type defaults to `int'
+kommando.c: In function `scan_alp':
+kommando.c:3022: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3037: warning: return-type defaults to `int'
+kommando.c: In function `scan_precedence':
+kommando.c:3125: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3139: warning: return-type defaults to `int'
+kommando.c: In function `scan_rl_status':
+kommando.c:3218: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3231: warning: return-type defaults to `int'
+kommando.c: In function `exec_tietze_transf':
+kommando.c:3329: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3339: warning: return-type defaults to `int'
+kommando.c: In function `scan_tietze_transf':
+kommando.c:3515: warning: `return' with no value, in function returning non-void
+kommando.c:3379: warning: unused variable `set'
+kommando.c:3528: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3539: warning: return-type defaults to `int'
+kommando.c: In function `scan_take_rules':
+kommando.c:3626: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3637: warning: return-type defaults to `int'
+kommando.c: In function `scan_norm_strat':
+kommando.c:3742: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3751: warning: return-type defaults to `int'
+kommando.c: In function `scan_red_strat':
+kommando.c:3901: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3907: warning: return-type defaults to `int'
+kommando.c: In function `scan_pair_strat':
+kommando.c:3980: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:3983: warning: return-type defaults to `int'
+kommando.c: In function `print_fehler':
+kommando.c:4041: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4049: warning: return-type defaults to `int'
+kommando.c: In function `scan_pair_criteria':
+kommando.c:4134: warning: suggest parentheses around && within ||
+kommando.c:4158: warning: suggest parentheses around && within ||
+kommando.c:4242: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4247: warning: return-type defaults to `int'
+kommando.c: In function `scan_incomp_pairs':
+kommando.c:4370: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4380: warning: return-type defaults to `int'
+kommando.c: In function `scan_tietze_handling':
+kommando.c:4453: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4462: warning: return-type defaults to `int'
+kommando.c: In function `scan_hypo_strat':
+kommando.c:4535: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4541: warning: return-type defaults to `int'
+kommando.c: In function `scan_generate_hypo':
+kommando.c:4681: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4687: warning: return-type defaults to `int'
+kommando.c: In function `scan_check_hypo':
+kommando.c:4743: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4748: warning: return-type defaults to `int'
+kommando.c: In function `scan_take_example':
+kommando.c:4808: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4813: warning: return-type defaults to `int'
+kommando.c: In function `get_rules_only':
+kommando.c:4877: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:4888: warning: return-type defaults to `int'
+kommando.c: In function `scan_new_rules':
+kommando.c:4921: warning: `return' with no value, in function returning non-void
+kommando.c:4971: warning: `return' with no value, in function returning non-void
+kommando.c:4997: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:5006: warning: return-type defaults to `int'
+kommando.c: In function `scan_add_rules':
+kommando.c:5032: warning: `return' with no value, in function returning non-void
+kommando.c:5075: warning: `return' with no value, in function returning non-void
+kommando.c:5099: warning: `return' with no value, in function returning non-void
+kommando.c:5135: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:5180: warning: return-type defaults to `int'
+kommando.c: In function `scan_save':
+kommando.c:5523: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:5530: warning: return-type defaults to `int'
+kommando.c: In function `scan_read':
+kommando.c:5661: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:5665: warning: return-type defaults to `int'
+kommando.c: In function `lese_kommentar':
+kommando.c:5753: warning: implicit declaration of function `system'
+kommando.c:5674: warning: `status' might be used uninitialized in this function
+kommando.c:5813: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:5819: warning: return-type defaults to `int'
+kommando.c: In function `scan_add_comment':
+kommando.c:5826: warning: `am_ende' might be used uninitialized in this function
+kommando.c:5830: warning: `open_stat' might be used uninitialized in this function
+kommando.c:5922: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:5928: warning: return-type defaults to `int'
+kommando.c: In function `print_file':
+kommando.c:6052: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6068: warning: return-type defaults to `int'
+kommando.c: In function `print_prot_stat':
+kommando.c:6157: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6165: warning: return-type defaults to `int'
+kommando.c: In function `select_help':
+kommando.c:6211: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6227: warning: return-type defaults to `int'
+kommando.c: In function `scan_help':
+kommando.c:6385: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6399: warning: return-type defaults to `int'
+kommando.c: In function `show_strat':
+kommando.c:6599: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6608: warning: return-type defaults to `int'
+kommando.c: In function `show_fl_bo':
+kommando.c:6701: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6711: warning: return-type defaults to `int'
+kommando.c: In function `show_alpha':
+kommando.c:6803: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6813: warning: return-type defaults to `int'
+kommando.c: In function `show_wo':
+kommando.c:6844: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6855: warning: return-type defaults to `int'
+kommando.c: In function `print_precedence_komm':
+kommando.c:6908: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:6965: warning: return-type defaults to `int'
+kommando.c: In function `w_prec_x':
+kommando.c:6995: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7004: warning: return-type defaults to `int'
+kommando.c: In function `show_precedence':
+kommando.c:7037: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7042: warning: return-type defaults to `int'
+kommando.c: In function `show_rules':
+kommando.c:7216: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7226: warning: return-type defaults to `int'
+kommando.c: In function `show_family_tree':
+kommando.c:7272: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7279: warning: return-type defaults to `int'
+kommando.c: In function `show_number_rules':
+kommando.c:7397: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7411: warning: return-type defaults to `int'
+kommando.c: In function `show_pairs':
+kommando.c:7468: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7476: warning: return-type defaults to `int'
+kommando.c: In function `show_short_stat':
+kommando.c:7503: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7510: warning: return-type defaults to `int'
+kommando.c: In function `scan_show':
+kommando.c:7707: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7718: warning: return-type defaults to `int'
+kommando.c: In function `eliminate_letter':
+kommando.c:7829: warning: `return' with no value, in function returning non-void
+kommando.c:7832: warning: `return' with no value, in function returning non-void
+kommando.c:7844: warning: `return' with no value, in function returning non-void
+kommando.c:7847: warning: `return' with no value, in function returning non-void
+kommando.c:7726: warning: `rule' might be used uninitialized in this function
+kommando.c:7856: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:7866: warning: return-type defaults to `int'
+kommando.c: In function `scan':
+kommando.c:8367: warning: `return' with no value, in function returning non-void
+kommando.c:8380: warning: `return' with no value, in function returning non-void
+kommando.c:8689: warning: implicit declaration of function `inttostring'
+kommando.c:8702: warning: `return' with no value, in function returning non-void
+kommando.c:8790: warning: `return' with no value, in function returning non-void
+kommando.c:8799: warning: `return' with no value, in function returning non-void
+kommando.c:8826: warning: `return' with no value, in function returning non-void
+kommando.c:8840: warning: `return' with no value, in function returning non-void
+kommando.c:9057: warning: `return' with no value, in function returning non-void
+kommando.c:9061: warning: `return' with no value, in function returning non-void
+kommando.c:9082: warning: `return' with no value, in function returning non-void
+kommando.c:9086: warning: `return' with no value, in function returning non-void
+kommando.c:9109: warning: `return' with no value, in function returning non-void
+kommando.c:9113: warning: `return' with no value, in function returning non-void
+kommando.c:9278: warning: `return' with no value, in function returning non-void
+kommando.c:9347: warning: `return' with no value, in function returning non-void
+kommando.c:9402: warning: `return' with no value, in function returning non-void
+kommando.c:9435: warning: `return' with no value, in function returning non-void
+kommando.c:9454: warning: `return' with no value, in function returning non-void
+kommando.c:9521: warning: `return' with no value, in function returning non-void
+kommando.c:9584: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:9591: warning: return-type defaults to `int'
+kommando.c: In function `read_file':
+kommando.c:9606: warning: `return' with no value, in function returning non-void
+kommando.c:9615: warning: control reaches end of non-void function
+kommando.c: At top level:
+kommando.c:9629: warning: return-type defaults to `int'
+kommando.c: In function `get_command':
+kommando.c:9694: warning: `return' with no value, in function returning non-void
+kommando.c:9700: warning: `return' with no value, in function returning non-void
+kommando.c:9708: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c multimat.c 
+multimat.c:35: warning: return-type defaults to `int'
+multimat.c: In function `init':
+multimat.c:60: warning: control reaches end of non-void function
+multimat.c: At top level:
+multimat.c:68: warning: return-type defaults to `int'
+multimat.c: In function `enter_mul':
+multimat.c:87: warning: unused variable `m'
+multimat.c:136: warning: control reaches end of non-void function
+multimat.c: At top level:
+multimat.c:142: warning: return-type defaults to `int'
+multimat.c: In function `make_g':
+multimat.c:186: warning: control reaches end of non-void function
+multimat.c: At top level:
+multimat.c:203: warning: return-type defaults to `int'
+multimat.c: In function `make_f':
+multimat.c:312: warning: control reaches end of non-void function
+multimat.c: At top level:
+multimat.c:316: warning: return-type defaults to `int'
+multimat.c: In function `update_enter':
+multimat.c:335: warning: unused variable `m'
+multimat.c:387: warning: control reaches end of non-void function
+multimat.c: At top level:
+multimat.c:391: warning: return-type defaults to `int'
+multimat.c: In function `update_g':
+multimat.c:430: warning: control reaches end of non-void function
+multimat.c: At top level:
+multimat.c:434: warning: return-type defaults to `int'
+multimat.c: In function `match':
+multimat.c:455: warning: `hilf4' might be used uninitialized in this function
+multimat.c:497: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c normalf.c 
+normalf.c:116: warning: return-type defaults to `int'
+normalf.c: In function `sons':
+normalf.c:178: warning: control reaches end of non-void function
+normalf.c: At top level:
+normalf.c:196: warning: return-type defaults to `int'
+normalf.c: In function `insert_close':
+normalf.c:279: warning: control reaches end of non-void function
+normalf.c: At top level:
+normalf.c:287: warning: return-type defaults to `int'
+normalf.c: In function `insert_open':
+normalf.c:343: warning: control reaches end of non-void function
+normalf.c: At top level:
+normalf.c:361: warning: return-type defaults to `int'
+normalf.c: In function `normalform':
+normalf.c:441: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c oberfl.c 
+oberfl.c:29: warning: return-type defaults to `int'
+oberfl.c: In function `init_fonts_and_window':
+oberfl.c:40: warning: `return' with no value, in function returning non-void
+oberfl.c: At top level:
+oberfl.c:199: warning: return-type defaults to `int'
+oberfl.c: In function `schreibe':
+oberfl.c:215: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:219: warning: return-type defaults to `int'
+oberfl.c: In function `schreibe_auf':
+oberfl.c:226: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:231: warning: return-type defaults to `int'
+oberfl.c: In function `clear_screen':
+oberfl.c:233: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:237: warning: return-type defaults to `int'
+oberfl.c: In function `mod_screen_numb':
+oberfl.c:246: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:251: warning: return-type defaults to `int'
+oberfl.c: In function `wait_x':
+oberfl.c:257: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:263: warning: return-type defaults to `int'
+oberfl.c: In function `aendere_status':
+oberfl.c:290: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:294: warning: return-type defaults to `int'
+oberfl.c: In function `header':
+oberfl.c:296: warning: unused variable `status'
+oberfl.c:295: warning: unused variable `i'
+oberfl.c:330: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:335: warning: return-type defaults to `int'
+oberfl.c: In function `good_bye':
+oberfl.c:350: warning: control reaches end of non-void function
+oberfl.c: At top level:
+oberfl.c:354: warning: return-type defaults to `int'
+oberfl.c: In function `scan_system_cmd':
+oberfl.c:380: warning: implicit declaration of function `system'
+oberfl.c:453: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c orderings.c 
+orderings.c:723: warning: return-type defaults to `int'
+orderings.c: In function `show_rl_status':
+orderings.c:734: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:742: warning: return-type defaults to `int'
+orderings.c: In function `clear_table':
+orderings.c:762: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:768: warning: return-type defaults to `int'
+orderings.c: In function `clear_rl_status':
+orderings.c:780: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:790: warning: return-type defaults to `int'
+orderings.c: In function `init_table':
+orderings.c:973: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:978: warning: return-type defaults to `int'
+orderings.c: In function `init_rl_status':
+orderings.c:990: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:998: warning: return-type defaults to `int'
+orderings.c: In function `trans_huelle':
+orderings.c:1035: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:1056: warning: return-type defaults to `int'
+orderings.c: In function `change_table':
+orderings.c:1103: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:1132: warning: return-type defaults to `int'
+orderings.c: In function `change_rl_status':
+orderings.c:1146: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:1154: warning: return-type defaults to `int'
+orderings.c: In function `init_precedence_string':
+orderings.c:1199: warning: control reaches end of non-void function
+orderings.c: At top level:
+orderings.c:1235: warning: return-type defaults to `int'
+orderings.c: In function `korrig_maxis':
+orderings.c:1271: warning: control reaches end of non-void function
+orderings.c: In function `first_syllable':
+orderings.c:1280: warning: unused variable `result'
+orderings.c: At top level:
+orderings.c:1523: warning: return-type defaults to `int'
+orderings.c: In function `korrig_maxis_x':
+orderings.c:1559: warning: control reaches end of non-void function
+orderings.c: In function `first_syllable_x':
+orderings.c:1568: warning: `result' might be used uninitialized in this function
+orderings.c: In function `smaller':
+orderings.c:1964: warning: `result' might be used uninitialized in this function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c overlap.c 
+overlap.c:445: warning: return-type defaults to `int'
+overlap.c: In function `generate_all_critical_pairs':
+overlap.c:517: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c p2clib.c 
+p2clib.c: In function `P_eof':
+p2clib.c:49: warning: implicit declaration of function `_filbuf'
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c prakt.c 
+prakt.c:118: warning: return-type defaults to `int'
+prakt.c: In function `sort_prakt':
+prakt.c:153: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:157: warning: return-type defaults to `int'
+prakt.c: In function `quicksort_prakt':
+prakt.c:165: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:188: warning: return-type defaults to `int'
+prakt.c: In function `frei1':
+prakt.c:192: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:196: warning: return-type defaults to `int'
+prakt.c: In function `neu1':
+prakt.c:205: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:209: warning: return-type defaults to `int'
+prakt.c: In function `wortfrei':
+prakt.c:218: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:222: warning: return-type defaults to `int'
+prakt.c: In function `lneu':
+prakt.c:231: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:235: warning: return-type defaults to `int'
+prakt.c: In function `lfrei':
+prakt.c:240: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:244: warning: return-type defaults to `int'
+prakt.c: In function `maxlistfrei':
+prakt.c:255: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:259: warning: return-type defaults to `int'
+prakt.c: In function `pneu':
+prakt.c:268: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:272: warning: return-type defaults to `int'
+prakt.c: In function `pfrei':
+prakt.c:276: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:280: warning: return-type defaults to `int'
+prakt.c: In function `p_listfrei':
+prakt.c:290: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:294: warning: return-type defaults to `int'
+prakt.c: In function `tneu':
+prakt.c:303: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:307: warning: return-type defaults to `int'
+prakt.c: In function `tfrei':
+prakt.c:311: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:315: warning: return-type defaults to `int'
+prakt.c: In function `ifrei':
+prakt.c:320: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:324: warning: return-type defaults to `int'
+prakt.c: In function `ineu':
+prakt.c:333: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:337: warning: return-type defaults to `int'
+prakt.c: In function `cpneu':
+prakt.c:346: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:350: warning: return-type defaults to `int'
+prakt.c: In function `cpfrei':
+prakt.c:355: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:359: warning: return-type defaults to `int'
+prakt.c: In function `rpneu':
+prakt.c:368: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:372: warning: return-type defaults to `int'
+prakt.c: In function `rpfrei':
+prakt.c:377: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:381: warning: return-type defaults to `int'
+prakt.c: In function `qpneu':
+prakt.c:390: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:394: warning: return-type defaults to `int'
+prakt.c: In function `qpfrei':
+prakt.c:399: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:469: warning: return-type defaults to `int'
+prakt.c: In function `error':
+prakt.c:500: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:651: warning: return-type defaults to `int'
+prakt.c: In function `ausgabe':
+prakt.c:671: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:676: warning: return-type defaults to `int'
+prakt.c: In function `datei_ausgabe':
+prakt.c:696: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:701: warning: return-type defaults to `int'
+prakt.c: In function `calc_cuts':
+prakt.c:715: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:720: warning: return-type defaults to `int'
+prakt.c: In function `simplify':
+prakt.c:760: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:765: warning: return-type defaults to `int'
+prakt.c: In function `clear':
+prakt.c:801: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1092: warning: return-type defaults to `int'
+prakt.c: In function `einfuegen_prakt':
+prakt.c:1113: warning: control reaches end of non-void function
+prakt.c: In function `q':
+prakt.c:1129: warning: `zaehler' might be used uninitialized in this function
+prakt.c:1132: warning: `abstand' might be used uninitialized in this function
+prakt.c:1134: warning: `mz1' might be used uninitialized in this function
+prakt.c:1135: warning: `mz2' might be used uninitialized in this function
+prakt.c:1136: warning: `z1' might be used uninitialized in this function
+prakt.c:1137: warning: `z2' might be used uninitialized in this function
+prakt.c: At top level:
+prakt.c:1236: warning: return-type defaults to `int'
+prakt.c: In function `add_to_eclass':
+prakt.c:1256: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1265: warning: return-type defaults to `int'
+prakt.c: In function `delete_in_eclass':
+prakt.c:1321: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1330: warning: return-type defaults to `int'
+prakt.c: In function `add_to_dclass':
+prakt.c:1349: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1356: warning: return-type defaults to `int'
+prakt.c: In function `delete_in_dclass':
+prakt.c:1406: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1414: warning: return-type defaults to `int'
+prakt.c: In function `add_to_subclass':
+prakt.c:1433: warning: control reaches end of non-void function
+prakt.c: In function `rep':
+prakt.c:1463: warning: `lsp' might be used uninitialized in this function
+prakt.c:1478: warning: `lqp' might be used uninitialized in this function
+prakt.c:1485: warning: `lip' might be used uninitialized in this function
+prakt.c:1490: warning: `lrp' might be used uninitialized in this function
+prakt.c: At top level:
+prakt.c:1841: warning: return-type defaults to `int'
+prakt.c: In function `loesche_wort':
+prakt.c:1855: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1860: warning: return-type defaults to `int'
+prakt.c: In function `loesche':
+prakt.c:1873: warning: control reaches end of non-void function
+prakt.c: At top level:
+prakt.c:1880: warning: return-type defaults to `int'
+prakt.c: In function `schnitte':
+prakt.c:1888: warning: control reaches end of non-void function
+prakt.c: In function `pruefe':
+prakt.c:1997: warning: `hilf_ex' might be used uninitialized in this function
+prakt.c: At top level:
+prakt.c:2099: warning: return-type defaults to `int'
+prakt.c: In function `mischen':
+prakt.c:2217: warning: control reaches end of non-void function
+prakt.c: In function `max_liste':
+prakt.c:2278: warning: `i' might be used uninitialized in this function
+prakt.c:2280: warning: `p_x' might be used uninitialized in this function
+prakt.c:2314: warning: `i' might be used uninitialized in this function
+prakt.c:2314: warning: `p_x' might be used uninitialized in this function
+prakt.c:2334: warning: `i' might be used uninitialized in this function
+prakt.c:2343: warning: `i' might be used uninitialized in this function
+prakt.c: In function `maxim':
+prakt.c:2493: warning: `j' might be used uninitialized in this function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c service.c 
+service.c:33: warning: return-type defaults to `int'
+service.c: In function `insert_last':
+service.c:102: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:107: warning: return-type defaults to `int'
+service.c: In function `insert_marked':
+service.c:178: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:193: warning: return-type defaults to `int'
+service.c: In function `insert_rear':
+service.c:261: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:267: warning: return-type defaults to `int'
+service.c: In function `print_rule_postponed':
+service.c:296: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:305: warning: return-type defaults to `int'
+service.c: In function `insert_rear_pp':
+service.c:366: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:415: warning: return-type defaults to `int'
+service.c: In function `concat':
+service.c:449: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:453: warning: return-type defaults to `int'
+service.c: In function `swap_x_x':
+service.c:473: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:477: warning: return-type defaults to `int'
+service.c: In function `set_numbers':
+service.c:502: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:657: warning: return-type defaults to `int'
+service.c: In function `smallest1':
+service.c:708: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:714: warning: return-type defaults to `int'
+service.c: In function `smallest2':
+service.c:783: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:808: warning: return-type defaults to `int'
+service.c: In function `largest1':
+service.c:859: warning: control reaches end of non-void function
+service.c: At top level:
+service.c:865: warning: return-type defaults to `int'
+service.c: In function `largest2':
+service.c:934: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c speicher.c 
+speicher.c:23: warning: return-type defaults to `int'
+speicher.c: In function `frei':
+speicher.c:27: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:31: warning: return-type defaults to `int'
+speicher.c: In function `frei_str_maxf':
+speicher.c:35: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:39: warning: return-type defaults to `int'
+speicher.c: In function `frei_r_bereich':
+speicher.c:43: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:47: warning: return-type defaults to `int'
+speicher.c: In function `frei_mf':
+speicher.c:51: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:55: warning: return-type defaults to `int'
+speicher.c: In function `frei_mischf':
+speicher.c:59: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:64: warning: return-type defaults to `int'
+speicher.c: In function `frei_list_of_str_maxf':
+speicher.c:69: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:73: warning: return-type defaults to `int'
+speicher.c: In function `frei_r_bereich_liste':
+speicher.c:78: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:82: warning: return-type defaults to `int'
+speicher.c: In function `frei_mf_liste':
+speicher.c:87: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:91: warning: return-type defaults to `int'
+speicher.c: In function `frei_mischf_liste':
+speicher.c:96: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:100: warning: return-type defaults to `int'
+speicher.c: In function `rek_frei_r_bereich_liste':
+speicher.c:143: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:147: warning: return-type defaults to `int'
+speicher.c: In function `frei_t_reg':
+speicher.c:151: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:155: warning: return-type defaults to `int'
+speicher.c: In function `frei_t_reg_liste':
+speicher.c:166: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:170: warning: return-type defaults to `int'
+speicher.c: In function `frei_t_mf_block':
+speicher.c:174: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:178: warning: return-type defaults to `int'
+speicher.c: In function `frei_alle_t_mf_block':
+speicher.c:197: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:201: warning: return-type defaults to `int'
+speicher.c: In function `frei_t_sub_hypo':
+speicher.c:205: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:209: warning: return-type defaults to `int'
+speicher.c: In function `frei_alle_sub_hypos':
+speicher.c:219: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:225: warning: return-type defaults to `int'
+speicher.c: In function `frei_t_hypothesis':
+speicher.c:229: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:233: warning: return-type defaults to `int'
+speicher.c: In function `frei_alle_hypothesis':
+speicher.c:243: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:257: warning: return-type defaults to `int'
+speicher.c: In function `neu':
+speicher.c:268: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:272: warning: return-type defaults to `int'
+speicher.c: In function `neu_str_maxf':
+speicher.c:282: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:286: warning: return-type defaults to `int'
+speicher.c: In function `neu_r_bereich':
+speicher.c:295: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:299: warning: return-type defaults to `int'
+speicher.c: In function `neu_mf':
+speicher.c:308: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:312: warning: return-type defaults to `int'
+speicher.c: In function `neu_mischf':
+speicher.c:321: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:326: warning: return-type defaults to `int'
+speicher.c: In function `neu_t_reg':
+speicher.c:341: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:347: warning: return-type defaults to `int'
+speicher.c: In function `neu_t_mf_block':
+speicher.c:363: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:369: warning: return-type defaults to `int'
+speicher.c: In function `neu_t_sub_hypo':
+speicher.c:382: warning: control reaches end of non-void function
+speicher.c: At top level:
+speicher.c:386: warning: return-type defaults to `int'
+speicher.c: In function `neu_t_hypothesis':
+speicher.c:406: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c zeigen.c 
+zeigen.c:11: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_str_wort':
+zeigen.c:17: warning: control reaches end of non-void function
+zeigen.c: At top level:
+zeigen.c:21: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_str_maxf':
+zeigen.c:26: warning: control reaches end of non-void function
+zeigen.c: At top level:
+zeigen.c:30: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_list_of_str_maxf':
+zeigen.c:39: warning: control reaches end of non-void function
+zeigen.c: At top level:
+zeigen.c:43: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_mischf_elem':
+zeigen.c:48: warning: control reaches end of non-void function
+zeigen.c: At top level:
+zeigen.c:52: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_mischf_liste':
+zeigen.c:67: warning: control reaches end of non-void function
+zeigen.c: At top level:
+zeigen.c:71: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_mf_liste':
+zeigen.c:83: warning: control reaches end of non-void function
+zeigen.c: At top level:
+zeigen.c:87: warning: return-type defaults to `int'
+zeigen.c: In function `zeige_r_bereich_liste':
+zeigen.c:113: warning: control reaches end of non-void function
+gcc -O3 -msupersparc -funroll-loops -traditional -pipe -Wall -fdollars-in-identifiers   -c zkette.c 
+zkette.c: In function `index1':
+zkette.c:553: warning: unused variable `result'
+zkette.c:555: warning: `d' might be used uninitialized in this function
+zkette.c: In function `index1_r':
+zkette.c:615: warning: unused variable `result'
+zkette.c:617: warning: `d' might be used uninitialized in this function
+zkette.c: In function `index1_s':
+zkette.c:682: warning: unused variable `result'
+zkette.c:684: warning: `d' might be used uninitialized in this function
+zkette.c: In function `index2':
+zkette.c:746: warning: unused variable `result'
+zkette.c:749: warning: `d' might be used uninitialized in this function
+zkette.c: In function `index3':
+zkette.c:797: warning: unused variable `result'
+zkette.c:800: warning: `d' might be used uninitialized in this function
+zkette.c: In function `index4':
+zkette.c:847: warning: unused variable `result'
+zkette.c:849: warning: `d' might be used uninitialized in this function
+gcc -o cosy ableitung.o criteria.o critwords.o faktor.o handle_tietze.o hauptprogramm.o help.o hypo_gen.o inout.o ip_handling.o knuthbend.o kommando.o multimat.o normalf.o oberfl.o orderings.o overlap.o p2clib.o prakt.o service.o speicher.o zeigen.o zkette.o 

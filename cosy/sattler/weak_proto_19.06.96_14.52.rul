@@ -1,0 +1,1315 @@
+
+R0 : 
+   1:        aA --> *            2:        Aa --> *         
+   3:        bB --> *            4:        Bb --> *         
+   5:       bbb --> B            6:   aabbAAB --> b         
+
+     0.350 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe B
+     0.033 :: Test 2.4.8.1 mit Buchstabe A
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.033 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:  abbAAbba --> *            2:  abbAABBa --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.433
+Anzahl der Daten     : 4  7  20000  2000  11  1  2000  20  28  
+
+     0.000 :: Test 2.4.9 mit B-Invers=b
+     0.017 :: Test 2.4.9 mit A-Invers=a
+
+   1:   abbAABB --> A         
+
+     0.017 :: Test 2.4.9 mit b-Invers=B
+     0.017 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      0.483
+Anzahl der Daten     : 4  7  20000  2000  11  1  2000  20  29  
+
+
+R1 : 
+   1:  abbAAbba --> *            2:   abbAABB --> A         
+   3:        aA --> *            4:        Aa --> *         
+   5:        bB --> *            6:        Bb --> *         
+   7:       bbb --> B            8:   aabbAAB --> b         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.017 :: Test 2.4.8.1 mit Buchstabe B
+     0.033 :: Test 2.4.8.1 mit Buchstabe A
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.083 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:  bbAAbbaa --> *            2:  bbAABBaa --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.633
+Anzahl der Daten     : 4  7  20000  2000  19  1  2000  33  43  
+
+     0.017 :: Test 2.4.9 mit B-Invers=b
+     0.050 :: Test 2.4.9 mit A-Invers=a
+
+   1:   bbAAbba --> A            2:   bbAABBa --> A         
+
+     0.033 :: Test 2.4.9 mit b-Invers=B
+     0.017 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      0.750
+Anzahl der Daten     : 4  7  20000  2000  19  1  2000  33  45  
+
+
+R2 : 
+   1:   bbAABBa --> A            2:   bbAAbba --> A         
+   3:   abbAABB --> A            4:        aA --> *         
+   5:        Aa --> *            6:        bB --> *         
+   7:        Bb --> *            8:       bbb --> B         
+   9:   aabbAAB --> b         
+
+     0.017 :: CPU-Zeit fuer Vorlauf
+     0.033 :: Test 2.4.8.1 mit Buchstabe B
+     0.033 :: Test 2.4.8.1 mit Buchstabe A
+     0.050 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:  bAAbbaab --> *            2:  bAABBaab --> *         
+
+     0.100 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:abbAAAAbbaaa --> *            2:abbAAAABBaaa --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.983
+Anzahl der Daten     : 4  7  20000  2000  23  1  2000  35  48  
+
+     0.033 :: Test 2.4.9 mit B-Invers=b
+
+   1:   bAAbbaa --> B            2:   bAABBaa --> B         
+
+     0.067 :: Test 2.4.9 mit A-Invers=a
+     0.017 :: Test 2.4.9 mit b-Invers=B
+     0.033 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      1.133
+Anzahl der Daten     : 4  7  20000  2000  23  1  2000  35  50  
+
+
+R3 : 
+   1:abbAAAABBaaa --> *            2:abbAAAAbbaaa --> *         
+   3:   bAABBaa --> B            4:   bAAbbaa --> B         
+   5:   bbAABBa --> A            6:   bbAAbba --> A         
+   7:   abbAABB --> A            8:        aA --> *         
+   9:        Aa --> *           10:        bB --> *         
+  11:        Bb --> *           12:       bbb --> B         
+  13:   aabbAAB --> b         
+
+     0.050 :: CPU-Zeit fuer Vorlauf
+     0.100 :: Test 2.4.8.1 mit Buchstabe B
+     0.117 :: Test 2.4.8.1 mit Buchstabe A
+     0.233 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:  AAbbaabb --> *            2:  AABBaabb --> *         
+
+     0.367 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:abbAABAAbbaaba --> *            2:abbAABAABBaaba --> *         
+   3:bbAAAAbbaaaa --> *            4:bbAAAABBaaaa --> *         
+
+
+
+verbrauchte CPU-Zeit :      2.000
+Anzahl der Daten     : 4  7  20000  2000  41  1  2000  90  109  
+
+     0.200 :: Test 2.4.9 mit B-Invers=b
+
+   1:   AAbbaab --> B            2:   AABBaab --> B         
+
+     0.283 :: Test 2.4.9 mit A-Invers=a
+
+   1:abbAABAAbbaab --> A            2:abbAABAABBaab --> A         
+   3:bbAAAAbbaaa --> A            4:bbAAAABBaaa --> A         
+
+     0.100 :: Test 2.4.9 mit b-Invers=B
+     0.100 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      2.683
+Anzahl der Daten     : 4  7  20000  2000  41  1  2000  90  115  
+
+
+R4 : 
+   1:   AABBaab --> B            2:   AAbbaab --> B         
+   3:bbAAAABBaaa --> A            4:bbAAAAbbaaa --> A         
+   5:   bAABBaa --> B            6:   bAAbbaa --> B         
+   7:   bbAABBa --> A            8:   bbAAbba --> A         
+   9:   abbAABB --> A           10:        aA --> *         
+  11:        Aa --> *           12:        bB --> *         
+  13:        Bb --> *           14:       bbb --> B         
+  15:   aabbAAB --> b         
+
+     0.033 :: CPU-Zeit fuer Vorlauf
+     0.100 :: Test 2.4.8.1 mit Buchstabe B
+     0.150 :: Test 2.4.8.1 mit Buchstabe A
+
+   1:  AbbaabbA --> *            2:  ABBaabbA --> *         
+
+     0.433 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:bAAAAbbaaBBaaB --> *            2:bAAAAbbaaaab --> *         
+   3:bAAAABBaaBBaaB --> *            4:bAAAABBaaaab --> *         
+   5:bAABBBBaaB --> *         
+
+     0.500 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:abbAAAAAAbbaaBBaabba --> *            2:abbAAAAAAbbaaaaa --> *         
+   3:abbAAAAAABBaaBBaabba --> *            4:abbAAAAAABBaaaaa --> *         
+   5:abbAAAABBBBaabba --> *            6:bbAABBAbbaabba --> *         
+   7:bbAABBABBaabba --> *         
+
+
+
+verbrauchte CPU-Zeit :      3.900
+Anzahl der Daten     : 4  7  20000  4000  50  1  4000  90  115  
+
+     0.250 :: Test 2.4.9 mit B-Invers=b
+
+   1:bAAAAbbaaaa --> B            2:bAAAABBaaaa --> B         
+
+     0.367 :: Test 2.4.9 mit A-Invers=a
+
+   1:bbAABBAbbaabb --> A            2:bbAABBABBaabb --> A         
+
+     0.083 :: Test 2.4.9 mit b-Invers=B
+     0.133 :: Test 2.4.9 mit a-Invers=A
+
+   1:   Abbaabb --> a            2:   ABBaabb --> a         
+
+
+
+verbrauchte CPU-Zeit :      4.733
+Anzahl der Daten     : 4  7  20000  4000  50  1  4000  90  115  
+
+
+R5 : 
+   1:bAABBBBaaB --> *            2:bAAAABBaaBBaaB --> *         
+   3:bAAAAbbaaBBaaB --> *            4:abbAAAABBBBaabba --> *         
+   5:abbAAAAAABBaaaaa --> *            6:abbAAAAAABBaaBBaabba --> *         
+   7:abbAAAAAAbbaaaaa --> *            8:abbAAAAAAbbaaBBaabba --> *         
+   9:bAAAABBaaaa --> B           10:bAAAAbbaaaa --> B         
+  11:   ABBaabb --> a           12:   Abbaabb --> a         
+  13:   AABBaab --> B           14:   AAbbaab --> B         
+  15:bbAAAABBaaa --> A           16:bbAAAAbbaaa --> A         
+  17:   bAABBaa --> B           18:   bAAbbaa --> B         
+  19:   bbAABBa --> A           20:   bbAAbba --> A         
+  21:   abbAABB --> A           22:        aA --> *         
+  23:        Aa --> *           24:        bB --> *         
+  25:        Bb --> *           26:       bbb --> B         
+  27:   aabbAAB --> b         
+
+     0.150 :: CPU-Zeit fuer Vorlauf
+     0.883 :: Test 2.4.8.1 mit Buchstabe B
+    15.116 :: Test 2.4.8.1 mit Buchstabe A
+
+   1:bbAAAAbbaaBBaabb --> *            2:bbAAAABBaaBBaabb --> *         
+   3:bbAABBBBaabb --> *            4:bbaaBBBBAAAAAAbbaaaa --> *         
+   5:bbaaBBBBAAAAAAbbaaBBaabb --> *            6:bbaaBBBBAAAAAABBaaaa --> *         
+   7:bbaaBBBBAAAAAABBaaBBaabb --> *            8:bbaaBBBBAAAABBBBaabb --> *         
+   9:aBBBBAABBBBa --> *           10:bbaaBBBBAABBBBBB --> *         
+  11:bbaaBBBBAABBBBAAAAbbaaaa --> *           12:bbaaBBBBAABBBBAAAAbbaaBBaabb --> *         
+  13:bbaaBBBBAABBBBAAAABBaaaa --> *           14:bbaaBBBBAABBBBAAAABBaaBBaabb --> *         
+  15:bbaaBBBBAABBBBAABBBBaabb --> *           16:BBBBAABBBBaa --> *         
+  17:BBBAABBBBaaB --> *           18:bbaaBBBBAABBBBaabbabbAAAAbbabbAAAAbbaaBBaabb --> *         
+  19:bbaaBBBBAABBBBaabbabbAAAAbbabbAAAABBaaBBaabb --> *           20:aBBBBAABBBBaabbabbAAAAbbabba --> *         
+  21:bbaaBBBBAABBBBaabbabbAAAAbba --> *           22:bbaaBBBBAABBBBaabbabbAAAAAAbbaBBaabb --> *         
+  23:bbaaBBBBAABBBBaabbabbAAAAAAbbaaBBaabbA --> *           24:bbaaBBBBAABBBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabb --> *         
+  25:bbaaBBBBAABBBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabb --> *           26:aBBBBAABBBBaabbabbAAAAAAbbaaabba --> *         
+  27:bbaaBBBBAABBBBaabbabbAAAAAAbbaaa --> *           28:bbaaBBBBAABBBBaabbabbAAAAAABBaBBaabb --> *         
+  29:bbaaBBBBAABBBBaabbabbAAAAAABBaaBBaabbA --> *           30:bbaaBBBBAABBBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabb --> *         
+  31:bbaaBBBBAABBBBaabbabbAAAAAABBaaabbAAAABBaaBBaabb --> *           32:aBBBBAABBBBaabbabbAAAAAABBaaabba --> *         
+  33:bbaaBBBBAABBBBaabbabbAAAAAABBaaa --> *           34:bbaaBBBBAABBBBaabbabbAAAABBBBaabbA --> *         
+  35:bbaaBBBBAABBBBaabbabbAAAABBabbAAAAbbaaBBaabb --> *           36:bbaaBBBBAABBBBaabbabbAAAABBabbAAAABBaaBBaabb --> *         
+  37:aBBBBAABBBBaabbabbAAAABBabba --> *           38:bbaaBBBBAABBBBaabbabbAAAABBa --> *         
+  39:bbaaBBBBAABBBBaabbabbAAbbA --> *           40:bbaaBBBBAABBBBaabbabbAABAAAAbbaaaabA --> *         
+  41:bbaaBBBBAABBBBaabbabbAABAAAAbbaaBBaaBA --> *           42:bbaaBBBBAABBBBaabbabbAABAAAABBaaaabA --> *         
+  43:bbaaBBBBAABBBBaabbabbAABAAAABBaaBBaaBA --> *           44:bbaaBBBBAABBBBaabbabbAABAABBBBaaBA --> *         
+  45:bbaaBBBBAABBBBaabbAA --> *           46:bbaaBBBBAABB --> *         
+  47:bbaaBBabbAAAAbbabbAAAAbbaaBBaabb --> *           48:bbaaBBabbAAAAbbabbAAAABBaaBBaabb --> *         
+  49:aBBabbAAAAbbaBBa --> *           50:bbaaBBabbAAAAbbaBBBB --> *         
+  51:bbaaBBabbAAAAbbaBBAAAAbbaaaa --> *           52:bbaaBBabbAAAAbbaBBAAAAbbaaBBaabb --> *         
+  53:bbaaBBabbAAAAbbaBBAAAABBaaaa --> *           54:bbaaBBabbAAAAbbaBBAAAABBaaBBaabb --> *         
+  55:bbaaBBabbAAAAbbaBBAABBBBaabb --> *           56:BBabbAAAAbbaBBaa --> *         
+  57:BabbAAAAbbaBBaaB --> *           58:bbAAAAbbaBBaabba --> *         
+  59:bbaaBBabbAAAAbbaBBaabbAA --> *           60:bbaaBBabbAAAAbba --> *         
+  61:bbaaBBabbAAAAAAbbaBBaabb --> *           62:bbaaBBabbAAAAAAbbaaBBaabbA --> *         
+  63:bbaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabb --> *           64:bbaaBBabbAAAAAAbbaaabbAAAABBaaBBaabb --> *         
+  65:aBBabbAAAAAAbbaaaBBa --> *           66:bbaaBBabbAAAAAAbbaaaBBBB --> *         
+  67:bbaaBBabbAAAAAAbbaaaBBAAAAbbaaaa --> *           68:bbaaBBabbAAAAAAbbaaaBBAAAAbbaaBBaabb --> *         
+  69:bbaaBBabbAAAAAAbbaaaBBAAAABBaaaa --> *           70:bbaaBBabbAAAAAAbbaaaBBAAAABBaaBBaabb --> *         
+  71:bbaaBBabbAAAAAAbbaaaBBAABBBBaabb --> *           72:BBabbAAAAAAbbaaaBBaa --> *         
+  73:BabbAAAAAAbbaaaBBaaB --> *           74:bbAAAAAAbbaaaBBaabba --> *         
+  75:bbaaBBabbAAAAAAbbaaaBBaabbAA --> *           76:bbaaBBabbAAAAAAbbaaa --> *         
+  77:bbaaBBabbAAAAAABBaBBaabb --> *           78:bbaaBBabbAAAAAABBaaBBaabbA --> *         
+  79:bbaaBBabbAAAAAABBaaabbAAAAbbaaBBaabb --> *           80:bbaaBBabbAAAAAABBaaabbAAAABBaaBBaabb --> *         
+  81:aBBabbAAAAAABBaaaBBa --> *           82:bbaaBBabbAAAAAABBaaaBBBB --> *         
+  83:bbaaBBabbAAAAAABBaaaBBAAAAbbaaaa --> *           84:bbaaBBabbAAAAAABBaaaBBAAAAbbaaBBaabb --> *         
+  85:bbaaBBabbAAAAAABBaaaBBAAAABBaaaa --> *           86:bbaaBBabbAAAAAABBaaaBBAAAABBaaBBaabb --> *         
+  87:bbaaBBabbAAAAAABBaaaBBAABBBBaabb --> *           88:BBabbAAAAAABBaaaBBaa --> *         
+  89:BabbAAAAAABBaaaBBaaB --> *           90:bbAAAAAABBaaaBBaabba --> *         
+  91:bbaaBBabbAAAAAABBaaaBBaabbAA --> *           92:bbaaBBabbAAAAAABBaaa --> *         
+  93:bbaaBBabbAAAABBBBaabbA --> *           94:bbaaBBabbAAAABBabbAAAAbbaaBBaabb --> *         
+  95:bbaaBBabbAAAABBabbAAAABBaaBBaabb --> *           96:aBBabbAAAABBaBBa --> *         
+  97:bbaaBBabbAAAABBaBBBB --> *           98:bbaaBBabbAAAABBaBBAAAAbbaaaa --> *         
+  99:bbaaBBabbAAAABBaBBAAAAbbaaBBaabb --> *          100:bbaaBBabbAAAABBaBBAAAABBaaaa --> *         
+ 101:bbaaBBabbAAAABBaBBAAAABBaaBBaabb --> *          102:bbaaBBabbAAAABBaBBAABBBBaabb --> *         
+ 103:BBabbAAAABBaBBaa --> *          104:BabbAAAABBaBBaaB --> *         
+ 105:bbAAAABBaBBaabba --> *          106:bbaaBBabbAAAABBaBBaabbAA --> *         
+ 107:bbaaBBabbAAAABBa --> *          108:bbaaBBabbAAbbA --> *         
+ 109:bbaaBBabbAABAAAAbbaaaabA --> *          110:bbaaBBabbAABAAAAbbaaBBaaBA --> *         
+ 111:bbaaBBabbAABAAAABBaaaabA --> *          112:bbaaBBabbAABAAAABBaaBBaaBA --> *         
+ 113:bbaaBBabbAABAABBBBaaBA --> *          114:  bbaaBBAA --> *         
+ 115:bbaabbabbAAAAbbabbAAAAbbaaBBaabb --> *          116:bbaabbabbAAAAbbabbAAAABBaaBBaabb --> *         
+ 117:abbabbAAAAbbaBBa --> *          118:bbaabbabbAAAAbbaBBBB --> *         
+ 119:bbaabbabbAAAAbbaBBAAAAbbaaaa --> *          120:bbaabbabbAAAAbbaBBAAAAbbaaBBaabb --> *         
+ 121:bbaabbabbAAAAbbaBBAAAABBaaaa --> *          122:bbaabbabbAAAAbbaBBAAAABBaaBBaabb --> *         
+ 123:bbaabbabbAAAAbbaBBAABBBBaabb --> *          124:bbabbAAAAbbaBBaa --> *         
+ 125:babbAAAAbbaBBaab --> *          126:bbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaaa --> *         
+ 127:bbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabb --> *          128:bbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaaa --> *         
+ 129:bbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaBBaabb --> *          130:bbaabbabbAAAAbbaBBaaBBBBAAAABBBBaabb --> *         
+ 131:bbaabbabbAAAAbbaBBaaBBBBAABB --> *          132:bbAAAAbbaBBaaBBa --> *         
+ 133:bbaabbabbAAAAbbaBBaaBBAA --> *          134:abbAAAAbbaBBaabb --> *         
+ 135:bbaabbabbAAAAbba --> *          136:bbaabbabbAAAAAAbbaBBaabb --> *         
+ 137:bbaabbabbAAAAAAbbaaBBaabbA --> *          138:bbaabbabbAAAAAAbbaaabbAAAAbbaaBBaabb --> *         
+ 139:bbaabbabbAAAAAAbbaaabbAAAABBaaBBaabb --> *          140:abbabbAAAAAAbbaaaBBa --> *         
+ 141:bbaabbabbAAAAAAbbaaaBBBB --> *          142:bbaabbabbAAAAAAbbaaaBBAAAAbbaaaa --> *         
+ 143:bbaabbabbAAAAAAbbaaaBBAAAAbbaaBBaabb --> *          144:bbaabbabbAAAAAAbbaaaBBAAAABBaaaa --> *         
+ 145:bbaabbabbAAAAAAbbaaaBBAAAABBaaBBaabb --> *          146:bbaabbabbAAAAAAbbaaaBBAABBBBaabb --> *         
+ 147:bbabbAAAAAAbbaaaBBaa --> *          148:babbAAAAAAbbaaaBBaab --> *         
+ 149:bbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaa --> *          150:bbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabb --> *         
+ 151:bbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaa --> *          152:bbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabb --> *         
+ 153:bbaabbabbAAAAAAbbaaaBBaaBBBBAAAABBBBaabb --> *          154:bbaabbabbAAAAAAbbaaaBBaaBBBBAABB --> *         
+ 155:bbAAAAAAbbaaaBBaaBBa --> *          156:bbaabbabbAAAAAAbbaaaBBaaBBAA --> *         
+ 157:abbAAAAAAbbaaaBBaabb --> *          158:bbaabbabbAAAAAAbbaaa --> *         
+ 159:bbaabbabbAAAAAABBaBBaabb --> *          160:bbaabbabbAAAAAABBaaBBaabbA --> *         
+ 161:bbaabbabbAAAAAABBaaabbAAAAbbaaBBaabb --> *          162:bbaabbabbAAAAAABBaaabbAAAABBaaBBaabb --> *         
+ 163:abbabbAAAAAABBaaaBBa --> *          164:bbaabbabbAAAAAABBaaaBBBB --> *         
+ 165:bbaabbabbAAAAAABBaaaBBAAAAbbaaaa --> *          166:bbaabbabbAAAAAABBaaaBBAAAAbbaaBBaabb --> *         
+ 167:bbaabbabbAAAAAABBaaaBBAAAABBaaaa --> *          168:bbaabbabbAAAAAABBaaaBBAAAABBaaBBaabb --> *         
+ 169:bbaabbabbAAAAAABBaaaBBAABBBBaabb --> *          170:bbabbAAAAAABBaaaBBaa --> *         
+ 171:babbAAAAAABBaaaBBaab --> *          172:bbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaa --> *         
+ 173:bbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabb --> *          174:bbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaaa --> *         
+ 175:bbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabb --> *          176:bbaabbabbAAAAAABBaaaBBaaBBBBAAAABBBBaabb --> *         
+ 177:bbaabbabbAAAAAABBaaaBBaaBBBBAABB --> *          178:bbAAAAAABBaaaBBaaBBa --> *         
+ 179:bbaabbabbAAAAAABBaaaBBaaBBAA --> *          180:abbAAAAAABBaaaBBaabb --> *         
+ 181:bbaabbabbAAAAAABBaaa --> *          182:bbaabbabbAAAABBBBaabbA --> *         
+ 183:bbaabbabbAAAABBabbAAAAbbaaBBaabb --> *          184:bbaabbabbAAAABBabbAAAABBaaBBaabb --> *         
+ 185:abbabbAAAABBaBBa --> *          186:bbaabbabbAAAABBaBBBB --> *         
+ 187:bbaabbabbAAAABBaBBAAAAbbaaaa --> *          188:bbaabbabbAAAABBaBBAAAAbbaaBBaabb --> *         
+ 189:bbaabbabbAAAABBaBBAAAABBaaaa --> *          190:bbaabbabbAAAABBaBBAAAABBaaBBaabb --> *         
+ 191:bbaabbabbAAAABBaBBAABBBBaabb --> *          192:bbabbAAAABBaBBaa --> *         
+ 193:babbAAAABBaBBaab --> *          194:bbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaaa --> *         
+ 195:bbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaBBaabb --> *          196:bbaabbabbAAAABBaBBaaBBBBAAAAAABBaaaa --> *         
+ 197:bbaabbabbAAAABBaBBaaBBBBAAAAAABBaaBBaabb --> *          198:bbaabbabbAAAABBaBBaaBBBBAAAABBBBaabb --> *         
+ 199:bbaabbabbAAAABBaBBaaBBBBAABB --> *          200:bbAAAABBaBBaaBBa --> *         
+ 201:bbaabbabbAAAABBaBBaaBBAA --> *          202:abbAAAABBaBBaabb --> *         
+ 203:bbaabbabbAAAABBa --> *          204:bbaabbabbAAbbA --> *         
+ 205:bbaabbabbAABAAAAbbaaaabA --> *          206:bbaabbabbAABAAAAbbaaBBaaBA --> *         
+ 207:bbaabbabbAABAAAABBaaaabA --> *          208:bbaabbabbAABAAAABBaaBBaaBA --> *         
+ 209:bbaabbabbAABAABBBBaaBA --> *          210:  bbaabbAA --> *         
+ 211:aBBabbAAAAbbabba --> *          212:aBBabbAAAAAAbbaaabba --> *         
+ 213:aBBabbAAAAAABBaaabba --> *          214:aBBabbAAAABBabba --> *         
+ 215:abbabbAAAAbbabba --> *          216:abbabbAAAAAAbbaaabba --> *         
+ 217:abbabbAAAAAABBaaabba --> *          218:abbabbAAAABBabba --> *         
+ 219:BBAAAAbbaaaa --> *          220:BBAAAAbbaaBBaabb --> *         
+ 221:BBAAAABBaaaa --> *          222:BBAAAABBaaBBaabb --> *         
+ 223:BBAABBBBaabb --> *          224:BBabbAAAAbbabbaa --> *         
+ 225:BBabbAAAAAAbbaaabbaa --> *          226:BBabbAAAAAABBaaabbaa --> *         
+ 227:BBabbAAAABBabbaa --> *          228:bbabbAAAAbbabbaa --> *         
+ 229:bbabbAAAAAAbbaaabbaa --> *          230:bbabbAAAAAABBaaabbaa --> *         
+ 231:bbabbAAAABBabbaa --> *          232:babbAAAAbbabbaab --> *         
+ 233:babbAAAAAAbbaaabbaab --> *          234:babbAAAAAABBaaabbaab --> *         
+ 235:babbAAAABBabbaab --> *          236:BBaaBBBBAAAAAAbbaaaa --> *         
+ 237:BBaaBBBBAAAAAAbbaaBBaabb --> *          238:BBaaBBBBAAAAAABBaaaa --> *         
+ 239:BBaaBBBBAAAAAABBaaBBaabb --> *          240:BBaaBBBBAAAABBBBaabb --> *         
+ 241:BaaBBBBAABBB --> *          242:BBaaBBBBAABB --> *         
+ 243:BBaaBBabbAAAAbbabbAAAAbbaaBBaabb --> *          244:BBaaBBabbAAAAbbabbAAAABBaaBBaabb --> *         
+ 245:BabbAAAAbbabbaaB --> *          246:bbAAAAbbabbaabba --> *         
+ 247:BBaaBBabbAAAAbbabbaabbAA --> *          248:BaaBBabbAAAAbbaB --> *         
+ 249:BBaaBBabbAAAAbba --> *          250:BBaaBBabbAAAAAAbbaBBaabb --> *         
+ 251:BBaaBBabbAAAAAAbbaaBBaabbA --> *          252:BBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabb --> *         
+ 253:BBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabb --> *          254:BabbAAAAAAbbaaabbaaB --> *         
+ 255:bbAAAAAAbbaaabbaabba --> *          256:BBaaBBabbAAAAAAbbaaabbaabbAA --> *         
+ 257:BaaBBabbAAAAAAbbaaaB --> *          258:BBaaBBabbAAAAAAbbaaa --> *         
+ 259:BBaaBBabbAAAAAABBaBBaabb --> *          260:BBaaBBabbAAAAAABBaaBBaabbA --> *         
+ 261:BBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabb --> *          262:BBaaBBabbAAAAAABBaaabbAAAABBaaBBaabb --> *         
+ 263:BabbAAAAAABBaaabbaaB --> *          264:bbAAAAAABBaaabbaabba --> *         
+ 265:BBaaBBabbAAAAAABBaaabbaabbAA --> *          266:BaaBBabbAAAAAABBaaaB --> *         
+ 267:BBaaBBabbAAAAAABBaaa --> *          268:BBaaBBabbAAAABBBBaabbA --> *         
+ 269:BBaaBBabbAAAABBabbAAAAbbaaBBaabb --> *          270:BBaaBBabbAAAABBabbAAAABBaaBBaabb --> *         
+ 271:BabbAAAABBabbaaB --> *          272:bbAAAABBabbaabba --> *         
+ 273:BBaaBBabbAAAABBabbaabbAA --> *          274:BaaBBabbAAAABBaB --> *         
+ 275:BBaaBBabbAAAABBa --> *          276:BBaaBBabbAAbbA --> *         
+ 277:BBaaBBabbAABAAAAbbaaaabA --> *          278:BBaaBBabbAABAAAAbbaaBBaaBA --> *         
+ 279:BBaaBBabbAABAAAABBaaaabA --> *          280:BBaaBBabbAABAAAABBaaBBaaBA --> *         
+ 281:BBaaBBabbAABAABBBBaaBA --> *          282:  BBaaBBAA --> *         
+ 283:BBaabbabbAAAAbbabbAAAAbbaaBBaabb --> *          284:BBaabbabbAAAAbbabbAAAABBaaBBaabb --> *         
+ 285:BBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaa --> *          286:BBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabb --> *         
+ 287:BBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaa --> *          288:BBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabb --> *         
+ 289:BBaabbabbAAAAbbabbaaBBBBAAAABBBBaabb --> *          290:BaabbabbAAAAbbabbaaBBBBAABBB --> *         
+ 291:BBaabbabbAAAAbbabbaaBBBBAABB --> *          292:bbAAAAbbabbaaBBa --> *         
+ 293:BBaabbabbAAAAbbabbaaBBAA --> *          294:abbAAAAbbabbaabb --> *         
+ 295:BaabbabbAAAAbbaB --> *          296:BBaabbabbAAAAbba --> *         
+ 297:BBaabbabbAAAAAAbbaBBaabb --> *          298:BBaabbabbAAAAAAbbaaBBaabbA --> *         
+ 299:BBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabb --> *          300:BBaabbabbAAAAAAbbaaabbAAAABBaaBBaabb --> *         
+ 301:BBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaa --> *          302:BBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabb --> *         
+ 303:BBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaa --> *          304:BBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabb --> *         
+ 305:BBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabb --> *          306:BaabbabbAAAAAAbbaaabbaaBBBBAABBB --> *         
+ 307:BBaabbabbAAAAAAbbaaabbaaBBBBAABB --> *          308:bbAAAAAAbbaaabbaaBBa --> *         
+ 309:BBaabbabbAAAAAAbbaaabbaaBBAA --> *          310:abbAAAAAAbbaaabbaabb --> *         
+ 311:BaabbabbAAAAAAbbaaaB --> *          312:BBaabbabbAAAAAAbbaaa --> *         
+ 313:BBaabbabbAAAAAABBaBBaabb --> *          314:BBaabbabbAAAAAABBaaBBaabbA --> *         
+ 315:BBaabbabbAAAAAABBaaabbAAAAbbaaBBaabb --> *          316:BBaabbabbAAAAAABBaaabbAAAABBaaBBaabb --> *         
+ 317:BBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaa --> *          318:BBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabb --> *         
+ 319:BBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaa --> *          320:BBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabb --> *         
+ 321:BBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabb --> *          322:BaabbabbAAAAAABBaaabbaaBBBBAABBB --> *         
+ 323:BBaabbabbAAAAAABBaaabbaaBBBBAABB --> *          324:bbAAAAAABBaaabbaaBBa --> *         
+ 325:BBaabbabbAAAAAABBaaabbaaBBAA --> *          326:abbAAAAAABBaaabbaabb --> *         
+ 327:BaabbabbAAAAAABBaaaB --> *          328:BBaabbabbAAAAAABBaaa --> *         
+ 329:BBaabbabbAAAABBBBaabbA --> *          330:BBaabbabbAAAABBabbAAAAbbaaBBaabb --> *         
+ 331:BBaabbabbAAAABBabbAAAABBaaBBaabb --> *          332:      BBBB --> *         
+ 333:BBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaa --> *          334:BBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabb --> *         
+ 335:BBaabbabbAAAABBabbaaBBBBAAAAAABBaaaa --> *          336:BBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabb --> *         
+ 337:BBaabbabbAAAABBabbaaBBBBAAAABBBBaabb --> *          338:BaabbabbAAAABBabbaaBBBBAABBB --> *         
+ 339:BBaabbabbAAAABBabbaaBBBBAABB --> *          340:bbAAAABBabbaaBBa --> *         
+ 341:BBaabbabbAAAABBabbaaBBAA --> *          342:abbAAAABBabbaabb --> *         
+ 343:BaabbabbAAAABBaB --> *          344:BBaabbabbAAAABBa --> *         
+ 345:BBaabbabbAAbbA --> *          346:BBaabbabbAABAAAAbbaaaabA --> *         
+ 347:BBaabbabbAABAAAAbbaaBBaaBA --> *          348:BBaabbabbAABAAAABBaaaabA --> *         
+ 349:BBaabbabbAABAAAABBaaBBaaBA --> *          350:BBaabbabbAABAABBBBaaBA --> *         
+ 351:  BBaabbAA --> *         
+
+   155.744 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:bAAbbabbAAAAbbaaBBaabbab --> *            2:bAAbbabbAAAABBaaBBaabbab --> *         
+   3:bAAbbabbaaBBBBAAAAAAbbaaaaab --> *            4:bAAbbabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+   5:bAAbbabbaaBBBBAAAAAABBaaaaab --> *            6:bAAbbabbaaBBBBAAAAAABBaaBBaabbab --> *         
+   7:bAAbbabbaaBBBBAAAABBBBaabbab --> *            8:bAAbbabbaaBBBBAABBab --> *         
+   9:bAAbbabbaaBBBBAABBAbbaaB --> *           10:bAAbbabbaaBBBBAABBABBaaB --> *         
+  11:bAAbbabbaaBBBBAABBBBBBab --> *           12:bAAbbabbaaBBBBAABBBBBBAbbaaB --> *         
+  13:bAAbbabbaaBBBBAABBBBBBABBaaB --> *           14:bAAbbabbaaBBBBAABBBBAAAAbbaaaaab --> *         
+  15:bAAbbabbaaBBBBAABBBBAAAAbbaaBBaabbab --> *           16:bAAbbabbaaBBBBAABBBBAAAABBaaaaab --> *         
+  17:bAAbbabbaaBBBBAABBBBAAAABBaaBBaabbab --> *           18:bAAbbabbaaBBBBAABBBBAABBBBaabbab --> *         
+  19:bAAbbabbaaBBBBAABBBBaabbabbAAAAAAbbaBBaabbab --> *           20:bAAbbabbaaBBBBAABBBBaabbabbAAAAAAbbaaBBaaB --> *         
+  21:bAAbbabbaaBBBBAABBBBaabbabbAAAAAAbbaaaab --> *           22:bAAbbabbaaBBBBAABBBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         
+  23:bAAbbabbaaBBBBAABBBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *           24:bAAbbabbaaBBBBAABBBBaabbabbAAAAAABBaBBaabbab --> *         
+  25:bAAbbabbaaBBBBAABBBBaabbabbAAAAAABBaaBBaaB --> *           26:bAAbbabbaaBBBBAABBBBaabbabbAAAAAABBaaaab --> *         
+  27:bAAbbabbaaBBBBAABBBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *           28:bAAbbabbaaBBBBAABBBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+  29:bAAbbabbaaBBBBAABBBBaabbabbAAAABBBBaaB --> *           30:bAAbbabbaaBBBBAABBBBaabbabbAABAAAAbbaaaabb --> *         
+  31:bAAbbabbaaBBBBAABBBBaabbabbAABAAAAbbaaBBaa --> *           32:bAAbbabbaaBBBBAABBBBaabbabbAABAAAABBaaaabb --> *         
+  33:bAAbbabbaaBBBBAABBBBaabbabbAABAAAABBaaBBaa --> *           34:bAAbbabbaaBBBBAABBBBaabbabbAABAABBBBaa --> *         
+  35:bAAbbabbaaBBBBAABBBBaabbabbAAB --> *           36:bAAbbabbaaBBBBAABBBBaabbAb --> *         
+  37:bAAbbabbaaBBabbAAAAbbaBBBBab --> *           38:bAAbbabbaaBBabbAAAAbbaBBBBAbbaaB --> *         
+  39:bAAbbabbaaBBabbAAAAbbaBBBBABBaaB --> *           40:bAAbbabbaaBBabbAAAAbbaBBAAAAbbaaaaab --> *         
+  41:bAAbbabbaaBBabbAAAAbbaBBAAAAbbaaBBaabbab --> *           42:bAAbbabbaaBBabbAAAAbbaBBAAAABBaaaaab --> *         
+  43:bAAbbabbaaBBabbAAAAbbaBBAAAABBaaBBaabbab --> *           44:bAAbbabbaaBBabbAAAAbbaBBAABBBBaabbab --> *         
+  45:bAAbbabbaaBBabbAAAAbbaBBaabbAb --> *           46:bAAbbabbaaBBabbAAAAAAbbaBBaabbab --> *         
+  47:bAAbbabbaaBBabbAAAAAAbbaaBBaaB --> *           48:bAAbbabbaaBBabbAAAAAAbbaaaab --> *         
+  49:bAAbbabbaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *           50:bAAbbabbaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+  51:bAAbbabbaaBBabbAAAAAAbbaaaBBBBab --> *           52:bAAbbabbaaBBabbAAAAAAbbaaaBBBBAbbaaB --> *         
+  53:bAAbbabbaaBBabbAAAAAAbbaaaBBBBABBaaB --> *           54:bAAbbabbaaBBabbAAAAAAbbaaaBBAAAAbbaaaaab --> *         
+  55:bAAbbabbaaBBabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *           56:bAAbbabbaaBBabbAAAAAAbbaaaBBAAAABBaaaaab --> *         
+  57:bAAbbabbaaBBabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *           58:bAAbbabbaaBBabbAAAAAAbbaaaBBAABBBBaabbab --> *         
+  59:bAAbbabbaaBBabbAAAAAAbbaaaBBaabbAb --> *           60:bAAbbabbaaBBabbAAAAAABBaBBaabbab --> *         
+  61:bAAbbabbaaBBabbAAAAAABBaaBBaaB --> *           62:bAAbbabbaaBBabbAAAAAABBaaaab --> *         
+  63:bAAbbabbaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *           64:bAAbbabbaaBBabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+  65:bAAbbabbaaBBabbAAAAAABBaaaBBBBab --> *           66:bAAbbabbaaBBabbAAAAAABBaaaBBBBAbbaaB --> *         
+  67:bAAbbabbaaBBabbAAAAAABBaaaBBBBABBaaB --> *           68:bAAbbabbaaBBabbAAAAAABBaaaBBAAAAbbaaaaab --> *         
+  69:bAAbbabbaaBBabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *           70:bAAbbabbaaBBabbAAAAAABBaaaBBAAAABBaaaaab --> *         
+  71:bAAbbabbaaBBabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *           72:bAAbbabbaaBBabbAAAAAABBaaaBBAABBBBaabbab --> *         
+  73:bAAbbabbaaBBabbAAAAAABBaaaBBaabbAb --> *           74:bAAbbabbaaBBabbAAAABBBBaaB --> *         
+  75:bAAbbabbaaBBabbAAAABBaBBBBab --> *           76:bAAbbabbaaBBabbAAAABBaBBBBAbbaaB --> *         
+  77:bAAbbabbaaBBabbAAAABBaBBBBABBaaB --> *           78:bAAbbabbaaBBabbAAAABBaBBAAAAbbaaaaab --> *         
+  79:bAAbbabbaaBBabbAAAABBaBBAAAAbbaaBBaabbab --> *           80:bAAbbabbaaBBabbAAAABBaBBAAAABBaaaaab --> *         
+  81:bAAbbabbaaBBabbAAAABBaBBAAAABBaaBBaabbab --> *           82:bAAbbabbaaBBabbAAAABBaBBAABBBBaabbab --> *         
+  83:bAAbbabbaaBBabbAAAABBaBBaabbAb --> *           84:bAAbbabbaaBBabbAABAAAAbbaaaabb --> *         
+  85:bAAbbabbaaBBabbAABAAAAbbaaBBaa --> *           86:bAAbbabbaaBBabbAABAAAABBaaaabb --> *         
+  87:bAAbbabbaaBBabbAABAAAABBaaBBaa --> *           88:bAAbbabbaaBBabbAABAABBBBaa --> *         
+  89:bAAbbabbaaBBabbAAB --> *           90:bAAbbabbaaBBAb --> *         
+  91:bAAbbabbaabbabbAAAAbbaBBBBab --> *           92:bAAbbabbaabbabbAAAAbbaBBBBAbbaaB --> *         
+  93:bAAbbabbaabbabbAAAAbbaBBBBABBaaB --> *           94:bAAbbabbaabbabbAAAAbbaBBAAAAbbaaaaab --> *         
+  95:bAAbbabbaabbabbAAAAbbaBBAAAAbbaaBBaabbab --> *           96:bAAbbabbaabbabbAAAAbbaBBAAAABBaaaaab --> *         
+  97:bAAbbabbaabbabbAAAAbbaBBAAAABBaaBBaabbab --> *           98:bAAbbabbaabbabbAAAAbbaBBAABBBBaabbab --> *         
+  99:bAAbbabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaaaab --> *          100:bAAbbabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 101:bAAbbabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaaaab --> *          102:bAAbbabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 103:bAAbbabbaabbabbAAAAbbaBBaaBBBBAAAABBBBaabbab --> *          104:bAAbbabbaabbabbAAAAbbaBBaaBBBBAABBab --> *         
+ 105:bAAbbabbaabbabbAAAAbbaBBaaBBBBAABBAbbaaB --> *          106:bAAbbabbaabbabbAAAAbbaBBaaBBBBAABBABBaaB --> *         
+ 107:bAAbbabbaabbabbAAAAbbaBBaaBBAb --> *          108:bAAbbabbaabbabbAAAAAAbbaBBaabbab --> *         
+ 109:bAAbbabbaabbabbAAAAAAbbaaBBaaB --> *          110:bAAbbabbaabbabbAAAAAAbbaaaab --> *         
+ 111:bAAbbabbaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *          112:bAAbbabbaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+ 113:bAAbbabbaabbabbAAAAAAbbaaaBBBBab --> *          114:bAAbbabbaabbabbAAAAAAbbaaaBBBBAbbaaB --> *         
+ 115:bAAbbabbaabbabbAAAAAAbbaaaBBBBABBaaB --> *          116:bAAbbabbaabbabbAAAAAAbbaaaBBAAAAbbaaaaab --> *         
+ 117:bAAbbabbaabbabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *          118:bAAbbabbaabbabbAAAAAAbbaaaBBAAAABBaaaaab --> *         
+ 119:bAAbbabbaabbabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *          120:bAAbbabbaabbabbAAAAAAbbaaaBBAABBBBaabbab --> *         
+ 121:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaaab --> *          122:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 123:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaaab --> *          124:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 125:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAAAABBBBaabbab --> *          126:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAABBab --> *         
+ 127:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAABBAbbaaB --> *          128:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBBBAABBABBaaB --> *         
+ 129:bAAbbabbaabbabbAAAAAAbbaaaBBaaBBAb --> *          130:bAAbbabbaabbabbAAAAAABBaBBaabbab --> *         
+ 131:bAAbbabbaabbabbAAAAAABBaaBBaaB --> *          132:bAAbbabbaabbabbAAAAAABBaaaab --> *         
+ 133:bAAbbabbaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *          134:bAAbbabbaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+ 135:bAAbbabbaabbabbAAAAAABBaaaBBBBab --> *          136:bAAbbabbaabbabbAAAAAABBaaaBBBBAbbaaB --> *         
+ 137:bAAbbabbaabbabbAAAAAABBaaaBBBBABBaaB --> *          138:bAAbbabbaabbabbAAAAAABBaaaBBAAAAbbaaaaab --> *         
+ 139:bAAbbabbaabbabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *          140:bAAbbabbaabbabbAAAAAABBaaaBBAAAABBaaaaab --> *         
+ 141:bAAbbabbaabbabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *          142:bAAbbabbaabbabbAAAAAABBaaaBBAABBBBaabbab --> *         
+ 143:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaaab --> *          144:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 145:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaaaab --> *          146:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 147:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAAAABBBBaabbab --> *          148:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAABBab --> *         
+ 149:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAABBAbbaaB --> *          150:bAAbbabbaabbabbAAAAAABBaaaBBaaBBBBAABBABBaaB --> *         
+ 151:bAAbbabbaabbabbAAAAAABBaaaBBaaBBAb --> *          152:bAAbbabbaabbabbAAAABBBBaaB --> *         
+ 153:bAAbbabbaabbabbAAAABBaBBBBab --> *          154:bAAbbabbaabbabbAAAABBaBBBBAbbaaB --> *         
+ 155:bAAbbabbaabbabbAAAABBaBBBBABBaaB --> *          156:bAAbbabbaabbabbAAAABBaBBAAAAbbaaaaab --> *         
+ 157:bAAbbabbaabbabbAAAABBaBBAAAAbbaaBBaabbab --> *          158:bAAbbabbaabbabbAAAABBaBBAAAABBaaaaab --> *         
+ 159:bAAbbabbaabbabbAAAABBaBBAAAABBaaBBaabbab --> *          160:bAAbbabbaabbabbAAAABBaBBAABBBBaabbab --> *         
+ 161:bAAbbabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaaaab --> *          162:bAAbbabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 163:bAAbbabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaaaab --> *          164:bAAbbabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 165:bAAbbabbaabbabbAAAABBaBBaaBBBBAAAABBBBaabbab --> *          166:bAAbbabbaabbabbAAAABBaBBaaBBBBAABBab --> *         
+ 167:bAAbbabbaabbabbAAAABBaBBaaBBBBAABBAbbaaB --> *          168:bAAbbabbaabbabbAAAABBaBBaaBBBBAABBABBaaB --> *         
+ 169:bAAbbabbaabbabbAAAABBaBBaaBBAb --> *          170:bAAbbabbaabbabbAABAAAAbbaaaabb --> *         
+ 171:bAAbbabbaabbabbAABAAAAbbaaBBaa --> *          172:bAAbbabbaabbabbAABAAAABBaaaabb --> *         
+ 173:bAAbbabbaabbabbAABAAAABBaaBBaa --> *          174:bAAbbabbaabbabbAABAABBBBaa --> *         
+ 175:bAAbbabbaabbabbAAB --> *          176:bAAbbabbaabbAb --> *         
+ 177:bAAbbaBBBBab --> *          178:bAAbbaBBBBAbbaaB --> *         
+ 179:bAAbbaBBBBABBaaB --> *          180:bAAbbaBBAAAAbbaaaaab --> *         
+ 181:bAAbbaBBAAAAbbaaBBaabbab --> *          182:bAAbbaBBAAAABBaaaaab --> *         
+ 183:bAAbbaBBAAAABBaaBBaabbab --> *          184:bAAbbaBBAABBBBaabbab --> *         
+ 185:bAAbbaBBaaBBBBAAAAAAbbaaaaab --> *          186:bAAbbaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 187:bAAbbaBBaaBBBBAAAAAABBaaaaab --> *          188:bAAbbaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 189:bAAbbaBBaaBBBBAAAABBBBaabbab --> *          190:bAAbbaBBaaBBBBAABBab --> *         
+ 191:bAAbbaBBaaBBBBAABBAbbaaB --> *          192:bAAbbaBBaaBBBBAABBABBaaB --> *         
+ 193:bAAbbaBBaaBBabbAAAAbbabbAAAAbbaaBBaabbab --> *          194:bAAbbaBBaaBBabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 195:bAAbbaBBaaBBabbAAAAbbabbaabbAb --> *          196:bAAbbaBBaaBBabbAAAAAAbbaBBaabbab --> *         
+ 197:bAAbbaBBaaBBabbAAAAAAbbaaBBaaB --> *          198:bAAbbaBBaaBBabbAAAAAAbbaaaab --> *         
+ 199:bAAbbaBBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *          200:bAAbbaBBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+ 201:bAAbbaBBaaBBabbAAAAAAbbaaabbaabbAb --> *          202:bAAbbaBBaaBBabbAAAAAABBaBBaabbab --> *         
+ 203:bAAbbaBBaaBBabbAAAAAABBaaBBaaB --> *          204:bAAbbaBBaaBBabbAAAAAABBaaaab --> *         
+ 205:bAAbbaBBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *          206:bAAbbaBBaaBBabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+ 207:bAAbbaBBaaBBabbAAAAAABBaaabbaabbAb --> *          208:bAAbbaBBaaBBabbAAAABBBBaaB --> *         
+ 209:bAAbbaBBaaBBabbAAAABBabbAAAAbbaaBBaabbab --> *          210:bAAbbaBBaaBBabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 211:bAAbbaBBaaBBabbAAAABBabbaabbAb --> *          212:bAAbbaBBaaBBabbAABAAAAbbaaaabb --> *         
+ 213:bAAbbaBBaaBBabbAABAAAAbbaaBBaa --> *          214:bAAbbaBBaaBBabbAABAAAABBaaaabb --> *         
+ 215:bAAbbaBBaaBBabbAABAAAABBaaBBaa --> *          216:bAAbbaBBaaBBabbAABAABBBBaa --> *         
+ 217:bAAbbaBBaaBBabbAAB --> *          218:bAAbbaBBaaBBAb --> *         
+ 219:bAAbbaBBaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *          220:bAAbbaBBaabbabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 221:bAAbbaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaaab --> *          222:bAAbbaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 223:bAAbbaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaaab --> *          224:bAAbbaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 225:bAAbbaBBaabbabbAAAAbbabbaaBBBBAAAABBBBaabbab --> *          226:bAAbbaBBaabbabbAAAAbbabbaaBBBBAABBab --> *         
+ 227:bAAbbaBBaabbabbAAAAbbabbaaBBBBAABBAbbaaB --> *          228:bAAbbaBBaabbabbAAAAbbabbaaBBBBAABBABBaaB --> *         
+ 229:bAAbbaBBaabbabbAAAAbbabbaaBBAb --> *          230:bAAbbaBBaabbabbAAAAAAbbaBBaabbab --> *         
+ 231:bAAbbaBBaabbabbAAAAAAbbaaBBaaB --> *          232:bAAbbaBBaabbabbAAAAAAbbaaaab --> *         
+ 233:bAAbbaBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *          234:bAAbbaBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+ 235:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaab --> *          236:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 237:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaab --> *          238:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 239:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabbab --> *          240:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAABBab --> *         
+ 241:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAABBAbbaaB --> *          242:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBBBAABBABBaaB --> *         
+ 243:bAAbbaBBaabbabbAAAAAAbbaaabbaaBBAb --> *          244:bAAbbaBBaabbabbAAAAAABBaBBaabbab --> *         
+ 245:bAAbbaBBaabbabbAAAAAABBaaBBaaB --> *          246:bAAbbaBBaabbabbAAAAAABBaaaab --> *         
+ 247:bAAbbaBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *          248:bAAbbaBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+ 249:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaab --> *          250:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 251:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaaab --> *          252:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 253:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabbab --> *          254:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAABBab --> *         
+ 255:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAABBAbbaaB --> *          256:bAAbbaBBaabbabbAAAAAABBaaabbaaBBBBAABBABBaaB --> *         
+ 257:bAAbbaBBaabbabbAAAAAABBaaabbaaBBAb --> *          258:bAAbbaBBaabbabbAAAABBBBaaB --> *         
+ 259:bAAbbaBBaabbabbAAAABBabbAAAAbbaaBBaabbab --> *          260:bAAbbaBBaabbabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 261:bAAbbaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaaab --> *          262:bAAbbaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 263:bAAbbaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaaaab --> *          264:bAAbbaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 265:bAAbbaBBaabbabbAAAABBabbaaBBBBAAAABBBBaabbab --> *          266:bAAbbaBBaabbabbAAAABBabbaaBBBBAABBab --> *         
+ 267:bAAbbaBBaabbabbAAAABBabbaaBBBBAABBAbbaaB --> *          268:bAAbbaBBaabbabbAAAABBabbaaBBBBAABBABBaaB --> *         
+ 269:bAAbbaBBaabbabbAAAABBabbaaBBAb --> *          270:bAAbbaBBaabbabbAABAAAAbbaaaabb --> *         
+ 271:bAAbbaBBaabbabbAABAAAAbbaaBBaa --> *          272:bAAbbaBBaabbabbAABAAAABBaaaabb --> *         
+ 273:bAAbbaBBaabbabbAABAAAABBaaBBaa --> *          274:bAAbbaBBaabbabbAABAABBBBaa --> *         
+ 275:bAAbbaBBaabbabbAAB --> *          276:bAAbbaBBaabbAb --> *         
+ 277:bAAAAbbaBBaabbab --> *          278:bAAAAbbaaabbAAAAbbaaBBaabbab --> *         
+ 279:bAAAAbbaaabbAAAABBaaBBaabbab --> *          280:bAAAAbbaaabbaaBBBBAAAAAAbbaaaaab --> *         
+ 281:bAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbab --> *          282:bAAAAbbaaabbaaBBBBAAAAAABBaaaaab --> *         
+ 283:bAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbab --> *          284:bAAAAbbaaabbaaBBBBAAAABBBBaabbab --> *         
+ 285:bAAAAbbaaabbaaBBBBAABBab --> *          286:bAAAAbbaaabbaaBBBBAABBAbbaaB --> *         
+ 287:bAAAAbbaaabbaaBBBBAABBABBaaB --> *          288:bAAAAbbaaabbaaBBBBAABBBBBBab --> *         
+ 289:bAAAAbbaaabbaaBBBBAABBBBBBAbbaaB --> *          290:bAAAAbbaaabbaaBBBBAABBBBBBABBaaB --> *         
+ 291:bAAAAbbaaabbaaBBBBAABBBBAAAAbbaaaaab --> *          292:bAAAAbbaaabbaaBBBBAABBBBAAAAbbaaBBaabbab --> *         
+ 293:bAAAAbbaaabbaaBBBBAABBBBAAAABBaaaaab --> *          294:bAAAAbbaaabbaaBBBBAABBBBAAAABBaaBBaabbab --> *         
+ 295:bAAAAbbaaabbaaBBBBAABBBBAABBBBaabbab --> *          296:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *         
+ 297:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAbbabbAAAABBaaBBaabbab --> *          298:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAAAbbaBBaabbab --> *         
+ 299:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAAAbbaaBBaaB --> *          300:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAAAbbaaaab --> *         
+ 301:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAAABBaBBaabbab --> *          302:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAAABBaaBBaaB --> *         
+ 303:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAAAABBaaaab --> *          304:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAABBBBaaB --> *         
+ 305:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAABBabbAAAAbbaaBBaabbab --> *          306:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 307:bAAAAbbaaabbaaBBBBAABBBBaabbabbAABAAAAbbaaaabb --> *          308:bAAAAbbaaabbaaBBBBAABBBBaabbabbAABAAAAbbaaBBaa --> *         
+ 309:bAAAAbbaaabbaaBBBBAABBBBaabbabbAABAAAABBaaaabb --> *          310:bAAAAbbaaabbaaBBBBAABBBBaabbabbAABAAAABBaaBBaa --> *         
+ 311:bAAAAbbaaabbaaBBBBAABBBBaabbabbAABAABBBBaa --> *          312:bAAAAbbaaabbaaBBBBAABBBBaabbabbAAB --> *         
+ 313:bAAAAbbaaabbaaBBBBAABBBBaabbAb --> *          314:bAAAAbbaaabbaaBBabbAAAAbbabbAAAAbbaaBBaabbab --> *         
+ 315:bAAAAbbaaabbaaBBabbAAAAbbabbAAAABBaaBBaabbab --> *          316:bAAAAbbaaabbaaBBabbAAAAbbaBBBBab --> *         
+ 317:bAAAAbbaaabbaaBBabbAAAAbbaBBBBAbbaaB --> *          318:bAAAAbbaaabbaaBBabbAAAAbbaBBBBABBaaB --> *         
+ 319:bAAAAbbaaabbaaBBabbAAAAbbaBBAAAAbbaaaaab --> *          320:bAAAAbbaaabbaaBBabbAAAAbbaBBAAAAbbaaBBaabbab --> *         
+ 321:bAAAAbbaaabbaaBBabbAAAAbbaBBAAAABBaaaaab --> *          322:bAAAAbbaaabbaaBBabbAAAAbbaBBAAAABBaaBBaabbab --> *         
+ 323:bAAAAbbaaabbaaBBabbAAAAbbaBBAABBBBaabbab --> *          324:bAAAAbbaaabbaaBBabbAAAAbbaBBaabbAb --> *         
+ 325:bAAAAbbaaabbaaBBabbAAAAAAbbaBBaabbab --> *          326:bAAAAbbaaabbaaBBabbAAAAAAbbaaBBaaB --> *         
+ 327:bAAAAbbaaabbaaBBabbAAAAAAbbaaaab --> *          328:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBBBab --> *         
+ 329:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBBBAbbaaB --> *          330:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBBBABBaaB --> *         
+ 331:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBAAAAbbaaaaab --> *          332:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 333:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBAAAABBaaaaab --> *          334:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 335:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBAABBBBaabbab --> *          336:bAAAAbbaaabbaaBBabbAAAAAAbbaaaBBaabbAb --> *         
+ 337:bAAAAbbaaabbaaBBabbAAAAAABBaBBaabbab --> *          338:bAAAAbbaaabbaaBBabbAAAAAABBaaBBaaB --> *         
+ 339:bAAAAbbaaabbaaBBabbAAAAAABBaaaab --> *          340:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBBBab --> *         
+ 341:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBBBAbbaaB --> *          342:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBBBABBaaB --> *         
+ 343:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBAAAAbbaaaaab --> *          344:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *         
+ 345:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBAAAABBaaaaab --> *          346:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *         
+ 347:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBAABBBBaabbab --> *          348:bAAAAbbaaabbaaBBabbAAAAAABBaaaBBaabbAb --> *         
+ 349:bAAAAbbaaabbaaBBabbAAAABBBBaaB --> *          350:bAAAAbbaaabbaaBBabbAAAABBabbAAAAbbaaBBaabbab --> *         
+ 351:bAAAAbbaaabbaaBBabbAAAABBabbAAAABBaaBBaabbab --> *          352:bAAAAbbaaabbaaBBabbAAAABBaBBBBab --> *         
+ 353:bAAAAbbaaabbaaBBabbAAAABBaBBBBAbbaaB --> *          354:bAAAAbbaaabbaaBBabbAAAABBaBBBBABBaaB --> *         
+ 355:bAAAAbbaaabbaaBBabbAAAABBaBBAAAAbbaaaaab --> *          356:bAAAAbbaaabbaaBBabbAAAABBaBBAAAAbbaaBBaabbab --> *         
+ 357:bAAAAbbaaabbaaBBabbAAAABBaBBAAAABBaaaaab --> *          358:bAAAAbbaaabbaaBBabbAAAABBaBBAAAABBaaBBaabbab --> *         
+ 359:bAAAAbbaaabbaaBBabbAAAABBaBBAABBBBaabbab --> *          360:bAAAAbbaaabbaaBBabbAAAABBaBBaabbAb --> *         
+ 361:bAAAAbbaaabbaaBBabbAABAAAAbbaaaabb --> *          362:bAAAAbbaaabbaaBBabbAABAAAAbbaaBBaa --> *         
+ 363:bAAAAbbaaabbaaBBabbAABAAAABBaaaabb --> *          364:bAAAAbbaaabbaaBBabbAABAAAABBaaBBaa --> *         
+ 365:bAAAAbbaaabbaaBBabbAABAABBBBaa --> *          366:bAAAAbbaaabbaaBBabbAAB --> *         
+ 367:bAAAAbbaaabbaaBBAb --> *          368:bAAAAbbaaabbaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *         
+ 369:bAAAAbbaaabbaabbabbAAAAbbabbAAAABBaaBBaabbab --> *          370:bAAAAbbaaabbaabbabbAAAAbbaBBBBab --> *         
+ 371:bAAAAbbaaabbaabbabbAAAAbbaBBBBAbbaaB --> *          372:bAAAAbbaaabbaabbabbAAAAbbaBBBBABBaaB --> *         
+ 373:bAAAAbbaaabbaabbabbAAAAbbaBBAAAAbbaaaaab --> *          374:bAAAAbbaaabbaabbabbAAAAbbaBBAAAAbbaaBBaabbab --> *         
+ 375:bAAAAbbaaabbaabbabbAAAAbbaBBAAAABBaaaaab --> *          376:bAAAAbbaaabbaabbabbAAAAbbaBBAAAABBaaBBaabbab --> *         
+ 377:bAAAAbbaaabbaabbabbAAAAbbaBBAABBBBaabbab --> *          378:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 379:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabbab --> *          380:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaaaab --> *         
+ 381:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaBBaabbab --> *          382:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAAAABBBBaabbab --> *         
+ 383:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAABBab --> *          384:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAABBAbbaaB --> *         
+ 385:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBBBAABBABBaaB --> *          386:bAAAAbbaaabbaabbabbAAAAbbaBBaaBBAb --> *         
+ 387:bAAAAbbaaabbaabbabbAAAAAAbbaBBaabbab --> *          388:bAAAAbbaaabbaabbabbAAAAAAbbaaBBaaB --> *         
+ 389:bAAAAbbaaabbaabbabbAAAAAAbbaaaab --> *          390:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBBBab --> *         
+ 391:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBBBAbbaaB --> *          392:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBBBABBaaB --> *         
+ 393:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBAAAAbbaaaaab --> *          394:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 395:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBAAAABBaaaaab --> *          396:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 397:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBAABBBBaabbab --> *          398:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 399:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *          400:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaaab --> *         
+ 401:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbab --> *          402:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAABBBBaabbab --> *         
+ 403:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAABBab --> *          404:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAABBAbbaaB --> *         
+ 405:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBBBAABBABBaaB --> *          406:bAAAAbbaaabbaabbabbAAAAAAbbaaaBBaaBBAb --> *         
+ 407:bAAAAbbaaabbaabbabbAAAAAABBaBBaabbab --> *          408:bAAAAbbaaabbaabbabbAAAAAABBaaBBaaB --> *         
+ 409:bAAAAbbaaabbaabbabbAAAAAABBaaaab --> *          410:bAAAAbbaaabbaabbabbAAAAAABBaaaBBBBab --> *         
+ 411:bAAAAbbaaabbaabbabbAAAAAABBaaaBBBBAbbaaB --> *          412:bAAAAbbaaabbaabbabbAAAAAABBaaaBBBBABBaaB --> *         
+ 413:bAAAAbbaaabbaabbabbAAAAAABBaaaBBAAAAbbaaaaab --> *          414:bAAAAbbaaabbaabbabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *         
+ 415:bAAAAbbaaabbaabbabbAAAAAABBaaaBBAAAABBaaaaab --> *          416:bAAAAbbaaabbaabbabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *         
+ 417:bAAAAbbaaabbaabbabbAAAAAABBaaaBBAABBBBaabbab --> *          418:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 419:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *          420:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaaaab --> *         
+ 421:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbab --> *          422:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAABBBBaabbab --> *         
+ 423:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAABBab --> *          424:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAABBAbbaaB --> *         
+ 425:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBBBAABBABBaaB --> *          426:bAAAAbbaaabbaabbabbAAAAAABBaaaBBaaBBAb --> *         
+ 427:bAAAAbbaaabbaabbabbAAAABBBBaaB --> *          428:bAAAAbbaaabbaabbabbAAAABBabbAAAAbbaaBBaabbab --> *         
+ 429:bAAAAbbaaabbaabbabbAAAABBabbAAAABBaaBBaabbab --> *          430:bAAAAbbaaabbaabbabbAAAABBaBBBBab --> *         
+ 431:bAAAAbbaaabbaabbabbAAAABBaBBBBAbbaaB --> *          432:bAAAAbbaaabbaabbabbAAAABBaBBBBABBaaB --> *         
+ 433:bAAAAbbaaabbaabbabbAAAABBaBBAAAAbbaaaaab --> *          434:bAAAAbbaaabbaabbabbAAAABBaBBAAAAbbaaBBaabbab --> *         
+ 435:bAAAAbbaaabbaabbabbAAAABBaBBAAAABBaaaaab --> *          436:bAAAAbbaaabbaabbabbAAAABBaBBAAAABBaaBBaabbab --> *         
+ 437:bAAAAbbaaabbaabbabbAAAABBaBBAABBBBaabbab --> *          438:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 439:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaBBaabbab --> *          440:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaaaab --> *         
+ 441:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaBBaabbab --> *          442:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAAAABBBBaabbab --> *         
+ 443:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAABBab --> *          444:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAABBAbbaaB --> *         
+ 445:bAAAAbbaaabbaabbabbAAAABBaBBaaBBBBAABBABBaaB --> *          446:bAAAAbbaaabbaabbabbAAAABBaBBaaBBAb --> *         
+ 447:bAAAAbbaaabbaabbabbAABAAAAbbaaaabb --> *          448:bAAAAbbaaabbaabbabbAABAAAAbbaaBBaa --> *         
+ 449:bAAAAbbaaabbaabbabbAABAAAABBaaaabb --> *          450:bAAAAbbaaabbaabbabbAABAAAABBaaBBaa --> *         
+ 451:bAAAAbbaaabbaabbabbAABAABBBBaa --> *          452:bAAAAbbaaabbaabbabbAAB --> *         
+ 453:bAAAAbbaaabbaabbAb --> *          454:bAAAAbbaaaBBBBab --> *         
+ 455:bAAAAbbaaaBBBBAbbaaB --> *          456:bAAAAbbaaaBBBBABBaaB --> *         
+ 457:bAAAAbbaaaBBAAAAbbaaaaab --> *          458:bAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 459:bAAAAbbaaaBBAAAABBaaaaab --> *          460:bAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 461:bAAAAbbaaaBBAABBBBaabbab --> *          462:bAAAAbbaaaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 463:bAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *          464:bAAAAbbaaaBBaaBBBBAAAAAABBaaaaab --> *         
+ 465:bAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbab --> *          466:bAAAAbbaaaBBaaBBBBAAAABBBBaabbab --> *         
+ 467:bAAAAbbaaaBBaaBBBBAABBab --> *          468:bAAAAbbaaaBBaaBBBBAABBAbbaaB --> *         
+ 469:bAAAAbbaaaBBaaBBBBAABBABBaaB --> *          470:bAAAAbbaaaBBaaBBabbAAAAbbabbAAAAbbaaBBaabbab --> *         
+ 471:bAAAAbbaaaBBaaBBabbAAAAbbabbAAAABBaaBBaabbab --> *          472:bAAAAbbaaaBBaaBBabbAAAAbbabbaabbAb --> *         
+ 473:bAAAAbbaaaBBaaBBabbAAAAAAbbaBBaabbab --> *          474:bAAAAbbaaaBBaaBBabbAAAAAAbbaaBBaaB --> *         
+ 475:bAAAAbbaaaBBaaBBabbAAAAAAbbaaaab --> *          476:bAAAAbbaaaBBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         
+ 477:bAAAAbbaaaBBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *          478:bAAAAbbaaaBBaaBBabbAAAAAAbbaaabbaabbAb --> *         
+ 479:bAAAAbbaaaBBaaBBabbAAAAAABBaBBaabbab --> *          480:bAAAAbbaaaBBaaBBabbAAAAAABBaaBBaaB --> *         
+ 481:bAAAAbbaaaBBaaBBabbAAAAAABBaaaab --> *          482:bAAAAbbaaaBBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         
+ 483:bAAAAbbaaaBBaaBBabbAAAAAABBaaabbAAAABBaaBBaabbab --> *          484:bAAAAbbaaaBBaaBBabbAAAAAABBaaabbaabbAb --> *         
+ 485:bAAAAbbaaaBBaaBBabbAAAABBBBaaB --> *          486:bAAAAbbaaaBBaaBBabbAAAABBabbAAAAbbaaBBaabbab --> *         
+ 487:bAAAAbbaaaBBaaBBabbAAAABBabbAAAABBaaBBaabbab --> *          488:bAAAAbbaaaBBaaBBabbAAAABBabbaabbAb --> *         
+ 489:bAAAAbbaaaBBaaBBabbAABAAAAbbaaaabb --> *          490:bAAAAbbaaaBBaaBBabbAABAAAAbbaaBBaa --> *         
+ 491:bAAAAbbaaaBBaaBBabbAABAAAABBaaaabb --> *          492:bAAAAbbaaaBBaaBBabbAABAAAABBaaBBaa --> *         
+ 493:bAAAAbbaaaBBaaBBabbAABAABBBBaa --> *          494:bAAAAbbaaaBBaaBBabbAAB --> *         
+ 495:bAAAAbbaaaBBaaBBAb --> *          496:bAAAAbbaaaBBaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *         
+ 497:bAAAAbbaaaBBaabbabbAAAAbbabbAAAABBaaBBaabbab --> *          498:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaaab --> *         
+ 499:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbab --> *          500:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaaab --> *         
+ 501:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabbab --> *          502:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAAAABBBBaabbab --> *         
+ 503:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAABBab --> *          504:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAABBAbbaaB --> *         
+ 505:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBBBAABBABBaaB --> *          506:bAAAAbbaaaBBaabbabbAAAAbbabbaaBBAb --> *         
+ 507:bAAAAbbaaaBBaabbabbAAAAAAbbaBBaabbab --> *          508:bAAAAbbaaaBBaabbabbAAAAAAbbaaBBaaB --> *         
+ 509:bAAAAbbaaaBBaabbabbAAAAAAbbaaaab --> *          510:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         
+ 511:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *          512:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaab --> *         
+ 513:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbab --> *          514:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaab --> *         
+ 515:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbab --> *          516:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabbab --> *         
+ 517:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAABBab --> *          518:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAABBAbbaaB --> *         
+ 519:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBBBAABBABBaaB --> *          520:bAAAAbbaaaBBaabbabbAAAAAAbbaaabbaaBBAb --> *         
+ 521:bAAAAbbaaaBBaabbabbAAAAAABBaBBaabbab --> *          522:bAAAAbbaaaBBaabbabbAAAAAABBaaBBaaB --> *         
+ 523:bAAAAbbaaaBBaabbabbAAAAAABBaaaab --> *          524:bAAAAbbaaaBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         
+ 525:bAAAAbbaaaBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *          526:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaab --> *         
+ 527:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbab --> *          528:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaaab --> *         
+ 529:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbab --> *          530:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabbab --> *         
+ 531:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAABBab --> *          532:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAABBAbbaaB --> *         
+ 533:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBBBAABBABBaaB --> *          534:bAAAAbbaaaBBaabbabbAAAAAABBaaabbaaBBAb --> *         
+ 535:bAAAAbbaaaBBaabbabbAAAABBBBaaB --> *          536:bAAAAbbaaaBBaabbabbAAAABBabbAAAAbbaaBBaabbab --> *         
+ 537:bAAAAbbaaaBBaabbabbAAAABBabbAAAABBaaBBaabbab --> *          538:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaaab --> *         
+ 539:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabbab --> *          540:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaaaab --> *         
+ 541:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabbab --> *          542:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAAAABBBBaabbab --> *         
+ 543:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAABBab --> *          544:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAABBAbbaaB --> *         
+ 545:bAAAAbbaaaBBaabbabbAAAABBabbaaBBBBAABBABBaaB --> *          546:bAAAAbbaaaBBaabbabbAAAABBabbaaBBAb --> *         
+ 547:bAAAAbbaaaBBaabbabbAABAAAAbbaaaabb --> *          548:bAAAAbbaaaBBaabbabbAABAAAAbbaaBBaa --> *         
+ 549:bAAAAbbaaaBBaabbabbAABAAAABBaaaabb --> *          550:bAAAAbbaaaBBaabbabbAABAAAABBaaBBaa --> *         
+ 551:bAAAAbbaaaBBaabbabbAABAABBBBaa --> *          552:bAAAAbbaaaBBaabbabbAAB --> *         
+ 553:bAAAAbbaaaBBaabbAb --> *          554:bAAAABBaBBaabbab --> *         
+ 555:bAAAABBaaabbAAAAbbaaBBaabbab --> *          556:bAAAABBaaabbAAAABBaaBBaabbab --> *         
+ 557:bAAAABBaaabbaaBBBBAAAAAAbbaaaaab --> *          558:bAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 559:bAAAABBaaabbaaBBBBAAAAAABBaaaaab --> *          560:bAAAABBaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 561:bAAAABBaaabbaaBBBBAAAABBBBaabbab --> *          562:bAAAABBaaabbaaBBBBAABBab --> *         
+ 563:bAAAABBaaabbaaBBBBAABBAbbaaB --> *          564:bAAAABBaaabbaaBBBBAABBABBaaB --> *         
+ 565:bAAAABBaaabbaaBBBBAABBBBBBab --> *          566:bAAAABBaaabbaaBBBBAABBBBBBAbbaaB --> *         
+ 567:bAAAABBaaabbaaBBBBAABBBBBBABBaaB --> *          568:bAAAABBaaabbaaBBBBAABBBBAAAAbbaaaaab --> *         
+ 569:bAAAABBaaabbaaBBBBAABBBBAAAAbbaaBBaabbab --> *          570:bAAAABBaaabbaaBBBBAABBBBAAAABBaaaaab --> *         
+ 571:bAAAABBaaabbaaBBBBAABBBBAAAABBaaBBaabbab --> *          572:bAAAABBaaabbaaBBBBAABBBBAABBBBaabbab --> *         
+ 573:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *          574:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 575:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAAAbbaBBaabbab --> *          576:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAAAbbaaBBaaB --> *         
+ 577:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAAAbbaaaab --> *          578:baaBBBBAABBBBaabbabbAAAAAAbbaaab --> *         
+ 579:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAAABBaBBaabbab --> *          580:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAAABBaaBBaaB --> *         
+ 581:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAAAABBaaaab --> *          582:baaBBBBAABBBBaabbabbAAAAAABBaaab --> *         
+ 583:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAABBBBaaB --> *          584:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAABBabbAAAAbbaaBBaabbab --> *         
+ 585:bAAAABBaaabbaaBBBBAABBBBaabbabbAAAABBabbAAAABBaaBBaabbab --> *          586:bAAAABBaaabbaaBBBBAABBBBaabbabbAABAAAAbbaaaabb --> *         
+ 587:bAAAABBaaabbaaBBBBAABBBBaabbabbAABAAAAbbaaBBaa --> *          588:bAAAABBaaabbaaBBBBAABBBBaabbabbAABAAAABBaaaabb --> *         
+ 589:bAAAABBaaabbaaBBBBAABBBBaabbabbAABAAAABBaaBBaa --> *          590:bAAAABBaaabbaaBBBBAABBBBaabbabbAABAABBBBaa --> *         
+ 591:bAAAABBaaabbaaBBBBAABBBBaabbabbAAB --> *          592:bAAAABBaaabbaaBBBBAABBBBaabbAb --> *         
+ 593:bAAAABBaaabbaaBBabbAAAAbbabbAAAAbbaaBBaabbab --> *          594:bAAAABBaaabbaaBBabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 595:bAAAABBaaabbaaBBabbAAAAbbaBBBBab --> *          596:bAAAABBaaabbaaBBabbAAAAbbaBBBBAbbaaB --> *         
+ 597:bAAAABBaaabbaaBBabbAAAAbbaBBBBABBaaB --> *          598:bAAAABBaaabbaaBBabbAAAAbbaBBAAAAbbaaaaab --> *         
+ 599:bAAAABBaaabbaaBBabbAAAAbbaBBAAAAbbaaBBaabbab --> *          600:bAAAABBaaabbaaBBabbAAAAbbaBBAAAABBaaaaab --> *         
+ 601:bAAAABBaaabbaaBBabbAAAAbbaBBAAAABBaaBBaabbab --> *          602:bAAAABBaaabbaaBBabbAAAAbbaBBAABBBBaabbab --> *         
+ 603:bAAAABBaaabbaaBBabbAAAAbbaBBaabbAb --> *          604:bAAAABBaaabbaaBBabbAAAAAAbbaBBaabbab --> *         
+ 605:bAAAABBaaabbaaBBabbAAAAAAbbaaBBaaB --> *          606:bAAAABBaaabbaaBBabbAAAAAAbbaaaab --> *         
+ 607:baaBBabbAAAAAAbbaaab --> *          608:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBBBab --> *         
+ 609:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBBBAbbaaB --> *          610:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBBBABBaaB --> *         
+ 611:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBAAAAbbaaaaab --> *          612:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 613:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBAAAABBaaaaab --> *          614:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 615:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBAABBBBaabbab --> *          616:bAAAABBaaabbaaBBabbAAAAAAbbaaaBBaabbAb --> *         
+ 617:bAAAABBaaabbaaBBabbAAAAAABBaBBaabbab --> *          618:bAAAABBaaabbaaBBabbAAAAAABBaaBBaaB --> *         
+ 619:bAAAABBaaabbaaBBabbAAAAAABBaaaab --> *          620:baaBBabbAAAAAABBaaab --> *         
+ 621:bAAAABBaaabbaaBBabbAAAAAABBaaaBBBBab --> *          622:bAAAABBaaabbaaBBabbAAAAAABBaaaBBBBAbbaaB --> *         
+ 623:bAAAABBaaabbaaBBabbAAAAAABBaaaBBBBABBaaB --> *          624:bAAAABBaaabbaaBBabbAAAAAABBaaaBBAAAAbbaaaaab --> *         
+ 625:bAAAABBaaabbaaBBabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *          626:bAAAABBaaabbaaBBabbAAAAAABBaaaBBAAAABBaaaaab --> *         
+ 627:bAAAABBaaabbaaBBabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *          628:bAAAABBaaabbaaBBabbAAAAAABBaaaBBAABBBBaabbab --> *         
+ 629:bAAAABBaaabbaaBBabbAAAAAABBaaaBBaabbAb --> *          630:bAAAABBaaabbaaBBabbAAAABBBBaaB --> *         
+ 631:bAAAABBaaabbaaBBabbAAAABBabbAAAAbbaaBBaabbab --> *          632:bAAAABBaaabbaaBBabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 633:bAAAABBaaabbaaBBabbAAAABBaBBBBab --> *          634:bAAAABBaaabbaaBBabbAAAABBaBBBBAbbaaB --> *         
+ 635:bAAAABBaaabbaaBBabbAAAABBaBBBBABBaaB --> *          636:bAAAABBaaabbaaBBabbAAAABBaBBAAAAbbaaaaab --> *         
+ 637:bAAAABBaaabbaaBBabbAAAABBaBBAAAAbbaaBBaabbab --> *          638:bAAAABBaaabbaaBBabbAAAABBaBBAAAABBaaaaab --> *         
+ 639:bAAAABBaaabbaaBBabbAAAABBaBBAAAABBaaBBaabbab --> *          640:bAAAABBaaabbaaBBabbAAAABBaBBAABBBBaabbab --> *         
+ 641:bAAAABBaaabbaaBBabbAAAABBaBBaabbAb --> *          642:bAAAABBaaabbaaBBabbAABAAAAbbaaaabb --> *         
+ 643:bAAAABBaaabbaaBBabbAABAAAAbbaaBBaa --> *          644:bAAAABBaaabbaaBBabbAABAAAABBaaaabb --> *         
+ 645:bAAAABBaaabbaaBBabbAABAAAABBaaBBaa --> *          646:bAAAABBaaabbaaBBabbAABAABBBBaa --> *         
+ 647:bAAAABBaaabbaaBBabbAAB --> *          648:bAAAABBaaabbaaBBAb --> *         
+ 649:bAAAABBaaabbaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *          650:bAAAABBaaabbaabbabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 651:bAAAABBaaabbaabbabbAAAAbbaBBBBab --> *          652:bAAAABBaaabbaabbabbAAAAbbaBBBBAbbaaB --> *         
+ 653:bAAAABBaaabbaabbabbAAAAbbaBBBBABBaaB --> *          654:bAAAABBaaabbaabbabbAAAAbbaBBAAAAbbaaaaab --> *         
+ 655:bAAAABBaaabbaabbabbAAAAbbaBBAAAAbbaaBBaabbab --> *          656:bAAAABBaaabbaabbabbAAAAbbaBBAAAABBaaaaab --> *         
+ 657:bAAAABBaaabbaabbabbAAAAbbaBBAAAABBaaBBaabbab --> *          658:bAAAABBaaabbaabbabbAAAAbbaBBAABBBBaabbab --> *         
+ 659:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaaaab --> *          660:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 661:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaaaab --> *          662:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 663:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAAAABBBBaabbab --> *          664:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAABBab --> *         
+ 665:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAABBAbbaaB --> *          666:bAAAABBaaabbaabbabbAAAAbbaBBaaBBBBAABBABBaaB --> *         
+ 667:bAAAABBaaabbaabbabbAAAAbbaBBaaBBAb --> *          668:bAAAABBaaabbaabbabbAAAAAAbbaBBaabbab --> *         
+ 669:bAAAABBaaabbaabbabbAAAAAAbbaaBBaaB --> *          670:bAAAABBaaabbaabbabbAAAAAAbbaaaab --> *         
+ 671:baabbabbAAAAAAbbaaab --> *          672:bAAAABBaaabbaabbabbAAAAAAbbaaaBBBBab --> *         
+ 673:bAAAABBaaabbaabbabbAAAAAAbbaaaBBBBAbbaaB --> *          674:bAAAABBaaabbaabbabbAAAAAAbbaaaBBBBABBaaB --> *         
+ 675:bAAAABBaaabbaabbabbAAAAAAbbaaaBBAAAAbbaaaaab --> *          676:bAAAABBaaabbaabbabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 677:bAAAABBaaabbaabbabbAAAAAAbbaaaBBAAAABBaaaaab --> *          678:bAAAABBaaabbaabbabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 679:bAAAABBaaabbaabbabbAAAAAAbbaaaBBAABBBBaabbab --> *          680:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 681:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *          682:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaaab --> *         
+ 683:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbab --> *          684:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAAAABBBBaabbab --> *         
+ 685:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAABBab --> *          686:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAABBAbbaaB --> *         
+ 687:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBBBAABBABBaaB --> *          688:bAAAABBaaabbaabbabbAAAAAAbbaaaBBaaBBAb --> *         
+ 689:bAAAABBaaabbaabbabbAAAAAABBaBBaabbab --> *          690:bAAAABBaaabbaabbabbAAAAAABBaaBBaaB --> *         
+ 691:bAAAABBaaabbaabbabbAAAAAABBaaaab --> *          692:baabbabbAAAAAABBaaab --> *         
+ 693:bAAAABBaaabbaabbabbAAAAAABBaaaBBBBab --> *          694:bAAAABBaaabbaabbabbAAAAAABBaaaBBBBAbbaaB --> *         
+ 695:bAAAABBaaabbaabbabbAAAAAABBaaaBBBBABBaaB --> *          696:bAAAABBaaabbaabbabbAAAAAABBaaaBBAAAAbbaaaaab --> *         
+ 697:bAAAABBaaabbaabbabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *          698:bAAAABBaaabbaabbabbAAAAAABBaaaBBAAAABBaaaaab --> *         
+ 699:bAAAABBaaabbaabbabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *          700:bAAAABBaaabbaabbabbAAAAAABBaaaBBAABBBBaabbab --> *         
+ 701:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaaab --> *          702:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 703:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaaaab --> *          704:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 705:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAAAABBBBaabbab --> *          706:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAABBab --> *         
+ 707:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAABBAbbaaB --> *          708:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBBBAABBABBaaB --> *         
+ 709:bAAAABBaaabbaabbabbAAAAAABBaaaBBaaBBAb --> *          710:bAAAABBaaabbaabbabbAAAABBBBaaB --> *         
+ 711:bAAAABBaaabbaabbabbAAAABBabbAAAAbbaaBBaabbab --> *          712:bAAAABBaaabbaabbabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 713:bAAAABBaaabbaabbabbAAAABBaBBBBab --> *          714:bAAAABBaaabbaabbabbAAAABBaBBBBAbbaaB --> *         
+ 715:bAAAABBaaabbaabbabbAAAABBaBBBBABBaaB --> *          716:bAAAABBaaabbaabbabbAAAABBaBBAAAAbbaaaaab --> *         
+ 717:bAAAABBaaabbaabbabbAAAABBaBBAAAAbbaaBBaabbab --> *          718:bAAAABBaaabbaabbabbAAAABBaBBAAAABBaaaaab --> *         
+ 719:bAAAABBaaabbaabbabbAAAABBaBBAAAABBaaBBaabbab --> *          720:bAAAABBaaabbaabbabbAAAABBaBBAABBBBaabbab --> *         
+ 721:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaaaab --> *          722:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 723:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaaaab --> *          724:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 725:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAAAABBBBaabbab --> *          726:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAABBab --> *         
+ 727:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAABBAbbaaB --> *          728:bAAAABBaaabbaabbabbAAAABBaBBaaBBBBAABBABBaaB --> *         
+ 729:bAAAABBaaabbaabbabbAAAABBaBBaaBBAb --> *          730:bAAAABBaaabbaabbabbAABAAAAbbaaaabb --> *         
+ 731:bAAAABBaaabbaabbabbAABAAAAbbaaBBaa --> *          732:bAAAABBaaabbaabbabbAABAAAABBaaaabb --> *         
+ 733:bAAAABBaaabbaabbabbAABAAAABBaaBBaa --> *          734:bAAAABBaaabbaabbabbAABAABBBBaa --> *         
+ 735:bAAAABBaaabbaabbabbAAB --> *          736:bAAAABBaaabbaabbAb --> *         
+ 737:bAAAABBaaaBBBBab --> *          738:bAAAABBaaaBBBBAbbaaB --> *         
+ 739:bAAAABBaaaBBBBABBaaB --> *          740:bAAAABBaaaBBAAAAbbaaaaab --> *         
+ 741:bAAAABBaaaBBAAAAbbaaBBaabbab --> *          742:bAAAABBaaaBBAAAABBaaaaab --> *         
+ 743:bAAAABBaaaBBAAAABBaaBBaabbab --> *          744:bAAAABBaaaBBAABBBBaabbab --> *         
+ 745:bAAAABBaaaBBaaBBBBAAAAAAbbaaaaab --> *          746:bAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 747:bAAAABBaaaBBaaBBBBAAAAAABBaaaaab --> *          748:bAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+ 749:bAAAABBaaaBBaaBBBBAAAABBBBaabbab --> *          750:bAAAABBaaaBBaaBBBBAABBab --> *         
+ 751:bAAAABBaaaBBaaBBBBAABBAbbaaB --> *          752:bAAAABBaaaBBaaBBBBAABBABBaaB --> *         
+ 753:bAAAABBaaaBBaaBBabbAAAAbbabbAAAAbbaaBBaabbab --> *          754:bAAAABBaaaBBaaBBabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 755:bAAAABBaaaBBaaBBabbAAAAbbabbaabbAb --> *          756:bAAAABBaaaBBaaBBabbAAAAAAbbaBBaabbab --> *         
+ 757:bAAAABBaaaBBaaBBabbAAAAAAbbaaBBaaB --> *          758:bAAAABBaaaBBaaBBabbAAAAAAbbaaaab --> *         
+ 759:bAAAABBaaaBBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *          760:bAAAABBaaaBBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+ 761:bAAAABBaaaBBaaBBabbAAAAAAbbaaabbaabbAb --> *          762:bAAAABBaaaBBaaBBabbAAAAAABBaBBaabbab --> *         
+ 763:bAAAABBaaaBBaaBBabbAAAAAABBaaBBaaB --> *          764:bAAAABBaaaBBaaBBabbAAAAAABBaaaab --> *         
+ 765:bAAAABBaaaBBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *          766:bAAAABBaaaBBaaBBabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+ 767:bAAAABBaaaBBaaBBabbAAAAAABBaaabbaabbAb --> *          768:bAAAABBaaaBBaaBBabbAAAABBBBaaB --> *         
+ 769:bAAAABBaaaBBaaBBabbAAAABBabbAAAAbbaaBBaabbab --> *          770:bAAAABBaaaBBaaBBabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 771:bAAAABBaaaBBaaBBabbAAAABBabbaabbAb --> *          772:bAAAABBaaaBBaaBBabbAABAAAAbbaaaabb --> *         
+ 773:bAAAABBaaaBBaaBBabbAABAAAAbbaaBBaa --> *          774:bAAAABBaaaBBaaBBabbAABAAAABBaaaabb --> *         
+ 775:bAAAABBaaaBBaaBBabbAABAAAABBaaBBaa --> *          776:bAAAABBaaaBBaaBBabbAABAABBBBaa --> *         
+ 777:bAAAABBaaaBBaaBBabbAAB --> *          778:bAAAABBaaaBBaaBBAb --> *         
+ 779:bAAAABBaaaBBaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *          780:bAAAABBaaaBBaabbabbAAAAbbabbAAAABBaaBBaabbab --> *         
+ 781:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaaab --> *          782:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 783:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaaab --> *          784:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 785:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAAAABBBBaabbab --> *          786:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAABBab --> *         
+ 787:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAABBAbbaaB --> *          788:bAAAABBaaaBBaabbabbAAAAbbabbaaBBBBAABBABBaaB --> *         
+ 789:bAAAABBaaaBBaabbabbAAAAbbabbaaBBAb --> *          790:bAAAABBaaaBBaabbabbAAAAAAbbaBBaabbab --> *         
+ 791:bAAAABBaaaBBaabbabbAAAAAAbbaaBBaaB --> *          792:bAAAABBaaaBBaabbabbAAAAAAbbaaaab --> *         
+ 793:bAAAABBaaaBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *          794:bAAAABBaaaBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+ 795:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaab --> *          796:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 797:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaab --> *          798:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 799:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabbab --> *          800:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAABBab --> *         
+ 801:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAABBAbbaaB --> *          802:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBBBAABBABBaaB --> *         
+ 803:bAAAABBaaaBBaabbabbAAAAAAbbaaabbaaBBAb --> *          804:bAAAABBaaaBBaabbabbAAAAAABBaBBaabbab --> *         
+ 805:bAAAABBaaaBBaabbabbAAAAAABBaaBBaaB --> *          806:bAAAABBaaaBBaabbabbAAAAAABBaaaab --> *         
+ 807:bAAAABBaaaBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *          808:bAAAABBaaaBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+ 809:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaab --> *          810:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 811:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaaab --> *          812:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 813:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabbab --> *          814:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAABBab --> *         
+ 815:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAABBAbbaaB --> *          816:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBBBAABBABBaaB --> *         
+ 817:bAAAABBaaaBBaabbabbAAAAAABBaaabbaaBBAb --> *          818:bAAAABBaaaBBaabbabbAAAABBBBaaB --> *         
+ 819:bAAAABBaaaBBaabbabbAAAABBabbAAAAbbaaBBaabbab --> *          820:bAAAABBaaaBBaabbabbAAAABBabbAAAABBaaBBaabbab --> *         
+ 821:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaaab --> *          822:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 823:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaaaab --> *          824:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 825:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAAAABBBBaabbab --> *          826:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAABBab --> *         
+ 827:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAABBAbbaaB --> *          828:bAAAABBaaaBBaabbabbAAAABBabbaaBBBBAABBABBaaB --> *         
+ 829:bAAAABBaaaBBaabbabbAAAABBabbaaBBAb --> *          830:bAAAABBaaaBBaabbabbAABAAAAbbaaaabb --> *         
+ 831:bAAAABBaaaBBaabbabbAABAAAAbbaaBBaa --> *          832:bAAAABBaaaBBaabbabbAABAAAABBaaaabb --> *         
+ 833:bAAAABBaaaBBaabbabbAABAAAABBaaBBaa --> *          834:bAAAABBaaaBBaabbabbAABAABBBBaa --> *         
+ 835:bAAAABBaaaBBaabbabbAAB --> *          836:bAAAABBaaaBBaabbAb --> *         
+ 837:bAABBabbAAAAbbaaBBaabbab --> *          838:bAABBabbAAAABBaaBBaabbab --> *         
+ 839:bAABBabbaaBBBBAAAAAAbbaaaaab --> *          840:bAABBabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+ 841:bAABBabbaaBBBBAAAAAABBaaaaab --> *          842:bAABBabbaaBBBBAAAAAABBaaBBaabbab --> *         
+ 843:bAABBabbaaBBBBAAAABBBBaabbab --> *          844:bAABBabbaaBBBBAABBab --> *         
+ 845:bAABBabbaaBBBBAABBAbbaaB --> *          846:bAABBabbaaBBBBAABBABBaaB --> *         
+ 847:bAABBabbaaBBBBAABBBBBBab --> *          848:bAABBabbaaBBBBAABBBBBBAbbaaB --> *         
+ 849:bAABBabbaaBBBBAABBBBBBABBaaB --> *          850:bAABBabbaaBBBBAABBBBAAAAbbaaaaab --> *         
+ 851:bAABBabbaaBBBBAABBBBAAAAbbaaBBaabbab --> *          852:bAABBabbaaBBBBAABBBBAAAABBaaaaab --> *         
+ 853:bAABBabbaaBBBBAABBBBAAAABBaaBBaabbab --> *          854:bAABBabbaaBBBBAABBBBAABBBBaabbab --> *         
+ 855:baaBBBBAABBBBaabbabbAAAAbbab --> *          856:bAABBabbaaBBBBAABBBBaabbabbAAAAAAbbaBBaabbab --> *         
+ 857:bAABBabbaaBBBBAABBBBaabbabbAAAAAAbbaaBBaaB --> *          858:bAABBabbaaBBBBAABBBBaabbabbAAAAAAbbaaaab --> *         
+ 859:bAABBabbaaBBBBAABBBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *          860:bAABBabbaaBBBBAABBBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+ 861:bAABBabbaaBBBBAABBBBaabbabbAAAAAABBaBBaabbab --> *          862:bAABBabbaaBBBBAABBBBaabbabbAAAAAABBaaBBaaB --> *         
+ 863:bAABBabbaaBBBBAABBBBaabbabbAAAAAABBaaaab --> *          864:bAABBabbaaBBBBAABBBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         
+ 865:bAABBabbaaBBBBAABBBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *          866:bAABBabbaaBBBBAABBBBaabbabbAAAABBBBaaB --> *         
+ 867:baaBBBBAABBBBaabbabbAAAABBab --> *          868:bAABBabbaaBBBBAABBBBaabbabbAABAAAAbbaaaabb --> *         
+ 869:bAABBabbaaBBBBAABBBBaabbabbAABAAAAbbaaBBaa --> *          870:bAABBabbaaBBBBAABBBBaabbabbAABAAAABBaaaabb --> *         
+ 871:bAABBabbaaBBBBAABBBBaabbabbAABAAAABBaaBBaa --> *          872:bAABBabbaaBBBBAABBBBaabbabbAABAABBBBaa --> *         
+ 873:bAABBabbaaBBBBAABBBBaabbabbAAB --> *          874:bAABBabbaaBBBBAABBBBaabbAb --> *         
+ 875:baaBBabbAAAAbbab --> *          876:bAABBabbaaBBabbAAAAbbaBBBBab --> *         
+ 877:bAABBabbaaBBabbAAAAbbaBBBBAbbaaB --> *          878:bAABBabbaaBBabbAAAAbbaBBBBABBaaB --> *         
+ 879:bAABBabbaaBBabbAAAAbbaBBAAAAbbaaaaab --> *          880:bAABBabbaaBBabbAAAAbbaBBAAAAbbaaBBaabbab --> *         
+ 881:bAABBabbaaBBabbAAAAbbaBBAAAABBaaaaab --> *          882:bAABBabbaaBBabbAAAAbbaBBAAAABBaaBBaabbab --> *         
+ 883:bAABBabbaaBBabbAAAAbbaBBAABBBBaabbab --> *          884:bAABBabbaaBBabbAAAAbbaBBaabbAb --> *         
+ 885:bAABBabbaaBBabbAAAAAAbbaBBaabbab --> *          886:bAABBabbaaBBabbAAAAAAbbaaBBaaB --> *         
+ 887:bAABBabbaaBBabbAAAAAAbbaaaab --> *          888:bAABBabbaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         
+ 889:bAABBabbaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *          890:bAABBabbaaBBabbAAAAAAbbaaaBBBBab --> *         
+ 891:bAABBabbaaBBabbAAAAAAbbaaaBBBBAbbaaB --> *          892:bAABBabbaaBBabbAAAAAAbbaaaBBBBABBaaB --> *         
+ 893:bAABBabbaaBBabbAAAAAAbbaaaBBAAAAbbaaaaab --> *          894:bAABBabbaaBBabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 895:bAABBabbaaBBabbAAAAAAbbaaaBBAAAABBaaaaab --> *          896:bAABBabbaaBBabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 897:bAABBabbaaBBabbAAAAAAbbaaaBBAABBBBaabbab --> *          898:bAABBabbaaBBabbAAAAAAbbaaaBBaabbAb --> *         
+ 899:bAABBabbaaBBabbAAAAAABBaBBaabbab --> *          900:bAABBabbaaBBabbAAAAAABBaaBBaaB --> *         
+ 901:bAABBabbaaBBabbAAAAAABBaaaab --> *          902:bAABBabbaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         
+ 903:bAABBabbaaBBabbAAAAAABBaaabbAAAABBaaBBaabbab --> *          904:bAABBabbaaBBabbAAAAAABBaaaBBBBab --> *         
+ 905:bAABBabbaaBBabbAAAAAABBaaaBBBBAbbaaB --> *          906:bAABBabbaaBBabbAAAAAABBaaaBBBBABBaaB --> *         
+ 907:bAABBabbaaBBabbAAAAAABBaaaBBAAAAbbaaaaab --> *          908:bAABBabbaaBBabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *         
+ 909:bAABBabbaaBBabbAAAAAABBaaaBBAAAABBaaaaab --> *          910:bAABBabbaaBBabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *         
+ 911:bAABBabbaaBBabbAAAAAABBaaaBBAABBBBaabbab --> *          912:bAABBabbaaBBabbAAAAAABBaaaBBaabbAb --> *         
+ 913:bAABBabbaaBBabbAAAABBBBaaB --> *          914:baaBBabbAAAABBab --> *         
+ 915:bAABBabbaaBBabbAAAABBaBBBBab --> *          916:bAABBabbaaBBabbAAAABBaBBBBAbbaaB --> *         
+ 917:bAABBabbaaBBabbAAAABBaBBBBABBaaB --> *          918:bAABBabbaaBBabbAAAABBaBBAAAAbbaaaaab --> *         
+ 919:bAABBabbaaBBabbAAAABBaBBAAAAbbaaBBaabbab --> *          920:bAABBabbaaBBabbAAAABBaBBAAAABBaaaaab --> *         
+ 921:bAABBabbaaBBabbAAAABBaBBAAAABBaaBBaabbab --> *          922:bAABBabbaaBBabbAAAABBaBBAABBBBaabbab --> *         
+ 923:bAABBabbaaBBabbAAAABBaBBaabbAb --> *          924:bAABBabbaaBBabbAABAAAAbbaaaabb --> *         
+ 925:bAABBabbaaBBabbAABAAAAbbaaBBaa --> *          926:bAABBabbaaBBabbAABAAAABBaaaabb --> *         
+ 927:bAABBabbaaBBabbAABAAAABBaaBBaa --> *          928:bAABBabbaaBBabbAABAABBBBaa --> *         
+ 929:bAABBabbaaBBabbAAB --> *          930:bAABBabbaaBBAb --> *         
+ 931:baabbabbAAAAbbab --> *          932:bAABBabbaabbabbAAAAbbaBBBBab --> *         
+ 933:bAABBabbaabbabbAAAAbbaBBBBAbbaaB --> *          934:bAABBabbaabbabbAAAAbbaBBBBABBaaB --> *         
+ 935:bAABBabbaabbabbAAAAbbaBBAAAAbbaaaaab --> *          936:bAABBabbaabbabbAAAAbbaBBAAAAbbaaBBaabbab --> *         
+ 937:bAABBabbaabbabbAAAAbbaBBAAAABBaaaaab --> *          938:bAABBabbaabbabbAAAAbbaBBAAAABBaaBBaabbab --> *         
+ 939:bAABBabbaabbabbAAAAbbaBBAABBBBaabbab --> *          940:bAABBabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 941:bAABBabbaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabbab --> *          942:bAABBabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaaaab --> *         
+ 943:bAABBabbaabbabbAAAAbbaBBaaBBBBAAAAAABBaaBBaabbab --> *          944:bAABBabbaabbabbAAAAbbaBBaaBBBBAAAABBBBaabbab --> *         
+ 945:bAABBabbaabbabbAAAAbbaBBaaBBBBAABBab --> *          946:bAABBabbaabbabbAAAAbbaBBaaBBBBAABBAbbaaB --> *         
+ 947:bAABBabbaabbabbAAAAbbaBBaaBBBBAABBABBaaB --> *          948:bAABBabbaabbabbAAAAbbaBBaaBBAb --> *         
+ 949:bAABBabbaabbabbAAAAAAbbaBBaabbab --> *          950:bAABBabbaabbabbAAAAAAbbaaBBaaB --> *         
+ 951:bAABBabbaabbabbAAAAAAbbaaaab --> *          952:bAABBabbaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         
+ 953:bAABBabbaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *          954:bAABBabbaabbabbAAAAAAbbaaaBBBBab --> *         
+ 955:bAABBabbaabbabbAAAAAAbbaaaBBBBAbbaaB --> *          956:bAABBabbaabbabbAAAAAAbbaaaBBBBABBaaB --> *         
+ 957:bAABBabbaabbabbAAAAAAbbaaaBBAAAAbbaaaaab --> *          958:bAABBabbaabbabbAAAAAAbbaaaBBAAAAbbaaBBaabbab --> *         
+ 959:bAABBabbaabbabbAAAAAAbbaaaBBAAAABBaaaaab --> *          960:bAABBabbaabbabbAAAAAAbbaaaBBAAAABBaaBBaabbab --> *         
+ 961:bAABBabbaabbabbAAAAAAbbaaaBBAABBBBaabbab --> *          962:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 963:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *          964:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaaab --> *         
+ 965:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbab --> *          966:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAAAABBBBaabbab --> *         
+ 967:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAABBab --> *          968:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAABBAbbaaB --> *         
+ 969:bAABBabbaabbabbAAAAAAbbaaaBBaaBBBBAABBABBaaB --> *          970:bAABBabbaabbabbAAAAAAbbaaaBBaaBBAb --> *         
+ 971:bAABBabbaabbabbAAAAAABBaBBaabbab --> *          972:bAABBabbaabbabbAAAAAABBaaBBaaB --> *         
+ 973:bAABBabbaabbabbAAAAAABBaaaab --> *          974:bAABBabbaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         
+ 975:bAABBabbaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *          976:bAABBabbaabbabbAAAAAABBaaaBBBBab --> *         
+ 977:bAABBabbaabbabbAAAAAABBaaaBBBBAbbaaB --> *          978:bAABBabbaabbabbAAAAAABBaaaBBBBABBaaB --> *         
+ 979:bAABBabbaabbabbAAAAAABBaaaBBAAAAbbaaaaab --> *          980:bAABBabbaabbabbAAAAAABBaaaBBAAAAbbaaBBaabbab --> *         
+ 981:bAABBabbaabbabbAAAAAABBaaaBBAAAABBaaaaab --> *          982:bAABBabbaabbabbAAAAAABBaaaBBAAAABBaaBBaabbab --> *         
+ 983:bAABBabbaabbabbAAAAAABBaaaBBAABBBBaabbab --> *          984:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaaab --> *         
+ 985:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbab --> *          986:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaaaab --> *         
+ 987:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbab --> *          988:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAAAABBBBaabbab --> *         
+ 989:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAABBab --> *          990:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAABBAbbaaB --> *         
+ 991:bAABBabbaabbabbAAAAAABBaaaBBaaBBBBAABBABBaaB --> *          992:bAABBabbaabbabbAAAAAABBaaaBBaaBBAb --> *         
+ 993:bAABBabbaabbabbAAAABBBBaaB --> *          994:baabbabbAAAABBab --> *         
+ 995:bAABBabbaabbabbAAAABBaBBBBab --> *          996:bAABBabbaabbabbAAAABBaBBBBAbbaaB --> *         
+ 997:bAABBabbaabbabbAAAABBaBBBBABBaaB --> *          998:bAABBabbaabbabbAAAABBaBBAAAAbbaaaaab --> *         
+ 999:bAABBabbaabbabbAAAABBaBBAAAAbbaaBBaabbab --> *         1000:bAABBabbaabbabbAAAABBaBBAAAABBaaaaab --> *         
+1001:bAABBabbaabbabbAAAABBaBBAAAABBaaBBaabbab --> *         1002:bAABBabbaabbabbAAAABBaBBAABBBBaabbab --> *         
+1003:bAABBabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaaaab --> *         1004:bAABBabbaabbabbAAAABBaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+1005:bAABBabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaaaab --> *         1006:bAABBabbaabbabbAAAABBaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+1007:bAABBabbaabbabbAAAABBaBBaaBBBBAAAABBBBaabbab --> *         1008:bAABBabbaabbabbAAAABBaBBaaBBBBAABBab --> *         
+1009:bAABBabbaabbabbAAAABBaBBaaBBBBAABBAbbaaB --> *         1010:bAABBabbaabbabbAAAABBaBBaaBBBBAABBABBaaB --> *         
+1011:bAABBabbaabbabbAAAABBaBBaaBBAb --> *         1012:bAABBabbaabbabbAABAAAAbbaaaabb --> *         
+1013:bAABBabbaabbabbAABAAAAbbaaBBaa --> *         1014:bAABBabbaabbabbAABAAAABBaaaabb --> *         
+1015:bAABBabbaabbabbAABAAAABBaaBBaa --> *         1016:bAABBabbaabbabbAABAABBBBaa --> *         
+1017:bAABBabbaabbabbAAB --> *         1018:bAABBabbaabbAb --> *         
+1019:bAABBaBBBBab --> *         1020:bAABBaBBBBAbbaaB --> *         
+1021:bAABBaBBBBABBaaB --> *         1022:bAABBaBBAAAAbbaaaaab --> *         
+1023:bAABBaBBAAAAbbaaBBaabbab --> *         1024:bAABBaBBAAAABBaaaaab --> *         
+1025:bAABBaBBAAAABBaaBBaabbab --> *         1026:bAABBaBBAABBBBaabbab --> *         
+1027:bAABBaBBaaBBBBAAAAAAbbaaaaab --> *         1028:bAABBaBBaaBBBBAAAAAAbbaaBBaabbab --> *         
+1029:bAABBaBBaaBBBBAAAAAABBaaaaab --> *         1030:bAABBaBBaaBBBBAAAAAABBaaBBaabbab --> *         
+1031:bAABBaBBaaBBBBAAAABBBBaabbab --> *         1032:bAABBaBBaaBBBBAABBab --> *         
+1033:bAABBaBBaaBBBBAABBAbbaaB --> *         1034:bAABBaBBaaBBBBAABBABBaaB --> *         
+1035:bAABBaBBaaBBabbAAAAbbabbAAAAbbaaBBaabbab --> *         1036:bAABBaBBaaBBabbAAAAbbabbAAAABBaaBBaabbab --> *         
+1037:bAABBaBBaaBBabbAAAAbbabbaabbAb --> *         1038:bAABBaBBaaBBabbAAAAAAbbaBBaabbab --> *         
+1039:bAABBaBBaaBBabbAAAAAAbbaaBBaaB --> *         1040:bAABBaBBaaBBabbAAAAAAbbaaaab --> *         
+1041:bAABBaBBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         1042:bAABBaBBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+1043:bAABBaBBaaBBabbAAAAAAbbaaabbaabbAb --> *         1044:bAABBaBBaaBBabbAAAAAABBaBBaabbab --> *         
+1045:bAABBaBBaaBBabbAAAAAABBaaBBaaB --> *         1046:bAABBaBBaaBBabbAAAAAABBaaaab --> *         
+1047:bAABBaBBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         1048:bAABBaBBaaBBabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+1049:bAABBaBBaaBBabbAAAAAABBaaabbaabbAb --> *         1050:bAABBaBBaaBBabbAAAABBBBaaB --> *         
+1051:bAABBaBBaaBBabbAAAABBabbAAAAbbaaBBaabbab --> *         1052:bAABBaBBaaBBabbAAAABBabbAAAABBaaBBaabbab --> *         
+1053:bAABBaBBaaBBabbAAAABBabbaabbAb --> *         1054:bAABBaBBaaBBabbAABAAAAbbaaaabb --> *         
+1055:bAABBaBBaaBBabbAABAAAAbbaaBBaa --> *         1056:bAABBaBBaaBBabbAABAAAABBaaaabb --> *         
+1057:bAABBaBBaaBBabbAABAAAABBaaBBaa --> *         1058:bAABBaBBaaBBabbAABAABBBBaa --> *         
+1059:bAABBaBBaaBBabbAAB --> *         1060:bAABBaBBaaBBAb --> *         
+1061:bAABBaBBaabbabbAAAAbbabbAAAAbbaaBBaabbab --> *         1062:bAABBaBBaabbabbAAAAbbabbAAAABBaaBBaabbab --> *         
+1063:bAABBaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaaab --> *         1064:bAABBaBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+1065:bAABBaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaaab --> *         1066:bAABBaBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabbab --> *         
+1067:bAABBaBBaabbabbAAAAbbabbaaBBBBAAAABBBBaabbab --> *         1068:bAABBaBBaabbabbAAAAbbabbaaBBBBAABBab --> *         
+1069:bAABBaBBaabbabbAAAAbbabbaaBBBBAABBAbbaaB --> *         1070:bAABBaBBaabbabbAAAAbbabbaaBBBBAABBABBaaB --> *         
+1071:bAABBaBBaabbabbAAAAbbabbaaBBAb --> *         1072:bAABBaBBaabbabbAAAAAAbbaBBaabbab --> *         
+1073:bAABBaBBaabbabbAAAAAAbbaaBBaaB --> *         1074:bAABBaBBaabbabbAAAAAAbbaaaab --> *         
+1075:bAABBaBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbab --> *         1076:bAABBaBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbab --> *         
+1077:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaab --> *         1078:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+1079:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaab --> *         1080:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+1081:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabbab --> *         1082:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAABBab --> *         
+1083:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAABBAbbaaB --> *         1084:bAABBaBBaabbabbAAAAAAbbaaabbaaBBBBAABBABBaaB --> *         
+1085:bAABBaBBaabbabbAAAAAAbbaaabbaaBBAb --> *         1086:bAABBaBBaabbabbAAAAAABBaBBaabbab --> *         
+1087:bAABBaBBaabbabbAAAAAABBaaBBaaB --> *         1088:bAABBaBBaabbabbAAAAAABBaaaab --> *         
+1089:bAABBaBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbab --> *         1090:bAABBaBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbab --> *         
+1091:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaab --> *         1092:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+1093:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaaab --> *         1094:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbab --> *         
+1095:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabbab --> *         1096:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAABBab --> *         
+1097:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAABBAbbaaB --> *         1098:bAABBaBBaabbabbAAAAAABBaaabbaaBBBBAABBABBaaB --> *         
+1099:bAABBaBBaabbabbAAAAAABBaaabbaaBBAb --> *         1100:bAABBaBBaabbabbAAAABBBBaaB --> *         
+1101:bAABBaBBaabbabbAAAABBabbAAAAbbaaBBaabbab --> *         1102:bAABBaBBaabbabbAAAABBabbAAAABBaaBBaabbab --> *         
+1103:bAABBaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaaab --> *         1104:bAABBaBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabbab --> *         
+1105:bAABBaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaaaab --> *         1106:bAABBaBBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabbab --> *         
+1107:bAABBaBBaabbabbAAAABBabbaaBBBBAAAABBBBaabbab --> *         1108:bAABBaBBaabbabbAAAABBabbaaBBBBAABBab --> *         
+1109:bAABBaBBaabbabbAAAABBabbaaBBBBAABBAbbaaB --> *         1110:bAABBaBBaabbabbAAAABBabbaaBBBBAABBABBaaB --> *         
+1111:bAABBaBBaabbabbAAAABBabbaaBBAb --> *         1112:bAABBaBBaabbabbAABAAAAbbaaaabb --> *         
+1113:bAABBaBBaabbabbAABAAAAbbaaBBaa --> *         1114:bAABBaBBaabbabbAABAAAABBaaaabb --> *         
+1115:bAABBaBBaabbabbAABAAAABBaaBBaa --> *         1116:bAABBaBBaabbabbAABAABBBBaa --> *         
+1117:bAABBaBBaabbabbAAB --> *         1118:bAABBaBBaabbAb --> *         
+1119:AAAAbbaaaabb --> *         1120:AAAAbbaaBBaa --> *         
+1121:AAAABBaaaabb --> *         1122:AAAABBaaBBaa --> *         
+1123:  AABBBBaa --> *         
+
+   165.727 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:BBBBabbAAAAbbabbAAAAbbaaBBaabbaa --> *            2:BBBBabbAAAAbbabbAAAABBaaBBaabbaa --> *         
+   3:BBBBabbAAAAbbabbaabb --> *            4:BBBBabbAAAAbbaBBBBaa --> *         
+   5:BBBBabbAAAAbbaBBAAAAbbaaaaaa --> *            6:BBBBabbAAAAbbaBBAAAAbbaaBBaabbaa --> *         
+   7:BBBBabbAAAAbbaBBAAAABBaaaaaa --> *            8:BBBBabbAAAAbbaBBAAAABBaaBBaabbaa --> *         
+   9:BBBBabbAAAAbbaBBAABBBBaabbaa --> *           10:BBBBabbAAAAbbaBBaabb --> *         
+  11:BBBBabbAAAAAAbbaBBaabbaa --> *           12:BBBBabbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *         
+  13:BBBBabbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *           14:BBBBabbAAAAAAbbaaabbaabb --> *         
+  15:BBBBabbAAAAAAbbaaaBBBBaa --> *           16:BBBBabbAAAAAAbbaaaBBAAAAbbaaaaaa --> *         
+  17:BBBBabbAAAAAAbbaaaBBAAAAbbaaBBaabbaa --> *           18:BBBBabbAAAAAAbbaaaBBAAAABBaaaaaa --> *         
+  19:BBBBabbAAAAAAbbaaaBBAAAABBaaBBaabbaa --> *           20:BBBBabbAAAAAAbbaaaBBAABBBBaabbaa --> *         
+  21:BBBBabbAAAAAAbbaaaBBaabb --> *           22:BBBBabbAAAAAABBaBBaabbaa --> *         
+  23:BBBBabbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *           24:BBBBabbAAAAAABBaaabbAAAABBaaBBaabbaa --> *         
+  25:BBBBabbAAAAAABBaaabbaabb --> *           26:BBBBabbAAAAAABBaaaBBBBaa --> *         
+  27:BBBBabbAAAAAABBaaaBBAAAAbbaaaaaa --> *           28:BBBBabbAAAAAABBaaaBBAAAAbbaaBBaabbaa --> *         
+  29:BBBBabbAAAAAABBaaaBBAAAABBaaaaaa --> *           30:BBBBabbAAAAAABBaaaBBAAAABBaaBBaabbaa --> *         
+  31:BBBBabbAAAAAABBaaaBBAABBBBaabbaa --> *           32:BBBBabbAAAAAABBaaaBBaabb --> *         
+  33:BBBBabbAAAABBabbAAAAbbaaBBaabbaa --> *           34:BBBBabbAAAABBabbAAAABBaaBBaabbaa --> *         
+  35:BBBBabbAAAABBabbaabb --> *           36:BBBBabbAAAABBaBBBBaa --> *         
+  37:BBBBabbAAAABBaBBAAAAbbaaaaaa --> *           38:BBBBabbAAAABBaBBAAAAbbaaBBaabbaa --> *         
+  39:BBBBabbAAAABBaBBAAAABBaaaaaa --> *           40:BBBBabbAAAABBaBBAAAABBaaBBaabbaa --> *         
+  41:BBBBabbAAAABBaBBAABBBBaabbaa --> *           42:BBBBabbAAAABBaBBaabb --> *         
+  43:BBBBabbAABAAAAbbaaaaba --> *           44:BBBBabbAABAAAAbbaaBBaaBa --> *         
+  45:BBBBabbAABAAAABBaaaaba --> *           46:BBBBabbAABAAAABBaaBBaaBa --> *         
+  47:BBBBabbAABAABBBBaaBa --> *           48:BBAAAAAAbbaaaaaa --> *         
+  49:BBAAAAAAbbaaBBaabbaa --> *           50:BBAAAAAABBaaaaaa --> *         
+  51:BBAAAAAABBaaBBaabbaa --> *           52:BBAAAABBBBaabbaa --> *         
+  53:  BBAABBaa --> *           54:BBAABBBBBBaa --> *         
+  55:BBAABBBBAAAAbbaaaaaa --> *           56:BBAABBBBAAAAbbaaBBaabbaa --> *         
+  57:BBAABBBBAAAABBaaaaaa --> *           58:BBAABBBBAAAABBaaBBaabbaa --> *         
+  59:BBAABBBBAABBBBaabbaa --> *           60:BAABBBBaaBBB --> *         
+  61:BBAABBBBaaBBabbAAAAbbabbAAAAbbaaBBaabbaa --> *           62:BBAABBBBaaBBabbAAAAbbabbAAAABBaaBBaabbaa --> *         
+  63:BBAABBBBaaBBabbAAAAbbabbaabb --> *           64:BBAABBBBaaBBabbAAAAAAbbaBBaabbaa --> *         
+  65:BBAABBBBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *           66:BBAABBBBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *         
+  67:BBAABBBBaaBBabbAAAAAAbbaaabbaabb --> *           68:BBAABBBBaaBBabbAAAAAABBaBBaabbaa --> *         
+  69:BBAABBBBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *           70:BBAABBBBaaBBabbAAAAAABBaaabbAAAABBaaBBaabbaa --> *         
+  71:BBAABBBBaaBBabbAAAAAABBaaabbaabb --> *           72:BBAABBBBaaBBabbAAAABBabbAAAAbbaaBBaabbaa --> *         
+  73:BBAABBBBaaBBabbAAAABBabbAAAABBaaBBaabbaa --> *           74:BBAABBBBaaBBabbAAAABBabbaabb --> *         
+  75:BBAABBBBaaBBabbAABAAAAbbaaaaba --> *           76:BBAABBBBaaBBabbAABAAAAbbaaBBaaBa --> *         
+  77:BBAABBBBaaBBabbAABAAAABBaaaaba --> *           78:BBAABBBBaaBBabbAABAAAABBaaBBaaBa --> *         
+  79:BBAABBBBaaBBabbAABAABBBBaaBa --> *           80:BBAABBBBaaBB --> *         
+  81:BBAABBBBaabbabbAAAAbbabbAAAAbbaaBBaabbaa --> *           82:BBAABBBBaabbabbAAAAbbabbAAAABBaaBBaabbaa --> *         
+  83:BAABBBBaabbabbAAAAbbabbaaBBB --> *           84:BBAABBBBaabbabbAAAAbbabbaaBB --> *         
+  85:BBAABBBBaabbabbAAAAAAbbaBBaabbaa --> *           86:BBAABBBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *         
+  87:BBAABBBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *           88:BAABBBBaabbabbAAAAAAbbaaabbaaBBB --> *         
+  89:BBAABBBBaabbabbAAAAAAbbaaabbaaBB --> *           90:BBAABBBBaabbabbAAAAAABBaBBaabbaa --> *         
+  91:BBAABBBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *           92:BBAABBBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbaa --> *         
+  93:BAABBBBaabbabbAAAAAABBaaabbaaBBB --> *           94:BBAABBBBaabbabbAAAAAABBaaabbaaBB --> *         
+  95:BBAABBBBaabbabbAAAABBabbAAAAbbaaBBaabbaa --> *           96:BBAABBBBaabbabbAAAABBabbAAAABBaaBBaabbaa --> *         
+  97:BAABBBBaabbabbAAAABBabbaaBBB --> *           98:BBAABBBBaabbabbAAAABBabbaaBB --> *         
+  99:BBAABBBBaabbabbAABAAAAbbaaaaba --> *          100:BBAABBBBaabbabbAABAAAAbbaaBBaaBa --> *         
+ 101:BBAABBBBaabbabbAABAAAABBaaaaba --> *          102:BBAABBBBaabbabbAABAAAABBaaBBaaBa --> *         
+ 103:BBAABBBBaabbabbAABAABBBBaaBa --> *          104:abbAAAAbbabbAAAAbbaaBBaabbaa --> *         
+ 105:abbAAAAbbabbAAAABBaaBBaabbaa --> *          106:abbAAAAbbabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 107:abbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbaa --> *          108:abbAAAAbbabbaaBBBBAAAAAABBaaaaaa --> *         
+ 109:abbAAAAbbabbaaBBBBAAAAAABBaaBBaabbaa --> *          110:abbAAAAbbabbaaBBBBAAAABBBBaabbaa --> *         
+ 111:abbAAAAbbabbaaBBBBAABBaa --> *          112:abbAAAAbbabbaaBBBBAABBBBBBaa --> *         
+ 113:abbAAAAbbabbaaBBBBAABBBBAAAAbbaaaaaa --> *          114:abbAAAAbbabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *         
+ 115:abbAAAAbbabbaaBBBBAABBBBAAAABBaaaaaa --> *          116:abbAAAAbbabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *         
+ 117:abbAAAAbbabbaaBBBBAABBBBAABBBBaabbaa --> *          118:bbAAAAbbabbaaBBBBAABBBBaabba --> *         
+ 119:abbAAAAbbabbaaBB --> *          120:abbAAAAbbaBBBBaa --> *         
+ 121:abbAAAAbbaBBAAAAbbaaaaaa --> *          122:abbAAAAbbaBBAAAAbbaaBBaabbaa --> *         
+ 123:abbAAAAbbaBBAAAABBaaaaaa --> *          124:abbAAAAbbaBBAAAABBaaBBaabbaa --> *         
+ 125:abbAAAAbbaBBAABBBBaabbaa --> *          126:abbAAAAbbaBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 127:abbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabbaa --> *          128:abbAAAAbbaBBaaBBBBAAAAAABBaaaaaa --> *         
+ 129:abbAAAAbbaBBaaBBBBAAAAAABBaaBBaabbaa --> *          130:abbAAAAbbaBBaaBBBBAAAABBBBaabbaa --> *         
+ 131:abbAAAAbbaBBaaBBBBAABBaa --> *          132:abbAAAAbbaBBaaBB --> *         
+ 133:abbAAAAAAbbaBBaabbaa --> *          134:abbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *         
+ 135:abbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *          136:abbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 137:abbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbaa --> *          138:abbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaaa --> *         
+ 139:abbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbaa --> *          140:abbAAAAAAbbaaabbaaBBBBAAAABBBBaabbaa --> *         
+ 141:abbAAAAAAbbaaabbaaBBBBAABBaa --> *          142:abbAAAAAAbbaaabbaaBBBBAABBBBBBaa --> *         
+ 143:abbAAAAAAbbaaabbaaBBBBAABBBBAAAAbbaaaaaa --> *          144:abbAAAAAAbbaaabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *         
+ 145:abbAAAAAAbbaaabbaaBBBBAABBBBAAAABBaaaaaa --> *          146:abbAAAAAAbbaaabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *         
+ 147:abbAAAAAAbbaaabbaaBBBBAABBBBAABBBBaabbaa --> *          148:bbAAAAAAbbaaabbaaBBBBAABBBBaabba --> *         
+ 149:abbAAAAAAbbaaabbaaBB --> *          150:abbAAAAAAbbaaaBBBBaa --> *         
+ 151:abbAAAAAAbbaaaBBAAAAbbaaaaaa --> *          152:abbAAAAAAbbaaaBBAAAAbbaaBBaabbaa --> *         
+ 153:abbAAAAAAbbaaaBBAAAABBaaaaaa --> *          154:abbAAAAAAbbaaaBBAAAABBaaBBaabbaa --> *         
+ 155:abbAAAAAAbbaaaBBAABBBBaabbaa --> *          156:abbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 157:abbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbaa --> *          158:abbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaaaa --> *         
+ 159:abbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbaa --> *          160:abbAAAAAAbbaaaBBaaBBBBAAAABBBBaabbaa --> *         
+ 161:abbAAAAAAbbaaaBBaaBBBBAABBaa --> *          162:abbAAAAAAbbaaaBBaaBB --> *         
+ 163:abbAAAAAABBaBBaabbaa --> *          164:abbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *         
+ 165:abbAAAAAABBaaabbAAAABBaaBBaabbaa --> *          166:abbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 167:abbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbaa --> *          168:abbAAAAAABBaaabbaaBBBBAAAAAABBaaaaaa --> *         
+ 169:abbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbaa --> *          170:abbAAAAAABBaaabbaaBBBBAAAABBBBaabbaa --> *         
+ 171:abbAAAAAABBaaabbaaBBBBAABBaa --> *          172:abbAAAAAABBaaabbaaBBBBAABBBBBBaa --> *         
+ 173:abbAAAAAABBaaabbaaBBBBAABBBBAAAAbbaaaaaa --> *          174:abbAAAAAABBaaabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *         
+ 175:abbAAAAAABBaaabbaaBBBBAABBBBAAAABBaaaaaa --> *          176:abbAAAAAABBaaabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *         
+ 177:abbAAAAAABBaaabbaaBBBBAABBBBAABBBBaabbaa --> *          178:bbAAAAAABBaaabbaaBBBBAABBBBaabba --> *         
+ 179:abbAAAAAABBaaabbaaBB --> *          180:abbAAAAAABBaaaBBBBaa --> *         
+ 181:abbAAAAAABBaaaBBAAAAbbaaaaaa --> *          182:abbAAAAAABBaaaBBAAAAbbaaBBaabbaa --> *         
+ 183:abbAAAAAABBaaaBBAAAABBaaaaaa --> *          184:abbAAAAAABBaaaBBAAAABBaaBBaabbaa --> *         
+ 185:abbAAAAAABBaaaBBAABBBBaabbaa --> *          186:abbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 187:abbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbaa --> *          188:abbAAAAAABBaaaBBaaBBBBAAAAAABBaaaaaa --> *         
+ 189:abbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbaa --> *          190:abbAAAAAABBaaaBBaaBBBBAAAABBBBaabbaa --> *         
+ 191:abbAAAAAABBaaaBBaaBBBBAABBaa --> *          192:abbAAAAAABBaaaBBaaBB --> *         
+ 193:abbAAAABBabbAAAAbbaaBBaabbaa --> *          194:abbAAAABBabbAAAABBaaBBaabbaa --> *         
+ 195:abbAAAABBabbaaBBBBAAAAAAbbaaaaaa --> *          196:abbAAAABBabbaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 197:abbAAAABBabbaaBBBBAAAAAABBaaaaaa --> *          198:abbAAAABBabbaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 199:abbAAAABBabbaaBBBBAAAABBBBaabbaa --> *          200:abbAAAABBabbaaBBBBAABBaa --> *         
+ 201:abbAAAABBabbaaBBBBAABBBBBBaa --> *          202:abbAAAABBabbaaBBBBAABBBBAAAAbbaaaaaa --> *         
+ 203:abbAAAABBabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *          204:abbAAAABBabbaaBBBBAABBBBAAAABBaaaaaa --> *         
+ 205:abbAAAABBabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *          206:abbAAAABBabbaaBBBBAABBBBAABBBBaabbaa --> *         
+ 207:bbAAAABBabbaaBBBBAABBBBaabba --> *          208:abbAAAABBabbaaBB --> *         
+ 209:abbAAAABBaBBBBaa --> *          210:abbAAAABBaBBAAAAbbaaaaaa --> *         
+ 211:abbAAAABBaBBAAAAbbaaBBaabbaa --> *          212:abbAAAABBaBBAAAABBaaaaaa --> *         
+ 213:abbAAAABBaBBAAAABBaaBBaabbaa --> *          214:abbAAAABBaBBAABBBBaabbaa --> *         
+ 215:abbAAAABBaBBaaBBBBAAAAAAbbaaaaaa --> *          216:abbAAAABBaBBaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 217:abbAAAABBaBBaaBBBBAAAAAABBaaaaaa --> *          218:abbAAAABBaBBaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 219:abbAAAABBaBBaaBBBBAAAABBBBaabbaa --> *          220:abbAAAABBaBBaaBBBBAABBaa --> *         
+ 221:abbAAAABBaBBaaBB --> *          222:abbAABAAAAbbaaaaba --> *         
+ 223:abbAABAAAAbbaaBBaaBa --> *          224:abbAABAAAABBaaaaba --> *         
+ 225:abbAABAAAABBaaBBaaBa --> *          226:abbAABAABBBBaaBa --> *         
+ 227:bbAAAAAAbbaaaaaa --> *          228:bbAAAAAAbbaaBBaabbaa --> *         
+ 229:bbAAAAAABBaaaaaa --> *          230:bbAAAAAABBaaBBaabbaa --> *         
+ 231:bbAAAABBBBaabbaa --> *          232:bbAABBBBBBaa --> *         
+ 233:bbAABBBBBBBBAAAAbbaaaaaa --> *          234:bbAABBBBBBBBAAAAbbaaBBaabbaa --> *         
+ 235:bbAABBBBBBBBAAAABBaaaaaa --> *          236:bbAABBBBBBBBAAAABBaaBBaabbaa --> *         
+ 237:bbAABBBBBBBBAABBBBaabbaa --> *          238:bbAABBBBBBBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 239:bbAABBBBBBBBaaBBBBAAAAAAbbaaBBaabbaa --> *          240:bbAABBBBBBBBaaBBBBAAAAAABBaaaaaa --> *         
+ 241:bbAABBBBBBBBaaBBBBAAAAAABBaaBBaabbaa --> *          242:bbAABBBBBBBBaaBBBBAAAABBBBaabbaa --> *         
+ 243:bbAABBBBBBBBaaBBBBAABBaa --> *          244:bbAABBBBBBBBaaBBabbAAAAbbabbAAAAbbaaBBaabbaa --> *         
+ 245:bbAABBBBBBBBaaBBabbAAAAbbabbAAAABBaaBBaabbaa --> *          246:bbAABBBBBBBBaaBBabbAAAAbbabbaabb --> *         
+ 247:bbAABBBBBBBBaaBBabbAAAAAAbbaBBaabbaa --> *          248:bbAABBBBBBBBaaBBabbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *         
+ 249:bbAABBBBBBBBaaBBabbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *          250:bbAABBBBBBBBaaBBabbAAAAAAbbaaabbaabb --> *         
+ 251:bbAABBBBBBBBaaBBabbAAAAAABBaBBaabbaa --> *          252:bbAABBBBBBBBaaBBabbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *         
+ 253:bbAABBBBBBBBaaBBabbAAAAAABBaaabbAAAABBaaBBaabbaa --> *          254:bbAABBBBBBBBaaBBabbAAAAAABBaaabbaabb --> *         
+ 255:bbAABBBBBBBBaaBBabbAAAABBabbAAAAbbaaBBaabbaa --> *          256:bbAABBBBBBBBaaBBabbAAAABBabbAAAABBaaBBaabbaa --> *         
+ 257:bbAABBBBBBBBaaBBabbAAAABBabbaabb --> *          258:bbAABBBBBBBBaaBBabbAABAAAAbbaaaaba --> *         
+ 259:bbAABBBBBBBBaaBBabbAABAAAAbbaaBBaaBa --> *          260:bbAABBBBBBBBaaBBabbAABAAAABBaaaaba --> *         
+ 261:bbAABBBBBBBBaaBBabbAABAAAABBaaBBaaBa --> *          262:bbAABBBBBBBBaaBBabbAABAABBBBaaBa --> *         
+ 263:bbAABBBBBBBBaaBB --> *          264:bbAABBBBBBBBaabbabbAAAAbbabbAAAAbbaaBBaabbaa --> *         
+ 265:bbAABBBBBBBBaabbabbAAAAbbabbAAAABBaaBBaabbaa --> *          266:bbAABBBBBBBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 267:bbAABBBBBBBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbaa --> *          268:bbAABBBBBBBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaaaa --> *         
+ 269:bbAABBBBBBBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabbaa --> *          270:bbAABBBBBBBBaabbabbAAAAbbabbaaBBBBAAAABBBBaabbaa --> *         
+ 271:bbAABBBBBBBBaabbabbAAAAbbabbaaBBBBAABBaa --> *          272:bbAABBBBBBBBaabbabbAAAAbbabbaaBB --> *         
+ 273:bbAABBBBBBBBaabbabbAAAAAAbbaBBaabbaa --> *          274:bbAABBBBBBBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *         
+ 275:bbAABBBBBBBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *          276:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 277:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbaa --> *          278:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaaa --> *         
+ 279:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbaa --> *          280:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabbaa --> *         
+ 281:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBBBBAABBaa --> *          282:bbAABBBBBBBBaabbabbAAAAAAbbaaabbaaBB --> *         
+ 283:bbAABBBBBBBBaabbabbAAAAAABBaBBaabbaa --> *          284:bbAABBBBBBBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *         
+ 285:bbAABBBBBBBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbaa --> *          286:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 287:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbaa --> *          288:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaaaa --> *         
+ 289:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbaa --> *          290:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabbaa --> *         
+ 291:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBBBBAABBaa --> *          292:bbAABBBBBBBBaabbabbAAAAAABBaaabbaaBB --> *         
+ 293:bbAABBBBBBBBaabbabbAAAABBabbAAAAbbaaBBaabbaa --> *          294:bbAABBBBBBBBaabbabbAAAABBabbAAAABBaaBBaabbaa --> *         
+ 295:bbAABBBBBBBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaaaa --> *          296:bbAABBBBBBBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 297:bbAABBBBBBBBaabbabbAAAABBabbaaBBBBAAAAAABBaaaaaa --> *          298:bbAABBBBBBBBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 299:bbAABBBBBBBBaabbabbAAAABBabbaaBBBBAAAABBBBaabbaa --> *          300:bbAABBBBBBBBaabbabbAAAABBabbaaBBBBAABBaa --> *         
+ 301:bbAABBBBBBBBaabbabbAAAABBabbaaBB --> *          302:bbAABBBBBBBBaabbabbAABAAAAbbaaaaba --> *         
+ 303:bbAABBBBBBBBaabbabbAABAAAAbbaaBBaaBa --> *          304:bbAABBBBBBBBaabbabbAABAAAABBaaaaba --> *         
+ 305:bbAABBBBBBBBaabbabbAABAAAABBaaBBaaBa --> *          306:bbAABBBBBBBBaabbabbAABAABBBBaaBa --> *         
+ 307:bbAABBBBBBBBaabb --> *          308:bbAABBBBAAAAbbaaaaaa --> *         
+ 309:bbAABBBBAAAAbbaaBBaabbaa --> *          310:bbAABBBBAAAABBaaaaaa --> *         
+ 311:bbAABBBBAAAABBaaBBaabbaa --> *          312:bbAABBBBAABBBBaabbaa --> *         
+ 313:bbAABBBBaabbabbAAAAbbabbAAAAbbaaBBaabbaa --> *          314:bbAABBBBaabbabbAAAAbbabbAAAABBaaBBaabbaa --> *         
+ 315:bbAABBBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaaaaa --> *          316:bbAABBBBaabbabbAAAAbbabbaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 317:bbAABBBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaaaaa --> *          318:bbAABBBBaabbabbAAAAbbabbaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 319:bbAABBBBaabbabbAAAAbbabbaaBBBBAAAABBBBaabbaa --> *          320:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBaa --> *         
+ 321:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBBBBBaa --> *          322:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBBBAAAAbbaaaaaa --> *         
+ 323:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *          324:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBBBAAAABBaaaaaa --> *         
+ 325:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *          326:bbAABBBBaabbabbAAAAbbabbaaBBBBAABBBBAABBBBaabbaa --> *         
+ 327:abbAAAAbbabbaaBBBBAABBBBaabb --> *          328:babbAAAAbbabbaaBBBBAABBBBaab --> *         
+ 329:bbAABBBBaabbabbAAAAbbabbaaBB --> *          330:bbAABBBBaabbabbAAAAbbaBBBBaa --> *         
+ 331:bbAABBBBaabbabbAAAAbbaBBAAAAbbaaaaaa --> *          332:bbAABBBBaabbabbAAAAbbaBBAAAAbbaaBBaabbaa --> *         
+ 333:bbAABBBBaabbabbAAAAbbaBBAAAABBaaaaaa --> *          334:bbAABBBBaabbabbAAAAbbaBBAAAABBaaBBaabbaa --> *         
+ 335:bbAABBBBaabbabbAAAAbbaBBAABBBBaabbaa --> *          336:bbAABBBBaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 337:bbAABBBBaabbabbAAAAbbaBBaaBBBBAAAAAAbbaaBBaabbaa --> *          338:bbAABBBBaabbabbAAAAbbaBBaaBBBBAAAAAABBaaaaaa --> *         
+ 339:bbAABBBBaabbabbAAAAbbaBBaaBBBBAAAAAABBaaBBaabbaa --> *          340:bbAABBBBaabbabbAAAAbbaBBaaBBBBAAAABBBBaabbaa --> *         
+ 341:bbAABBBBaabbabbAAAAbbaBBaaBBBBAABBaa --> *          342:bbAABBBBaabbabbAAAAbbaBBaaBB --> *         
+ 343:bbAABBBBaabbabbAAAAAAbbaBBaabbaa --> *          344:bbAABBBBaabbabbAAAAAAbbaaabbAAAAbbaaBBaabbaa --> *         
+ 345:bbAABBBBaabbabbAAAAAAbbaaabbAAAABBaaBBaabbaa --> *          346:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaaaaa --> *         
+ 347:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAAbbaaBBaabbaa --> *          348:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaaaaa --> *         
+ 349:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAAAAAABBaaBBaabbaa --> *          350:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAAAABBBBaabbaa --> *         
+ 351:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBaa --> *          352:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBBBBBaa --> *         
+ 353:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBBBAAAAbbaaaaaa --> *          354:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *         
+ 355:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBBBAAAABBaaaaaa --> *          356:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *         
+ 357:bbAABBBBaabbabbAAAAAAbbaaabbaaBBBBAABBBBAABBBBaabbaa --> *          358:abbAAAAAAbbaaabbaaBBBBAABBBBaabb --> *         
+ 359:babbAAAAAAbbaaabbaaBBBBAABBBBaab --> *          360:bbAABBBBaabbabbAAAAAAbbaaabbaaBB --> *         
+ 361:bbAABBBBaabbabbAAAAAAbbaaaBBBBaa --> *          362:bbAABBBBaabbabbAAAAAAbbaaaBBAAAAbbaaaaaa --> *         
+ 363:bbAABBBBaabbabbAAAAAAbbaaaBBAAAAbbaaBBaabbaa --> *          364:bbAABBBBaabbabbAAAAAAbbaaaBBAAAABBaaaaaa --> *         
+ 365:bbAABBBBaabbabbAAAAAAbbaaaBBAAAABBaaBBaabbaa --> *          366:bbAABBBBaabbabbAAAAAAbbaaaBBAABBBBaabbaa --> *         
+ 367:bbAABBBBaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaaaaa --> *          368:bbAABBBBaabbabbAAAAAAbbaaaBBaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 369:bbAABBBBaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaaaaa --> *          370:bbAABBBBaabbabbAAAAAAbbaaaBBaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 371:bbAABBBBaabbabbAAAAAAbbaaaBBaaBBBBAAAABBBBaabbaa --> *          372:bbAABBBBaabbabbAAAAAAbbaaaBBaaBBBBAABBaa --> *         
+ 373:bbAABBBBaabbabbAAAAAAbbaaaBBaaBB --> *          374:bbAABBBBaabbabbAAAAAABBaBBaabbaa --> *         
+ 375:bbAABBBBaabbabbAAAAAABBaaabbAAAAbbaaBBaabbaa --> *          376:bbAABBBBaabbabbAAAAAABBaaabbAAAABBaaBBaabbaa --> *         
+ 377:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaaaaa --> *          378:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 379:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaaaaa --> *          380:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 381:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAAAABBBBaabbaa --> *          382:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBaa --> *         
+ 383:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBBBBBaa --> *          384:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBBBAAAAbbaaaaaa --> *         
+ 385:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *          386:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBBBAAAABBaaaaaa --> *         
+ 387:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *          388:bbAABBBBaabbabbAAAAAABBaaabbaaBBBBAABBBBAABBBBaabbaa --> *         
+ 389:abbAAAAAABBaaabbaaBBBBAABBBBaabb --> *          390:babbAAAAAABBaaabbaaBBBBAABBBBaab --> *         
+ 391:bbAABBBBaabbabbAAAAAABBaaabbaaBB --> *          392:bbAABBBBaabbabbAAAAAABBaaaBBBBaa --> *         
+ 393:bbAABBBBaabbabbAAAAAABBaaaBBAAAAbbaaaaaa --> *          394:bbAABBBBaabbabbAAAAAABBaaaBBAAAAbbaaBBaabbaa --> *         
+ 395:bbAABBBBaabbabbAAAAAABBaaaBBAAAABBaaaaaa --> *          396:bbAABBBBaabbabbAAAAAABBaaaBBAAAABBaaBBaabbaa --> *         
+ 397:bbAABBBBaabbabbAAAAAABBaaaBBAABBBBaabbaa --> *          398:bbAABBBBaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 399:bbAABBBBaabbabbAAAAAABBaaaBBaaBBBBAAAAAAbbaaBBaabbaa --> *          400:bbAABBBBaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaaaaa --> *         
+ 401:bbAABBBBaabbabbAAAAAABBaaaBBaaBBBBAAAAAABBaaBBaabbaa --> *          402:bbAABBBBaabbabbAAAAAABBaaaBBaaBBBBAAAABBBBaabbaa --> *         
+ 403:bbAABBBBaabbabbAAAAAABBaaaBBaaBBBBAABBaa --> *          404:bbAABBBBaabbabbAAAAAABBaaaBBaaBB --> *         
+ 405:bbAABBBBaabbabbAAAABBabbAAAAbbaaBBaabbaa --> *          406:bbAABBBBaabbabbAAAABBabbAAAABBaaBBaabbaa --> *         
+ 407:bbAABBBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaaaaa --> *          408:bbAABBBBaabbabbAAAABBabbaaBBBBAAAAAAbbaaBBaabbaa --> *         
+ 409:bbAABBBBaabbabbAAAABBabbaaBBBBAAAAAABBaaaaaa --> *          410:bbAABBBBaabbabbAAAABBabbaaBBBBAAAAAABBaaBBaabbaa --> *         
+ 411:bbAABBBBaabbabbAAAABBabbaaBBBBAAAABBBBaabbaa --> *          412:bbAABBBBaabbabbAAAABBabbaaBBBBAABBaa --> *         
+ 413:bbAABBBBaabbabbAAAABBabbaaBBBBAABBBBBBaa --> *          414:bbAABBBBaabbabbAAAABBabbaaBBBBAABBBBAAAAbbaaaaaa --> *         
+ 415:bbAABBBBaabbabbAAAABBabbaaBBBBAABBBBAAAAbbaaBBaabbaa --> *          416:bbAABBBBaabbabbAAAABBabbaaBBBBAABBBBAAAABBaaaaaa --> *         
+ 417:bbAABBBBaabbabbAAAABBabbaaBBBBAABBBBAAAABBaaBBaabbaa --> *          418:bbAABBBBaabbabbAAAABBabbaaBBBBAABBBBAABBBBaabbaa --> *         
+ 419:abbAAAABBabbaaBBBBAABBBBaabb --> *          420:babbAAAABBabbaaBBBBAABBBBaab --> *         
+ 421:bbAABBBBaabbabbAAAABBabbaaBB --> *          422:bbAABBBBaabbabbAAAABBaBBBBaa --> *         
+ 423:bbAABBBBaabbabbAAAABBaBBAAAAbbaaaaaa --> *          424:bbAABBBBaabbabbAAAABBaBBAAAAbbaaBBaabbaa --> *         
+ 425:bbAABBBBaabbabbAAAABBaBBAAAABBaaaaaa --> *          426:bbAABBBBaabbabbAAAABBaBBAAAABBaaBBaabbaa --> *         
+ 427:bbAABBBBaabbabbAAAABBaBBAABBBBaabbaa --> *          428:bbAABBBBaabbabbAAAABBaBBaaBBBBAAAAAAbbaaaaaa --> *         
+ 429:bbAABBBBaabbabbAAAABBaBBaaBBBBAAAAAAbbaaBBaabbaa --> *          430:bbAABBBBaabbabbAAAABBaBBaaBBBBAAAAAABBaaaaaa --> *         
+ 431:bbAABBBBaabbabbAAAABBaBBaaBBBBAAAAAABBaaBBaabbaa --> *          432:bbAABBBBaabbabbAAAABBaBBaaBBBBAAAABBBBaabbaa --> *         
+ 433:bbAABBBBaabbabbAAAABBaBBaaBBBBAABBaa --> *          434:bbAABBBBaabbabbAAAABBaBBaaBB --> *         
+ 435:bbAABBBBaabbabbAABAAAAbbaaaaba --> *          436:bbAABBBBaabbabbAABAAAAbbaaBBaaBa --> *         
+ 437:bbAABBBBaabbabbAABAAAABBaaaaba --> *          438:bbAABBBBaabbabbAABAAAABBaaBBaaBa --> *         
+ 439:bbAABBBBaabbabbAABAABBBBaaBa --> *         
+
+
+
+verbrauchte CPU-Zeit :    342.436
+Anzahl der Daten     : 4  7  20000  16000  120  1  16000  350  4211  
+
+   128.228 :: Test 2.4.9 mit B-Invers=b
+
+   1:bAAbbabbaabbabbAABAAAAbbaaaab --> B            2:bAAbbabbaabbabbAABAAAAbbaaBBaaB --> B         
+   3:bAAbbabbaabbabbAABAAAABBaaaab --> B            4:bAAbbabbaabbabbAABAAAABBaaBBaaB --> B         
+   5:bAAbbabbaabbabbAABAABBBBaaB --> B            6:bAAbbabbaabbA --> B         
+   7:bAAbbaBBaabbabbAABAAAAbbaaaab --> B            8:bAAbbaBBaabbabbAABAAAAbbaaBBaaB --> B         
+   9:bAAbbaBBaabbabbAABAAAABBaaaab --> B           10:bAAbbaBBaabbabbAABAAAABBaaBBaaB --> B         
+  11:bAAbbaBBaabbabbAABAABBBBaaB --> B           12:bAAbbaBBaabbA --> B         
+  13:bAAAAbbaaabbaabbabbAABAAAAbbaaaab --> B           14:bAAAAbbaaabbaabbabbAABAAAAbbaaBBaaB --> B         
+  15:bAAAAbbaaabbaabbabbAABAAAABBaaaab --> B           16:bAAAAbbaaabbaabbabbAABAAAABBaaBBaaB --> B         
+  17:bAAAAbbaaabbaabbabbAABAABBBBaaB --> B           18:bAAAAbbaaabbaabbA --> B         
+  19:bAAAAbbaaaBBaabbabbAABAAAAbbaaaab --> B           20:bAAAAbbaaaBBaabbabbAABAAAAbbaaBBaaB --> B         
+  21:bAAAAbbaaaBBaabbabbAABAAAABBaaaab --> B           22:bAAAAbbaaaBBaabbabbAABAAAABBaaBBaaB --> B         
+  23:bAAAAbbaaaBBaabbabbAABAABBBBaaB --> B           24:bAAAAbbaaaBBaabbA --> B         
+  25:bAAAABBaaabbaabbabbAABAAAAbbaaaab --> B           26:bAAAABBaaabbaabbabbAABAAAAbbaaBBaaB --> B         
+  27:bAAAABBaaabbaabbabbAABAAAABBaaaab --> B           28:bAAAABBaaabbaabbabbAABAAAABBaaBBaaB --> B         
+  29:bAAAABBaaabbaabbabbAABAABBBBaaB --> B           30:bAAAABBaaabbaabbA --> B         
+  31:bAAAABBaaaBBaabbabbAABAAAAbbaaaab --> B           32:bAAAABBaaaBBaabbabbAABAAAAbbaaBBaaB --> B         
+  33:bAAAABBaaaBBaabbabbAABAAAABBaaaab --> B           34:bAAAABBaaaBBaabbabbAABAAAABBaaBBaaB --> B         
+  35:bAAAABBaaaBBaabbabbAABAABBBBaaB --> B           36:bAAAABBaaaBBaabbA --> B         
+  37:bAABBabbaabbabbAABAAAAbbaaaab --> B           38:bAABBabbaabbabbAABAAAAbbaaBBaaB --> B         
+  39:bAABBabbaabbabbAABAAAABBaaaab --> B           40:bAABBabbaabbabbAABAAAABBaaBBaaB --> B         
+  41:bAABBabbaabbabbAABAABBBBaaB --> B           42:bAABBabbaabbA --> B         
+  43:bAABBaBBaabbabbAABAAAAbbaaaab --> B           44:bAABBaBBaabbabbAABAAAAbbaaBBaaB --> B         
+  45:bAABBaBBaabbabbAABAAAABBaaaab --> B           46:bAABBaBBaabbabbAABAAAABBaaBBaaB --> B         
+  47:bAABBaBBaabbabbAABAABBBBaaB --> B           48:bAABBaBBaabbA --> B         
+  49:AAAAbbaaaab --> B           50:AAAAbbaaBBaaB --> B         
+  51:AAAABBaaaab --> B           52:AAAABBaaBBaaB --> B         
+  53: AABBBBaaB --> B         
+
+   129.995 :: Test 2.4.9 mit A-Invers=a
+
+   1:abbAABAAAAbbaaaab --> A            2:abbAABAAAAbbaaBBaaB --> A         
+   3:abbAABAAAABBaaaab --> A            4:abbAABAAAABBaaBBaaB --> A         
+   5:abbAABAABBBBaaB --> A            6:bbAAAAAAbbaaaaa --> A         
+   7:bbAAAAAAbbaaBBaabba --> A            8:bbAAAAAABBaaaaa --> A         
+   9:bbAAAAAABBaaBBaabba --> A           10:bbAAAABBBBaabba --> A         
+  11:bbAABBBBaabbabbAABAAAAbbaaaab --> A           12:bbAABBBBaabbabbAABAAAAbbaaBBaaB --> A         
+  13:bbAABBBBaabbabbAABAAAABBaaaab --> A           14:bbAABBBBaabbabbAABAAAABBaaBBaaB --> A         
+  15:bbAABBBBaabbabbAABAABBBBaaB --> A           16:bbAABBBBaabbA --> A         
+
+   126.462 :: Test 2.4.9 mit b-Invers=B
+   131.745 :: Test 2.4.9 mit a-Invers=A
+
+   1:bbaabbabbAABAAAAbbaaaab --> a            2:bbaabbabbAABAAAAbbaaBBaaB --> a         
+   3:bbaabbabbAABAAAABBaaaab --> a            4:bbaabbabbAABAAAABBaaBBaaB --> a         
+   5:bbaabbabbAABAABBBBaaB --> a            6:   bbaabbA --> a         
+   7:BBaabbabbAABAAAAbbaaaab --> a            8:BBaabbabbAABAAAAbbaaBBaaB --> a         
+   9:BBaabbabbAABAAAABBaaaab --> a           10:BBaabbabbAABAAAABBaaBBaaB --> a         
+  11:BBaabbabbAABAABBBBaaB --> a           12:   BBaabbA --> a         
+
+
+
+verbrauchte CPU-Zeit :    858.782
+Anzahl der Daten     : 4  7  20000  16000  120  1  16000  350  4211  
+
+
+R6 : 
+   1:  BBAAbbaa --> *            2:BaabbabbAAAABBaB --> *         
+   3:bbAAAABBabbaaBBa --> *            4:BaabbabbAAAAAABBaaaB --> *         
+   5:bbAAAAAABBaaabbaaBBa --> *            6:BaabbabbAAAAAAbbaaaB --> *         
+   7:bbAAAAAAbbaaabbaaBBa --> *            8:BaabbabbAAAAbbaB --> *         
+   9:bbAAAAbbabbaaBBa --> *           10:BBaaBBabbAAbbA --> *         
+  11:BBaaBBabbAAAABBa --> *           12:BaaBBabbAAAABBaB --> *         
+  13:bbAAAABBabbaabba --> *           14:BabbAAAABBabbaaB --> *         
+  15:BBaaBBabbAAAAAABBaaa --> *           16:BaaBBabbAAAAAABBaaaB --> *         
+  17:bbAAAAAABBaaabbaabba --> *           18:BabbAAAAAABBaaabbaaB --> *         
+  19:BBaaBBabbAAAAAABBaBBaabb --> *           20:BBaaBBabbAAAAAAbbaaa --> *         
+  21:BaaBBabbAAAAAAbbaaaB --> *           22:bbAAAAAAbbaaabbaabba --> *         
+  23:BabbAAAAAAbbaaabbaaB --> *           24:BBaaBBabbAAAAAAbbaBBaabb --> *         
+  25:BBaaBBabbAAAAbba --> *           26:BaaBBabbAAAAbbaB --> *         
+  27:bbAAAAbbabbaabba --> *           28:BabbAAAAbbabbaaB --> *         
+  29:babbAAAABBabbaab --> *           30:babbAAAAAABBaaabbaab --> *         
+  31:babbAAAAAAbbaaabbaab --> *           32:babbAAAAbbabbaab --> *         
+  33:bbabbAAAABBabbaa --> *           34:bbabbAAAAAABBaaabbaa --> *         
+  35:bbabbAAAAAAbbaaabbaa --> *           36:bbabbAAAAbbabbaa --> *         
+  37:BBabbAAAABBabbaa --> *           38:BBabbAAAAAABBaaabbaa --> *         
+  39:BBabbAAAAAAbbaaabbaa --> *           40:BBabbAAAAbbabbaa --> *         
+  41:aBBabbAAAABBabba --> *           42:aBBabbAAAAAABBaaabba --> *         
+  43:aBBabbAAAAAAbbaaabba --> *           44:aBBabbAAAAbbabba --> *         
+  45:bbaabbabbAAbbA --> *           46:bbaabbabbAAAABBa --> *         
+  47:bbAAAABBaBBaaBBa --> *           48:babbAAAABBaBBaab --> *         
+  49:bbabbAAAABBaBBaa --> *           50:abbabbAAAABBaBBa --> *         
+  51:bbaabbabbAAAAAABBaaa --> *           52:bbAAAAAABBaaaBBaaBBa --> *         
+  53:babbAAAAAABBaaaBBaab --> *           54:bbabbAAAAAABBaaaBBaa --> *         
+  55:abbabbAAAAAABBaaaBBa --> *           56:bbaabbabbAAAAAABBaBBaabb --> *         
+  57:bbaabbabbAAAAAAbbaaa --> *           58:bbAAAAAAbbaaaBBaaBBa --> *         
+  59:babbAAAAAAbbaaaBBaab --> *           60:bbabbAAAAAAbbaaaBBaa --> *         
+  61:abbabbAAAAAAbbaaaBBa --> *           62:bbaabbabbAAAAAAbbaBBaabb --> *         
+  63:  BBaaBBAA --> *           64:bbaabbabbAAAAbba --> *         
+  65:bbAAAAbbaBBaaBBa --> *           66:babbAAAAbbaBBaab --> *         
+  67:bbabbAAAAbbaBBaa --> *           68:abbabbAAAAbbaBBa --> *         
+  69:  bbaaBBAA --> *           70:bbaaBBabbAAbbA --> *         
+  71:bbaaBBabbAAAABBa --> *           72:bbAAAABBaBBaabba --> *         
+  73:BabbAAAABBaBBaaB --> *           74:BBabbAAAABBaBBaa --> *         
+  75:aBBabbAAAABBaBBa --> *           76:bbaaBBabbAAAAAABBaaa --> *         
+  77:bbAAAAAABBaaaBBaabba --> *           78:BabbAAAAAABBaaaBBaaB --> *         
+  79:BBabbAAAAAABBaaaBBaa --> *           80:aBBabbAAAAAABBaaaBBa --> *         
+  81:bbaaBBabbAAAAAABBaBBaabb --> *           82:bbaaBBabbAAAAAAbbaaa --> *         
+  83:bbAAAAAAbbaaaBBaabba --> *           84:BabbAAAAAAbbaaaBBaaB --> *         
+  85:BBabbAAAAAAbbaaaBBaa --> *           86:aBBabbAAAAAAbbaaaBBa --> *         
+  87:bbaaBBabbAAAAAAbbaBBaabb --> *           88:bbaaBBabbAAAAbba --> *         
+  89:bbAAAAbbaBBaabba --> *           90:BabbAAAAbbaBBaaB --> *         
+  91:BBabbAAAAbbaBBaa --> *           92:aBBabbAAAAbbaBBa --> *         
+  93:abbAAAAbbaBBaabb --> *           94:abbAAAAAAbbaaaBBaabb --> *         
+  95:abbAAAAAABBaaaBBaabb --> *           96:abbAAAABBaBBaabb --> *         
+  97:      BBBB --> *           98:BBAAAAbbaaaa --> *         
+  99:BBAAAABBaaaa --> *          100:BBaabbabbAAAAbba --> *         
+ 101:BBaabbabbAAAAAAbbaBBaabb --> *          102:BBaabbabbAAAAAAbbaaa --> *         
+ 103:BBaabbabbAAAAAABBaBBaabb --> *          104:BBaabbabbAAAAAABBaaa --> *         
+ 105:BBaabbabbAAAABBa --> *          106:BBaabbabbAAbbA --> *         
+ 107:abbabbAAAABBabba --> *          108:abbabbAAAAAABBaaabba --> *         
+ 109:abbabbAAAAAAbbaaabba --> *          110:abbabbAAAAbbabba --> *         
+ 111:bAABBaBBaabbabbAAB --> *          112:bAABBaBBaaBBAb --> *         
+ 113:bAABBaBBaaBBabbAAB --> *          114:bAABBabbaabbabbAAB --> *         
+ 115:baabbabbAAAABBab --> *          116:baabbabbAAAAbbab --> *         
+ 117:bAABBabbaaBBAb --> *          118:bAABBabbaaBBabbAAB --> *         
+ 119:baaBBabbAAAABBab --> *          120:baaBBabbAAAAbbab --> *         
+ 121:bAAAABBaaaBBaabbabbAAB --> *          122:bAAAABBaaaBBaaBBAb --> *         
+ 123:bAAAABBaaaBBaaBBabbAAB --> *          124:bAAAABBaaabbaabbabbAAB --> *         
+ 125:baabbabbAAAAAABBaaab --> *          126:baabbabbAAAAAAbbaaab --> *         
+ 127:bAAAABBaaabbaaBBAb --> *          128:bAAAABBaaabbaaBBabbAAB --> *         
+ 129:baaBBabbAAAAAABBaaab --> *          130:baaBBabbAAAAAAbbaaab --> *         
+ 131:bAAAABBaBBaabbab --> *          132:bAAAAbbaaaBBaabbabbAAB --> *         
+ 133:bAAAAbbaaaBBaaBBAb --> *          134:bAAAAbbaaaBBaaBBabbAAB --> *         
+ 135:bAAAAbbaaabbaabbabbAAB --> *          136:bAAAAbbaaabbaaBBAb --> *         
+ 137:bAAAAbbaaabbaaBBabbAAB --> *          138:bAAAAbbaBBaabbab --> *         
+ 139:bAAbbaBBaabbabbAAB --> *          140:bAAbbaBBaaBBAb --> *         
+ 141:bAAbbaBBaaBBabbAAB --> *          142:bAAbbabbaabbabbAAB --> *        

@@ -1,0 +1,14 @@
+
+
+                   *           BOUNDS           *
+
+                   There  are   two   bounds  that  guarentee  the
+                   termination of each completion_strategy:
+
+                   MN             maximal number of new rules
+                   MP             maximal number of critical pairs
+
+                   COMMANDS:      MN:<integer>
+                                  MP:<integer>
+                   DEFAULTS:      MN:  500
+                                  MP: 2000

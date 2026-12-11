@@ -1,0 +1,25 @@
+
+
+                   *             SAVE           *
+
+
+                   The save command  can   be  used  to  store  the
+                   available sets of rules or the actual  'current-
+                   rules'  with  the  current  environment  so  that
+                   interrupted completion  runs  can   be  continued
+                   at any time.
+
+                   COMMANDS :  SA:<file_name>      (all)            
+                               SA:<file_name>\AL   (all)            
+                               SA:<file_name>\CR   (current_rules)  
+                               SA:<file_name>\GR   (generated_rules)
+                               SA:<file_name>\RT   (rules_to_reduce)
+                               SA:<file_name>\RR   (reduced_rules)  
+
+                   The shortend command 'SA:<file_name>'  must  be
+                   the last one of a command sequence.
+                   There is also the possibility
+
+                   to  delete  a file          (DF:<file_name>) 
+                   to  list    a file          (TF:<file_name>) 
+                   to  print   a file          (PF:<file_name>)

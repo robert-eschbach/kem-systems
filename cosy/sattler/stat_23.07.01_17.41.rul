@@ -1,0 +1,1202 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 W.>g.>d.>o                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  Wdg --> gdW
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  Wgdd --> dgWd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  Wgdgdd --> dgdgWd
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  Wdg --> gdW
+             3:  gdd --> ddg
+             4:  ggd --> dgg
+             5:  ddgg --> <eps>
+             6:  Wddg --> dgWd
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  Wdg --> gdW
+             3:  gdd --> ddg
+             4:  ggd --> dgg
+             5:  ddgg --> <eps>
+             6:  Wddg --> dgWd
+             7:  Wdddg --> gdWdd
+             8:  ddgdgg --> gd
+             9:  Wddddg --> dgWddd
+            10:  Wdddddg --> gdWdddd
+            11:  ddgdgdgg --> gdgd
+            12:  Wgd --> dgW
+            13:  Wddddddg --> dgWddddd
+            14:  Wdddddddg --> gdWdddddd
+            15:  ddgdgdgdgg --> gdgdgd
+            16:  Wddddddddg --> dgWddddddd
+            17:  Wdddddddddg --> gdWdddddddd
+            18:  ddgdgdgdgdgg --> gdgdgdgd
+            19:  Wddddddddddg --> dgWddddddddd
+            20:  Wdddddddddddg --> gdWdddddddddd
+            21:  ddgdgdgdgdgdgg --> gdgdgdgdgd
+            22:  Wddddddddddddg --> dgWddddddddddd
+            23:  Wdddddddddddddg --> gdWdddddddddddd
+            24:  ddgdgdgdgdgdgdgg --> gdgdgdgdgdgd
+            25:  Wddddddddddddddg --> dgWddddddddddddd
+            26:  Wdddddddddddddddg --> gdWdddddddddddddd
+            27:  ddgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgd
+            28:  Wddddddddddddddddg --> dgWddddddddddddddd
+            29:  Wdddddddddddddddddg --> gdWdddddddddddddddd
+            30:  ddgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgd
+            31:  Wddddddddddddddddddg --> dgWddddddddddddddddd
+            32:  Wdddddddddddddddddddg --> gdWdddddddddddddddddd
+            33:  ddgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgd
+            34:  Wddddddddddddddddddddg --> dgWddddddddddddddddddd
+            35:  Wdddddddddddddddddddddg --> gdWdddddddddddddddddddd
+            36:  ddgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgd
+            37:  Wddddddddddddddddddddddg --> dgWddddddddddddddddddddd
+            38:  Wdddddddddddddddddddddddg --> gdWdddddddddddddddddddddd
+            39:  ddgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgd
+            40:  Wddddddddddddddddddddddddg --> dgWddddddddddddddddddddddd
+            41:  Wdddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddd
+            42:  ddgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgd
+            43:  Wddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddd
+            44:  Wdddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddd
+            45:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgd
+            46:  Wddddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddddd
+            47:  Wdddddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddddd
+            48:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgdgd
+            49:  Wddddddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddddddd
+            50:  Wdddddddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddddddd
+            51:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgdgdgd
+            52:  Wddddddddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddddddddd
+            53:  Wdddddddddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddddddddd
+            54:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgd
+            55:  Wddddddddddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddddddddddd
+            56:  Wdddddddddddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddddddddddd
+            57:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgd
+            58:  Wddddddddddddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddddddddddddd
+            59:  Wdddddddddddddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddddddddddddd
+            60:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgd
+            61:  Wddddddddddddddddddddddddddddddddddddddg --> dgWddddddddddddddddddddddddddddddddddddd
+            62:  Wdddddddddddddddddddddddddddddddddddddddg --> gdWdddddddddddddddddddddddddddddddddddddd
+            63:  ddgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgg --> gdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgdgd
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        897 |          0 |       60 |    15.282 |    11.998 |     0.115 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     50    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 W.>g.>d.>o                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  Wdg --> gdW
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  Wgdd --> dgWd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  Wgdgdd --> dgdgWd
+             9:  dg --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  dg --> o
+             3:  Wo --> gdW
+             4:  dog --> <eps>
+             5:  gdd --> do
+             6:  Wdo --> oWd
+             7:  ggd --> og
+             8:  ggodd --> o
+             9:  Wgodd --> ooWd
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  dg --> o
+             3:  dog --> <eps>
+             4:  Wdo --> oWd
+             5:  ddo --> odd
+             6:  gd --> doog
+             7:  Wo --> doogW
+             8:  odo --> d
+             9:  doogg --> go
+            10:  ggo --> ogg
+            11:  Wgo --> oWg
+            12:  god --> dooog
+            13:  ogo --> g
+            14:  dooogg --> goo
+            15:  good --> doooog
+            16:  doooogg --> gooo
+            17:  goood --> dooooog
+            18:  gooood --> doooooog
+            19:  dooooogg --> goooo
+            20:  goooood --> dooooooog
+            21:  gooooood --> doooooooog
+            22:  doooooogg --> gooooo
+            23:  goooooood --> dooooooooog
+            24:  gooooooood --> doooooooooog
+            25:  dooooooogg --> goooooo
+            26:  goooooooood --> dooooooooooog
+            27:  doooooooogg --> gooooooo
+            28:  gooooooooood --> doooooooooooog
+            29:  goooooooooood --> dooooooooooooog
+            30:  dooooooooogg --> goooooooo
+            31:  gooooooooooood --> doooooooooooooog
+            32:  doooooooooogg --> gooooooooo
+            33:  goooooooooooood --> dooooooooooooooog
+            34:  gooooooooooooood --> doooooooooooooooog
+            35:  dooooooooooogg --> goooooooooo
+            36:  goooooooooooooood --> dooooooooooooooooog
+            37:  gooooooooooooooood --> doooooooooooooooooog
+            38:  doooooooooooogg --> gooooooooooo
+            39:  goooooooooooooooood --> dooooooooooooooooooog
+            40:  dooooooooooooogg --> goooooooooooo
+            41:  gooooooooooooooooood --> doooooooooooooooooooog
+            42:  goooooooooooooooooood --> dooooooooooooooooooooog
+            43:  doooooooooooooogg --> gooooooooooooo
+            44:  gooooooooooooooooooood --> doooooooooooooooooooooog
+            45:  goooooooooooooooooooood --> dooooooooooooooooooooooog
+            46:  dooooooooooooooogg --> goooooooooooooo
+            47:  gooooooooooooooooooooood --> doooooooooooooooooooooooog
+            48:  doooooooooooooooogg --> gooooooooooooooo
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        466 |          0 |       57 |     1.516 |     0.534 |     0.099 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +      1    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 W.>g.>d.>o                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  Wdg --> gdW
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  Wgdd --> dgWd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  Wgdgdd --> dgdgWd
+             9:  gd --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  gd --> o
+             3:  Wdg --> oW
+             4:  ddg --> od
+             5:  Wod --> dgWd
+             6:  dgg --> go
+             7:  good --> dg
+             8:  Wood --> dogWd
+             9:  odg --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  gd --> o
+             3:  Wdg --> oW
+             4:  ddg --> od
+             5:  dgg --> go
+             6:  good --> dg
+             7:  odg --> <eps>
+             8:  Wdo --> oWd
+             9:  ddo --> odd
+            10:  god --> <eps>
+            11:  dgo --> <eps>
+            12:  ggo --> ogg
+            13:  Wgo --> oWg
+            14:  goood --> dog
+            15:  odo --> d
+            16:  ogo --> g
+            17:  Wo --> dgW
+            18:  dogg --> goo
+            19:  gooood --> doog
+            20:  doogg --> gooo
+            21:  goooood --> dooog
+            22:  dooogg --> goooo
+            23:  gooooood --> doooog
+            24:  goooooood --> dooooog
+            25:  doooogg --> gooooo
+            26:  gooooooood --> doooooog
+            27:  goooooooood --> dooooooog
+            28:  dooooogg --> goooooo
+            29:  gooooooooood --> doooooooog
+            30:  doooooogg --> gooooooo
+            31:  goooooooooood --> dooooooooog
+            32:  gooooooooooood --> doooooooooog
+            33:  dooooooogg --> goooooooo
+            34:  goooooooooooood --> dooooooooooog
+            35:  doooooooogg --> gooooooooo
+            36:  gooooooooooooood --> doooooooooooog
+            37:  goooooooooooooood --> dooooooooooooog
+            38:  dooooooooogg --> goooooooooo
+            39:  gooooooooooooooood --> doooooooooooooog
+            40:  goooooooooooooooood --> dooooooooooooooog
+            41:  doooooooooogg --> gooooooooooo
+            42:  gooooooooooooooooood --> doooooooooooooooog
+            43:  dooooooooooogg --> goooooooooooo
+            44:  goooooooooooooooooood --> dooooooooooooooooog
+            45:  gooooooooooooooooooood --> doooooooooooooooooog
+            46:  doooooooooooogg --> gooooooooooooo
+            47:  goooooooooooooooooooood --> dooooooooooooooooooog
+            48:  gooooooooooooooooooooood --> doooooooooooooooooooog
+            49:  dooooooooooooogg --> goooooooooooooo
+            50:  goooooooooooooooooooooood --> dooooooooooooooooooooog
+            51:  doooooooooooooogg --> gooooooooooooooo
+            52:  gooooooooooooooooooooooood --> doooooooooooooooooooooog
+            53:  goooooooooooooooooooooooood --> dooooooooooooooooooooooog
+            54:  dooooooooooooooogg --> goooooooooooooooo
+            55:  gooooooooooooooooooooooooood --> doooooooooooooooooooooooog
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        625 |          6 |       56 |     1.983 |     0.714 |     0.117 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +      1    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 W.>g.>d.>o.>e.>f                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  Wdg --> gdW
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  Wgdd --> dgWd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  Wgdgdd --> dgdgWd
+             9:  gd --> o
+            10:  doog --> f
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  WdW --> g
+             2:  gd --> o
+             3:  doog --> f
+             4:  Wdg --> oW
+             5:  ddg --> od
+             6:  Wod --> dgWd
+             7:  dgg --> go
+             8:  good --> dg
+             9:  Wood --> dogWd
+            10:  odg --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  WdW --> g
+             2:  gd --> o
+             3:  gf --> ooog
+             4:  do --> food
+             5:  dg --> foo
+             6:  fooo --> <eps>
+             7:  go --> foog
+             8:  of --> fo
+             9:  Wo --> fooW
+            10:  Wf --> oooW
+            11:  df --> oood
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        172 |          6 |       79 |     0.750 |     0.065 |     0.297 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     50    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 o.>g.>W.>d.>f                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  gdW --> Wdg
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  dgWd --> Wgdd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  dgdgWd --> Wgdgdd
+             9:  o --> gd
+            10:  doog --> f
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  WdWdd --> ddWdW
+             3:  dWdWWd --> WddWdW
+             4:  WdWWdWd --> WddWdWW
+             5:  o --> WdWd
+             6:  dWdWdWdWdWdW --> f
+             7:  dWddWdWW --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  WdWdd --> ddWdW
+             3:  dWdWWd --> WddWdW
+             4:  o --> WdWd
+             5:  dWddWdWW --> <eps>
+             6:  ddf --> fdd
+             7:  WWdWd --> dWdWW
+             8:  dWdWWWWd --> WWWddWdW
+             9:  dWf --> fdW
+            10:  WfdWdd --> dfdWdW
+            11:  ddWdWWf --> fddWdWW
+            12:  dWdWWWdd --> WWdddWdW
+            13:  dWdWWWdWWd --> WWdWWddWdW
+            14:  dWdWWWWWWd --> WWWWWddWdW
+            15:  dWdWWWdWWWWd --> WWdWWWWddWdW
+            16:  dWdWWWWWWWddWdW --> WWWWWWd
+            17:  dWdWWfdd --> WfddWdWd
+            18:  dWdWWWWfdd --> WWWfddWdWd
+            19:  Wdf --> fWd
+            20:  dWdWdWdW --> fWdWd
+            21:  dfWdWdWdW --> WdWd
+            22:  fWdWdWdWd --> dWdW
+            23:  fWfdWdW --> WdWdW
+            24:  WdWdWWf --> fWdWdWW
+            25:  WWfddWdWW --> fWWddWdWW
+            26:  ddWdWWWWfWd --> fddWdWWWWWd
+            27:  fWdWWdWWfWdWdWd --> WddWdWWWdWWWd
+            28:  WdWWfddWdWd --> fWdWWddWdWd
+            29:  dfWddWdWWW --> Wf
+            30:  dffWdWdWdW --> WfdWd
+            31:  WffdWdd --> dffdWdW
+            32:  WfdfWddd --> dfdfWdWd
+            33:  dfdWdWWf --> WfdfWddW
+            34:  fdfWdWdW --> dWdWdW
+            35:  WWfdfWdWd --> dWdWWWd
+            36:  dWdWWfWddd --> WfWdddWdWd
+            37:  dWdWWWWWdd --> WWWWdddWdW
+            38:  dWdWWWdWWWdd --> WWdWWWdddWdW
+            39:  dWdWWfWddW --> WfWdddWdWW
+            40:  dfWdWWWddWdWd --> WfWdd
+            41:  WWfdW --> fWWdW
+            42:  dfWdWWdW --> WfddWdWW
+            43:  dWdWWWf --> fdWdWWW
+            44:  dWdWWfWWdW --> WfWWddWdWW
+            45:  dffWddWdWWW --> Wff
+            46:  WWfdfdWdWdW --> WfWfddWdWdW
+            47:  dWdWWWdWWfdd --> WfWdWWddWdWd
+            48:  dWdWWWWWdWWd --> WWWWdWWddWdW
+            49:  dWdWWWdWWWdWWd --> WWdWWWdWWddWdW
+            50:  dWdWWWdWWWWWddWdW --> WWdWWWWWd
+            51:  dWdWWfWdWWdW --> WfWdWWddWdWW
+            52:  dfWdWWWddWdWWWd --> WfWdWWd
+            53:  dWdWWfWdWWddWdWW --> fWfWddWdWWWdW
+            54:  dWdWWWWWWfdd --> WWWWWfddWdWd
+            55:  dWdWWWWWWWWd --> WWWWWWWddWdW
+            56:  dWdWWWdWWWWWWd --> WWdWWWWWWddWdW
+            57:  dWdWWWWWWWWWddWdW --> WWWWWWWWd
+            58:  dWdWWWWfWWdW --> WWWfWWddWdWW
+            59:  dWdWWWWfWWddWdWW --> WdWdWWWWWdW
+            60:  dWdWWWdWWWWWWWddWdW --> WWdWWWWWWWd
+            61:  dWdWWWWWWWWWWWddWdW --> WWWWWWWWWWd
+            62:  dWdWWWdWWWWfdd --> WWdWWWWfddWdWd
+            63:  dWdWWWWWdWWWWd --> WWWWdWWWWddWdW
+            64:  dWdWWWdWWWdWWWWd --> WWdWWWdWWWWddWdW
+            65:  dWdWWWdWWfWWdW --> WWdWWfWWddWdWW
+            66:  dfWdWWWddWdWWWWWd --> WfWdWWWWd
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        198 |          0 |      100 |     0.900 |     0.084 |     0.298 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     50    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 o.>g.>W.>d.>f.>e                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  gdW --> Wdg
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  dgWd --> Wgdd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  dgdgWd --> Wgdgdd
+             9:  o --> gd
+            10:  doog --> f
+            11:  oo --> e
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  WdWdd --> ddWdW
+             3:  dWdWWd --> WddWdW
+             4:  WdWWdWd --> WddWdWW
+             5:  o --> WdWd
+             6:  deWdW --> f
+             7:  WdWdWdWd --> e
+             8:  dWddWdWW --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  dWdWWd --> WddWdW
+             3:  deWdW --> f
+             4:  deddWdW --> fdd
+             5:  deWdddWdW --> fdWdd
+             6:  deWWddWdW --> fdWWd
+             7:  fddWdWW --> deW
+             8:  dWdWWWWd --> WWWddWdW
+             9:  fdWWWddWdW --> deWWWd
+            10:  dWdWWWddW --> WWdddWdWW
+            11:  fdWWdddWdW --> deWWdd
+            12:  dedWddWdW --> fddWd
+            13:  deddWWddWdW --> fdddWWd
+            14:  fddddWdWW --> deddW
+            15:  deWddWddWdW --> fdWddWd
+            16:  deWdddWWddWdW --> fdWdddWWd
+            17:  fdWddddWdWW --> deWdddW
+            18:  deWWddWWddWdW --> fdWWddWWd
+            19:  fdWWdWf --> deWeWdW
+            20:  Wde --> eWd
+            21:  deeddWdW --> fded
+            22:  deeWdWWd --> fWed
+            23:  WWe --> eWW
+            24:  WdfW --> fWdW
+            25:  WeddWdWWW --> fWdWW
+            26:  WdWWdWf --> fWdWWdW
+            27:  deWedW --> fe
+            28:  dWe --> edW
+            29:  WdWd --> edWdW
+            30:  ededWdW --> ddWdW
+            31:  WddWdWW --> efWdW
+            32:  o --> edWdW
+            33:  edWdWf --> fedWdW
+            34:  dfedWdW --> ed
+            35:  defedWdW --> d
+            36:  WedWWddWdW --> efWdWWd
+            37:  WdWWdWWddWdW --> WeedWfWdWWd
+            38:  WeedWfWdWf --> WeedWWdW
+            39:  eWddedWdW --> WdddWdW
+            40:  dWdWWf --> efWf
+            41:  fdefW --> deW
+            42:  fWdWWWddWdW --> WeedWWWd
+            43:  edWddfWdWWW --> dWdWW
+            44:  deefWdW --> fedWdW
+            45:  efWfdWWd --> eWdWWd
+            46:  efWfdWdd --> ddeefeefWdW
+            47:  defWdW --> <eps>
+            48:  efWfdd --> eWdd
+            49:  fdWddWdW --> deWd
+            50:  dWdWWWWWddWdW --> eWeWWWd
+            51:  efedWdWWWWWd --> eWeWWWd
+            52:  dWdWWWWf --> eeWeefedWdWWW
+            53:  deWWWWddWdW --> fdWWWWd
+            54:  eeWeefedWdWWWdd --> eWWWdd
+            55:  dedWWWddWdW --> fddWWWd
+            56:  deddWWWWddWdW --> fdddWWWWd
+            57:  eeWeefefeWddWdW --> eeWeeWdf
+            58:  deWddWWWddWdW --> fdWddWWWd
+            59:  deWdddWWWWddWdW --> fdWdddWWWWd
+            60:  eeWeefedWdWWWdWWd --> eWWWdWWd
+            61:  deWWdWWWddWdW --> fdWWdWWWd
+            62:  deWWddWWWWddWdW --> fdWWddWWWWd
+            63:  dWdWWWWWWWddWdW --> eWeefedWdWWWWWWd
+            64:  fdWWWddWWddWdW --> deWWWddWWd
+            65:  fdWWWdWWWddWdW --> deWWWdWWWd
+            66:  fdWWWddWWWWddWdW --> deWWWddWWWWd
+            67:  WedWdW --> feefedWdWW
+            68:  WdfeefWdW --> feefedWdWW
+            69:  fdeWeefedWdWW --> deefeefedWdWWW
+            70:  deWWWdddWdWW --> fdWWWddW
+            71:  dedWWdddWdWW --> fddWWddW
+            72:  deddWWWdddWdWW --> fdddWWWddW
+            73:  deWddWWdddWdWW --> fdWddWWddW
+            74:  deWdddWWWdddWdWW --> fdWdddWWWddW
+            75:  deWWdWWdddWdWW --> fdWWdWWddW
+            76:  deWWddWWWdddWdWW --> fdWWddWWWddW
+            77:  dWdWWWdWWWddWdW --> WWdWWWd
+            78:  dWdWWWWWWdddWdWW --> WWWWWddW
+            79:  fdWWWdWWdddWdWW --> deWWWdWWddW
+            80:  fdWWWddWWWdddWdWW --> deWWWddWWWddW
+            81:  dWdWWWdWWdddWdWW --> WWdWWddW
+            82:  fdWWddWddWdW --> deWWddWd
+            83:  fdWWdddWWddWdW --> deWWdddWWd
+            84:  fdWWddWWWddWdW --> deWWddWWWd
+            85:  fdWWdddWWWWddWdW --> deWWdddWWWWd
+            86:  fdWWddWWdddWdWW --> deWWddWWddW
+            87:  fdWWdddWWWdddWdWW --> deWWdddWWWddW
+            88:  fddedWdW --> ded
+            89:  dedWddWWddWdW --> fddWddWWd
+            90:  eWddeWed --> eWddWd
+            91:  dedWddWWWWddWdW --> fddWddWWWWd
+            92:  eeWeefeWWddWddWdW --> eWWWddeWed
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        112 |          0 |      100 |     0.966 |     0.067 |     0.497 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     50    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 g.>W.>d.>e.>f.>o                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  gdW --> Wdg
+             3:  ggdd --> <eps>
+             4:  gdd --> ddg
+             5:  dgWd --> Wgdd
+             6:  ggd --> dgg
+             7:  ggdgdd --> dg
+             8:  dgdgWd --> Wgdgdd
+             9:  gd --> o
+            10:  doog --> f
+            11:  e --> oo
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  g --> WdW
+             2:  e --> oo
+             3:  WdWd --> o
+             4:  dooWdW --> f
+             5:  ddWdW --> od
+             6:  dWdWWd --> Wod
+             7:  WdWo --> WodW
+             8:  dWodW --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  g --> WdW
+             2:  e --> oo
+             3:  WdWd --> o
+             4:  Wf --> oooW
+             5:  df --> oood
+             6:  fo --> of
+             7:  dWdW --> oof
+             8:  ooof --> <eps>
+             9:  do --> oofd
+            10:  Wo --> oofW
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        174 |          0 |       47 |     0.516 |     0.133 |     0.166 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (critical_pair)              *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *   5288  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *    125  "unnecessarily" rules treated            *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *     12  pairs had been eliminated                *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (minimize)                   *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *      0  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (time)                       *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       * 21.913  sec for completion                       *
+       *                                                  *
+       * 13.595  sec for normalizing the crit. pairs      *
+       *                                                  *
+       *  1.589  sec for minimizing                       *
+       *                                                  *
+       *  0.000  sec for eliminating                      *
+       *                                                  *
+       *                                                  *
+       ****************************************************

@@ -1,0 +1,240 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 F.>E.>D.>f.>e.>d.>C.>B.>A.>c.>b.>a.>g     *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  c --> ab
+             2:  d --> bc
+             3:  f --> de
+             4:  ef --> a
+             5:  fa --> b
+             6:  aA --> <eps>
+             7:  Aa --> <eps>
+             8:  bB --> <eps>
+             9:  Bb --> <eps>
+            10:  cC --> <eps>
+            11:  Cc --> <eps>
+            12:  dD --> <eps>
+            13:  Dd --> <eps>
+            14:  eE --> <eps>
+            15:  Ee --> <eps>
+            16:  fF --> <eps>
+            17:  Ff --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  c --> ab
+             2:  aA --> <eps>
+             3:  Aa --> <eps>
+             4:  bB --> <eps>
+             5:  Bb --> <eps>
+             6:  eE --> <eps>
+             7:  Ee --> <eps>
+             8:  d --> bab
+             9:  f --> babe
+            10:  ebabe --> a
+            11:  babea --> b
+            12:  abC --> <eps>
+            13:  Cab --> <eps>
+            14:  babD --> <eps>
+            15:  Dbab --> <eps>
+            16:  babeF --> <eps>
+            17:  Fbabe --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  c --> ab
+             2:  aA --> <eps>
+             3:  Aa --> <eps>
+             4:  bB --> <eps>
+             5:  Bb --> <eps>
+             6:  d --> bab
+             7:  E --> aab
+             8:  C --> BA
+             9:  bA --> aaba
+            10:  f --> aaba
+            11:  F --> aB
+            12:  aaB --> BAA
+            13:  e --> BAA
+            14:  aabaa --> b
+            15:  Baab --> AA
+            16:  Ab --> abaa
+            17:  aabb --> bbaa
+            18:  aabab --> babaa
+            19:  AB --> aBaa
+            20:  D --> BaBaa
+            21:  Baaaab --> AAAA
+            22:  aabaB --> baBaa
+            23:  Baaaaaab --> AAAAAA
+            24:  Baaaaaaaab --> AAAAAAAA
+            25:  Baaaaaaaaaab --> AAAAAAAAAA
+            26:  Baaaaaaaaaaaab --> AAAAAAAAAAAA
+            27:  Baaaaaaaaaaaaaab --> AAAAAAAAAAAAAA
+            28:  Baaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAA
+            29:  Baaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAA
+            30:  Baaaaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAAAA
+            31:  Baaaaaaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAAAAAA
+            32:  Baaaaaaaaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAAAAAAAA
+            33:  Baaaaaaaaaaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAAAAAAAAAA
+            34:  Baaaaaaaaaaaaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+            35:  Baaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+            36:  Baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaba --> AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        222 |          6 |       80 |     0.020 |     0.010 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (critical_pair)              *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *    444  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  "unnecessarily" rules treated            *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *      6  pairs had been eliminated                *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (minimize)                   *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *      0  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (time)                       *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *  0.020  sec for completion                       *
+       *                                                  *
+       *  0.010  sec for normalizing the crit. pairs      *
+       *                                                  *
+       *  0.010  sec for minimizing                       *
+       *                                                  *
+       *  0.000  sec for eliminating                      *
+       *                                                  *
+       *                                                  *
+       ****************************************************

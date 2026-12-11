@@ -1,0 +1,56 @@
+
+
+                   *    WELL-FOUNDED ORDERING   *
+
+
+                   The   following   well-founded   orderings  are
+                   available:
+
+                   Let SIGMA be the chosen alphabet (AP) and
+                   let X,Y be elements of SIGMA* ;X=x[1]...x[n]
+
+
+                   Typ1 :    X < Y <==> | X | < | Y |   or
+                                        ( | X | = | Y | and X <. Y )
+
+
+                   Typ2 :    Let SIGMA = {a,b}
+
+                             X < Y <==> | X |a < |Y|a   or   X <. Y     
+
+
+                   Typ3 :    Knuth-Bendix-Ordering:
+                             X < Y <==> G(X) < G(Y)     or
+                                        (G(X) = G(Y) and X <. Y)
+
+                             with:  G(<eps>) = 0
+                                    G(x)     = sum of G(x[i]);   0<i<n+1
+
+
+                   Typ4 :    Syllable-Ordering
+                             X < Y <==> | X |max < |Y|max or     
+                                      ( | X |max = | Y |max = k  ;   
+                                             X = w1 max w2 max ... wk max wk+1 
+                                             Y = v1 max v2 max ... vk max vk+1 
+                                        and there exists a j: 0 < j < k+2   
+                                        so that:   wi = vi    0 < i < j     
+                                                   wj < vj                     )
+
+                             with:  max is the largest element of XY    
+                                    with respect to the precedence   
+                                    A >. a >. B >. b ... >. Z >. z    
+
+       
+                   If the ordering of type3 is chosen COSY will ask
+                   for the  weights  if  they  are  not  completely
+                   defined.
+                   The weighting function can  be  altered  by  the
+                   command NW (new_weights).
+
+                   COMMANDS      :     WO:<type_number>
+
+                                       NW     reads the weighting function
+
+                   <type_number> :     1,2,3,4     (as below)
+
+                   DEFAULT       :     WO:1

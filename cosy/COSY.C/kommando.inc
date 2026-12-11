@@ -1,0 +1,66 @@
+
+
+/* Include file kommando.c from handle_tietze.c */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern save_status();
+
+extern restore_status();
+
+extern get_command();
+
+
+/* End. */

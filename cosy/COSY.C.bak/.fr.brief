@@ -1,0 +1,9 @@
+
+
+                   *       FACTORIZE_RULES       *
+
+
+                   COMMANDS :     FR:<list>
+
+                   <list>   :     <comp>,<list>
+                   <comp>   :     integer or integer-integer

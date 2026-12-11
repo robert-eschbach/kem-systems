@@ -1,0 +1,55 @@
+;; Diese File ist Bestandteil vom neuen Parser (siehe parser.lisp).
+;; Wird dieses File geldaen, wird ein Scanner generiert, dieser wird im File sacnner-comtes.lisp 
+;; abgelegt. 
+;; Eschbach Fri Mar 26 14:33:29 MET 1993
+
+(in-package 'scanner-generator) 
+
+(compile-scanner  
+  (scan-symdef
+    '((|:=| . (and #\: #\=))
+      ; ( <Scannerterminal> . <Definition> )
+      (#\: . #\:) (#\, . #\,) (#\( . #\() (#\) . #\))
+      (#\_ . #\_) (#\# . #\#) (#\< . #\<) (#\> . #\>)
+      (#\[ . #\[) (#\] . #\]) (#\; . #\;) (#\^ . #\^)
+      (#\+ . #\+) (#\- . #\-) (#\= . #\=)
+      (dp-f . (and #\: (* #\ ) #\f))  
+      (digit . (range #\0 #\9))
+      (number . (or #\0 (and (range #\1 #\9) (* digit))))
+      (letter . (or (range #\a #\z) (range #\A #\Z))) 
+      (letter_or_digit . (or letter digit)) 
+      (name . (and letter_or_digit 
+                   (* (or letter_or_digit 
+                          (and (or #\- #\_ #\.) letter_or_digit)))
+                   (? (set (#\% #\$)))))
+;** #\^ 
+      (special-char1 . (set (#\! #\@ #\& #\+ #\- #\* #\? #\~ #\/ #\` 
+			     #\< #\> #\. #\= #\\ #\|)))
+      (special-char2 . (set (#\! #\@ #\^ #\& #\+ #\- #\* #\? #\~ #\/ #\` 
+                             #\< #\> #\. #\= #\_ #\# #\$)))
+      (pathname . (and (? #\/)
+		       (+ (and
+			   (or (set (#\! #\@  #\& #\- #\_ #\. #\=))
+			       letter_or_digit)
+			   (? #\/)))))
+      (operator . (or (and #\' (+ (not-set (#\newline #\  #\tab))))
+		      special-char1
+		      (and special-char1 
+			   (or (and (* (or letter special-char2))
+				    (or digit special-char2))
+			       (? (or digit special-char2))))))
+      (ignore . (or (+ (set (#\newline #\  #\tab)))
+                    (and #\% (* (not-set (#\newline))) #\newline)
+                )
+     ) 
+    ) 
+   '(digit letter letter_or_digit special-char1 special-char2)
+    ; Liste der Hilfsdefinitionen
+  )
+  :scanner-name 'scanner-comtes 
+  :talk t
+  :write-to "~/comtes/scanner-comtes.lisp"  
+)
+
+
+

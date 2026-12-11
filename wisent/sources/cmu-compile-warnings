@@ -1,0 +1,102 @@
+***********************************************************
+File: /usr/users/sohns/parse-gen/sources/nn-scan-calc-extras.lisp
+
+In: DEFUN GENERAL-SCAN
+  'C-GET-NEXT-TOKEN
+Warning: This is not a BASE-STRING:
+  C-GET-NEXT-TOKEN
+
+***********************************************************
+File: /usr/users/sohns/parse-gen/sources/fast-p-grammar-support.lisp
+
+In: DEFUN GET-START-SYM
+  (ERROR "Incorrect grammar ! Your grammar start-sym ~s isn't a symbol" HV)
+Note: Deleting unreachable code.
+!!! er hat recht (s. unten)
+
+In: DEFUN GET-IGNORE-VAL
+  (ERROR "The ignore-val should be a symbol instead of ~a" HV)
+Note: Deleting unreachable code.
+!!! er hat recht (s. unten)
+
+***********************************************************
+File: /usr/users/sohns/parse-gen/sources/fast-p.lisp
+
+In: DEFUN SIMPLE-STATE-RENAME
+  (DEFUN SIMPLE-STATE-RENAME (ACTION-TAB &AUX (STATE-COUNT 0) (TR-TAB #))
+    "benennt states mit natuerlichen Zahlen"
+    (SETF (GETHASH 0 TR-TAB) 0)
+    ...)
+Warning: Definition has no optional args, but the previous definition did.
+
+***********************************************************
+File: /usr/users/sohns/parse-gen/sources/fast-p-patch.lisp
+
+In: DEFUN SIMPLE-ZUST-REDUCER
+  (SIMPLE-STATE-RENAME (NREVERSE ERG) TR-TAB)
+Warning: Function called with two arguments, but wants exactly one.
+
+In: DEFUN SIMPLE-STATE-RENAME
+  (DEFUN SIMPLE-STATE-RENAME
+         (ACTION-TAB &OPTIONAL (TR-TAB NIL) &AUX (STATE-COUNT 0))
+    "benennt states mit natuerlichen Zahlen"
+    (UNLESS TR-TAB (SETQ TR-TAB #) (SETF # 0) (DOLIST # #))
+    ...)
+Warning: Definition has one optional arg, but previous definition has zero.
+
+***********************************************************
+File: /usr/users/sohns/parse-gen/sources/fast-p-grammar-tools.lisp
+
+In: DEFUN SOLVE-PARSE-TAB
+  (WARN "parse-tab is of wrong type. No output.")
+Note: Deleting unreachable code.
+
+!!! der hat recht, da parse-tab in Grammar als Vector definiert ist !!!
+
+***********************************************************
+File: /usr/users/sohns/parse-gen/sources/fast-p-run.lisp
+
+In: DEFUN FAST-PARSE
+  (DEFUN FAST-PARSE
+         (INP-OBJECT &KEY (GRAMMAR #) (PARSE-TAB #) (START-SYM #)...)
+    "parst das Inputobjekt inp-object gemaess angegebenen parse-tab und start-sy
+m"
+    (IF (SYMBOLP SPY) (SETQ SPY #) (UNLESS # #))
+    ...)
+Warning: Definition lacks the :ENVIRONMENT keyword present in previous definitio
+n.
+
+;==================================== 21.8.92
+
+*some notes*
+...
+
+File: /tools/local/parse-gen/sources/fast-p-grammar-support.lisp
+
+In: DEFUN GET-START-SYM
+  (ERROR "Incorrect grammar ! Your grammar start-sym ~s isn't a symbol" HV)
+Note: Deleting unreachable code.
+
+File: /tools/local/parse-gen/sources/fast-p-grammar-support.lisp
+
+In: DEFUN GET-IGNORE-VAL
+  (ERROR "The ignore-val should be a symbol instead of ~a" HV)
+Note: Deleting unreachable code.
+
+
+File: /tools/local/parse-gen/sources/fast-p-grammar-tools.lisp
+
+In: DEFUN VIEW-PARSE-TAB
+  (WARN "parse-tab is of wrong type. No output.")
+Note: Deleting unreachable code.
+
+In: DEFUN SOLVE-PARSE-TAB
+  (WARN "parse-tab is of wrong type. No output.")
+Note: Deleting unreachable code.
+
+....
+
+
+
+
+

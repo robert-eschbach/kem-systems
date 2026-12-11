@@ -1,0 +1,1358 @@
+
+R0 : 
+   1:        Aa --> *            2:        aA --> *         
+   3:  bbaaBBAA --> *            4:      bbbb --> *         
+   5:        bB --> *            6:        Bb --> *         
+   7:       abA --> c         
+
+     0.350 :: CPU-Zeit fuer Vorlauf
+     0.033 :: Test 2.4.8.1 mit Buchstabe B
+     0.017 :: Test 2.4.8.1 mit Buchstabe c
+     0.033 :: Test 2.4.8.1 mit Buchstabe A
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:  baaBBAAb --> *         
+
+     0.033 :: Test 2.4.8.1 mit Buchstabe a
+
+
+verbrauchte CPU-Zeit :      0.483
+Anzahl der Daten     : 5  7  20000  2000  10  1  2000  28  36  
+
+     0.217 :: Test 2.4.9 mit B-Invers=BAAbbaa
+
+   1:AAbaaBBAAbbbaab --> B            2:AAbaaBBAABaab --> B         
+   3:   AAbbaab --> B            4:   AABBaab --> B         
+
+     0.300 :: Test 2.4.9 mit c-Invers=abaaBBAAA
+
+   1:aaabbAAbaaBBAAA --> c            2:aaabbAAbbbA --> c         
+   3: aaabbAABA --> c         
+
+     0.033 :: Test 2.4.9 mit A-Invers=a
+     0.200 :: Test 2.4.9 mit b-Invers=baaBBAA
+
+   1:aabbAAbaaBBAA --> b            2: aabbAAbbb --> b         
+   3:   aabbAAB --> b         
+
+     0.017 :: Test 2.4.9 mit a-Invers=A
+
+
+verbrauchte CPU-Zeit :      1.250
+Anzahl der Daten     : 5  7  20000  2000  54  9  2000  36  52  
+
+
+R1 : 
+   1:  baaBBAAb --> *            2:   AABBaab --> B         
+   3:   AAbbaab --> B            4:AAbaaBBAABaab --> B         
+   5:   aabbAAB --> b            6: aabbAAbbb --> b         
+   7:aabbAAbaaBBAA --> b            8:        Aa --> *         
+   9:        aA --> *           10:  bbaaBBAA --> *         
+  11:      bbbb --> *           12:        bB --> *         
+  13:        Bb --> *           14:       abA --> c         
+
+     0.133 :: CPU-Zeit fuer Vorlauf
+     0.183 :: Test 2.4.8.1 mit Buchstabe B
+     0.150 :: Test 2.4.8.1 mit Buchstabe c
+     0.283 :: Test 2.4.8.1 mit Buchstabe A
+
+   1:AbaaBBAABaabbA --> *            2:  AbbaabbA --> *         
+   3:  ABBaabbA --> *         
+
+     0.233 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:  aaBBAAbb --> *         
+
+     0.450 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:abbAAbaaBBBBAAba --> *            2:abbAAbaaBBAABa --> *         
+   3:  abbAAbba --> *            4:abbAABaaBBAAba --> *         
+   5:  abbAABBa --> *         
+
+
+
+verbrauchte CPU-Zeit :      2.683
+Anzahl der Daten     : 5  7  20000  2000  54  9  2000  113  138  
+
+    15.299 :: Test 2.4.9 mit B-Invers=BAAbbaa
+
+   1:abbAAbaaBBAABabbb --> B            2:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbaab --> B         
+   3:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbbbaabbb --> B            4:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbab --> B         
+   5:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B            6:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbbaabbb --> B         
+   7:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbABBaabbb --> B            8:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbbaabbab --> B         
+   9:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbbaabbAbaaBBAABaabbb --> B           10:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbbaabbAbbaabbb --> B         
+  11:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbAbbaabbABBaabbb --> B           12:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbABBaabbab --> B         
+  13:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbABBaabbAbaaBBAABaabbb --> B           14:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbABBaabbAbbaabbb --> B         
+  15:abbAAbaaBBAABabbAAbaaBBAABBaaBBAAbABBaabbABBaabbb --> B           16:abbAAbaaBBAABabbAAbaaBBAABBaaBBAABaabbb --> B         
+  17:abbAAbaaBBAABabbAAbaaBBAABBBaab --> B           18:abbAAbaaBBAABabbAAbaaBBAABBBAbaaBBAABaabbab --> B         
+  19:abbAAbaaBBAABabbAAbaaBBAABBBAbaaBBAABaabbAbaaBBAABaabbb --> B           20:abbAAbaaBBAABabbAAbaaBBAABBBAbaaBBAABaabbAbbaabbb --> B         
+  21:abbAAbaaBBAABabbAAbaaBBAABBBAbaaBBAABaabbABBaabbb --> B           22:abbAAbaaBBAABabbAAbaaBBAABBBAbbaabbab --> B         
+  23:abbAAbaaBBAABabbAAbaaBBAABBBAbbaabbAbaaBBAABaabbb --> B           24:abbAAbaaBBAABabbAAbaaBBAABBBAbbaabbAbbaabbb --> B         
+  25:abbAAbaaBBAABabbAAbaaBBAABBBAbbaabbABBaabbb --> B           26:abbAAbaaBBAABabbAAbaaBBAABBBABBaabbab --> B         
+  27:abbAAbaaBBAABabbAAbaaBBAABBBABBaabbAbaaBBAABaabbb --> B           28:abbAAbaaBBAABabbAAbaaBBAABBBABBaabbAbbaabbb --> B         
+  29:abbAAbaaBBAABabbAAbaaBBAABBBABBaabbABBaabbb --> B           30:abbAAbaaBBAABabbAAbaaBBAABBBBBaabbb --> B         
+  31:abbAAbaaBBAABabbAABaaBBAABaab --> B           32:abbAAbaaBBAABabbAABaaBBAABAbaaBBAABaabbab --> B         
+  33:abbAAbaaBBAABabbAABaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B           34:abbAAbaaBBAABabbAABaaBBAABAbaaBBAABaabbAbbaabbb --> B         
+  35:abbAAbaaBBAABabbAABaaBBAABAbaaBBAABaabbABBaabbb --> B           36:abbAAbaaBBAABabbAABaaBBAABAbbaabbab --> B         
+  37:abbAAbaaBBAABabbAABaaBBAABAbbaabbAbaaBBAABaabbb --> B           38:abbAAbaaBBAABabbAABaaBBAABAbbaabbAbbaabbb --> B         
+  39:abbAAbaaBBAABabbAABaaBBAABAbbaabbABBaabbb --> B           40:abbAAbaaBBAABabbAABaaBBAABABBaabbab --> B         
+  41:abbAAbaaBBAABabbAABaaBBAABABBaabbAbaaBBAABaabbb --> B           42:abbAAbaaBBAABabbAABaaBBAABABBaabbAbbaabbb --> B         
+  43:abbAAbaaBBAABabbAABaaBBAABABBaabbABBaabbb --> B           44:abbAAbaaBBAABabbAABaaBBAABBBaabbb --> B         
+  45:abbAAbaaBBAABabbAABaaBBAAbaabbb --> B           46:abbAAbaaBBAABabbAABaaBBAAbbbaab --> B         
+  47:abbAAbaaBBAABabbAABaaBBAAbbbAbaaBBAABaabbab --> B           48:abbAAbaaBBAABabbAABaaBBAAbbbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+  49:abbAAbaaBBAABabbAABaaBBAAbbbAbaaBBAABaabbAbbaabbb --> B           50:abbAAbaaBBAABabbAABaaBBAAbbbAbaaBBAABaabbABBaabbb --> B         
+  51:abbAAbaaBBAABabbAABaaBBAAbbbAbbaabbab --> B           52:abbAAbaaBBAABabbAABaaBBAAbbbAbbaabbAbaaBBAABaabbb --> B         
+  53:abbAAbaaBBAABabbAABaaBBAAbbbAbbaabbAbbaabbb --> B           54:abbAAbaaBBAABabbAABaaBBAAbbbAbbaabbABBaabbb --> B         
+  55:abbAAbaaBBAABabbAABaaBBAAbbbABBaabbab --> B           56:abbAAbaaBBAABabbAABaaBBAAbbbABBaabbAbaaBBAABaabbb --> B         
+  57:abbAAbaaBBAABabbAABaaBBAAbbbABBaabbAbbaabbb --> B           58:abbAAbaaBBAABabbAABaaBBAAbbbABBaabbABBaabbb --> B         
+  59:abbAAbaaBBAABabbAABBBaaBBAAbaab --> B           60:abbAAbaaBBAABabbAABBBaaBBAAbbbaabbb --> B         
+  61:abbAAbaaBBAABabbAABBBaaBBAAbAbaaBBAABaabbab --> B           62:abbAAbaaBBAABabbAABBBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+  63:abbAAbaaBBAABabbAABBBaaBBAAbAbaaBBAABaabbAbbaabbb --> B           64:abbAAbaaBBAABabbAABBBaaBBAAbAbaaBBAABaabbABBaabbb --> B         
+  65:abbAAbaaBBAABabbAABBBaaBBAAbAbbaabbab --> B           66:abbAAbaaBBAABabbAABBBaaBBAAbAbbaabbAbaaBBAABaabbb --> B         
+  67:abbAAbaaBBAABabbAABBBaaBBAAbAbbaabbAbbaabbb --> B           68:abbAAbaaBBAABabbAABBBaaBBAAbAbbaabbABBaabbb --> B         
+  69:abbAAbaaBBAABabbAABBBaaBBAAbABBaabbab --> B           70:abbAAbaaBBAABabbAABBBaaBBAAbABBaabbAbaaBBAABaabbb --> B         
+  71:abbAAbaaBBAABabbAABBBaaBBAAbABBaabbAbbaabbb --> B           72:abbAAbaaBBAABabbAABBBaaBBAAbABBaabbABBaabbb --> B         
+  73:abbAAbaaBBAABabbAABBBaaBBAABaabbb --> B           74:abbAAbaaBBAABabbAABBBBaab --> B         
+  75:abbAAbaaBBAABabbAABBBBAbaaBBAABaabbab --> B           76:abbAAbaaBBAABabbAABBBBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+  77:abbAAbaaBBAABabbAABBBBAbaaBBAABaabbAbbaabbb --> B           78:abbAAbaaBBAABabbAABBBBAbaaBBAABaabbABBaabbb --> B         
+  79:abbAAbaaBBAABabbAABBBBAbbaabbab --> B           80:abbAAbaaBBAABabbAABBBBAbbaabbAbaaBBAABaabbb --> B         
+  81:abbAAbaaBBAABabbAABBBBAbbaabbAbbaabbb --> B           82:abbAAbaaBBAABabbAABBBBAbbaabbABBaabbb --> B         
+  83:abbAAbaaBBAABabbAABBBBABBaabbab --> B           84:abbAAbaaBBAABabbAABBBBABBaabbAbaaBBAABaabbb --> B         
+  85:abbAAbaaBBAABabbAABBBBABBaabbAbbaabbb --> B           86:abbAAbaaBBAABabbAABBBBABBaabbABBaabbb --> B         
+  87:abbAAbaaBBAABabbAABBBBBBaabbb --> B           88:abbAAbaaBBAABAbaaBBAABaab --> B         
+  89:abbAAbaaBBAABAbaaBBAABAbaaBBAABaabbab --> B           90:abbAAbaaBBAABAbaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B         
+  91:abbAAbaaBBAABAbaaBBAABAbaaBBAABaabbAbbaabbb --> B           92:abbAAbaaBBAABAbaaBBAABAbaaBBAABaabbABBaabbb --> B         
+  93:abbAAbaaBBAABAbaaBBAABAbbaabbab --> B           94:abbAAbaaBBAABAbaaBBAABAbbaabbAbaaBBAABaabbb --> B         
+  95:abbAAbaaBBAABAbaaBBAABAbbaabbAbbaabbb --> B           96:abbAAbaaBBAABAbaaBBAABAbbaabbABBaabbb --> B         
+  97:abbAAbaaBBAABAbaaBBAABABBaabbab --> B           98:abbAAbaaBBAABAbaaBBAABABBaabbAbaaBBAABaabbb --> B         
+  99:abbAAbaaBBAABAbaaBBAABABBaabbAbbaabbb --> B          100:abbAAbaaBBAABAbaaBBAABABBaabbABBaabbb --> B         
+ 101:abbAAbaaBBAABAbaaBBAABBBaabbb --> B          102:abbAAbaaBBAABAbbaab --> B         
+ 103:abbAAbaaBBAABAbbAbaaBBAABaabbab --> B          104:abbAAbaaBBAABAbbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 105:abbAAbaaBBAABAbbAbaaBBAABaabbAbbaabbb --> B          106:abbAAbaaBBAABAbbAbaaBBAABaabbABBaabbb --> B         
+ 107:abbAAbaaBBAABAbbAbbaabbab --> B          108:abbAAbaaBBAABAbbAbbaabbAbaaBBAABaabbb --> B         
+ 109:abbAAbaaBBAABAbbAbbaabbAbbaabbb --> B          110:abbAAbaaBBAABAbbAbbaabbABBaabbb --> B         
+ 111:abbAAbaaBBAABAbbABBaabbab --> B          112:abbAAbaaBBAABAbbABBaabbAbaaBBAABaabbb --> B         
+ 113:abbAAbaaBBAABAbbABBaabbAbbaabbb --> B          114:abbAAbaaBBAABAbbABBaabbABBaabbb --> B         
+ 115:abbAAbaaBBAABABaaBBAAbaab --> B          116:abbAAbaaBBAABABaaBBAAbbbaabbb --> B         
+ 117:abbAAbaaBBAABABaaBBAAbAbaaBBAABaabbab --> B          118:abbAAbaaBBAABABaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 119:abbAAbaaBBAABABaaBBAAbAbaaBBAABaabbAbbaabbb --> B          120:abbAAbaaBBAABABaaBBAAbAbaaBBAABaabbABBaabbb --> B         
+ 121:abbAAbaaBBAABABaaBBAAbAbbaabbab --> B          122:abbAAbaaBBAABABaaBBAAbAbbaabbAbaaBBAABaabbb --> B         
+ 123:abbAAbaaBBAABABaaBBAAbAbbaabbAbbaabbb --> B          124:abbAAbaaBBAABABaaBBAAbAbbaabbABBaabbb --> B         
+ 125:abbAAbaaBBAABABaaBBAAbABBaabbab --> B          126:abbAAbaaBBAABABaaBBAAbABBaabbAbaaBBAABaabbb --> B         
+ 127:abbAAbaaBBAABABaaBBAAbABBaabbAbbaabbb --> B          128:abbAAbaaBBAABABaaBBAAbABBaabbABBaabbb --> B         
+ 129:abbAAbaaBBAABABaaBBAABaabbb --> B          130:abbAAbaaBBAABABBaab --> B         
+ 131:abbAAbaaBBAABABBAbaaBBAABaabbab --> B          132:abbAAbaaBBAABABBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 133:abbAAbaaBBAABABBAbaaBBAABaabbAbbaabbb --> B          134:abbAAbaaBBAABABBAbaaBBAABaabbABBaabbb --> B         
+ 135:abbAAbaaBBAABABBAbbaabbab --> B          136:abbAAbaaBBAABABBAbbaabbAbaaBBAABaabbb --> B         
+ 137:abbAAbaaBBAABABBAbbaabbAbbaabbb --> B          138:abbAAbaaBBAABABBAbbaabbABBaabbb --> B         
+ 139:abbAAbaaBBAABABBABBaabbab --> B          140:abbAAbaaBBAABABBABBaabbAbaaBBAABaabbb --> B         
+ 141:abbAAbaaBBAABABBABBaabbAbbaabbb --> B          142:abbAAbaaBBAABABBABBaabbABBaabbb --> B         
+ 143:abbAAbaaBBAABABBBBaabbb --> B          144:abbAABaaBBAAbabbb --> B         
+ 145:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbaab --> B          146:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbbbaabbb --> B         
+ 147:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbab --> B          148:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 149:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbbaabbb --> B          150:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbABBaabbb --> B         
+ 151:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbbaabbab --> B          152:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbbaabbAbaaBBAABaabbb --> B         
+ 153:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbbaabbAbbaabbb --> B          154:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbAbbaabbABBaabbb --> B         
+ 155:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbABBaabbab --> B          156:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbABBaabbAbaaBBAABaabbb --> B         
+ 157:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbABBaabbAbbaabbb --> B          158:abbAABaaBBAAbabbAAbaaBBAABBaaBBAAbABBaabbABBaabbb --> B         
+ 159:abbAABaaBBAAbabbAAbaaBBAABBaaBBAABaabbb --> B          160:abbAABaaBBAAbabbAAbaaBBAABBBaab --> B         
+ 161:abbAABaaBBAAbabbAAbaaBBAABBBAbaaBBAABaabbab --> B          162:abbAABaaBBAAbabbAAbaaBBAABBBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 163:abbAABaaBBAAbabbAAbaaBBAABBBAbaaBBAABaabbAbbaabbb --> B          164:abbAABaaBBAAbabbAAbaaBBAABBBAbaaBBAABaabbABBaabbb --> B         
+ 165:abbAABaaBBAAbabbAAbaaBBAABBBAbbaabbab --> B          166:abbAABaaBBAAbabbAAbaaBBAABBBAbbaabbAbaaBBAABaabbb --> B         
+ 167:abbAABaaBBAAbabbAAbaaBBAABBBAbbaabbAbbaabbb --> B          168:abbAABaaBBAAbabbAAbaaBBAABBBAbbaabbABBaabbb --> B         
+ 169:abbAABaaBBAAbabbAAbaaBBAABBBABBaabbab --> B          170:abbAABaaBBAAbabbAAbaaBBAABBBABBaabbAbaaBBAABaabbb --> B         
+ 171:abbAABaaBBAAbabbAAbaaBBAABBBABBaabbAbbaabbb --> B          172:abbAABaaBBAAbabbAAbaaBBAABBBABBaabbABBaabbb --> B         
+ 173:abbAABaaBBAAbabbAAbaaBBAABBBBBaabbb --> B          174:abbAABaaBBAAbabbAABaaBBAABaab --> B         
+ 175:abbAABaaBBAAbabbAABaaBBAABAbaaBBAABaabbab --> B          176:abbAABaaBBAAbabbAABaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 177:abbAABaaBBAAbabbAABaaBBAABAbaaBBAABaabbAbbaabbb --> B          178:abbAABaaBBAAbabbAABaaBBAABAbaaBBAABaabbABBaabbb --> B         
+ 179:abbAABaaBBAAbabbAABaaBBAABAbbaabbab --> B          180:abbAABaaBBAAbabbAABaaBBAABAbbaabbAbaaBBAABaabbb --> B         
+ 181:abbAABaaBBAAbabbAABaaBBAABAbbaabbAbbaabbb --> B          182:abbAABaaBBAAbabbAABaaBBAABAbbaabbABBaabbb --> B         
+ 183:abbAABaaBBAAbabbAABaaBBAABABBaabbab --> B          184:abbAABaaBBAAbabbAABaaBBAABABBaabbAbaaBBAABaabbb --> B         
+ 185:abbAABaaBBAAbabbAABaaBBAABABBaabbAbbaabbb --> B          186:abbAABaaBBAAbabbAABaaBBAABABBaabbABBaabbb --> B         
+ 187:abbAABaaBBAAbabbAABaaBBAABBBaabbb --> B          188:abbAABaaBBAAbabbAABaaBBAAbaabbb --> B         
+ 189:abbAABaaBBAAbabbAABaaBBAAbbbaab --> B          190:abbAABaaBBAAbabbAABaaBBAAbbbAbaaBBAABaabbab --> B         
+ 191:abbAABaaBBAAbabbAABaaBBAAbbbAbaaBBAABaabbAbaaBBAABaabbb --> B          192:abbAABaaBBAAbabbAABaaBBAAbbbAbaaBBAABaabbAbbaabbb --> B         
+ 193:abbAABaaBBAAbabbAABaaBBAAbbbAbaaBBAABaabbABBaabbb --> B          194:abbAABaaBBAAbabbAABaaBBAAbbbAbbaabbab --> B         
+ 195:abbAABaaBBAAbabbAABaaBBAAbbbAbbaabbAbaaBBAABaabbb --> B          196:abbAABaaBBAAbabbAABaaBBAAbbbAbbaabbAbbaabbb --> B         
+ 197:abbAABaaBBAAbabbAABaaBBAAbbbAbbaabbABBaabbb --> B          198:abbAABaaBBAAbabbAABaaBBAAbbbABBaabbab --> B         
+ 199:abbAABaaBBAAbabbAABaaBBAAbbbABBaabbAbaaBBAABaabbb --> B          200:abbAABaaBBAAbabbAABaaBBAAbbbABBaabbAbbaabbb --> B         
+ 201:abbAABaaBBAAbabbAABaaBBAAbbbABBaabbABBaabbb --> B          202:abbAABaaBBAAbabbAABBBaaBBAAbaab --> B         
+ 203:abbAABaaBBAAbabbAABBBaaBBAAbbbaabbb --> B          204:abbAABaaBBAAbabbAABBBaaBBAAbAbaaBBAABaabbab --> B         
+ 205:abbAABaaBBAAbabbAABBBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B          206:abbAABaaBBAAbabbAABBBaaBBAAbAbaaBBAABaabbAbbaabbb --> B         
+ 207:abbAABaaBBAAbabbAABBBaaBBAAbAbaaBBAABaabbABBaabbb --> B          208:abbAABaaBBAAbabbAABBBaaBBAAbAbbaabbab --> B         
+ 209:abbAABaaBBAAbabbAABBBaaBBAAbAbbaabbAbaaBBAABaabbb --> B          210:abbAABaaBBAAbabbAABBBaaBBAAbAbbaabbAbbaabbb --> B         
+ 211:abbAABaaBBAAbabbAABBBaaBBAAbAbbaabbABBaabbb --> B          212:abbAABaaBBAAbabbAABBBaaBBAAbABBaabbab --> B         
+ 213:abbAABaaBBAAbabbAABBBaaBBAAbABBaabbAbaaBBAABaabbb --> B          214:abbAABaaBBAAbabbAABBBaaBBAAbABBaabbAbbaabbb --> B         
+ 215:abbAABaaBBAAbabbAABBBaaBBAAbABBaabbABBaabbb --> B          216:abbAABaaBBAAbabbAABBBaaBBAABaabbb --> B         
+ 217:abbAABaaBBAAbabbAABBBBaab --> B          218:abbAABaaBBAAbabbAABBBBAbaaBBAABaabbab --> B         
+ 219:abbAABaaBBAAbabbAABBBBAbaaBBAABaabbAbaaBBAABaabbb --> B          220:abbAABaaBBAAbabbAABBBBAbaaBBAABaabbAbbaabbb --> B         
+ 221:abbAABaaBBAAbabbAABBBBAbaaBBAABaabbABBaabbb --> B          222:abbAABaaBBAAbabbAABBBBAbbaabbab --> B         
+ 223:abbAABaaBBAAbabbAABBBBAbbaabbAbaaBBAABaabbb --> B          224:abbAABaaBBAAbabbAABBBBAbbaabbAbbaabbb --> B         
+ 225:abbAABaaBBAAbabbAABBBBAbbaabbABBaabbb --> B          226:abbAABaaBBAAbabbAABBBBABBaabbab --> B         
+ 227:abbAABaaBBAAbabbAABBBBABBaabbAbaaBBAABaabbb --> B          228:abbAABaaBBAAbabbAABBBBABBaabbAbbaabbb --> B         
+ 229:abbAABaaBBAAbabbAABBBBABBaabbABBaabbb --> B          230:abbAABaaBBAAbabbAABBBBBBaabbb --> B         
+ 231:abbAABaaBBAAbAbaaBBAABaab --> B          232:abbAABaaBBAAbAbaaBBAABAbaaBBAABaabbab --> B         
+ 233:abbAABaaBBAAbAbaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B          234:abbAABaaBBAAbAbaaBBAABAbaaBBAABaabbAbbaabbb --> B         
+ 235:abbAABaaBBAAbAbaaBBAABAbaaBBAABaabbABBaabbb --> B          236:abbAABaaBBAAbAbaaBBAABAbbaabbab --> B         
+ 237:abbAABaaBBAAbAbaaBBAABAbbaabbAbaaBBAABaabbb --> B          238:abbAABaaBBAAbAbaaBBAABAbbaabbAbbaabbb --> B         
+ 239:abbAABaaBBAAbAbaaBBAABAbbaabbABBaabbb --> B          240:abbAABaaBBAAbAbaaBBAABABBaabbab --> B         
+ 241:abbAABaaBBAAbAbaaBBAABABBaabbAbaaBBAABaabbb --> B          242:abbAABaaBBAAbAbaaBBAABABBaabbAbbaabbb --> B         
+ 243:abbAABaaBBAAbAbaaBBAABABBaabbABBaabbb --> B          244:abbAABaaBBAAbAbaaBBAABBBaabbb --> B         
+ 245:abbAABaaBBAAbAbbaab --> B          246:abbAABaaBBAAbAbbAbaaBBAABaabbab --> B         
+ 247:abbAABaaBBAAbAbbAbaaBBAABaabbAbaaBBAABaabbb --> B          248:abbAABaaBBAAbAbbAbaaBBAABaabbAbbaabbb --> B         
+ 249:abbAABaaBBAAbAbbAbaaBBAABaabbABBaabbb --> B          250:abbAABaaBBAAbAbbAbbaabbab --> B         
+ 251:abbAABaaBBAAbAbbAbbaabbAbaaBBAABaabbb --> B          252:abbAABaaBBAAbAbbAbbaabbAbbaabbb --> B         
+ 253:abbAABaaBBAAbAbbAbbaabbABBaabbb --> B          254:abbAABaaBBAAbAbbABBaabbab --> B         
+ 255:abbAABaaBBAAbAbbABBaabbAbaaBBAABaabbb --> B          256:abbAABaaBBAAbAbbABBaabbAbbaabbb --> B         
+ 257:abbAABaaBBAAbAbbABBaabbABBaabbb --> B          258:abbAABaaBBAAbABaaBBAAbaab --> B         
+ 259:abbAABaaBBAAbABaaBBAAbbbaabbb --> B          260:abbAABaaBBAAbABaaBBAAbAbaaBBAABaabbab --> B         
+ 261:abbAABaaBBAAbABaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B          262:abbAABaaBBAAbABaaBBAAbAbaaBBAABaabbAbbaabbb --> B         
+ 263:abbAABaaBBAAbABaaBBAAbAbaaBBAABaabbABBaabbb --> B          264:abbAABaaBBAAbABaaBBAAbAbbaabbab --> B         
+ 265:abbAABaaBBAAbABaaBBAAbAbbaabbAbaaBBAABaabbb --> B          266:abbAABaaBBAAbABaaBBAAbAbbaabbAbbaabbb --> B         
+ 267:abbAABaaBBAAbABaaBBAAbAbbaabbABBaabbb --> B          268:abbAABaaBBAAbABaaBBAAbABBaabbab --> B         
+ 269:abbAABaaBBAAbABaaBBAAbABBaabbAbaaBBAABaabbb --> B          270:abbAABaaBBAAbABaaBBAAbABBaabbAbbaabbb --> B         
+ 271:abbAABaaBBAAbABaaBBAAbABBaabbABBaabbb --> B          272:abbAABaaBBAAbABaaBBAABaabbb --> B         
+ 273:abbAABaaBBAAbABBaab --> B          274:abbAABaaBBAAbABBAbaaBBAABaabbab --> B         
+ 275:abbAABaaBBAAbABBAbaaBBAABaabbAbaaBBAABaabbb --> B          276:abbAABaaBBAAbABBAbaaBBAABaabbAbbaabbb --> B         
+ 277:abbAABaaBBAAbABBAbaaBBAABaabbABBaabbb --> B          278:abbAABaaBBAAbABBAbbaabbab --> B         
+ 279:abbAABaaBBAAbABBAbbaabbAbaaBBAABaabbb --> B          280:abbAABaaBBAAbABBAbbaabbAbbaabbb --> B         
+ 281:abbAABaaBBAAbABBAbbaabbABBaabbb --> B          282:abbAABaaBBAAbABBABBaabbab --> B         
+ 283:abbAABaaBBAAbABBABBaabbAbaaBBAABaabbb --> B          284:abbAABaaBBAAbABBABBaabbAbbaabbb --> B         
+ 285:abbAABaaBBAAbABBABBaabbABBaabbb --> B          286:abbAABaaBBAAbABBBBaabbb --> B         
+ 287:abbAABBabbb --> B          288:abbAABBabbAAbaaBBAABBaaBBAAbaab --> B         
+ 289:abbAABBabbAAbaaBBAABBaaBBAAbbbaabbb --> B          290:abbAABBabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbab --> B         
+ 291:abbAABBabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B          292:abbAABBabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbbaabbb --> B         
+ 293:abbAABBabbAAbaaBBAABBaaBBAAbAbaaBBAABaabbABBaabbb --> B          294:abbAABBabbAAbaaBBAABBaaBBAAbAbbaabbab --> B         
+ 295:abbAABBabbAAbaaBBAABBaaBBAAbAbbaabbAbaaBBAABaabbb --> B          296:abbAABBabbAAbaaBBAABBaaBBAAbAbbaabbAbbaabbb --> B         
+ 297:abbAABBabbAAbaaBBAABBaaBBAAbAbbaabbABBaabbb --> B          298:abbAABBabbAAbaaBBAABBaaBBAAbABBaabbab --> B         
+ 299:abbAABBabbAAbaaBBAABBaaBBAAbABBaabbAbaaBBAABaabbb --> B          300:abbAABBabbAAbaaBBAABBaaBBAAbABBaabbAbbaabbb --> B         
+ 301:abbAABBabbAAbaaBBAABBaaBBAAbABBaabbABBaabbb --> B          302:abbAABBabbAAbaaBBAABBaaBBAABaabbb --> B         
+ 303:abbAABBabbAAbaaBBAABBBaab --> B          304:abbAABBabbAAbaaBBAABBBAbaaBBAABaabbab --> B         
+ 305:abbAABBabbAAbaaBBAABBBAbaaBBAABaabbAbaaBBAABaabbb --> B          306:abbAABBabbAAbaaBBAABBBAbaaBBAABaabbAbbaabbb --> B         
+ 307:abbAABBabbAAbaaBBAABBBAbaaBBAABaabbABBaabbb --> B          308:abbAABBabbAAbaaBBAABBBAbbaabbab --> B         
+ 309:abbAABBabbAAbaaBBAABBBAbbaabbAbaaBBAABaabbb --> B          310:abbAABBabbAAbaaBBAABBBAbbaabbAbbaabbb --> B         
+ 311:abbAABBabbAAbaaBBAABBBAbbaabbABBaabbb --> B          312:abbAABBabbAAbaaBBAABBBABBaabbab --> B         
+ 313:abbAABBabbAAbaaBBAABBBABBaabbAbaaBBAABaabbb --> B          314:abbAABBabbAAbaaBBAABBBABBaabbAbbaabbb --> B         
+ 315:abbAABBabbAAbaaBBAABBBABBaabbABBaabbb --> B          316:abbAABBabbAAbaaBBAABBBBBaabbb --> B         
+ 317:abbAABBabbAABaaBBAABaab --> B          318:abbAABBabbAABaaBBAABAbaaBBAABaabbab --> B         
+ 319:abbAABBabbAABaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B          320:abbAABBabbAABaaBBAABAbaaBBAABaabbAbbaabbb --> B         
+ 321:abbAABBabbAABaaBBAABAbaaBBAABaabbABBaabbb --> B          322:abbAABBabbAABaaBBAABAbbaabbab --> B         
+ 323:abbAABBabbAABaaBBAABAbbaabbAbaaBBAABaabbb --> B          324:abbAABBabbAABaaBBAABAbbaabbAbbaabbb --> B         
+ 325:abbAABBabbAABaaBBAABAbbaabbABBaabbb --> B          326:abbAABBabbAABaaBBAABABBaabbab --> B         
+ 327:abbAABBabbAABaaBBAABABBaabbAbaaBBAABaabbb --> B          328:abbAABBabbAABaaBBAABABBaabbAbbaabbb --> B         
+ 329:abbAABBabbAABaaBBAABABBaabbABBaabbb --> B          330:abbAABBabbAABaaBBAABBBaabbb --> B         
+ 331:abbAABBabbAABaaBBAAbaabbb --> B          332:abbAABBabbAABaaBBAAbbbaab --> B         
+ 333:abbAABBabbAABaaBBAAbbbAbaaBBAABaabbab --> B          334:abbAABBabbAABaaBBAAbbbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 335:abbAABBabbAABaaBBAAbbbAbaaBBAABaabbAbbaabbb --> B          336:abbAABBabbAABaaBBAAbbbAbaaBBAABaabbABBaabbb --> B         
+ 337:abbAABBabbAABaaBBAAbbbAbbaabbab --> B          338:abbAABBabbAABaaBBAAbbbAbbaabbAbaaBBAABaabbb --> B         
+ 339:abbAABBabbAABaaBBAAbbbAbbaabbAbbaabbb --> B          340:abbAABBabbAABaaBBAAbbbAbbaabbABBaabbb --> B         
+ 341:abbAABBabbAABaaBBAAbbbABBaabbab --> B          342:abbAABBabbAABaaBBAAbbbABBaabbAbaaBBAABaabbb --> B         
+ 343:abbAABBabbAABaaBBAAbbbABBaabbAbbaabbb --> B          344:abbAABBabbAABaaBBAAbbbABBaabbABBaabbb --> B         
+ 345:abbAABBabbAABBBaaBBAAbaab --> B          346:abbAABBabbAABBBaaBBAAbbbaabbb --> B         
+ 347:abbAABBabbAABBBaaBBAAbAbaaBBAABaabbab --> B          348:abbAABBabbAABBBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 349:abbAABBabbAABBBaaBBAAbAbaaBBAABaabbAbbaabbb --> B          350:abbAABBabbAABBBaaBBAAbAbaaBBAABaabbABBaabbb --> B         
+ 351:abbAABBabbAABBBaaBBAAbAbbaabbab --> B          352:abbAABBabbAABBBaaBBAAbAbbaabbAbaaBBAABaabbb --> B         
+ 353:abbAABBabbAABBBaaBBAAbAbbaabbAbbaabbb --> B          354:abbAABBabbAABBBaaBBAAbAbbaabbABBaabbb --> B         
+ 355:abbAABBabbAABBBaaBBAAbABBaabbab --> B          356:abbAABBabbAABBBaaBBAAbABBaabbAbaaBBAABaabbb --> B         
+ 357:abbAABBabbAABBBaaBBAAbABBaabbAbbaabbb --> B          358:abbAABBabbAABBBaaBBAAbABBaabbABBaabbb --> B         
+ 359:abbAABBabbAABBBaaBBAABaabbb --> B          360:abbAABBabbAABBBBaab --> B         
+ 361:abbAABBabbAABBBBAbaaBBAABaabbab --> B          362:abbAABBabbAABBBBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 363:abbAABBabbAABBBBAbaaBBAABaabbAbbaabbb --> B          364:abbAABBabbAABBBBAbaaBBAABaabbABBaabbb --> B         
+ 365:abbAABBabbAABBBBAbbaabbab --> B          366:abbAABBabbAABBBBAbbaabbAbaaBBAABaabbb --> B         
+ 367:abbAABBabbAABBBBAbbaabbAbbaabbb --> B          368:abbAABBabbAABBBBAbbaabbABBaabbb --> B         
+ 369:abbAABBabbAABBBBABBaabbab --> B          370:abbAABBabbAABBBBABBaabbAbaaBBAABaabbb --> B         
+ 371:abbAABBabbAABBBBABBaabbAbbaabbb --> B          372:abbAABBabbAABBBBABBaabbABBaabbb --> B         
+ 373:abbAABBabbAABBBBBBaabbb --> B          374:abbAABBAbaaBBAABaab --> B         
+ 375:abbAABBAbaaBBAABAbaaBBAABaabbab --> B          376:abbAABBAbaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 377:abbAABBAbaaBBAABAbaaBBAABaabbAbbaabbb --> B          378:abbAABBAbaaBBAABAbaaBBAABaabbABBaabbb --> B         
+ 379:abbAABBAbaaBBAABAbbaabbab --> B          380:abbAABBAbaaBBAABAbbaabbAbaaBBAABaabbb --> B         
+ 381:abbAABBAbaaBBAABAbbaabbAbbaabbb --> B          382:abbAABBAbaaBBAABAbbaabbABBaabbb --> B         
+ 383:abbAABBAbaaBBAABABBaabbab --> B          384:abbAABBAbaaBBAABABBaabbAbaaBBAABaabbb --> B         
+ 385:abbAABBAbaaBBAABABBaabbAbbaabbb --> B          386:abbAABBAbaaBBAABABBaabbABBaabbb --> B         
+ 387:abbAABBAbaaBBAABBBaabbb --> B          388:abbAABBAbbaab --> B         
+ 389:abbAABBAbbAbaaBBAABaabbab --> B          390:abbAABBAbbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 391:abbAABBAbbAbaaBBAABaabbAbbaabbb --> B          392:abbAABBAbbAbaaBBAABaabbABBaabbb --> B         
+ 393:abbAABBAbbAbbaabbab --> B          394:abbAABBAbbAbbaabbAbaaBBAABaabbb --> B         
+ 395:abbAABBAbbAbbaabbAbbaabbb --> B          396:abbAABBAbbAbbaabbABBaabbb --> B         
+ 397:abbAABBAbbABBaabbab --> B          398:abbAABBAbbABBaabbAbaaBBAABaabbb --> B         
+ 399:abbAABBAbbABBaabbAbbaabbb --> B          400:abbAABBAbbABBaabbABBaabbb --> B         
+ 401:abbAABBABaaBBAAbaab --> B          402:abbAABBABaaBBAAbbbaabbb --> B         
+ 403:abbAABBABaaBBAAbAbaaBBAABaabbab --> B          404:abbAABBABaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 405:abbAABBABaaBBAAbAbaaBBAABaabbAbbaabbb --> B          406:abbAABBABaaBBAAbAbaaBBAABaabbABBaabbb --> B         
+ 407:abbAABBABaaBBAAbAbbaabbab --> B          408:abbAABBABaaBBAAbAbbaabbAbaaBBAABaabbb --> B         
+ 409:abbAABBABaaBBAAbAbbaabbAbbaabbb --> B          410:abbAABBABaaBBAAbAbbaabbABBaabbb --> B         
+ 411:abbAABBABaaBBAAbABBaabbab --> B          412:abbAABBABaaBBAAbABBaabbAbaaBBAABaabbb --> B         
+ 413:abbAABBABaaBBAAbABBaabbAbbaabbb --> B          414:abbAABBABaaBBAAbABBaabbABBaabbb --> B         
+ 415:abbAABBABaaBBAABaabbb --> B          416:abbAABBABBaab --> B         
+ 417:abbAABBABBAbaaBBAABaabbab --> B          418:abbAABBABBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 419:abbAABBABBAbaaBBAABaabbAbbaabbb --> B          420:abbAABBABBAbaaBBAABaabbABBaabbb --> B         
+ 421:abbAABBABBAbbaabbab --> B          422:abbAABBABBAbbaabbAbaaBBAABaabbb --> B         
+ 423:abbAABBABBAbbaabbAbbaabbb --> B          424:abbAABBABBAbbaabbABBaabbb --> B         
+ 425:abbAABBABBABBaabbab --> B          426:abbAABBABBABBaabbAbaaBBAABaabbb --> B         
+ 427:abbAABBABBABBaabbAbbaabbb --> B          428:abbAABBABBABBaabbABBaabbb --> B         
+ 429:abbAABBABBBBaabbb --> B          430:       bbb --> B         
+ 431:bbAAbaaBBAABBaaBBAAbaab --> B          432:bbAAbaaBBAABBaaBBAAbbbaabbb --> B         
+ 433:bbAAbaaBBAABBaaBBAAbAbaaBBAABaabbab --> B          434:bbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 435:bbAAbaaBBAABBaaBBAAbAbaaBBAABaabbAbbaabbb --> B          436:bbAAbaaBBAABBaaBBAAbAbaaBBAABaabbABBaabbb --> B         
+ 437:bbAAbaaBBAABBaaBBAAbAbbaabbab --> B          438:bbAAbaaBBAABBaaBBAAbAbbaabbAbaaBBAABaabbb --> B         
+ 439:bbAAbaaBBAABBaaBBAAbAbbaabbAbbaabbb --> B          440:bbAAbaaBBAABBaaBBAAbAbbaabbABBaabbb --> B         
+ 441:bbAAbaaBBAABBaaBBAAbABBaabbab --> B          442:bbAAbaaBBAABBaaBBAAbABBaabbAbaaBBAABaabbb --> B         
+ 443:bbAAbaaBBAABBaaBBAAbABBaabbAbbaabbb --> B          444:bbAAbaaBBAABBaaBBAAbABBaabbABBaabbb --> B         
+ 445:bbAAbaaBBAABBaaBBAABaabbb --> B          446:bbAAbaaBBAABBBaab --> B         
+ 447:bbAAbaaBBAABBBAbaaBBAABaabbab --> B          448:bbAAbaaBBAABBBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 449:bbAAbaaBBAABBBAbaaBBAABaabbAbbaabbb --> B          450:bbAAbaaBBAABBBAbaaBBAABaabbABBaabbb --> B         
+ 451:bbAAbaaBBAABBBAbbaabbab --> B          452:bbAAbaaBBAABBBAbbaabbAbaaBBAABaabbb --> B         
+ 453:bbAAbaaBBAABBBAbbaabbAbbaabbb --> B          454:bbAAbaaBBAABBBAbbaabbABBaabbb --> B         
+ 455:bbAAbaaBBAABBBABBaabbab --> B          456:bbAAbaaBBAABBBABBaabbAbaaBBAABaabbb --> B         
+ 457:bbAAbaaBBAABBBABBaabbAbbaabbb --> B          458:bbAAbaaBBAABBBABBaabbABBaabbb --> B         
+ 459:bbAAbaaBBAABBBBBaabbb --> B          460:bbAABaaBBAABaab --> B         
+ 461:bbAABaaBBAABAbaaBBAABaabbab --> B          462:bbAABaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 463:bbAABaaBBAABAbaaBBAABaabbAbbaabbb --> B          464:bbAABaaBBAABAbaaBBAABaabbABBaabbb --> B         
+ 465:bbAABaaBBAABAbbaabbab --> B          466:bbAABaaBBAABAbbaabbAbaaBBAABaabbb --> B         
+ 467:bbAABaaBBAABAbbaabbAbbaabbb --> B          468:bbAABaaBBAABAbbaabbABBaabbb --> B         
+ 469:bbAABaaBBAABABBaabbab --> B          470:bbAABaaBBAABABBaabbAbaaBBAABaabbb --> B         
+ 471:bbAABaaBBAABABBaabbAbbaabbb --> B          472:bbAABaaBBAABABBaabbABBaabbb --> B         
+ 473:bbAABaaBBAABBBaabbb --> B          474:bbAABaaBBAAbaabbb --> B         
+ 475:bbAABaaBBAAbbbaab --> B          476:bbAABaaBBAAbbbAbaaBBAABaabbab --> B         
+ 477:bbAABaaBBAAbbbAbaaBBAABaabbAbaaBBAABaabbb --> B          478:bbAABaaBBAAbbbAbaaBBAABaabbAbbaabbb --> B         
+ 479:bbAABaaBBAAbbbAbaaBBAABaabbABBaabbb --> B          480:bbAABaaBBAAbbbAbbaabbab --> B         
+ 481:bbAABaaBBAAbbbAbbaabbAbaaBBAABaabbb --> B          482:bbAABaaBBAAbbbAbbaabbAbbaabbb --> B         
+ 483:bbAABaaBBAAbbbAbbaabbABBaabbb --> B          484:bbAABaaBBAAbbbABBaabbab --> B         
+ 485:bbAABaaBBAAbbbABBaabbAbaaBBAABaabbb --> B          486:bbAABaaBBAAbbbABBaabbAbbaabbb --> B         
+ 487:bbAABaaBBAAbbbABBaabbABBaabbb --> B          488:bbAABBBaaBBAAbaab --> B         
+ 489:bbAABBBaaBBAAbbbaabbb --> B          490:bbAABBBaaBBAAbAbaaBBAABaabbab --> B         
+ 491:bbAABBBaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B          492:bbAABBBaaBBAAbAbaaBBAABaabbAbbaabbb --> B         
+ 493:bbAABBBaaBBAAbAbaaBBAABaabbABBaabbb --> B          494:bbAABBBaaBBAAbAbbaabbab --> B         
+ 495:bbAABBBaaBBAAbAbbaabbAbaaBBAABaabbb --> B          496:bbAABBBaaBBAAbAbbaabbAbbaabbb --> B         
+ 497:bbAABBBaaBBAAbAbbaabbABBaabbb --> B          498:bbAABBBaaBBAAbABBaabbab --> B         
+ 499:bbAABBBaaBBAAbABBaabbAbaaBBAABaabbb --> B          500:bbAABBBaaBBAAbABBaabbAbbaabbb --> B         
+ 501:bbAABBBaaBBAAbABBaabbABBaabbb --> B          502:bbAABBBaaBBAABaabbb --> B         
+ 503:bbAABBBBaab --> B          504:bbAABBBBAbaaBBAABaabbab --> B         
+ 505:bbAABBBBAbaaBBAABaabbAbaaBBAABaabbb --> B          506:bbAABBBBAbaaBBAABaabbAbbaabbb --> B         
+ 507:bbAABBBBAbaaBBAABaabbABBaabbb --> B          508:bbAABBBBAbbaabbab --> B         
+ 509:bbAABBBBAbbaabbAbaaBBAABaabbb --> B          510:bbAABBBBAbbaabbAbbaabbb --> B         
+ 511:bbAABBBBAbbaabbABBaabbb --> B          512:bbAABBBBABBaabbab --> B         
+ 513:bbAABBBBABBaabbAbaaBBAABaabbb --> B          514:bbAABBBBABBaabbAbbaabbb --> B         
+ 515:bbAABBBBABBaabbABBaabbb --> B          516:bbAABBBBBBaabbb --> B         
+ 517:AAbaaBBAABAbaaBBAABaabbab --> B          518:AAbaaBBAABAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 519:AAbaaBBAABAbaaBBAABaabbAbbaabbb --> B          520:AAbaaBBAABAbaaBBAABaabbABBaabbb --> B         
+ 521:AAbaaBBAABAbbaabbab --> B          522:AAbaaBBAABAbbaabbAbaaBBAABaabbb --> B         
+ 523:AAbaaBBAABAbbaabbAbbaabbb --> B          524:AAbaaBBAABAbbaabbABBaabbb --> B         
+ 525:AAbaaBBAABABBaabbab --> B          526:AAbaaBBAABABBaabbAbaaBBAABaabbb --> B         
+ 527:AAbaaBBAABABBaabbAbbaabbb --> B          528:AAbaaBBAABABBaabbABBaabbb --> B         
+ 529:AAbaaBBAABBBaabbb --> B          530:AAbbAbaaBBAABaabbab --> B         
+ 531:AAbbAbaaBBAABaabbAbaaBBAABaabbb --> B          532:AAbbAbaaBBAABaabbAbbaabbb --> B         
+ 533:AAbbAbaaBBAABaabbABBaabbb --> B          534:AAbbAbbaabbab --> B         
+ 535:AAbbAbbaabbAbaaBBAABaabbb --> B          536:AAbbAbbaabbAbbaabbb --> B         
+ 537:AAbbAbbaabbABBaabbb --> B          538:AAbbABBaabbab --> B         
+ 539:AAbbABBaabbAbaaBBAABaabbb --> B          540:AAbbABBaabbAbbaabbb --> B         
+ 541:AAbbABBaabbABBaabbb --> B          542:AABaaBBAAbaab --> B         
+ 543:AABaaBBAAbbbaabbb --> B          544:AABaaBBAAbAbaaBBAABaabbab --> B         
+ 545:AABaaBBAAbAbaaBBAABaabbAbaaBBAABaabbb --> B          546:AABaaBBAAbAbaaBBAABaabbAbbaabbb --> B         
+ 547:AABaaBBAAbAbaaBBAABaabbABBaabbb --> B          548:AABaaBBAAbAbbaabbab --> B         
+ 549:AABaaBBAAbAbbaabbAbaaBBAABaabbb --> B          550:AABaaBBAAbAbbaabbAbbaabbb --> B         
+ 551:AABaaBBAAbAbbaabbABBaabbb --> B          552:AABaaBBAAbABBaabbab --> B         
+ 553:AABaaBBAAbABBaabbAbaaBBAABaabbb --> B          554:AABaaBBAAbABBaabbAbbaabbb --> B         
+ 555:AABaaBBAAbABBaabbABBaabbb --> B          556:AABaaBBAABaabbb --> B         
+ 557:AABBAbaaBBAABaabbab --> B          558:AABBAbaaBBAABaabbAbaaBBAABaabbb --> B         
+ 559:AABBAbaaBBAABaabbAbbaabbb --> B          560:AABBAbaaBBAABaabbABBaabbb --> B         
+ 561:AABBAbbaabbab --> B          562:AABBAbbaabbAbaaBBAABaabbb --> B         
+ 563:AABBAbbaabbAbbaabbb --> B          564:AABBAbbaabbABBaabbb --> B         
+ 565:AABBABBaabbab --> B          566:AABBABBaabbAbaaBBAABaabbb --> B         
+ 567:AABBABBaabbAbbaabbb --> B          568:AABBABBaabbABBaabbb --> B         
+ 569:AABBBBaabbb --> B         
+
+   206.742 :: Test 2.4.9 mit c-Invers=abaaBBAAA
+
+   1:aaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c            2:aaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+   3:aaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c            4:aaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+   5:aaabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c            6:aaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+   7:aaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c            8:aaabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+   9:aaabbabbAAbaaBBAABabbAABaaBBAAA --> c           10:aaabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+  11:aaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c           12:aaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+  13:aaabbabbAAbaaBBAABabbAABBaaBBAAbA --> c           14:aaabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+  15:aaabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c           16:aaabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+  17:aaabbabbAAbaaBBAABabbAABBBA --> c           18:aaabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+  19:aaabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c           20:aaabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+  21:aaabbabbAAbaaBBAABaBBAAbA --> c           22:aaabbabbAAbaaBBAABAbaaBBAAA --> c         
+  23:aaabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c           24:aaabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+  25:aaabbabbAAbaaBBAABAbbbabbAABB --> c           26:aaabbabbAAbaaBBAABAbbbA --> c         
+  27:aaabbabbAAbaaBBAABABabbAAbaaBBAAB --> c           28:aaabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+  29:aaabbabbAAbaaBBAABABabbAABB --> c           30:aaabbabbAAbaaBBAABABA --> c         
+  31:aaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c           32:aaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+  33:aaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c           34:aaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+  35:aaabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c           36:aaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+  37:aaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c           38:aaabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+  39:aaabbabbAABaaBBAAbabbAABaaBBAAA --> c           40:aaabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+  41:aaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c           42:aaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+  43:aaabbabbAABaaBBAAbabbAABBaaBBAAbA --> c           44:aaabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+  45:aaabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c           46:aaabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+  47:aaabbabbAABaaBBAAbabbAABBBA --> c           48:aaabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+  49:aaabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c           50:aaabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+  51:aaabbabbAABaaBBAAbaBBAAbA --> c           52:aaabbabbAABaaBBAAbAbaaBBAAA --> c         
+  53:aaabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c           54:aaabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+  55:aaabbabbAABaaBBAAbAbbbabbAABB --> c           56:aaabbabbAABaaBBAAbAbbbA --> c         
+  57:aaabbabbAABaaBBAAbABabbAAbaaBBAAB --> c           58:aaabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+  59:aaabbabbAABaaBBAAbABabbAABB --> c           60:aaabbabbAABaaBBAAbABA --> c         
+  61:aaabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c           62:aaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+  63:aaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c           64:aaabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+  65:aaabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c           66:aaabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+  67:aaabbabbAABBabbAAbaaBBAABBabbAABB --> c           68:aaabbabbAABBabbAAbaaBBAABBA --> c         
+  69:aaabbabbAABBabbAABaaBBAAA --> c           70:aaabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+  71:aaabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c           72:aaabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+  73:aaabbabbAABBabbAABBaaBBAAbA --> c           74:aaabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+  75:aaabbabbAABBabbAABBBabbAABaaBBAAb --> c           76:aaabbabbAABBabbAABBBabbAABB --> c         
+  77:aaabbabbAABBabbAABBBA --> c           78:aaabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+  79:aaabbabbAABBaBBAAbabbAABaaBBAAb --> c           80:aaabbabbAABBaBBAAbabbAABB --> c         
+  81:aaabbabbAABBaBBAAbA --> c           82:aaabbabbAABBAbaaBBAAA --> c         
+  83:aaabbabbAABBAbbbabbAAbaaBBAAB --> c           84:aaabbabbAABBAbbbabbAABaaBBAAb --> c         
+  85:aaabbabbAABBAbbbabbAABB --> c           86:aaabbabbAABBAbbbA --> c         
+  87:aaabbabbAABBABabbAAbaaBBAAB --> c           88:aaabbabbAABBABabbAABaaBBAAb --> c         
+  89:aaabbabbAABBABabbAABB --> c           90:aaabbabbAABBABA --> c         
+  91:ababbAAbaaBBAAB --> c           92:ababbAABaaBBAAb --> c         
+  93: ababbAABB --> c           94:abaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+  95:abaaBBAABaabbAAbabbAABaaBBAAb --> c           96:abaaBBAABaabbAAbabbAABB --> c         
+  97:abaaBBAABaabbAAbA --> c           98:abbaabbAAbabbAAbaaBBAAB --> c         
+  99:abbaabbAAbabbAABaaBBAAb --> c          100:abbaabbAAbabbAABB --> c         
+ 101:abbaabbAAbA --> c          102:aBBaabbAAbabbAAbaaBBAAB --> c         
+ 103:aBBaabbAAbabbAABaaBBAAb --> c          104:aBBaabbAAbabbAABB --> c         
+ 105:aBBaabbAAbA --> c          106:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 107:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          108:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 109:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c          110:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 111:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c          112:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+ 113:baaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c          114:baaBBAABaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+ 115:baaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c          116:baaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 117:baaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c          118:baaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+ 119:baaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c          120:baaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+ 121:baaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c          122:baaBBAABaabbabbabbAAbaaBBAABabbAABBBA --> c         
+ 123:baaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c          124:baaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+ 125:baaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c          126:baaBBAABaabbabbabbAAbaaBBAABaBBAAbA --> c         
+ 127:baaBBAABaabbabbabbAAbaaBBAABAbaaBBAAA --> c          128:baaBBAABaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+ 129:baaBBAABaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c          130:baaBBAABaabbabbabbAAbaaBBAABAbbbabbAABB --> c         
+ 131:baaBBAABaabbabbabbAAbaaBBAABAbbbA --> c          132:baaBBAABaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+ 133:baaBBAABaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c          134:baaBBAABaabbabbabbAAbaaBBAABABabbAABB --> c         
+ 135:baaBBAABaabbabbabbAAbaaBBAABABA --> c          136:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 137:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          138:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 139:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c          140:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 141:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c          142:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+ 143:baaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c          144:baaBBAABaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+ 145:baaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c          146:baaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 147:baaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c          148:baaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+ 149:baaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c          150:baaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+ 151:baaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c          152:baaBBAABaabbabbabbAABaaBBAAbabbAABBBA --> c         
+ 153:baaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c          154:baaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+ 155:baaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c          156:baaBBAABaabbabbabbAABaaBBAAbaBBAAbA --> c         
+ 157:baaBBAABaabbabbabbAABaaBBAAbAbaaBBAAA --> c          158:baaBBAABaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+ 159:baaBBAABaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c          160:baaBBAABaabbabbabbAABaaBBAAbAbbbabbAABB --> c         
+ 161:baaBBAABaabbabbabbAABaaBBAAbAbbbA --> c          162:baaBBAABaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+ 163:baaBBAABaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c          164:baaBBAABaabbabbabbAABaaBBAAbABabbAABB --> c         
+ 165:baaBBAABaabbabbabbAABaaBBAAbABA --> c          166:baaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 167:baaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          168:baaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 169:baaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c          170:baaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 171:baaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c          172:baaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+ 173:baaBBAABaabbabbabbAABBabbAAbaaBBAABBA --> c          174:baaBBAABaabbabbabbAABBabbAABaaBBAAA --> c         
+ 175:baaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c          176:baaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 177:baaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c          178:baaBBAABaabbabbabbAABBabbAABBaaBBAAbA --> c         
+ 179:baaBBAABaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c          180:baaBBAABaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+ 181:baaBBAABaabbabbabbAABBabbAABBBabbAABB --> c          182:baaBBAABaabbabbabbAABBabbAABBBA --> c         
+ 183:baaBBAABaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c          184:baaBBAABaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+ 185:baaBBAABaabbabbabbAABBaBBAAbabbAABB --> c          186:baaBBAABaabbabbabbAABBaBBAAbA --> c         
+ 187:baaBBAABaabbabbabbAABBAbaaBBAAA --> c          188:baaBBAABaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         
+ 189:baaBBAABaabbabbabbAABBAbbbabbAABaaBBAAb --> c          190:baaBBAABaabbabbabbAABBAbbbabbAABB --> c         
+ 191:baaBBAABaabbabbabbAABBAbbbA --> c          192:baaBBAABaabbabbabbAABBABabbAAbaaBBAAB --> c         
+ 193:baaBBAABaabbabbabbAABBABabbAABaaBBAAb --> c          194:baaBBAABaabbabbabbAABBABabbAABB --> c         
+ 195:baaBBAABaabbabbabbAABBABA --> c          196:baaBBAABaabbabbAAbaaBBAAA --> c         
+ 197:baaBBAABaabbabbAAbbbabbAAbaaBBAAB --> c          198:baaBBAABaabbabbAAbbbabbAABaaBBAAb --> c         
+ 199:baaBBAABaabbabbAAbbbabbAABB --> c          200:baaBBAABaabbabbAAbbbA --> c         
+ 201:baaBBAABaabbabbAABabbAAbaaBBAAB --> c          202:baaBBAABaabbabbAABabbAABaaBBAAb --> c         
+ 203:baaBBAABaabbabbAABabbAABB --> c          204:baaBBAABaabbabbAABA --> c         
+ 205:baaBBAABaabbAbabbAAbaaBBAAB --> c          206:baaBBAABaabbAbabbAABaaBBAAb --> c         
+ 207:baaBBAABaabbAbabbAABB --> c          208:baaBBAABaabbAbA --> c         
+ 209:baaBBAABaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c          210:baaBBAABaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         
+ 211:baaBBAABaabbAbaaBBAABaabbAAbabbAABB --> c          212:baaBBAABaabbAbaaBBAABaabbAAbA --> c         
+ 213:baaBBAABaabbAbbaabbAAbabbAAbaaBBAAB --> c          214:baaBBAABaabbAbbaabbAAbabbAABaaBBAAb --> c         
+ 215:baaBBAABaabbAbbaabbAAbabbAABB --> c          216:baaBBAABaabbAbbaabbAAbA --> c         
+ 217:baaBBAABaabbABBaabbAAbabbAAbaaBBAAB --> c          218:baaBBAABaabbABBaabbAAbabbAABaaBBAAb --> c         
+ 219:baaBBAABaabbABBaabbAAbabbAABB --> c          220:baaBBAABaabbABBaabbAAbA --> c         
+ 221:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          222:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 223:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c          224:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+ 225:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c          226:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 227:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c          228:bbaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+ 229:bbaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c          230:bbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 231:bbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c          232:bbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+ 233:bbaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c          234:bbaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+ 235:bbaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c          236:bbaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+ 237:bbaabbabbabbAAbaaBBAABabbAABBBA --> c          238:bbaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+ 239:bbaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c          240:bbaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+ 241:bbaabbabbabbAAbaaBBAABaBBAAbA --> c          242:bbaabbabbabbAAbaaBBAABAbaaBBAAA --> c         
+ 243:bbaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c          244:bbaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+ 245:bbaabbabbabbAAbaaBBAABAbbbabbAABB --> c          246:bbaabbabbabbAAbaaBBAABAbbbA --> c         
+ 247:bbaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c          248:bbaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+ 249:bbaabbabbabbAAbaaBBAABABabbAABB --> c          250:bbaabbabbabbAAbaaBBAABABA --> c         
+ 251:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          252:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 253:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c          254:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+ 255:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c          256:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 257:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c          258:bbaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+ 259:bbaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c          260:bbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 261:bbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c          262:bbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+ 263:bbaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c          264:bbaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+ 265:bbaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c          266:bbaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+ 267:bbaabbabbabbAABaaBBAAbabbAABBBA --> c          268:bbaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+ 269:bbaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c          270:bbaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+ 271:bbaabbabbabbAABaaBBAAbaBBAAbA --> c          272:bbaabbabbabbAABaaBBAAbAbaaBBAAA --> c         
+ 273:bbaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c          274:bbaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+ 275:bbaabbabbabbAABaaBBAAbAbbbabbAABB --> c          276:bbaabbabbabbAABaaBBAAbAbbbA --> c         
+ 277:bbaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c          278:bbaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+ 279:bbaabbabbabbAABaaBBAAbABabbAABB --> c          280:bbaabbabbabbAABaaBBAAbABA --> c         
+ 281:bbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          282:bbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 283:bbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c          284:bbaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+ 285:bbaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c          286:bbaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 287:bbaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c          288:bbaabbabbabbAABBabbAAbaaBBAABBA --> c         
+ 289:bbaabbabbabbAABBabbAABaaBBAAA --> c          290:bbaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 291:bbaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c          292:bbaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+ 293:bbaabbabbabbAABBabbAABBaaBBAAbA --> c          294:bbaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+ 295:bbaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c          296:bbaabbabbabbAABBabbAABBBabbAABB --> c         
+ 297:bbaabbabbabbAABBabbAABBBA --> c          298:bbaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+ 299:bbaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c          300:bbaabbabbabbAABBaBBAAbabbAABB --> c         
+ 301:bbaabbabbabbAABBaBBAAbA --> c          302:bbaabbabbabbAABBAbaaBBAAA --> c         
+ 303:bbaabbabbabbAABBAbbbabbAAbaaBBAAB --> c          304:bbaabbabbabbAABBAbbbabbAABaaBBAAb --> c         
+ 305:bbaabbabbabbAABBAbbbabbAABB --> c          306:bbaabbabbabbAABBAbbbA --> c         
+ 307:bbaabbabbabbAABBABabbAAbaaBBAAB --> c          308:bbaabbabbabbAABBABabbAABaaBBAAb --> c         
+ 309:bbaabbabbabbAABBABabbAABB --> c          310:bbaabbabbabbAABBABA --> c         
+ 311:bbaabbabbAAbaaBBAAA --> c          312:bbaabbabbAAbbbabbAAbaaBBAAB --> c         
+ 313:bbaabbabbAAbbbabbAABaaBBAAb --> c          314:bbaabbabbAAbbbabbAABB --> c         
+ 315:bbaabbabbAAbbbA --> c          316:bbaabbabbAABabbAAbaaBBAAB --> c         
+ 317:bbaabbabbAABabbAABaaBBAAb --> c          318:bbaabbabbAABabbAABB --> c         
+ 319:bbaabbabbAABA --> c          320:bbaabbAbabbAAbaaBBAAB --> c         
+ 321:bbaabbAbabbAABaaBBAAb --> c          322:bbaabbAbabbAABB --> c         
+ 323: bbaabbAbA --> c          324:bbaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+ 325:bbaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c          326:bbaabbAbaaBBAABaabbAAbabbAABB --> c         
+ 327:bbaabbAbaaBBAABaabbAAbA --> c          328:bbaabbAbbaabbAAbabbAAbaaBBAAB --> c         
+ 329:bbaabbAbbaabbAAbabbAABaaBBAAb --> c          330:bbaabbAbbaabbAAbabbAABB --> c         
+ 331:bbaabbAbbaabbAAbA --> c          332:bbaabbABBaabbAAbabbAAbaaBBAAB --> c         
+ 333:bbaabbABBaabbAAbabbAABaaBBAAb --> c          334:bbaabbABBaabbAAbabbAABB --> c         
+ 335:bbaabbABBaabbAAbA --> c          336:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 337:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          338:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 339:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c          340:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 341:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c          342:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+ 343:AbaaBBAABaabbaabbabbAAbaaBBAABabbAAbaaBBAABBA --> c          344:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+ 345:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c          346:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 347:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c          348:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+ 349:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c          350:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+ 351:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBBabbAABB --> c          352:AbaaBBAABaabbaabbabbAAbaaBBAABabbAABBBA --> c         
+ 353:AbaaBBAABaabbaabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c          354:AbaaBBAABaabbaabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+ 355:AbaaBBAABaabbaabbabbAAbaaBBAABaBBAAbabbAABB --> c          356:AbaaBBAABaabbaabbabbAAbaaBBAABaBBAAbA --> c         
+ 357:AbaaBBAABaabbaabbabbAAbaaBBAABAbaaBBAAA --> c          358:AbaaBBAABaabbaabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+ 359:AbaaBBAABaabbaabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c          360:AbaaBBAABaabbaabbabbAAbaaBBAABAbbbabbAABB --> c         
+ 361:AbaaBBAABaabbaabbabbAAbaaBBAABAbbbA --> c          362:AbaaBBAABaabbaabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+ 363:AbaaBBAABaabbaabbabbAAbaaBBAABABabbAABaaBBAAb --> c          364:AbaaBBAABaabbaabbabbAAbaaBBAABABabbAABB --> c         
+ 365:AbaaBBAABaabbaabbabbAAbaaBBAABABA --> c          366:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 367:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          368:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 369:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c          370:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 371:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c          372:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+ 373:AbaaBBAABaabbaabbabbAABaaBBAAbabbAAbaaBBAABBA --> c          374:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+ 375:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c          376:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 377:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c          378:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+ 379:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c          380:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+ 381:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBBabbAABB --> c          382:AbaaBBAABaabbaabbabbAABaaBBAAbabbAABBBA --> c         
+ 383:AbaaBBAABaabbaabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c          384:AbaaBBAABaabbaabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+ 385:AbaaBBAABaabbaabbabbAABaaBBAAbaBBAAbabbAABB --> c          386:AbaaBBAABaabbaabbabbAABaaBBAAbaBBAAbA --> c         
+ 387:AbaaBBAABaabbaabbabbAABaaBBAAbAbaaBBAAA --> c          388:AbaaBBAABaabbaabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+ 389:AbaaBBAABaabbaabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c          390:AbaaBBAABaabbaabbabbAABaaBBAAbAbbbabbAABB --> c         
+ 391:AbaaBBAABaabbaabbabbAABaaBBAAbAbbbA --> c          392:AbaaBBAABaabbaabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+ 393:AbaaBBAABaabbaabbabbAABaaBBAAbABabbAABaaBBAAb --> c          394:AbaaBBAABaabbaabbabbAABaaBBAAbABabbAABB --> c         
+ 395:AbaaBBAABaabbaabbabbAABaaBBAAbABA --> c          396:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 397:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          398:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 399:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABaaBBAAbA --> c          400:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 401:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c          402:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+ 403:AbaaBBAABaabbaabbabbAABBabbAAbaaBBAABBA --> c          404:AbaaBBAABaabbaabbabbAABBabbAABaaBBAAA --> c         
+ 405:AbaaBBAABaabbaabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c          406:AbaaBBAABaabbaabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 407:AbaaBBAABaabbaabbabbAABBabbAABBaaBBAAbabbAABB --> c          408:AbaaBBAABaabbaabbabbAABBabbAABBaaBBAAbA --> c         
+ 409:AbaaBBAABaabbaabbabbAABBabbAABBBabbAAbaaBBAAB --> c          410:AbaaBBAABaabbaabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+ 411:AbaaBBAABaabbaabbabbAABBabbAABBBabbAABB --> c          412:AbaaBBAABaabbaabbabbAABBabbAABBBA --> c         
+ 413:AbaaBBAABaabbaabbabbAABBaBBAAbabbAAbaaBBAAB --> c          414:AbaaBBAABaabbaabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+ 415:AbaaBBAABaabbaabbabbAABBaBBAAbabbAABB --> c          416:AbaaBBAABaabbaabbabbAABBaBBAAbA --> c         
+ 417:AbaaBBAABaabbaabbabbAABBAbaaBBAAA --> c          418:AbaaBBAABaabbaabbabbAABBAbbbabbAAbaaBBAAB --> c         
+ 419:AbaaBBAABaabbaabbabbAABBAbbbabbAABaaBBAAb --> c          420:AbaaBBAABaabbaabbabbAABBAbbbabbAABB --> c         
+ 421:AbaaBBAABaabbaabbabbAABBAbbbA --> c          422:AbaaBBAABaabbaabbabbAABBABabbAAbaaBBAAB --> c         
+ 423:AbaaBBAABaabbaabbabbAABBABabbAABaaBBAAb --> c          424:AbaaBBAABaabbaabbabbAABBABabbAABB --> c         
+ 425:AbaaBBAABaabbaabbabbAABBABA --> c          426:AbaaBBAABaabbbabbAAbaaBBAAB --> c         
+ 427:AbaaBBAABaabbbabbAABaaBBAAb --> c          428:AbaaBBAABaabbbabbAABB --> c         
+ 429:AbaaBBAABaabbbA --> c          430:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 431:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          432:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 433:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c          434:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 435:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c          436:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+ 437:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c          438:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+ 439:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c          440:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 441:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c          442:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+ 443:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c          444:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+ 445:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c          446:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBA --> c         
+ 447:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c          448:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+ 449:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c          450:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbA --> c         
+ 451:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABAbaaBBAAA --> c          452:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+ 453:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c          454:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAABB --> c         
+ 455:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbA --> c          456:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+ 457:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c          458:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAABB --> c         
+ 459:AbaaBBAABaabbAbaaBBAABaabbabbabbAAbaaBBAABABA --> c          460:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 461:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          462:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 463:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c          464:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 465:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c          466:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+ 467:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c          468:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+ 469:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c          470:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 471:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c          472:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+ 473:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c          474:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+ 475:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c          476:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBA --> c         
+ 477:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c          478:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+ 479:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c          480:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbA --> c         
+ 481:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbAbaaBBAAA --> c          482:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+ 483:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c          484:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAABB --> c         
+ 485:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbA --> c          486:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+ 487:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c          488:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAABB --> c         
+ 489:AbaaBBAABaabbAbaaBBAABaabbabbabbAABaaBBAAbABA --> c          490:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 491:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          492:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 493:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c          494:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 495:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c          496:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+ 497:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBA --> c          498:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABaaBBAAA --> c         
+ 499:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c          500:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 501:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c          502:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbA --> c         
+ 503:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c          504:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+ 505:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAABB --> c          506:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBabbAABBBA --> c         
+ 507:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c          508:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+ 509:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAABB --> c          510:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBaBBAAbA --> c         
+ 511:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBAbaaBBAAA --> c          512:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         
+ 513:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBAbbbabbAABaaBBAAb --> c          514:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBAbbbabbAABB --> c         
+ 515:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBAbbbA --> c          516:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBABabbAAbaaBBAAB --> c         
+ 517:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBABabbAABaaBBAAb --> c          518:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBABabbAABB --> c         
+ 519:AbaaBBAABaabbAbaaBBAABaabbabbabbAABBABA --> c          520:AbaaBBAABaabbAbaaBBAABaabbabbAAbaaBBAAA --> c         
+ 521:AbaaBBAABaabbAbaaBBAABaabbabbAAbbbabbAAbaaBBAAB --> c          522:AbaaBBAABaabbAbaaBBAABaabbabbAAbbbabbAABaaBBAAb --> c         
+ 523:AbaaBBAABaabbAbaaBBAABaabbabbAAbbbabbAABB --> c          524:AbaaBBAABaabbAbaaBBAABaabbabbAAbbbA --> c         
+ 525:AbaaBBAABaabbAbaaBBAABaabbabbAABabbAAbaaBBAAB --> c          526:AbaaBBAABaabbAbaaBBAABaabbabbAABabbAABaaBBAAb --> c         
+ 527:AbaaBBAABaabbAbaaBBAABaabbabbAABabbAABB --> c          528:AbaaBBAABaabbAbaaBBAABaabbabbAABA --> c         
+ 529:AbaaBBAABaabbAbaaBBAABaabbAbabbAAbaaBBAAB --> c          530:AbaaBBAABaabbAbaaBBAABaabbAbabbAABaaBBAAb --> c         
+ 531:AbaaBBAABaabbAbaaBBAABaabbAbabbAABB --> c          532:AbaaBBAABaabbAbaaBBAABaabbAbA --> c         
+ 533:AbaaBBAABaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c          534:AbaaBBAABaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         
+ 535:AbaaBBAABaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAABB --> c          536:AbaaBBAABaabbAbaaBBAABaabbAbaaBBAABaabbAAbA --> c         
+ 537:AbaaBBAABaabbAbaaBBAABaabbAbbaabbAAbabbAAbaaBBAAB --> c          538:AbaaBBAABaabbAbaaBBAABaabbAbbaabbAAbabbAABaaBBAAb --> c         
+ 539:AbaaBBAABaabbAbaaBBAABaabbAbbaabbAAbabbAABB --> c          540:AbaaBBAABaabbAbaaBBAABaabbAbbaabbAAbA --> c         
+ 541:AbaaBBAABaabbAbaaBBAABaabbABBaabbAAbabbAAbaaBBAAB --> c          542:AbaaBBAABaabbAbaaBBAABaabbABBaabbAAbabbAABaaBBAAb --> c         
+ 543:AbaaBBAABaabbAbaaBBAABaabbABBaabbAAbabbAABB --> c          544:AbaaBBAABaabbAbaaBBAABaabbABBaabbAAbA --> c         
+ 545:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          546:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 547:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c          548:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+ 549:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c          550:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 551:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c          552:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+ 553:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c          554:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 555:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c          556:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+ 557:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c          558:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+ 559:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c          560:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+ 561:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABabbAABBBA --> c          562:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+ 563:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c          564:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+ 565:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABaBBAAbA --> c          566:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABAbaaBBAAA --> c         
+ 567:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c          568:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+ 569:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABAbbbabbAABB --> c          570:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABAbbbA --> c         
+ 571:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c          572:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+ 573:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABABabbAABB --> c          574:AbaaBBAABaabbAbbaabbabbabbAAbaaBBAABABA --> c         
+ 575:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          576:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 577:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c          578:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+ 579:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c          580:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 581:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c          582:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+ 583:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c          584:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 585:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c          586:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+ 587:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c          588:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+ 589:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c          590:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+ 591:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbabbAABBBA --> c          592:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+ 593:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c          594:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+ 595:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbaBBAAbA --> c          596:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbAbaaBBAAA --> c         
+ 597:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c          598:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+ 599:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbAbbbabbAABB --> c          600:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbAbbbA --> c         
+ 601:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c          602:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+ 603:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbABabbAABB --> c          604:AbaaBBAABaabbAbbaabbabbabbAABaaBBAAbABA --> c         
+ 605:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          606:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 607:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c          608:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+ 609:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c          610:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 611:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c          612:AbaaBBAABaabbAbbaabbabbabbAABBabbAAbaaBBAABBA --> c         
+ 613:AbaaBBAABaabbAbbaabbabbabbAABBabbAABaaBBAAA --> c          614:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 615:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c          616:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+ 617:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBaaBBAAbA --> c          618:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+ 619:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c          620:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBBabbAABB --> c         
+ 621:AbaaBBAABaabbAbbaabbabbabbAABBabbAABBBA --> c          622:AbaaBBAABaabbAbbaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+ 623:AbaaBBAABaabbAbbaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c          624:AbaaBBAABaabbAbbaabbabbabbAABBaBBAAbabbAABB --> c         
+ 625:AbaaBBAABaabbAbbaabbabbabbAABBaBBAAbA --> c          626:AbaaBBAABaabbAbbaabbabbabbAABBAbaaBBAAA --> c         
+ 627:AbaaBBAABaabbAbbaabbabbabbAABBAbbbabbAAbaaBBAAB --> c          628:AbaaBBAABaabbAbbaabbabbabbAABBAbbbabbAABaaBBAAb --> c         
+ 629:AbaaBBAABaabbAbbaabbabbabbAABBAbbbabbAABB --> c          630:AbaaBBAABaabbAbbaabbabbabbAABBAbbbA --> c         
+ 631:AbaaBBAABaabbAbbaabbabbabbAABBABabbAAbaaBBAAB --> c          632:AbaaBBAABaabbAbbaabbabbabbAABBABabbAABaaBBAAb --> c         
+ 633:AbaaBBAABaabbAbbaabbabbabbAABBABabbAABB --> c          634:AbaaBBAABaabbAbbaabbabbabbAABBABA --> c         
+ 635:AbaaBBAABaabbAbbaabbabbAAbaaBBAAA --> c          636:AbaaBBAABaabbAbbaabbabbAAbbbabbAAbaaBBAAB --> c         
+ 637:AbaaBBAABaabbAbbaabbabbAAbbbabbAABaaBBAAb --> c          638:AbaaBBAABaabbAbbaabbabbAAbbbabbAABB --> c         
+ 639:AbaaBBAABaabbAbbaabbabbAAbbbA --> c          640:AbaaBBAABaabbAbbaabbabbAABabbAAbaaBBAAB --> c         
+ 641:AbaaBBAABaabbAbbaabbabbAABabbAABaaBBAAb --> c          642:AbaaBBAABaabbAbbaabbabbAABabbAABB --> c         
+ 643:AbaaBBAABaabbAbbaabbabbAABA --> c          644:AbaaBBAABaabbAbbaabbAbabbAAbaaBBAAB --> c         
+ 645:AbaaBBAABaabbAbbaabbAbabbAABaaBBAAb --> c          646:AbaaBBAABaabbAbbaabbAbabbAABB --> c         
+ 647:AbaaBBAABaabbAbbaabbAbA --> c          648:AbaaBBAABaabbAbbaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+ 649:AbaaBBAABaabbAbbaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c          650:AbaaBBAABaabbAbbaabbAbaaBBAABaabbAAbabbAABB --> c         
+ 651:AbaaBBAABaabbAbbaabbAbaaBBAABaabbAAbA --> c          652:AbaaBBAABaabbAbbaabbAbbaabbAAbabbAAbaaBBAAB --> c         
+ 653:AbaaBBAABaabbAbbaabbAbbaabbAAbabbAABaaBBAAb --> c          654:AbaaBBAABaabbAbbaabbAbbaabbAAbabbAABB --> c         
+ 655:AbaaBBAABaabbAbbaabbAbbaabbAAbA --> c          656:AbaaBBAABaabbAbbaabbABBaabbAAbabbAAbaaBBAAB --> c         
+ 657:AbaaBBAABaabbAbbaabbABBaabbAAbabbAABaaBBAAb --> c          658:AbaaBBAABaabbAbbaabbABBaabbAAbabbAABB --> c         
+ 659:AbaaBBAABaabbAbbaabbABBaabbAAbA --> c          660:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 661:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          662:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 663:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c          664:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 665:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c          666:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+ 667:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c          668:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+ 669:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c          670:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 671:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c          672:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+ 673:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c          674:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+ 675:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c          676:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABabbAABBBA --> c         
+ 677:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c          678:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+ 679:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c          680:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABaBBAAbA --> c         
+ 681:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABAbaaBBAAA --> c          682:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+ 683:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c          684:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABAbbbabbAABB --> c         
+ 685:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABAbbbA --> c          686:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+ 687:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c          688:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABABabbAABB --> c         
+ 689:AbaaBBAABaabbABBaabbabbabbAAbaaBBAABABA --> c          690:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 691:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          692:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 693:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c          694:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 695:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c          696:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+ 697:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c          698:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+ 699:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c          700:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 701:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c          702:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+ 703:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c          704:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+ 705:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c          706:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbabbAABBBA --> c         
+ 707:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c          708:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+ 709:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c          710:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbaBBAAbA --> c         
+ 711:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbAbaaBBAAA --> c          712:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+ 713:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c          714:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbAbbbabbAABB --> c         
+ 715:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbAbbbA --> c          716:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+ 717:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c          718:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbABabbAABB --> c         
+ 719:AbaaBBAABaabbABBaabbabbabbAABaaBBAAbABA --> c          720:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 721:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          722:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 723:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c          724:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 725:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c          726:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+ 727:AbaaBBAABaabbABBaabbabbabbAABBabbAAbaaBBAABBA --> c          728:AbaaBBAABaabbABBaabbabbabbAABBabbAABaaBBAAA --> c         
+ 729:AbaaBBAABaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c          730:AbaaBBAABaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 731:AbaaBBAABaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c          732:AbaaBBAABaabbABBaabbabbabbAABBabbAABBaaBBAAbA --> c         
+ 733:AbaaBBAABaabbABBaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c          734:AbaaBBAABaabbABBaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+ 735:AbaaBBAABaabbABBaabbabbabbAABBabbAABBBabbAABB --> c          736:AbaaBBAABaabbABBaabbabbabbAABBabbAABBBA --> c         
+ 737:AbaaBBAABaabbABBaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c          738:AbaaBBAABaabbABBaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+ 739:AbaaBBAABaabbABBaabbabbabbAABBaBBAAbabbAABB --> c          740:AbaaBBAABaabbABBaabbabbabbAABBaBBAAbA --> c         
+ 741:AbaaBBAABaabbABBaabbabbabbAABBAbaaBBAAA --> c          742:AbaaBBAABaabbABBaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         
+ 743:AbaaBBAABaabbABBaabbabbabbAABBAbbbabbAABaaBBAAb --> c          744:AbaaBBAABaabbABBaabbabbabbAABBAbbbabbAABB --> c         
+ 745:AbaaBBAABaabbABBaabbabbabbAABBAbbbA --> c          746:AbaaBBAABaabbABBaabbabbabbAABBABabbAAbaaBBAAB --> c         
+ 747:AbaaBBAABaabbABBaabbabbabbAABBABabbAABaaBBAAb --> c          748:AbaaBBAABaabbABBaabbabbabbAABBABabbAABB --> c         
+ 749:AbaaBBAABaabbABBaabbabbabbAABBABA --> c          750:AbaaBBAABaabbABBaabbabbAAbaaBBAAA --> c         
+ 751:AbaaBBAABaabbABBaabbabbAAbbbabbAAbaaBBAAB --> c          752:AbaaBBAABaabbABBaabbabbAAbbbabbAABaaBBAAb --> c         
+ 753:AbaaBBAABaabbABBaabbabbAAbbbabbAABB --> c          754:AbaaBBAABaabbABBaabbabbAAbbbA --> c         
+ 755:AbaaBBAABaabbABBaabbabbAABabbAAbaaBBAAB --> c          756:AbaaBBAABaabbABBaabbabbAABabbAABaaBBAAb --> c         
+ 757:AbaaBBAABaabbABBaabbabbAABabbAABB --> c          758:AbaaBBAABaabbABBaabbabbAABA --> c         
+ 759:AbaaBBAABaabbABBaabbAbabbAAbaaBBAAB --> c          760:AbaaBBAABaabbABBaabbAbabbAABaaBBAAb --> c         
+ 761:AbaaBBAABaabbABBaabbAbabbAABB --> c          762:AbaaBBAABaabbABBaabbAbA --> c         
+ 763:AbaaBBAABaabbABBaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c          764:AbaaBBAABaabbABBaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         
+ 765:AbaaBBAABaabbABBaabbAbaaBBAABaabbAAbabbAABB --> c          766:AbaaBBAABaabbABBaabbAbaaBBAABaabbAAbA --> c         
+ 767:AbaaBBAABaabbABBaabbAbbaabbAAbabbAAbaaBBAAB --> c          768:AbaaBBAABaabbABBaabbAbbaabbAAbabbAABaaBBAAb --> c         
+ 769:AbaaBBAABaabbABBaabbAbbaabbAAbabbAABB --> c          770:AbaaBBAABaabbABBaabbAbbaabbAAbA --> c         
+ 771:AbaaBBAABaabbABBaabbABBaabbAAbabbAAbaaBBAAB --> c          772:AbaaBBAABaabbABBaabbABBaabbAAbabbAABaaBBAAb --> c         
+ 773:AbaaBBAABaabbABBaabbABBaabbAAbabbAABB --> c          774:AbaaBBAABaabbABBaabbABBaabbAAbA --> c         
+ 775:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          776:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 777:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c          778:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+ 779:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c          780:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 781:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c          782:AbbaabbaabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+ 783:AbbaabbaabbabbAAbaaBBAABabbAABaaBBAAA --> c          784:AbbaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 785:AbbaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c          786:AbbaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+ 787:AbbaabbaabbabbAAbaaBBAABabbAABBaaBBAAbA --> c          788:AbbaabbaabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+ 789:AbbaabbaabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c          790:AbbaabbaabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+ 791:AbbaabbaabbabbAAbaaBBAABabbAABBBA --> c          792:AbbaabbaabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+ 793:AbbaabbaabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c          794:AbbaabbaabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+ 795:AbbaabbaabbabbAAbaaBBAABaBBAAbA --> c          796:AbbaabbaabbabbAAbaaBBAABAbaaBBAAA --> c         
+ 797:AbbaabbaabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c          798:AbbaabbaabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+ 799:AbbaabbaabbabbAAbaaBBAABAbbbabbAABB --> c          800:AbbaabbaabbabbAAbaaBBAABAbbbA --> c         
+ 801:AbbaabbaabbabbAAbaaBBAABABabbAAbaaBBAAB --> c          802:AbbaabbaabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+ 803:AbbaabbaabbabbAAbaaBBAABABabbAABB --> c          804:AbbaabbaabbabbAAbaaBBAABABA --> c         
+ 805:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          806:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 807:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c          808:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+ 809:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c          810:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 811:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c          812:AbbaabbaabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+ 813:AbbaabbaabbabbAABaaBBAAbabbAABaaBBAAA --> c          814:AbbaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 815:AbbaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c          816:AbbaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+ 817:AbbaabbaabbabbAABaaBBAAbabbAABBaaBBAAbA --> c          818:AbbaabbaabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+ 819:AbbaabbaabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c          820:AbbaabbaabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+ 821:AbbaabbaabbabbAABaaBBAAbabbAABBBA --> c          822:AbbaabbaabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+ 823:AbbaabbaabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c          824:AbbaabbaabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+ 825:AbbaabbaabbabbAABaaBBAAbaBBAAbA --> c          826:AbbaabbaabbabbAABaaBBAAbAbaaBBAAA --> c         
+ 827:AbbaabbaabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c          828:AbbaabbaabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+ 829:AbbaabbaabbabbAABaaBBAAbAbbbabbAABB --> c          830:AbbaabbaabbabbAABaaBBAAbAbbbA --> c         
+ 831:AbbaabbaabbabbAABaaBBAAbABabbAAbaaBBAAB --> c          832:AbbaabbaabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+ 833:AbbaabbaabbabbAABaaBBAAbABabbAABB --> c          834:AbbaabbaabbabbAABaaBBAAbABA --> c         
+ 835:AbbaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          836:AbbaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 837:AbbaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c          838:AbbaabbaabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+ 839:AbbaabbaabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c          840:AbbaabbaabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 841:AbbaabbaabbabbAABBabbAAbaaBBAABBabbAABB --> c          842:AbbaabbaabbabbAABBabbAAbaaBBAABBA --> c         
+ 843:AbbaabbaabbabbAABBabbAABaaBBAAA --> c          844:AbbaabbaabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 845:AbbaabbaabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c          846:AbbaabbaabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+ 847:AbbaabbaabbabbAABBabbAABBaaBBAAbA --> c          848:AbbaabbaabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+ 849:AbbaabbaabbabbAABBabbAABBBabbAABaaBBAAb --> c          850:AbbaabbaabbabbAABBabbAABBBabbAABB --> c         
+ 851:AbbaabbaabbabbAABBabbAABBBA --> c          852:AbbaabbaabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+ 853:AbbaabbaabbabbAABBaBBAAbabbAABaaBBAAb --> c          854:AbbaabbaabbabbAABBaBBAAbabbAABB --> c         
+ 855:AbbaabbaabbabbAABBaBBAAbA --> c          856:AbbaabbaabbabbAABBAbaaBBAAA --> c         
+ 857:AbbaabbaabbabbAABBAbbbabbAAbaaBBAAB --> c          858:AbbaabbaabbabbAABBAbbbabbAABaaBBAAb --> c         
+ 859:AbbaabbaabbabbAABBAbbbabbAABB --> c          860:AbbaabbaabbabbAABBAbbbA --> c         
+ 861:AbbaabbaabbabbAABBABabbAAbaaBBAAB --> c          862:AbbaabbaabbabbAABBABabbAABaaBBAAb --> c         
+ 863:AbbaabbaabbabbAABBABabbAABB --> c          864:AbbaabbaabbabbAABBABA --> c         
+ 865:AbbaabbbabbAAbaaBBAAB --> c          866:AbbaabbbabbAABaaBBAAb --> c         
+ 867:AbbaabbbabbAABB --> c          868: AbbaabbbA --> c         
+ 869:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          870:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 871:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c          872:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+ 873:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c          874:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 875:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c          876:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+ 877:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c          878:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 879:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c          880:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+ 881:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c          882:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+ 883:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c          884:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+ 885:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBA --> c          886:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+ 887:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c          888:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+ 889:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbA --> c          890:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABAbaaBBAAA --> c         
+ 891:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c          892:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+ 893:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAABB --> c          894:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbA --> c         
+ 895:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c          896:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+ 897:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAABB --> c          898:AbbaabbAbaaBBAABaabbabbabbAAbaaBBAABABA --> c         
+ 899:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          900:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 901:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c          902:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+ 903:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c          904:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 905:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c          906:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+ 907:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c          908:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 909:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c          910:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+ 911:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c          912:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+ 913:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c          914:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+ 915:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBA --> c          916:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+ 917:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c          918:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+ 919:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbA --> c          920:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbAbaaBBAAA --> c         
+ 921:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c          922:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+ 923:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAABB --> c          924:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbA --> c         
+ 925:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c          926:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+ 927:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAABB --> c          928:AbbaabbAbaaBBAABaabbabbabbAABaaBBAAbABA --> c         
+ 929:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c          930:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+ 931:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c          932:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+ 933:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c          934:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+ 935:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c          936:AbbaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBA --> c         
+ 937:AbbaabbAbaaBBAABaabbabbabbAABBabbAABaaBBAAA --> c          938:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+ 939:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c          940:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+ 941:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbA --> c          942:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+ 943:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c          944:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAABB --> c         
+ 945:AbbaabbAbaaBBAABaabbabbabbAABBabbAABBBA --> c          946:AbbaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+ 947:AbbaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c          948:AbbaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAABB --> c         
+ 949:AbbaabbAbaaBBAABaabbabbabbAABBaBBAAbA --> c          950:AbbaabbAbaaBBAABaabbabbabbAABBAbaaBBAAA --> c         
+ 951:AbbaabbAbaaBBAABaabbabbabbAABBAbbbabbAAbaaBBAAB --> c          952:AbbaabbAbaaBBAABaabbabbabbAABBAbbbabbAABaaBBAAb --> c         
+ 953:AbbaabbAbaaBBAABaabbabbabbAABBAbbbabbAABB --> c          954:AbbaabbAbaaBBAABaabbabbabbAABBAbbbA --> c         
+ 955:AbbaabbAbaaBBAABaabbabbabbAABBABabbAAbaaBBAAB --> c          956:AbbaabbAbaaBBAABaabbabbabbAABBABabbAABaaBBAAb --> c         
+ 957:AbbaabbAbaaBBAABaabbabbabbAABBABabbAABB --> c          958:AbbaabbAbaaBBAABaabbabbabbAABBABA --> c         
+ 959:AbbaabbAbaaBBAABaabbabbAAbaaBBAAA --> c          960:AbbaabbAbaaBBAABaabbabbAAbbbabbAAbaaBBAAB --> c         
+ 961:AbbaabbAbaaBBAABaabbabbAAbbbabbAABaaBBAAb --> c          962:AbbaabbAbaaBBAABaabbabbAAbbbabbAABB --> c         
+ 963:AbbaabbAbaaBBAABaabbabbAAbbbA --> c          964:AbbaabbAbaaBBAABaabbabbAABabbAAbaaBBAAB --> c         
+ 965:AbbaabbAbaaBBAABaabbabbAABabbAABaaBBAAb --> c          966:AbbaabbAbaaBBAABaabbabbAABabbAABB --> c         
+ 967:AbbaabbAbaaBBAABaabbabbAABA --> c          968:AbbaabbAbaaBBAABaabbAbabbAAbaaBBAAB --> c         
+ 969:AbbaabbAbaaBBAABaabbAbabbAABaaBBAAb --> c          970:AbbaabbAbaaBBAABaabbAbabbAABB --> c         
+ 971:AbbaabbAbaaBBAABaabbAbA --> c          972:AbbaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+ 973:AbbaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c          974:AbbaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAABB --> c         
+ 975:AbbaabbAbaaBBAABaabbAbaaBBAABaabbAAbA --> c          976:AbbaabbAbaaBBAABaabbAbbaabbAAbabbAAbaaBBAAB --> c         
+ 977:AbbaabbAbaaBBAABaabbAbbaabbAAbabbAABaaBBAAb --> c          978:AbbaabbAbaaBBAABaabbAbbaabbAAbabbAABB --> c         
+ 979:AbbaabbAbaaBBAABaabbAbbaabbAAbA --> c          980:AbbaabbAbaaBBAABaabbABBaabbAAbabbAAbaaBBAAB --> c         
+ 981:AbbaabbAbaaBBAABaabbABBaabbAAbabbAABaaBBAAb --> c          982:AbbaabbAbaaBBAABaabbABBaabbAAbabbAABB --> c         
+ 983:AbbaabbAbaaBBAABaabbABBaabbAAbA --> c          984:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+ 985:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c          986:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+ 987:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c          988:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+ 989:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c          990:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+ 991:AbbaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c          992:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+ 993:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c          994:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+ 995:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c          996:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+ 997:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c          998:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+ 999:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         1000:AbbaabbAbbaabbabbabbAAbaaBBAABabbAABBBA --> c         
+1001:AbbaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         1002:AbbaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+1003:AbbaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         1004:AbbaabbAbbaabbabbabbAAbaaBBAABaBBAAbA --> c         
+1005:AbbaabbAbbaabbabbabbAAbaaBBAABAbaaBBAAA --> c         1006:AbbaabbAbbaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+1007:AbbaabbAbbaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         1008:AbbaabbAbbaabbabbabbAAbaaBBAABAbbbabbAABB --> c         
+1009:AbbaabbAbbaabbabbabbAAbaaBBAABAbbbA --> c         1010:AbbaabbAbbaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+1011:AbbaabbAbbaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         1012:AbbaabbAbbaabbabbabbAAbaaBBAABABabbAABB --> c         
+1013:AbbaabbAbbaabbabbabbAAbaaBBAABABA --> c         1014:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1015:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1016:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1017:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         1018:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1019:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         1020:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+1021:AbbaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         1022:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+1023:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         1024:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1025:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         1026:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+1027:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         1028:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+1029:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         1030:AbbaabbAbbaabbabbabbAABaaBBAAbabbAABBBA --> c         
+1031:AbbaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         1032:AbbaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+1033:AbbaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         1034:AbbaabbAbbaabbabbabbAABaaBBAAbaBBAAbA --> c         
+1035:AbbaabbAbbaabbabbabbAABaaBBAAbAbaaBBAAA --> c         1036:AbbaabbAbbaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+1037:AbbaabbAbbaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         1038:AbbaabbAbbaabbabbabbAABaaBBAAbAbbbabbAABB --> c         
+1039:AbbaabbAbbaabbabbabbAABaaBBAAbAbbbA --> c         1040:AbbaabbAbbaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+1041:AbbaabbAbbaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         1042:AbbaabbAbbaabbabbabbAABaaBBAAbABabbAABB --> c         
+1043:AbbaabbAbbaabbabbabbAABaaBBAAbABA --> c         1044:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1045:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1046:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1047:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         1048:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1049:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         1050:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+1051:AbbaabbAbbaabbabbabbAABBabbAAbaaBBAABBA --> c         1052:AbbaabbAbbaabbabbabbAABBabbAABaaBBAAA --> c         
+1053:AbbaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         1054:AbbaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1055:AbbaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         1056:AbbaabbAbbaabbabbabbAABBabbAABBaaBBAAbA --> c         
+1057:AbbaabbAbbaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         1058:AbbaabbAbbaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+1059:AbbaabbAbbaabbabbabbAABBabbAABBBabbAABB --> c         1060:AbbaabbAbbaabbabbabbAABBabbAABBBA --> c         
+1061:AbbaabbAbbaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         1062:AbbaabbAbbaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+1063:AbbaabbAbbaabbabbabbAABBaBBAAbabbAABB --> c         1064:AbbaabbAbbaabbabbabbAABBaBBAAbA --> c         
+1065:AbbaabbAbbaabbabbabbAABBAbaaBBAAA --> c         1066:AbbaabbAbbaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         
+1067:AbbaabbAbbaabbabbabbAABBAbbbabbAABaaBBAAb --> c         1068:AbbaabbAbbaabbabbabbAABBAbbbabbAABB --> c         
+1069:AbbaabbAbbaabbabbabbAABBAbbbA --> c         1070:AbbaabbAbbaabbabbabbAABBABabbAAbaaBBAAB --> c         
+1071:AbbaabbAbbaabbabbabbAABBABabbAABaaBBAAb --> c         1072:AbbaabbAbbaabbabbabbAABBABabbAABB --> c         
+1073:AbbaabbAbbaabbabbabbAABBABA --> c         1074:AbbaabbAbbaabbabbAAbaaBBAAA --> c         
+1075:AbbaabbAbbaabbabbAAbbbabbAAbaaBBAAB --> c         1076:AbbaabbAbbaabbabbAAbbbabbAABaaBBAAb --> c         
+1077:AbbaabbAbbaabbabbAAbbbabbAABB --> c         1078:AbbaabbAbbaabbabbAAbbbA --> c         
+1079:AbbaabbAbbaabbabbAABabbAAbaaBBAAB --> c         1080:AbbaabbAbbaabbabbAABabbAABaaBBAAb --> c         
+1081:AbbaabbAbbaabbabbAABabbAABB --> c         1082:AbbaabbAbbaabbabbAABA --> c         
+1083:AbbaabbAbbaabbAbabbAAbaaBBAAB --> c         1084:AbbaabbAbbaabbAbabbAABaaBBAAb --> c         
+1085:AbbaabbAbbaabbAbabbAABB --> c         1086:AbbaabbAbbaabbAbA --> c         
+1087:AbbaabbAbbaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         1088:AbbaabbAbbaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         
+1089:AbbaabbAbbaabbAbaaBBAABaabbAAbabbAABB --> c         1090:AbbaabbAbbaabbAbaaBBAABaabbAAbA --> c         
+1091:AbbaabbAbbaabbAbbaabbAAbabbAAbaaBBAAB --> c         1092:AbbaabbAbbaabbAbbaabbAAbabbAABaaBBAAb --> c         
+1093:AbbaabbAbbaabbAbbaabbAAbabbAABB --> c         1094:AbbaabbAbbaabbAbbaabbAAbA --> c         
+1095:AbbaabbAbbaabbABBaabbAAbabbAAbaaBBAAB --> c         1096:AbbaabbAbbaabbABBaabbAAbabbAABaaBBAAb --> c         
+1097:AbbaabbAbbaabbABBaabbAAbabbAABB --> c         1098:AbbaabbAbbaabbABBaabbAAbA --> c         
+1099:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1100:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1101:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         1102:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+1103:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         1104:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1105:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         1106:AbbaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+1107:AbbaabbABBaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         1108:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1109:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         1110:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+1111:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         1112:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+1113:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         1114:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+1115:AbbaabbABBaabbabbabbAAbaaBBAABabbAABBBA --> c         1116:AbbaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+1117:AbbaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         1118:AbbaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+1119:AbbaabbABBaabbabbabbAAbaaBBAABaBBAAbA --> c         1120:AbbaabbABBaabbabbabbAAbaaBBAABAbaaBBAAA --> c         
+1121:AbbaabbABBaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         1122:AbbaabbABBaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+1123:AbbaabbABBaabbabbabbAAbaaBBAABAbbbabbAABB --> c         1124:AbbaabbABBaabbabbabbAAbaaBBAABAbbbA --> c         
+1125:AbbaabbABBaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         1126:AbbaabbABBaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+1127:AbbaabbABBaabbabbabbAAbaaBBAABABabbAABB --> c         1128:AbbaabbABBaabbabbabbAAbaaBBAABABA --> c         
+1129:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1130:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1131:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         1132:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+1133:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         1134:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1135:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         1136:AbbaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+1137:AbbaabbABBaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         1138:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1139:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         1140:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+1141:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         1142:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+1143:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         1144:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+1145:AbbaabbABBaabbabbabbAABaaBBAAbabbAABBBA --> c         1146:AbbaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+1147:AbbaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         1148:AbbaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+1149:AbbaabbABBaabbabbabbAABaaBBAAbaBBAAbA --> c         1150:AbbaabbABBaabbabbabbAABaaBBAAbAbaaBBAAA --> c         
+1151:AbbaabbABBaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         1152:AbbaabbABBaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+1153:AbbaabbABBaabbabbabbAABaaBBAAbAbbbabbAABB --> c         1154:AbbaabbABBaabbabbabbAABaaBBAAbAbbbA --> c         
+1155:AbbaabbABBaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         1156:AbbaabbABBaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+1157:AbbaabbABBaabbabbabbAABaaBBAAbABabbAABB --> c         1158:AbbaabbABBaabbabbabbAABaaBBAAbABA --> c         
+1159:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1160:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1161:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         1162:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+1163:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         1164:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1165:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         1166:AbbaabbABBaabbabbabbAABBabbAAbaaBBAABBA --> c         
+1167:AbbaabbABBaabbabbabbAABBabbAABaaBBAAA --> c         1168:AbbaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1169:AbbaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         1170:AbbaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+1171:AbbaabbABBaabbabbabbAABBabbAABBaaBBAAbA --> c         1172:AbbaabbABBaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+1173:AbbaabbABBaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         1174:AbbaabbABBaabbabbabbAABBabbAABBBabbAABB --> c         
+1175:AbbaabbABBaabbabbabbAABBabbAABBBA --> c         1176:AbbaabbABBaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+1177:AbbaabbABBaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         1178:AbbaabbABBaabbabbabbAABBaBBAAbabbAABB --> c         
+1179:AbbaabbABBaabbabbabbAABBaBBAAbA --> c         1180:AbbaabbABBaabbabbabbAABBAbaaBBAAA --> c         
+1181:AbbaabbABBaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         1182:AbbaabbABBaabbabbabbAABBAbbbabbAABaaBBAAb --> c         
+1183:AbbaabbABBaabbabbabbAABBAbbbabbAABB --> c         1184:AbbaabbABBaabbabbabbAABBAbbbA --> c         
+1185:AbbaabbABBaabbabbabbAABBABabbAAbaaBBAAB --> c         1186:AbbaabbABBaabbabbabbAABBABabbAABaaBBAAb --> c         
+1187:AbbaabbABBaabbabbabbAABBABabbAABB --> c         1188:AbbaabbABBaabbabbabbAABBABA --> c         
+1189:AbbaabbABBaabbabbAAbaaBBAAA --> c         1190:AbbaabbABBaabbabbAAbbbabbAAbaaBBAAB --> c         
+1191:AbbaabbABBaabbabbAAbbbabbAABaaBBAAb --> c         1192:AbbaabbABBaabbabbAAbbbabbAABB --> c         
+1193:AbbaabbABBaabbabbAAbbbA --> c         1194:AbbaabbABBaabbabbAABabbAAbaaBBAAB --> c         
+1195:AbbaabbABBaabbabbAABabbAABaaBBAAb --> c         1196:AbbaabbABBaabbabbAABabbAABB --> c         
+1197:AbbaabbABBaabbabbAABA --> c         1198:AbbaabbABBaabbAbabbAAbaaBBAAB --> c         
+1199:AbbaabbABBaabbAbabbAABaaBBAAb --> c         1200:AbbaabbABBaabbAbabbAABB --> c         
+1201:AbbaabbABBaabbAbA --> c         1202:AbbaabbABBaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+1203:AbbaabbABBaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         1204:AbbaabbABBaabbAbaaBBAABaabbAAbabbAABB --> c         
+1205:AbbaabbABBaabbAbaaBBAABaabbAAbA --> c         1206:AbbaabbABBaabbAbbaabbAAbabbAAbaaBBAAB --> c         
+1207:AbbaabbABBaabbAbbaabbAAbabbAABaaBBAAb --> c         1208:AbbaabbABBaabbAbbaabbAAbabbAABB --> c         
+1209:AbbaabbABBaabbAbbaabbAAbA --> c         1210:AbbaabbABBaabbABBaabbAAbabbAAbaaBBAAB --> c         
+1211:AbbaabbABBaabbABBaabbAAbabbAABaaBBAAb --> c         1212:AbbaabbABBaabbABBaabbAAbabbAABB --> c         
+1213:AbbaabbABBaabbABBaabbAAbA --> c         1214:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1215:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1216:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1217:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         1218:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1219:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         1220:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+1221:ABBaabbaabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         1222:ABBaabbaabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+1223:ABBaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         1224:ABBaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1225:ABBaabbaabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         1226:ABBaabbaabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+1227:ABBaabbaabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         1228:ABBaabbaabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+1229:ABBaabbaabbabbAAbaaBBAABabbAABBBabbAABB --> c         1230:ABBaabbaabbabbAAbaaBBAABabbAABBBA --> c         
+1231:ABBaabbaabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         1232:ABBaabbaabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+1233:ABBaabbaabbabbAAbaaBBAABaBBAAbabbAABB --> c         1234:ABBaabbaabbabbAAbaaBBAABaBBAAbA --> c         
+1235:ABBaabbaabbabbAAbaaBBAABAbaaBBAAA --> c         1236:ABBaabbaabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+1237:ABBaabbaabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         1238:ABBaabbaabbabbAAbaaBBAABAbbbabbAABB --> c         
+1239:ABBaabbaabbabbAAbaaBBAABAbbbA --> c         1240:ABBaabbaabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+1241:ABBaabbaabbabbAAbaaBBAABABabbAABaaBBAAb --> c         1242:ABBaabbaabbabbAAbaaBBAABABabbAABB --> c         
+1243:ABBaabbaabbabbAAbaaBBAABABA --> c         1244:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1245:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1246:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1247:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         1248:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1249:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         1250:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+1251:ABBaabbaabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         1252:ABBaabbaabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+1253:ABBaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         1254:ABBaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1255:ABBaabbaabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         1256:ABBaabbaabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+1257:ABBaabbaabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         1258:ABBaabbaabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+1259:ABBaabbaabbabbAABaaBBAAbabbAABBBabbAABB --> c         1260:ABBaabbaabbabbAABaaBBAAbabbAABBBA --> c         
+1261:ABBaabbaabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         1262:ABBaabbaabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+1263:ABBaabbaabbabbAABaaBBAAbaBBAAbabbAABB --> c         1264:ABBaabbaabbabbAABaaBBAAbaBBAAbA --> c         
+1265:ABBaabbaabbabbAABaaBBAAbAbaaBBAAA --> c         1266:ABBaabbaabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+1267:ABBaabbaabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         1268:ABBaabbaabbabbAABaaBBAAbAbbbabbAABB --> c         
+1269:ABBaabbaabbabbAABaaBBAAbAbbbA --> c         1270:ABBaabbaabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+1271:ABBaabbaabbabbAABaaBBAAbABabbAABaaBBAAb --> c         1272:ABBaabbaabbabbAABaaBBAAbABabbAABB --> c         
+1273:ABBaabbaabbabbAABaaBBAAbABA --> c         1274:ABBaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1275:ABBaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1276:ABBaabbaabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1277:ABBaabbaabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         1278:ABBaabbaabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1279:ABBaabbaabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         1280:ABBaabbaabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+1281:ABBaabbaabbabbAABBabbAAbaaBBAABBA --> c         1282:ABBaabbaabbabbAABBabbAABaaBBAAA --> c         
+1283:ABBaabbaabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         1284:ABBaabbaabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1285:ABBaabbaabbabbAABBabbAABBaaBBAAbabbAABB --> c         1286:ABBaabbaabbabbAABBabbAABBaaBBAAbA --> c         
+1287:ABBaabbaabbabbAABBabbAABBBabbAAbaaBBAAB --> c         1288:ABBaabbaabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+1289:ABBaabbaabbabbAABBabbAABBBabbAABB --> c         1290:ABBaabbaabbabbAABBabbAABBBA --> c         
+1291:ABBaabbaabbabbAABBaBBAAbabbAAbaaBBAAB --> c         1292:ABBaabbaabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+1293:ABBaabbaabbabbAABBaBBAAbabbAABB --> c         1294:ABBaabbaabbabbAABBaBBAAbA --> c         
+1295:ABBaabbaabbabbAABBAbaaBBAAA --> c         1296:ABBaabbaabbabbAABBAbbbabbAAbaaBBAAB --> c         
+1297:ABBaabbaabbabbAABBAbbbabbAABaaBBAAb --> c         1298:ABBaabbaabbabbAABBAbbbabbAABB --> c         
+1299:ABBaabbaabbabbAABBAbbbA --> c         1300:ABBaabbaabbabbAABBABabbAAbaaBBAAB --> c         
+1301:ABBaabbaabbabbAABBABabbAABaaBBAAb --> c         1302:ABBaabbaabbabbAABBABabbAABB --> c         
+1303:ABBaabbaabbabbAABBABA --> c         1304:ABBaabbbabbAAbaaBBAAB --> c         
+1305:ABBaabbbabbAABaaBBAAb --> c         1306:ABBaabbbabbAABB --> c         
+1307: ABBaabbbA --> c         1308:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1309:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1310:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1311:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         1312:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1313:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         1314:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+1315:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         1316:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+1317:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         1318:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1319:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         1320:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+1321:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         1322:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+1323:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         1324:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABabbAABBBA --> c         
+1325:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         1326:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+1327:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         1328:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABaBBAAbA --> c         
+1329:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABAbaaBBAAA --> c         1330:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+1331:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         1332:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbabbAABB --> c         
+1333:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABAbbbA --> c         1334:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+1335:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         1336:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABABabbAABB --> c         
+1337:ABBaabbAbaaBBAABaabbabbabbAAbaaBBAABABA --> c         1338:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1339:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1340:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1341:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         1342:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1343:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         1344:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+1345:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         1346:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+1347:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         1348:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1349:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         1350:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+1351:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         1352:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+1353:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         1354:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbabbAABBBA --> c         
+1355:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         1356:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+1357:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         1358:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbaBBAAbA --> c         
+1359:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbAbaaBBAAA --> c         1360:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+1361:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         1362:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbabbAABB --> c         
+1363:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbAbbbA --> c         1364:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+1365:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         1366:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbABabbAABB --> c         
+1367:ABBaabbAbaaBBAABaabbabbabbAABaaBBAAbABA --> c         1368:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1369:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1370:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1371:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         1372:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1373:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         1374:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+1375:ABBaabbAbaaBBAABaabbabbabbAABBabbAAbaaBBAABBA --> c         1376:ABBaabbAbaaBBAABaabbabbabbAABBabbAABaaBBAAA --> c         
+1377:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         1378:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1379:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         1380:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBaaBBAAbA --> c         
+1381:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         1382:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+1383:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBBabbAABB --> c         1384:ABBaabbAbaaBBAABaabbabbabbAABBabbAABBBA --> c         
+1385:ABBaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         1386:ABBaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+1387:ABBaabbAbaaBBAABaabbabbabbAABBaBBAAbabbAABB --> c         1388:ABBaabbAbaaBBAABaabbabbabbAABBaBBAAbA --> c         
+1389:ABBaabbAbaaBBAABaabbabbabbAABBAbaaBBAAA --> c         1390:ABBaabbAbaaBBAABaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         
+1391:ABBaabbAbaaBBAABaabbabbabbAABBAbbbabbAABaaBBAAb --> c         1392:ABBaabbAbaaBBAABaabbabbabbAABBAbbbabbAABB --> c         
+1393:ABBaabbAbaaBBAABaabbabbabbAABBAbbbA --> c         1394:ABBaabbAbaaBBAABaabbabbabbAABBABabbAAbaaBBAAB --> c         
+1395:ABBaabbAbaaBBAABaabbabbabbAABBABabbAABaaBBAAb --> c         1396:ABBaabbAbaaBBAABaabbabbabbAABBABabbAABB --> c         
+1397:ABBaabbAbaaBBAABaabbabbabbAABBABA --> c         1398:ABBaabbAbaaBBAABaabbabbAAbaaBBAAA --> c         
+1399:ABBaabbAbaaBBAABaabbabbAAbbbabbAAbaaBBAAB --> c         1400:ABBaabbAbaaBBAABaabbabbAAbbbabbAABaaBBAAb --> c         
+1401:ABBaabbAbaaBBAABaabbabbAAbbbabbAABB --> c         1402:ABBaabbAbaaBBAABaabbabbAAbbbA --> c         
+1403:ABBaabbAbaaBBAABaabbabbAABabbAAbaaBBAAB --> c         1404:ABBaabbAbaaBBAABaabbabbAABabbAABaaBBAAb --> c         
+1405:ABBaabbAbaaBBAABaabbabbAABabbAABB --> c         1406:ABBaabbAbaaBBAABaabbabbAABA --> c         
+1407:ABBaabbAbaaBBAABaabbAbabbAAbaaBBAAB --> c         1408:ABBaabbAbaaBBAABaabbAbabbAABaaBBAAb --> c         
+1409:ABBaabbAbaaBBAABaabbAbabbAABB --> c         1410:ABBaabbAbaaBBAABaabbAbA --> c         
+1411:ABBaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         1412:ABBaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         
+1413:ABBaabbAbaaBBAABaabbAbaaBBAABaabbAAbabbAABB --> c         1414:ABBaabbAbaaBBAABaabbAbaaBBAABaabbAAbA --> c         
+1415:ABBaabbAbaaBBAABaabbAbbaabbAAbabbAAbaaBBAAB --> c         1416:ABBaabbAbaaBBAABaabbAbbaabbAAbabbAABaaBBAAb --> c         
+1417:ABBaabbAbaaBBAABaabbAbbaabbAAbabbAABB --> c         1418:ABBaabbAbaaBBAABaabbAbbaabbAAbA --> c         
+1419:ABBaabbAbaaBBAABaabbABBaabbAAbabbAAbaaBBAAB --> c         1420:ABBaabbAbaaBBAABaabbABBaabbAAbabbAABaaBBAAb --> c         
+1421:ABBaabbAbaaBBAABaabbABBaabbAAbabbAABB --> c         1422:ABBaabbAbaaBBAABaabbABBaabbAAbA --> c         
+1423:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1424:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1425:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         1426:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+1427:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         1428:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1429:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         1430:ABBaabbAbbaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+1431:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         1432:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1433:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         1434:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+1435:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         1436:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+1437:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         1438:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+1439:ABBaabbAbbaabbabbabbAAbaaBBAABabbAABBBA --> c         1440:ABBaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+1441:ABBaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         1442:ABBaabbAbbaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+1443:ABBaabbAbbaabbabbabbAAbaaBBAABaBBAAbA --> c         1444:ABBaabbAbbaabbabbabbAAbaaBBAABAbaaBBAAA --> c         
+1445:ABBaabbAbbaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         1446:ABBaabbAbbaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+1447:ABBaabbAbbaabbabbabbAAbaaBBAABAbbbabbAABB --> c         1448:ABBaabbAbbaabbabbabbAAbaaBBAABAbbbA --> c         
+1449:ABBaabbAbbaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         1450:ABBaabbAbbaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+1451:ABBaabbAbbaabbabbabbAAbaaBBAABABabbAABB --> c         1452:ABBaabbAbbaabbabbabbAAbaaBBAABABA --> c         
+1453:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1454:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1455:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         1456:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+1457:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         1458:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1459:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         1460:ABBaabbAbbaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+1461:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         1462:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1463:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         1464:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+1465:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         1466:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+1467:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         1468:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+1469:ABBaabbAbbaabbabbabbAABaaBBAAbabbAABBBA --> c         1470:ABBaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+1471:ABBaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         1472:ABBaabbAbbaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+1473:ABBaabbAbbaabbabbabbAABaaBBAAbaBBAAbA --> c         1474:ABBaabbAbbaabbabbabbAABaaBBAAbAbaaBBAAA --> c         
+1475:ABBaabbAbbaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         1476:ABBaabbAbbaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+1477:ABBaabbAbbaabbabbabbAABaaBBAAbAbbbabbAABB --> c         1478:ABBaabbAbbaabbabbabbAABaaBBAAbAbbbA --> c         
+1479:ABBaabbAbbaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         1480:ABBaabbAbbaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+1481:ABBaabbAbbaabbabbabbAABaaBBAAbABabbAABB --> c         1482:ABBaabbAbbaabbabbabbAABaaBBAAbABA --> c         
+1483:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1484:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1485:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         1486:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+1487:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         1488:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1489:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         1490:ABBaabbAbbaabbabbabbAABBabbAAbaaBBAABBA --> c         
+1491:ABBaabbAbbaabbabbabbAABBabbAABaaBBAAA --> c         1492:ABBaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1493:ABBaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         1494:ABBaabbAbbaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+1495:ABBaabbAbbaabbabbabbAABBabbAABBaaBBAAbA --> c         1496:ABBaabbAbbaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+1497:ABBaabbAbbaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         1498:ABBaabbAbbaabbabbabbAABBabbAABBBabbAABB --> c         
+1499:ABBaabbAbbaabbabbabbAABBabbAABBBA --> c         1500:ABBaabbAbbaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+1501:ABBaabbAbbaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         1502:ABBaabbAbbaabbabbabbAABBaBBAAbabbAABB --> c         
+1503:ABBaabbAbbaabbabbabbAABBaBBAAbA --> c         1504:ABBaabbAbbaabbabbabbAABBAbaaBBAAA --> c         
+1505:ABBaabbAbbaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         1506:ABBaabbAbbaabbabbabbAABBAbbbabbAABaaBBAAb --> c         
+1507:ABBaabbAbbaabbabbabbAABBAbbbabbAABB --> c         1508:ABBaabbAbbaabbabbabbAABBAbbbA --> c         
+1509:ABBaabbAbbaabbabbabbAABBABabbAAbaaBBAAB --> c         1510:ABBaabbAbbaabbabbabbAABBABabbAABaaBBAAb --> c         
+1511:ABBaabbAbbaabbabbabbAABBABabbAABB --> c         1512:ABBaabbAbbaabbabbabbAABBABA --> c         
+1513:ABBaabbAbbaabbabbAAbaaBBAAA --> c         1514:ABBaabbAbbaabbabbAAbbbabbAAbaaBBAAB --> c         
+1515:ABBaabbAbbaabbabbAAbbbabbAABaaBBAAb --> c         1516:ABBaabbAbbaabbabbAAbbbabbAABB --> c         
+1517:ABBaabbAbbaabbabbAAbbbA --> c         1518:ABBaabbAbbaabbabbAABabbAAbaaBBAAB --> c         
+1519:ABBaabbAbbaabbabbAABabbAABaaBBAAb --> c         1520:ABBaabbAbbaabbabbAABabbAABB --> c         
+1521:ABBaabbAbbaabbabbAABA --> c         1522:ABBaabbAbbaabbAbabbAAbaaBBAAB --> c         
+1523:ABBaabbAbbaabbAbabbAABaaBBAAb --> c         1524:ABBaabbAbbaabbAbabbAABB --> c         
+1525:ABBaabbAbbaabbAbA --> c         1526:ABBaabbAbbaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+1527:ABBaabbAbbaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         1528:ABBaabbAbbaabbAbaaBBAABaabbAAbabbAABB --> c         
+1529:ABBaabbAbbaabbAbaaBBAABaabbAAbA --> c         1530:ABBaabbAbbaabbAbbaabbAAbabbAAbaaBBAAB --> c         
+1531:ABBaabbAbbaabbAbbaabbAAbabbAABaaBBAAb --> c         1532:ABBaabbAbbaabbAbbaabbAAbabbAABB --> c         
+1533:ABBaabbAbbaabbAbbaabbAAbA --> c         1534:ABBaabbAbbaabbABBaabbAAbabbAAbaaBBAAB --> c         
+1535:ABBaabbAbbaabbABBaabbAAbabbAABaaBBAAb --> c         1536:ABBaabbAbbaabbABBaabbAAbabbAABB --> c         
+1537:ABBaabbAbbaabbABBaabbAAbA --> c         1538:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1539:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1540:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1541:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         1542:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1543:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         1544:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         
+1545:ABBaabbABBaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         1546:ABBaabbABBaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         
+1547:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         1548:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1549:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         1550:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         
+1551:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         1552:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         
+1553:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         1554:ABBaabbABBaabbabbabbAAbaaBBAABabbAABBBA --> c         
+1555:ABBaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         1556:ABBaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         
+1557:ABBaabbABBaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         1558:ABBaabbABBaabbabbabbAAbaaBBAABaBBAAbA --> c         
+1559:ABBaabbABBaabbabbabbAAbaaBBAABAbaaBBAAA --> c         1560:ABBaabbABBaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         
+1561:ABBaabbABBaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         1562:ABBaabbABBaabbabbabbAAbaaBBAABAbbbabbAABB --> c         
+1563:ABBaabbABBaabbabbabbAAbaaBBAABAbbbA --> c         1564:ABBaabbABBaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         
+1565:ABBaabbABBaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         1566:ABBaabbABBaabbabbabbAAbaaBBAABABabbAABB --> c         
+1567:ABBaabbABBaabbabbabbAAbaaBBAABABA --> c         1568:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1569:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1570:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1571:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         1572:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1573:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         1574:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         
+1575:ABBaabbABBaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         1576:ABBaabbABBaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         
+1577:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         1578:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1579:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         1580:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         
+1581:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         1582:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         
+1583:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         1584:ABBaabbABBaabbabbabbAABaaBBAAbabbAABBBA --> c         
+1585:ABBaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         1586:ABBaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         
+1587:ABBaabbABBaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         1588:ABBaabbABBaabbabbabbAABaaBBAAbaBBAAbA --> c         
+1589:ABBaabbABBaabbabbabbAABaaBBAAbAbaaBBAAA --> c         1590:ABBaabbABBaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         
+1591:ABBaabbABBaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         1592:ABBaabbABBaabbabbabbAABaaBBAAbAbbbabbAABB --> c         
+1593:ABBaabbABBaabbabbabbAABaaBBAAbAbbbA --> c         1594:ABBaabbABBaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         
+1595:ABBaabbABBaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         1596:ABBaabbABBaabbabbabbAABaaBBAAbABabbAABB --> c         
+1597:ABBaabbABBaabbabbabbAABaaBBAAbABA --> c         1598:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         
+1599:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         1600:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         
+1601:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         1602:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         
+1603:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         1604:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         
+1605:ABBaabbABBaabbabbabbAABBabbAAbaaBBAABBA --> c         1606:ABBaabbABBaabbabbabbAABBabbAABaaBBAAA --> c         
+1607:ABBaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         1608:ABBaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         
+1609:ABBaabbABBaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         1610:ABBaabbABBaabbabbabbAABBabbAABBaaBBAAbA --> c         
+1611:ABBaabbABBaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         1612:ABBaabbABBaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         
+1613:ABBaabbABBaabbabbabbAABBabbAABBBabbAABB --> c         1614:ABBaabbABBaabbabbabbAABBabbAABBBA --> c         
+1615:ABBaabbABBaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         1616:ABBaabbABBaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         
+1617:ABBaabbABBaabbabbabbAABBaBBAAbabbAABB --> c         1618:ABBaabbABBaabbabbabbAABBaBBAAbA --> c         
+1619:ABBaabbABBaabbabbabbAABBAbaaBBAAA --> c         1620:ABBaabbABBaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         
+1621:ABBaabbABBaabbabbabbAABBAbbbabbAABaaBBAAb --> c         1622:ABBaabbABBaabbabbabbAABBAbbbabbAABB --> c         
+1623:ABBaabbABBaabbabbabbAABBAbbbA --> c         1624:ABBaabbABBaabbabbabbAABBABabbAAbaaBBAAB --> c         
+1625:ABBaabbABBaabbabbabbAABBABabbAABaaBBAAb --> c         1626:ABBaabbABBaabbabbabbAABBABabbAABB --> c         
+1627:ABBaabbABBaabbabbabbAABBABA --> c         1628:ABBaabbABBaabbabbAAbaaBBAAA --> c         
+1629:ABBaabbABBaabbabbAAbbbabbAAbaaBBAAB --> c         1630:ABBaabbABBaabbabbAAbbbabbAABaaBBAAb --> c         
+1631:ABBaabbABBaabbabbAAbbbabbAABB --> c         1632:ABBaabbABBaabbabbAAbbbA --> c         
+1633:ABBaabbABBaabbabbAABabbAAbaaBBAAB --> c         1634:ABBaabbABBaabbabbAABabbAABaaBBAAb --> c         
+1635:ABBaabbABBaabbabbAABabbAABB --> c         1636:ABBaabbABBaabbabbAABA --> c         
+1637:ABBaabbABBaabbAbabbAAbaaBBAAB --> c         1638:ABBaabbABBaabbAbabbAABaaBBAAb --> c         
+1639:ABBaabbABBaabbAbabbAABB --> c         1640:ABBaabbABBaabbAbA --> c         
+1641:ABBaabbABBaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         1642:ABBaabbABBaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         
+1643:ABBaabbABBaabbAbaaBBAABaabbAAbabbAABB --> c         1644:ABBaabbABBaabbAbaaBBAABaabbAAbA --> c         
+1645:ABBaabbABBaabbAbbaabbAAbabbAAbaaBBAAB --> c         1646:ABBaabbABBaabbAbbaabbAAbabbAABaaBBAAb --> c         
+1647:ABBaabbABBaabbAbbaabbAAbabbAABB --> c         1648:ABBaabbABBaabbAbbaabbAAbA --> c         
+1649:ABBaabbABBaabbABBaabbAAbabbAAbaaBBAAB --> c         1650:ABBaabbABBaabbABBaabbAAbabbAABaaBBAAb --> c         
+1651:ABBaabbABBaabbABBaabbAAbabbAABB --> c         1652:ABBaabbABBaabbABBaabbAAbA --> c         
+1653:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1654:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1655:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbabbAABB --> c         1656:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAbA --> c         
+1657:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAAbaaBBAAB --> c         1658:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1659:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABBabbAABB --> c         1660:BBaabbabbabbAAbaaBBAABabbAAbaaBBAABBA --> c         
+1661:BBaabbabbabbAAbaaBBAABabbAABaaBBAAA --> c         1662:BBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1663:BBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABaaBBAAb --> c         1664:BBaabbabbabbAAbaaBBAABabbAABBaaBBAAbabbAABB --> c         
+1665:BBaabbabbabbAAbaaBBAABabbAABBaaBBAAbA --> c         1666:BBaabbabbabbAAbaaBBAABabbAABBBabbAAbaaBBAAB --> c         
+1667:BBaabbabbabbAAbaaBBAABabbAABBBabbAABaaBBAAb --> c         1668:BBaabbabbabbAAbaaBBAABabbAABBBabbAABB --> c         
+1669:BBaabbabbabbAAbaaBBAABabbAABBBA --> c         1670:BBaabbabbabbAAbaaBBAABaBBAAbabbAAbaaBBAAB --> c         
+1671:BBaabbabbabbAAbaaBBAABaBBAAbabbAABaaBBAAb --> c         1672:BBaabbabbabbAAbaaBBAABaBBAAbabbAABB --> c         
+1673:BBaabbabbabbAAbaaBBAABaBBAAbA --> c         1674:BBaabbabbabbAAbaaBBAABAbaaBBAAA --> c         
+1675:BBaabbabbabbAAbaaBBAABAbbbabbAAbaaBBAAB --> c         1676:BBaabbabbabbAAbaaBBAABAbbbabbAABaaBBAAb --> c         
+1677:BBaabbabbabbAAbaaBBAABAbbbabbAABB --> c         1678:BBaabbabbabbAAbaaBBAABAbbbA --> c         
+1679:BBaabbabbabbAAbaaBBAABABabbAAbaaBBAAB --> c         1680:BBaabbabbabbAAbaaBBAABABabbAABaaBBAAb --> c         
+1681:BBaabbabbabbAAbaaBBAABABabbAABB --> c         1682:BBaabbabbabbAAbaaBBAABABA --> c         
+1683:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1684:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1685:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbabbAABB --> c         1686:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAbA --> c         
+1687:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAAbaaBBAAB --> c         1688:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1689:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABBabbAABB --> c         1690:BBaabbabbabbAABaaBBAAbabbAAbaaBBAABBA --> c         
+1691:BBaabbabbabbAABaaBBAAbabbAABaaBBAAA --> c         1692:BBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1693:BBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABaaBBAAb --> c         1694:BBaabbabbabbAABaaBBAAbabbAABBaaBBAAbabbAABB --> c         
+1695:BBaabbabbabbAABaaBBAAbabbAABBaaBBAAbA --> c         1696:BBaabbabbabbAABaaBBAAbabbAABBBabbAAbaaBBAAB --> c         
+1697:BBaabbabbabbAABaaBBAAbabbAABBBabbAABaaBBAAb --> c         1698:BBaabbabbabbAABaaBBAAbabbAABBBabbAABB --> c         
+1699:BBaabbabbabbAABaaBBAAbabbAABBBA --> c         1700:BBaabbabbabbAABaaBBAAbaBBAAbabbAAbaaBBAAB --> c         
+1701:BBaabbabbabbAABaaBBAAbaBBAAbabbAABaaBBAAb --> c         1702:BBaabbabbabbAABaaBBAAbaBBAAbabbAABB --> c         
+1703:BBaabbabbabbAABaaBBAAbaBBAAbA --> c         1704:BBaabbabbabbAABaaBBAAbAbaaBBAAA --> c         
+1705:BBaabbabbabbAABaaBBAAbAbbbabbAAbaaBBAAB --> c         1706:BBaabbabbabbAABaaBBAAbAbbbabbAABaaBBAAb --> c         
+1707:BBaabbabbabbAABaaBBAAbAbbbabbAABB --> c         1708:BBaabbabbabbAABaaBBAAbAbbbA --> c         
+1709:BBaabbabbabbAABaaBBAAbABabbAAbaaBBAAB --> c         1710:BBaabbabbabbAABaaBBAAbABabbAABaaBBAAb --> c         
+1711:BBaabbabbabbAABaaBBAAbABabbAABB --> c         1712:BBaabbabbabbAABaaBBAAbABA --> c         
+1713:BBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAAbaaBBAAB --> c         1714:BBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABaaBBAAb --> c         
+1715:BBaabbabbabbAABBabbAAbaaBBAABaaBBAAbabbAABB --> c         1716:BBaabbabbabbAABBabbAAbaaBBAABaaBBAAbA --> c         
+1717:BBaabbabbabbAABBabbAAbaaBBAABBabbAAbaaBBAAB --> c         1718:BBaabbabbabbAABBabbAAbaaBBAABBabbAABaaBBAAb --> c         
+1719:BBaabbabbabbAABBabbAAbaaBBAABBabbAABB --> c         1720:BBaabbabbabbAABBabbAAbaaBBAABBA --> c         
+1721:BBaabbabbabbAABBabbAABaaBBAAA --> c         1722:BBaabbabbabbAABBabbAABBaaBBAAbabbAAbaaBBAAB --> c         
+1723:BBaabbabbabbAABBabbAABBaaBBAAbabbAABaaBBAAb --> c         1724:BBaabbabbabbAABBabbAABBaaBBAAbabbAABB --> c         
+1725:BBaabbabbabbAABBabbAABBaaBBAAbA --> c         1726:BBaabbabbabbAABBabbAABBBabbAAbaaBBAAB --> c         
+1727:BBaabbabbabbAABBabbAABBBabbAABaaBBAAb --> c         1728:BBaabbabbabbAABBabbAABBBabbAABB --> c         
+1729:BBaabbabbabbAABBabbAABBBA --> c         1730:BBaabbabbabbAABBaBBAAbabbAAbaaBBAAB --> c         
+1731:BBaabbabbabbAABBaBBAAbabbAABaaBBAAb --> c         1732:BBaabbabbabbAABBaBBAAbabbAABB --> c         
+1733:BBaabbabbabbAABBaBBAAbA --> c         1734:BBaabbabbabbAABBAbaaBBAAA --> c         
+1735:BBaabbabbabbAABBAbbbabbAAbaaBBAAB --> c         1736:BBaabbabbabbAABBAbbbabbAABaaBBAAb --> c         
+1737:BBaabbabbabbAABBAbbbabbAABB --> c         1738:BBaabbabbabbAABBAbbbA --> c         
+1739:BBaabbabbabbAABBABabbAAbaaBBAAB --> c         1740:BBaabbabbabbAABBABabbAABaaBBAAb --> c         
+1741:BBaabbabbabbAABBABabbAABB --> c         1742:BBaabbabbabbAABBABA --> c         
+1743:BBaabbabbAAbaaBBAAA --> c         1744:BBaabbabbAAbbbabbAAbaaBBAAB --> c         
+1745:BBaabbabbAAbbbabbAABaaBBAAb --> c         1746:BBaabbabbAAbbbabbAABB --> c         
+1747:BBaabbabbAAbbbA --> c         1748:BBaabbabbAABabbAAbaaBBAAB --> c         
+1749:BBaabbabbAABabbAABaaBBAAb --> c         1750:BBaabbabbAABabbAABB --> c         
+1751:BBaabbabbAABA --> c         1752:BBaabbAbabbAAbaaBBAAB --> c         
+1753:BBaabbAbabbAABaaBBAAb --> c         1754:BBaabbAbabbAABB --> c         
+1755: BBaabbAbA --> c         1756:BBaabbAbaaBBAABaabbAAbabbAAbaaBBAAB --> c         
+1757:BBaabbAbaaBBAABaabbAAbabbAABaaBBAAb --> c         1758:BBaabbAbaaBBAABaabbAAbabbAABB --> c         
+1759:BBaabbAbaaBBAABaabbAAbA --> c         1760:BBaabbAbbaabbAAbabbAAbaaBBAAB --> c         
+1761:BBaabbAbbaabbAAbabbAABaaBBAAb --> c         1762:BBaabbAbbaabbAAbabbAABB --> c         
+1763:BBaabbAbbaabbAAbA --> c         1764:BBaabbABBaabbAAbabbAAbaaBBAAB --> c         
+1765:BBaabbABBaabbAAbabbAABaaBBAAb --> c         1766:BBaabbABBaabbAAbabbAABB --> c         
+1767:BBaabbABBaabbAAbA --> c         
+
+   201.275 :: Test 2.4.9 mit A-Invers=a
+
+   1:abbAAbaaBBAAB --> A            2:abbAABaaBBAAb --> A         
+   3:   abbAABB --> A         
+
+   223.941 :: Test 2.4.9 mit b-Invers=baaBBAA
+
+   1:aabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAb --> b            2:aabbabbAAbaaBBAABabbAAbaaBBAABB --> b         
+   3:aabbabbAAbaaBBAABabbAABaaBBAA --> b            4:aabbabbAAbaaBBAABabbAABBaaBBAAb --> b         
+   5:aabbabbAAbaaBBAABabbAABBB --> b            6:aabbabbAAbaaBBAABaBBAAb --> b         
+   7:aabbabbAAbaaBBAABAbaaBBAA --> b            8:aabbabbAAbaaBBAABAbbb --> b         
+   9:aabbabbAAbaaBBAABAB --> b           10:aabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAb --> b         
+  11:aabbabbAABaaBBAAbabbAAbaaBBAABB --> b           12:aabbabbAABaaBBAAbabbAABaaBBAA --> b         
+  13:aabbabbAABaaBBAAbabbAABBaaBBAAb --> b           14:aabbabbAABaaBBAAbabbAABBB --> b         
+  15:aabbabbAABaaBBAAbaBBAAb --> b           16:aabbabbAABaaBBAAbAbaaBBAA --> b         
+  17:aabbabbAABaaBBAAbAbbb --> b           18:aabbabbAABaaBBAAbAB --> b         
+  19:aabbabbAABBabbAAbaaBBAABaaBBAAb --> b           20:aabbabbAABBabbAAbaaBBAABB --> b         
+  21:aabbabbAABBabbAABaaBBAA --> b           22:aabbabbAABBabbAABBaaBBAAb --> b         
+  23:aabbabbAABBabbAABBB --> b           24:aabbabbAABBaBBAAb --> b         
+  25:aabbabbAABBAbaaBBAA --> b           26:aabbabbAABBAbbb --> b         
+  27:aabbabbAABBAB --> b           28:baaBBAABaabbAAb --> b         
+  29: bbaabbAAb --> b           30:AbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAb --> b         
+  31:AbaaBBAABaabbabbabbAAbaaBBAABabbAAbaaBBAABB --> b           32:AbaaBBAABaabbabbabbAAbaaBBAABabbAABaaBBAA --> b         
+  33:AbaaBBAABaabbabbabbAAbaaBBAABabbAABBaaBBAAb --> b           34:AbaaBBAABaabbabbabbAAbaaBBAABabbAABBB --> b         
+  35:AbaaBBAABaabbabbabbAAbaaBBAABaBBAAb --> b           36:AbaaBBAABaabbabbabbAAbaaBBAABAbaaBBAA --> b         
+  37:AbaaBBAABaabbabbabbAAbaaBBAABAbbb --> b           38:AbaaBBAABaabbabbabbAAbaaBBAABAB --> b         
+  39:AbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAb --> b           40:AbaaBBAABaabbabbabbAABaaBBAAbabbAAbaaBBAABB --> b         
+  41:AbaaBBAABaabbabbabbAABaaBBAAbabbAABaaBBAA --> b           42:AbaaBBAABaabbabbabbAABaaBBAAbabbAABBaaBBAAb --> b         
+  43:AbaaBBAABaabbabbabbAABaaBBAAbabbAABBB --> b           44:AbaaBBAABaabbabbabbAABaaBBAAbaBBAAb --> b         
+  45:AbaaBBAABaabbabbabbAABaaBBAAbAbaaBBAA --> b           46:AbaaBBAABaabbabbabbAABaaBBAAbAbbb --> b         
+  47:AbaaBBAABaabbabbabbAABaaBBAAbAB --> b           48:AbaaBBAABaabbabbabbAABBabbAAbaaBBAABaaBBAAb --> b         
+  49:AbaaBBAABaabbabbabbAABBabbAAbaaBBAABB --> b           50:AbaaBBAABaabbabbabbAABBabbAABaaBBAA --> b         
+  51:AbaaBBAABaabbabbabbAABBabbAABBaaBBAAb --> b           52:AbaaBBAABaabbabbabbAABBabbAABBB --> b         
+  53:AbaaBBAABaabbabbabbAABBaBBAAb --> b           54:AbaaBBAABaabbabbabbAABBAbaaBBAA --> b         
+  55:AbaaBBAABaabbabbabbAABBAbbb --> b           56:AbaaBBAABaabbabbabbAABBAB --> b         
+  57:AbaaBBAABaabbabbAAbaaBBAA --> b           58:AbaaBBAABaabbabbAAbbb --> b         
+  59:AbaaBBAABaabbabbAAB --> b           60:AbaaBBAABaabbAb --> b         
+  61:AbaaBBAABaabbAbaaBBAABaabbAAb --> b           62:AbaaBBAABaabbAbbaabbAAb --> b         
+  63:AbaaBBAABaabbABBaabbAAb --> b           64:AbbaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAb --> b         
+  65:AbbaabbabbabbAAbaaBBAABabbAAbaaBBAABB --> b           66:AbbaabbabbabbAAbaaBBAABabbAABaaBBAA --> b         
+  67:AbbaabbabbabbAAbaaBBAABabbAABBaaBBAAb --> b           68:AbbaabbabbabbAAbaaBBAABabbAABBB --> b         
+  69:AbbaabbabbabbAAbaaBBAABaBBAAb --> b           70:AbbaabbabbabbAAbaaBBAABAbaaBBAA --> b         
+  71:AbbaabbabbabbAAbaaBBAABAbbb --> b           72:AbbaabbabbabbAAbaaBBAABAB --> b         
+  73:AbbaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAb --> b           74:AbbaabbabbabbAABaaBBAAbabbAAbaaBBAABB --> b         
+  75:AbbaabbabbabbAABaaBBAAbabbAABaaBBAA --> b           76:AbbaabbabbabbAABaaBBAAbabbAABBaaBBAAb --> b         
+  77:AbbaabbabbabbAABaaBBAAbabbAABBB --> b           78:AbbaabbabbabbAABaaBBAAbaBBAAb --> b         
+  79:AbbaabbabbabbAABaaBBAAbAbaaBBAA --> b           80:AbbaabbabbabbAABaaBBAAbAbbb --> b         
+  81:AbbaabbabbabbAABaaBBAAbAB --> b           82:AbbaabbabbabbAABBabbAAbaaBBAABaaBBAAb --> b         
+  83:AbbaabbabbabbAABBabbAAbaaBBAABB --> b           84:AbbaabbabbabbAABBabbAABaaBBAA --> b         
+  85:AbbaabbabbabbAABBabbAABBaaBBAAb --> b           86:AbbaabbabbabbAABBabbAABBB --> b         
+  87:AbbaabbabbabbAABBaBBAAb --> b           88:AbbaabbabbabbAABBAbaaBBAA --> b         
+  89:AbbaabbabbabbAABBAbbb --> b           90:AbbaabbabbabbAABBAB --> b         
+  91:AbbaabbabbAAbaaBBAA --> b           92:AbbaabbabbAAbbb --> b         
+  93:AbbaabbabbAAB --> b           94: AbbaabbAb --> b         
+  95:AbbaabbAbaaBBAABaabbAAb --> b           96:AbbaabbAbbaabbAAb --> b         
+  97:AbbaabbABBaabbAAb --> b           98:ABBaabbabbabbAAbaaBBAABabbAAbaaBBAABaaBBAAb --> b         
+  99:ABBaabbabbabbAAbaaBBAABabbAAbaaBBAABB --> b          100:ABBaabbabbabbAAbaaBBAABabbAABaaBBAA --> b         
+ 101:ABBaabbabbabbAAbaaBBAABabbAABBaaBBAAb --> b          102:ABBaabbabbabbAAbaaBBAABabbAABBB --> b         
+ 103:ABBaabbabbabbAAbaaBBAABaBBAAb --> b          104:ABBaabbabbabbAAbaaBBAABAbaaBBAA --> b         
+ 105:ABBaabbabbabbAAbaaBBAABAbbb --> b          106:ABBaabbabbabbAAbaaBBAABAB --> b         
+ 107:ABBaabbabbabbAABaaBBAAbabbAAbaaBBAABaaBBAAb --> b          108:ABBaabbabbabbAABaaBBAAbabbAAbaaBBAABB --> b         
+ 109:ABBaabbabbabbAABaaBBAAbabbAABaaBBAA --> b          110:ABBaabbabbabbAABaaBBAAbabbAABBaaBBAAb --> b         
+ 111:ABBaabbabbabbAABaaBBAAbabbAABBB --> b          112:ABBaabbabbabbAABaaBBAAbaBBAAb --> b         
+ 113:ABBaabbabbabbAABaaBBAAbAbaaBBAA --> b          114:ABBaabbabbabbAABaaBBAAbAbbb --> b         
+ 115:ABBaabbabbabbAABaaBBAAbAB --> b          116:ABBaabbabbabbAABBabbAAbaaBBAABaaBBAAb --> b         
+ 117:ABBaabbabbabbAABBabbAAbaaBBAABB --> b          118:ABBaabbabbabbAABBabbAABaaBBAA --> b         
+ 119:ABBaabbabbabbAABBabbAABBaaBBAAb --> b          120:ABBaabbabbabbAABBabbAABBB --> b         
+ 121:ABBaabbabbabbAABBaBBAAb --> b          122:ABBaabbabbabbAABBAbaaBBAA --> b         
+ 123:ABBaabbabbabbAABBAbbb --> b          124:ABBaabbabbabbAABBAB --> b         
+ 125:ABBaabbabbAAbaaBBAA --> b          126:ABBaabbabbAAbbb --> b         
+ 127:ABBaabbabbAAB --> b          128: ABBaabbAb --> b         
+ 129:ABBaabbAbaaBBAABaabbAAb --> b          130:ABBaabbAbbaabbAAb --> b         
+ 131:ABBaabbABBaabbAAb --> b          132: BBaabbAAb --> b         
+
+   220.991 :: Test 2.4.9 mit a-Invers=A
+
+   1:AbaaBBAABaabb --> a            2:   Abbaabb --> a         
+   3:   ABBaabb --> a         
+
+
+
+verbrauchte CPU-Zeit :    870.932
+Anzahl der Daten     : 5  7  20000  12000  219  9  12000  121  2613  
+
+
+R2 : 
+   1: bbAABBaaB --> B            2:   abbAAbb --> A         
+   3:   BaaBBAA --> b            4:       BBB --> b         
+   5:bbAAbaaBBAABaaB --> B            6: baaBBAABB --> b         
+   7:  aaBBAAbb --> *            8:       bbb --> B         
+   9: BBaabbAbA --> c           10:BBaabbabbAABA --> c         
+  11:BBaabbabbAAbaaBBAAA --> c           12: bbaabbAbA --> c         
+  13:bbaabbabbAABA --> c           14:bbaabbabbAAbaaBBAAA --> c         
+  15:baaBBAABaabbAbA --> c           16:baaBBAABaabbabbAABA --> c         
+  17:baaBBAABaabbabbAAbaaBBAAA --> c           18:   abbAABB --> A         
+  19:abbAAbaaBBAAB --> A           20: BBaabbAAb --> b         
+  21: bbaabbAAb --> b           22:baaBBAABaabbAAb --> b         
+  23:   ABBaabb --> a           24:   Abbaabb --> a         
+  25:AbaaBBAABaabb --> a           26:  baaBBAAb --> *         
+  27:   AABBaab --> B           28:   AAbbaab --> B         
+  29:AAbaaBBAABaab --> B           30:   aabbAAB --> b         
+  31:aabbAAbaaBBAA --> b           32:        Aa --> *         
+  33:        aA --> *           34:  bbaaBBAA --> *         
+  35:        bB --> *           36:        Bb --> *         
+  37:       abA --> c         
+
+     6.083 :: CPU-Zeit fuer Vorlauf

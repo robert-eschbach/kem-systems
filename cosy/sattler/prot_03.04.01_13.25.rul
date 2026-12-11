@@ -1,0 +1,3271 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eac --> ce
+             6:  ebd --> de
+             7:  acdce --> acdc
+             8:  aaac --> aaa
+             9:  aaad --> aaa
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eac --> ce
+             6:  ebd --> de
+             7:  acdce --> acdc
+             8:  aaac --> aaa
+             9:  aaad --> aaa
+            10:  eaac --> cea
+            11:  eabc --> ceb
+            12:  ebad --> dea
+            13:  ebbd --> deb
+            14:  accdce --> accdc
+            15:  adcdce --> adcdc
+            16:  acdcce --> aacdcc
+            17:  cedce --> cedc
+            18:  acdcde --> abcdcd
+            19:  aaae --> aaa
+            20:  eaabc --> ceab
+            21:  ceadce --> ceadc
+            22:  eabac --> ceba
+            23:  eabbc --> cebb
+            24:  ebaad --> deaa
+            25:  ebabd --> deab
+            26:  ebbad --> deba
+            27:  ebbbd --> debb
+            28:  acccdce --> acccdc
+            29:  adccdce --> adccdc
+            30:  accdcce --> aaccdcc
+            31:  cecdce --> cecdc
+            32:  accdcde --> abccdcd
+            33:  acdcdce --> acdcdc
+            34:  addcdce --> addcdc
+            35:  adcdcce --> aadcdcc
+            36:  adcdcde --> abdcdcd
+            37:  acdccce --> aaa
+            38:  cedcce --> ceadcc
+            39:  aabcdccd --> acdccde
+            40:  aaaa --> aaa
+            41:  aabacdccd --> acdccdea
+            42:  aabbcdccd --> acdccdeb
+            43:  ceedce --> ceedc
+            44:  cedcde --> cdecd
+            45:  ceaedce --> ceaedc
+            46:  cebedce --> cebedc
+            47:  accdcdce --> accdcdc
+            48:  adcdcdce --> adcdcdc
+            49:  cedcdce --> cedcdc
+            50:  abacdcdc --> acdcdc
+            51:  abbcdcdd --> acdcdde
+            52:  aaab --> aaa
+            53:  abaacdcdc --> aacdcdc
+            54:  ceadcde --> ceabdcd
+            55:  ababcdcdc --> abcdcdc
+            56:  abbacdcdd --> acdcddea
+            57:  abbbcdcdd --> acdcddeb
+            58:  eaabac --> ceaba
+            59:  eaabbc --> ceabb
+            60:  ceabedce --> ceabedc
+            61:  abaabcdcdc --> aabcdcdc
+            62:  ccea --> ccce
+            63:  ceaa --> ccce
+            64:  eaaa --> ccce
+            65:  ceadcce --> ccce
+            66:  cccedc --> ccce
+            67:  ceeadce --> ceeadc
+            68:  ceadccce --> cccce
+            69:  ceaeadce --> ceaeadc
+            70:  cccdecc --> ccceb
+            71:  cebeadce --> cebeadc
+            72:  cccceb --> cccce
+            73:  ceabeadce --> ceabeadc
+            74:  eabaac --> cebaa
+            75:  eababc --> cebab
+            76:  cdcee --> cdce
+            77:  cdcece --> cdcce
+            78:  cebaedce --> cebaedc
+            79:  cdcede --> cdcde
+            80:  cebaeadce --> cebaeadc
+            81:  cccdcec --> ccceba
+            82:  eabbac --> cebba
+            83:  eabbbc --> cebbb
+            84:  cebbedce --> cebbedc
+            85:  ababbcdcdc --> abbcdcdc
+            86:  cebbeadce --> cebbeadc
+            87:  cccdebcc --> cccebb
+            88:  ebaaa --> dccce
+            89:  ebaabd --> deaab
+            90:  aabaacdccd --> acdccdeaa
+            91:  abbaacdcdd --> acdcddeaa
+            92:  ebabad --> deaba
+            93:  ebabbd --> deabb
+            94:  aababcdccd --> acdccdeab
+            95:  abbabcdcdd --> acdcddeab
+            96:  ebbaad --> debaa
+            97:  ebbabd --> debab
+            98:  aabbacdccd --> acdccdeba
+            99:  abbbacdcdd --> acdcddeba
+           100:  ebbbad --> debba
+           101:  ebbbbd --> debbb
+           102:  aabbbcdccd --> acdccdebb
+           103:  abbbbcdcdd --> acdcddebb
+           104:  accccdce --> accccdc
+           105:  adcccdce --> adcccdc
+           106:  acccdcce --> aacccdcc
+           107:  ceccdce --> ceccdc
+           108:  acccdcde --> abcccdcd
+           109:  acccdccce --> aaa
+           110:  acccdcdce --> acccdcdc
+           111:  acdccdce --> acdccdc
+           112:  addccdce --> addccdc
+           113:  adccdcce --> aadccdcc
+           114:  adccdcde --> abdccdcd
+           115:  adccdccce --> aaa
+           116:  adccdcdce --> adccdcdc
+           117:  accdccce --> aaa
+           118:  cecdcce --> ccedcc
+           119:  aabccdccd --> accdccde
+           120:  accdcccce --> aaa
+           121:  cccec --> ccce
+           122:  aabaccdccd --> accdccdea
+           123:  aabbccdccd --> accdccdeb
+           124:  aaccdccdce --> aaccdccdc
+           125:  aabaaccdccd --> accdccdeaa
+           126:  aababccdccd --> accdccdeab
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        260 |          0 |      120 |     0.433 |     0.101 |     0.163 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eac --> ce
+             6:  ebd --> de
+             7:  acdce --> acdc
+             8:  aaac --> aaa
+             9:  aaad --> aaa
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eac --> ce
+             6:  ebd --> de
+             7:  acdce --> acdc
+             8:  aaac --> aaa
+             9:  aaad --> aaa
+            10:  eaac --> cea
+            11:  eabc --> ceb
+            12:  ebad --> dea
+            13:  ebbd --> deb
+            14:  accdce --> accdc
+            15:  adcdce --> adcdc
+            16:  acdcce --> aacdcc
+            17:  cedce --> cedc
+            18:  acdcde --> abcdcd
+            19:  aaae --> aaa
+            20:  eaabc --> ceab
+            21:  ceadce --> ceadc
+            22:  eabac --> ceba
+            23:  eabbc --> cebb
+            24:  ebaad --> deaa
+            25:  ebabd --> deab
+            26:  ebbad --> deba
+            27:  ebbbd --> debb
+            28:  acccdce --> acccdc
+            29:  adccdce --> adccdc
+            30:  accdcce --> aaccdcc
+            31:  cecdce --> cecdc
+            32:  accdcde --> abccdcd
+            33:  acdcdce --> acdcdc
+            34:  addcdce --> addcdc
+            35:  adcdcce --> aadcdcc
+            36:  adcdcde --> abdcdcd
+            37:  acdccce --> aaa
+            38:  cedcce --> ceadcc
+            39:  aabcdccd --> acdccde
+            40:  aaaa --> aaa
+            41:  aabacdccd --> acdccdea
+            42:  aabbcdccd --> acdccdeb
+            43:  ceedce --> ceedc
+            44:  cedcde --> cdecd
+            45:  ceaedce --> ceaedc
+            46:  cebedce --> cebedc
+            47:  accdcdce --> accdcdc
+            48:  adcdcdce --> adcdcdc
+            49:  cedcdce --> cedcdc
+            50:  abacdcdc --> acdcdc
+            51:  abbcdcdd --> acdcdde
+            52:  aaab --> aaa
+            53:  abaacdcdc --> aacdcdc
+            54:  ceadcde --> ceabdcd
+            55:  ababcdcdc --> abcdcdc
+            56:  abbacdcdd --> acdcddea
+            57:  abbbcdcdd --> acdcddeb
+            58:  eaabac --> ceaba
+            59:  eaabbc --> ceabb
+            60:  ceabedce --> ceabedc
+            61:  abaabcdcdc --> aabcdcdc
+            62:  ccea --> ccce
+            63:  ceaa --> ccce
+            64:  eaaa --> ccce
+            65:  ceadcce --> ccce
+            66:  cccedc --> ccce
+            67:  ceeadce --> ceeadc
+            68:  ceaeadce --> ceaeadc
+            69:  cebeadce --> cebeadc
+            70:  ceabeadce --> ceabeadc
+            71:  eabaac --> cebaa
+            72:  eababc --> cebab
+            73:  cdcee --> cdce
+            74:  cdcece --> cdcce
+            75:  cebaedce --> cebaedc
+            76:  cdcede --> cdcde
+            77:  cebaeadce --> cebaeadc
+            78:  eabbac --> cebba
+            79:  eabbbc --> cebbb
+            80:  cebbedce --> cebbedc
+            81:  ababbcdcdc --> abbcdcdc
+            82:  cebbeadce --> cebbeadc
+            83:  ebaaa --> dccce
+            84:  ebaabd --> deaab
+            85:  aabaacdccd --> acdccdeaa
+            86:  abbaacdcdd --> acdcddeaa
+            87:  ebabad --> deaba
+            88:  ebabbd --> deabb
+            89:  aababcdccd --> acdccdeab
+            90:  abbabcdcdd --> acdcddeab
+            91:  ebbaad --> debaa
+            92:  ebbabd --> debab
+            93:  aabbacdccd --> acdccdeba
+            94:  abbbacdcdd --> acdcddeba
+            95:  ebbbad --> debba
+            96:  ebbbbd --> debbb
+            97:  aabbbcdccd --> acdccdebb
+            98:  abbbbcdcdd --> acdcddebb
+            99:  accccdce --> accccdc
+           100:  adcccdce --> adcccdc
+           101:  acccdcce --> aacccdcc
+           102:  ceccdce --> ceccdc
+           103:  acccdcde --> abcccdcd
+           104:  acccdccce --> aaa
+           105:  acccdcdce --> acccdcdc
+           106:  acdccdce --> acdccdc
+           107:  addccdce --> addccdc
+           108:  adccdcce --> aadccdcc
+           109:  adccdcde --> abdccdcd
+           110:  adccdccce --> aaa
+           111:  adccdcdce --> adccdcdc
+           112:  accdccce --> aaa
+           113:  cecdcce --> ccedcc
+           114:  aabccdccd --> accdccde
+           115:  cccec --> ccce
+           116:  aabaccdccd --> accdccdea
+           117:  aabbccdccd --> accdccdeb
+           118:  aabaaccdccd --> accdccdeaa
+           119:  aababccdccd --> accdccdeab
+           120:  aabbaccdccd --> accdccdeba
+           121:  aabbbccdccd --> accdccdebb
+           122:  ceecdce --> ceecdc
+           123:  cecdcde --> cebcdcd
+           124:  cecdccce --> ccce
+           125:  ceaecdce --> ceaecdc
+           126:  cebecdce --> cebecdc
+           127:  accdccdce --> accdccdc
+           128:  adcdccdce --> adcdccdc
+           129:  aacdcccdce --> aacdcccdc
+           130:  cecdcdce --> cecdcdc
+           131:  cedccdce --> cedccdc
+           132:  ceabecdce --> ceabecdc
+           133:  cebaecdce --> cebaecdc
+           134:  cebbecdce --> cebbecdc
+           135:  acccdccdce --> acccdccdc
+           136:  adccdccdce --> adccdccdc
+           137:  aaccdcccdce --> aaccdcccdc
+           138:  cecdccdce --> cecdccdc
+           139:  abaccdcdc --> accdcdc
+           140:  abbccdcdd --> accdcdde
+           141:  abaaccdcdc --> aaccdcdc
+           142:  ababccdcdc --> abccdcdc
+           143:  abbaccdcdd --> accdcddea
+           144:  abbbccdcdd --> accdcddeb
+           145:  abaabccdcdc --> aabccdcdc
+           146:  ababbccdcdc --> abbccdcdc
+           147:  abbaaccdcdd --> accdcddeaa
+           148:  abbabccdcdd --> accdcddeab
+           149:  abbbaccdcdd --> accdcddeba
+           150:  abbbbccdcdd --> accdcddebb
+           151:  acdcdcce --> aacdcdcc
+           152:  acdcdcde --> abcdcdcd
+           153:  acdcdccce --> aaa
+           154:  acdcdcdce --> acdcdcdc
+           155:  acdcdccdce --> acdcdccdc
+           156:  acddcdce --> acddcdc
+           157:  adddcdce --> adddcdc
+           158:  addcdcce --> aaddcdcc
+           159:  addcdcde --> abddcdcd
+           160:  addcdccce --> aaa
+           161:  addcdcdce --> addcdcdc
+           162:  addcdccdce --> addcdccdc
+           163:  adcdccce --> aaa
+           164:  aabdcdccd --> adcdccde
+           165:  aabadcdccd --> adcdccdea
+           166:  aabbdcdccd --> adcdccdeb
+           167:  aabaadcdccd --> adcdccdeaa
+           168:  aababdcdccd --> adcdccdeab
+           169:  aabbadcdccd --> adcdccdeba
+           170:  aabbbdcdccd --> adcdccdebb
+           171:  aadcdcccdce --> aadcdcccdc
+           172:  abadcdcdc --> adcdcdc
+           173:  abbdcdcdd --> adcdcdde
+           174:  abaadcdcdc --> aadcdcdc
+           175:  ababdcdcdc --> abdcdcdc
+           176:  abbadcdcdd --> adcdcddea
+           177:  abbbdcdcdd --> adcdcddeb
+           178:  abaabdcdcdc --> aabdcdcdc
+           179:  ababbdcdcdc --> abbdcdcdc
+           180:  abbaadcdcdd --> adcdcddeaa
+           181:  abbabdcdcdd --> adcdcddeab
+           182:  abbbadcdcdd --> adcdcddeba
+           183:  abbbbdcdcdd --> adcdcddebb
+           184:  cedccce --> ccce
+           185:  acdcccde --> aaa
+           186:  cccce --> ccce
+           187:  ceadccce --> ccce
+           188:  ccceb --> ccce
+           189:  cccdcec --> ccce
+           190:  cccdebcc --> ccce
+           191:  cccdecc --> ccce
+           192:  cdcecce --> eabaaa
+           193:  ceedcce --> ceeadcc
+           194:  ceabdccd --> cedccde
+           195:  ceaedcce --> ceaeadcc
+           196:  cebedcce --> cebeadcc
+           197:  ceabadccd --> cedccdea
+           198:  ceabbdccd --> cedccdeb
+           199:  accdcdcce --> aaccdcdcc
+           200:  adcdcdcce --> aadcdcdcc
+           201:  aacdccdcce --> aaa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        434 |          0 |      200 |     0.933 |     0.181 |     0.452 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>a.>b.>d                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  daaa --> aaa
+             7:  eac --> ce
+             8:  cdace --> cdac
+             9:  aaac --> aaa
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+               Precedence extended : d .> e
+       //////////////////////////////////////////////
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  daaa --> aaa
+             7:  eac --> ce
+             8:  aaac --> aaa
+             9:  cda --> acd
+            10:  acdce --> acdc
+            11:  cdb --> bcd
+            12:  eddb --> ded
+            13:  dbaaa --> baaa
+            14:  eaac --> cea
+            15:  eabc --> ceb
+            16:  cdda --> acdd
+            17:  accdce --> accdc
+            18:  acdcde --> abcdcd
+            19:  aaae --> aaa
+            20:  acdcce --> aacdcc
+            21:  cedce --> cedc
+            22:  acdcdce --> acdcdc
+            23:  cddb --> bcdd
+            24:  edddb --> dedd
+            25:  dbbaaa --> bbaaa
+            26:  deaaa --> ebaaa
+            27:  ceaa --> eaaa
+            28:  eaabc --> ceab
+            29:  cedaa --> eaaa
+            30:  cedace --> cedac
+            31:  eabac --> ceba
+            32:  eabbc --> cebb
+            33:  cddda --> acddd
+            34:  acddcdce --> acddcdc
+            35:  ceddaa --> eaaa
+            36:  acccdce --> acccdc
+            37:  accdcde --> abccdcd
+            38:  accdcce --> aaccdcc
+            39:  cecdce --> cecdc
+            40:  acdccdce --> acdccdc
+            41:  acddccdce --> acddccdc
+            42:  abbcdcdd --> acdcdde
+            43:  aaab --> aaa
+            44:  abacdcdc --> acdcdc
+            45:  cedcde --> cdecd
+            46:  acdcdcde --> abcdcdcd
+            47:  abaacdcdc --> aacdcdc
+            48:  cedacde --> cedabcd
+            49:  ababcdcdc --> abcdcdc
+            50:  acddcdcde --> abcddcdcd
+            51:  aaaa --> aaa
+            52:  aabcdccd --> acdccde
+            53:  acdccce --> aaa
+            54:  cedcce --> cedacc
+            55:  acdcdcce --> aacdcdcc
+            56:  cedacce --> eaaa
+            57:  acddcdcce --> aacddcdcc
+            58:  ceedce --> ceedc
+            59:  ceaedce --> ceaedc
+            60:  cebedce --> cebedc
+            61:  accdcdce --> accdcdc
+            62:  cedcdce --> cedcdc
+            63:  acdcdcdce --> acdcdcdc
+            64:  acddcdcdce --> acddcdcdc
+            65:  cdddb --> bcddd
+            66:  eddddb --> deddd
+            67:  abcdcddddb --> acdcddedd
+            68:  dabbaaa --> abbaaa
+            69:  dbbbaaa --> bbbaaa
+            70:  debaaa --> ebbaaa
+            71:  aebaaa --> daeaaa
+            72:  bebaaa --> dbeaaa
+            73:  eaeaaa --> ceeaa
+            74:  ccedac --> eaaa
+            75:  acebaaa --> aaa
+            76:  ccea --> eaaa
+            77:  eaaeaaa --> ceaeaa
+            78:  eabeaaa --> cebeaa
+            79:  cccedc --> eaaa
+            80:  accebaaa --> aaa
+            81:  ceebaaa --> eaaa
+            82:  abaaa --> aaa
+            83:  eaabac --> ceaba
+            84:  eaabbc --> ceabb
+            85:  abaabcdcdc --> aabcdcdc
+            86:  ceabedce --> ceabedc
+            87:  eaabeaaa --> ceabeaa
+            88:  ceedaa --> ceeaa
+            89:  ceaedaa --> ceaeaa
+            90:  cebedaa --> cebeaa
+            91:  ceabedaa --> ceabeaa
+            92:  ceedace --> ceedac
+            93:  ceaedace --> ceaedac
+            94:  cebedace --> cebedac
+            95:  cedaeaaa --> eaaa
+            96:  ceabedace --> ceabedac
+            97:  eabaac --> cebaa
+            98:  eababc --> cebab
+            99:  cdcee --> cdce
+           100:  cdcede --> cdcde
+           101:  cdcece --> cdcce
+           102:  cebaedce --> cebaedc
+           103:  eabaeaaa --> cebaeaa
+           104:  cebaedaa --> cebaeaa
+           105:  cebaedace --> cebaedac
+           106:  eabbac --> cebba
+           107:  eabbbc --> cebbb
+           108:  ababbcdcdc --> abbcdcdc
+           109:  cebbedce --> cebbedc
+           110:  eabbeaaa --> cebbeaa
+           111:  cebbedaa --> cebbeaa
+           112:  cebbedace --> cebbedac
+           113:  cdddda --> acdddd
+           114:  acdddcdce --> acdddcdc
+           115:  cedddaa --> eaaa
+           116:  acdddccdce --> acdddccdc
+           117:  acdddcdcde --> abcdddcdcd
+           118:  acdddcdcce --> aacdddcdcc
+           119:  acdddcdcdce --> acdddcdcdc
+           120:  accddcdce --> accddcdc
+           121:  ceddcdce --> ceddcdc
+           122:  acdcddcdce --> acdcddcdc
+           123:  acddcddcdce --> acddcddcdc
+           124:  acddcebaaa --> aaa
+           125:  cceddacdc --> eaaa
+           126:  acdddcddcdce --> acdddcddcdc
+           127:  ceeddaa --> ceeaa
+           128:  ceaeddaa --> ceaeaa
+           129:  cebeddaa --> cebeaa
+           130:  ceabeddaa --> ceabeaa
+           131:  cebaeddaa --> cebaeaa
+           132:  cebbeddaa --> cebbeaa
+           133:  accccdce --> accccdc
+           134:  acccdcde --> abcccdcd
+           135:  acccdcce --> aacccdcc
+           136:  ceccdce --> ceccdc
+           137:  acdcccdce --> acdcccdc
+           138:  acccebaaa --> aaa
+           139:  acddcccdce --> acddcccdc
+           140:  acccdcdce --> acccdcdc
+           141:  cccecdc --> eaaa
+           142:  acdddcccdce --> acdddcccdc
+           143:  abbccdcdd --> accdcdde
+           144:  abaccdcdc --> accdcdc
+           145:  cecdcde --> cebcdcd
+           146:  acdccdcde --> abcdccdcd
+           147:  abaaccdcdc --> aaccdcdc
+           148:  ababccdcdc --> abccdcdc
+           149:  acddccdcde --> abcddccdcd
+           150:  abccdcddddb --> accdcddedd
+           151:  abaabccdcdc --> aabccdcdc
+           152:  ababbccdcdc --> abbccdcdc
+           153:  acdddccdcde --> abcdddccdcd
+           154:  aabccdccd --> accdccde
+           155:  accdccce --> aaa
+           156:  cecdcce --> ccedcc
+           157:  acdccdcce --> aacdccdcc
+           158:  acddccdcce --> aacddccdcc
+           159:  acdddccdcce --> aacdddccdcc
+           160:  ceecdce --> ceecdc
+           161:  cecebaaa --> eaaa
+           162:  ceaecdce --> ceaecdc
+           163:  cebecdce --> cebecdc
+           164:  accdccdce --> accdccdc
+           165:  cecdcdce --> cecdcdc
+           166:  cedccdce --> cedccdc
+           167:  acdcdccdce --> acdcdccdc
+           168:  ccedabcc --> eaaa
+           169:  ceabecdce --> ceabecdc
+           170:  cebaecdce --> cebaecdc
+           171:  cebbecdce --> cebbecdc
+           172:  acddcdccdce --> acddcdccdc
+           173:  acccdccdce --> acccdccdc
+           174:  aaccdcccdce --> aaccdcccdc
+           175:  cecdccdce --> cecdccdc
+           176:  acdccdcdce --> acdccdcdc
+           177:  acdddcdccdce --> acdddcdccdc
+           178:  acdccdccdce --> acdccdccdc
+           179:  accddccdce --> accddccdc
+           180:  ceddccdce --> ceddccdc
+           181:  acdcddccdce --> acdcddccdc
+           182:  acddccebaaa --> aaa
+           183:  acddcddccdce --> acddcddccdc
+           184:  acddccdcdce --> acddccdcdc
+           185:  cceddaccdc --> eaaa
+           186:  acdddcddccdce --> acdddcddccdc
+           187:  acddccdccdce --> acddccdccdc
+           188:  abbcdcdcdd --> acdcdcdde
+           189:  abbacdcdd --> acdcddea
+           190:  abbcddcdcdd --> acddcdcdde
+           191:  abbbcdcdd --> acdcddeb
+           192:  acdcddebbaaa --> abbbbaaa
+           193:  abbcdcebbaaa --> acdcddeeaaa
+           194:  cdebcdd --> cedcdde
+           195:  abbcdddcdcdd --> acdddcdcdde
+           196:  abacddcdcdc --> acddcdcdc
+           197:  cdcedc --> cedcdc
+           198:  abacdddcdcdc --> acdddcdcdc
+           199:  ceedcde --> cedecd
+           200:  cdcedac --> cedacdc
+           201:  ceaedcde --> cedaecd
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        659 |          0 |      200 |     1.366 |     0.365 |     0.450 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>a.>b.>d                                *
+            *                 e.>f                                      *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  aaa --> f
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  aaa --> f
+             7:  eac --> ce
+             8:  cdace --> cdac
+             9:  fc --> f
+            10:  df --> f
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+               Precedence extended : f .> a
+       //////////////////////////////////////////////
+ 
+ 
+       //////////////////////////////////////////////
+               Precedence extended : c .> e
+       //////////////////////////////////////////////
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  aaa --> f
+             7:  eac --> ce
+             8:  fc --> f
+             9:  df --> f
+            10:  cda --> acd
+            11:  acdce --> acdc
+            12:  cdb --> bcd
+            13:  eddb --> ded
+            14:  cf --> f
+            15:  fd --> f
+            16:  eaac --> cea
+            17:  eabc --> ceb
+            18:  dbf --> bf
+            19:  cdda --> acdd
+            20:  accdce --> accdc
+            21:  acdcde --> abcdcd
+            22:  fe --> f
+            23:  acdcce --> aacdcc
+            24:  cedce --> cedc
+            25:  acdcdce --> acdcdc
+            26:  cddb --> bcdd
+            27:  edddb --> dedd
+            28:  ceaa --> ef
+            29:  eaabc --> ceab
+            30:  cedaa --> ef
+            31:  cedace --> cedac
+            32:  eabac --> ceba
+            33:  eabbc --> cebb
+            34:  dbbf --> bbf
+            35:  ebf --> def
+            36:  cddda --> acddd
+            37:  acddcdce --> acddcdc
+            38:  ceddaa --> ef
+            39:  acccdce --> acccdc
+            40:  accdcde --> abccdcd
+            41:  accdcce --> aaccdcc
+            42:  cecdce --> cecdc
+            43:  acdccdce --> acdccdc
+            44:  acddccdce --> acddccdc
+            45:  abbcdcdd --> acdcdde
+            46:  fb --> f
+            47:  abacdcdc --> acdcdc
+            48:  cedcde --> cdecd
+            49:  acdcdcde --> abcdcdcd
+            50:  abaacdcdc --> aacdcdc
+            51:  cedacde --> cedabcd
+            52:  ababcdcdc --> abcdcdc
+            53:  acddcdcde --> abcddcdcd
+            54:  af --> f
+            55:  fa --> f
+            56:  cef --> ef
+            57:  aabcdccd --> acdccde
+            58:  acdccce --> f
+            59:  cedcce --> cedacc
+            60:  acdcdcce --> aacdcdcc
+            61:  cedacce --> ef
+            62:  acddcdcce --> aacddcdcc
+            63:  ceedce --> ceedc
+            64:  ceaedce --> ceaedc
+            65:  cebedce --> cebedc
+            66:  accdcdce --> accdcdc
+            67:  cedcdce --> cedcdc
+            68:  acdcdcdce --> acdcdcdc
+            69:  acddcdcdce --> acddcdcdc
+            70:  cdddb --> bcddd
+            71:  eddddb --> deddd
+            72:  abcdcddddb --> acdcddedd
+            73:  ff --> f
+            74:  ccedac --> ef
+            75:  ccea --> ef
+            76:  cebeaa --> eabef
+            77:  cccedc --> ef
+            78:  cedef --> ef
+            79:  abf --> f
+            80:  cdef --> ef
+            81:  aef --> f
+            82:  ceaeaa --> ef
+            83:  ceeaa --> ef
+            84:  eaabac --> ceaba
+            85:  eaabbc --> ceabb
+            86:  abaabcdcdc --> aabcdcdc
+            87:  ceabedce --> ceabedc
+            88:  ceabeaa --> eaabef
+            89:  ceedaa --> ef
+            90:  ceaedaa --> ef
+            91:  cebedaa --> eabef
+            92:  ceabedaa --> eaabef
+            93:  ceedace --> ceedac
+            94:  ceaedace --> ceaedac
+            95:  cebedace --> cebedac
+            96:  ceabedace --> ceabedac
+            97:  eabaac --> cebaa
+            98:  eababc --> cebab
+            99:  cdcee --> cdce
+           100:  cdcede --> cdcde
+           101:  cdcece --> cdcce
+           102:  cebaedce --> cebaedc
+           103:  cebaeaa --> ef
+           104:  cebaedaa --> ef
+           105:  cebaedace --> cebaedac
+           106:  eabbac --> cebba
+           107:  eabbbc --> cebbb
+           108:  ababbcdcdc --> abbcdcdc
+           109:  cebbedce --> cebbedc
+           110:  cebbeaa --> eabbef
+           111:  cebbedaa --> eabbef
+           112:  cebbedace --> cebbedac
+           113:  dabbf --> abbf
+           114:  dbbbf --> bbbf
+           115:  ebbf --> ddef
+           116:  cddef --> eabbf
+           117:  acdeabbf --> abbf
+           118:  cdddda --> acdddd
+           119:  acdddcdce --> acdddcdc
+           120:  cedddaa --> ef
+           121:  acdddccdce --> acdddccdc
+           122:  acdddcdcde --> abcdddcdcd
+           123:  acdddcdcce --> aacdddcdcc
+           124:  acdddcdcdce --> acdddcdcdc
+           125:  accddcdce --> accddcdc
+           126:  ceddcdce --> ceddcdc
+           127:  acdcddcdce --> acdcddcdc
+           128:  acddcddcdce --> acddcddcdc
+           129:  aeabbf --> f
+           130:  cceddacdc --> ef
+           131:  acdddcddcdce --> acdddcddcdc
+           132:  ceeddaa --> ef
+           133:  ceaeddaa --> ef
+           134:  cebeddaa --> eabef
+           135:  ceabeddaa --> eaabef
+           136:  cebaeddaa --> ef
+           137:  cebbeddaa --> eabbef
+           138:  accccdce --> accccdc
+           139:  acccdcde --> abcccdcd
+           140:  acccdcce --> aacccdcc
+           141:  ceccdce --> ceccdc
+           142:  acdcccdce --> acdcccdc
+           143:  acddcccdce --> acddcccdc
+           144:  acccdcdce --> acccdcdc
+           145:  cccecdc --> ef
+           146:  acdddcccdce --> acdddcccdc
+           147:  abbccdcdd --> accdcdde
+           148:  abaccdcdc --> accdcdc
+           149:  cecdcde --> cebcdcd
+           150:  acdccdcde --> abcdccdcd
+           151:  abaaccdcdc --> aaccdcdc
+           152:  ababccdcdc --> abccdcdc
+           153:  acddccdcde --> abcddccdcd
+           154:  abccdcddddb --> accdcddedd
+           155:  abaabccdcdc --> aabccdcdc
+           156:  ababbccdcdc --> abbccdcdc
+           157:  accdeabbf --> abbf
+           158:  acdddccdcde --> abcdddccdcd
+           159:  aabccdccd --> accdccde
+           160:  accdccce --> f
+           161:  cecdcce --> ccedcc
+           162:  acdccdcce --> aacdccdcc
+           163:  acddccdcce --> aacddccdcc
+           164:  acdddccdcce --> aacdddccdcc
+           165:  ceecdce --> ceecdc
+           166:  ceef --> ef
+           167:  ceaecdce --> ceaecdc
+           168:  cebecdce --> cebecdc
+           169:  accdccdce --> accdccdc
+           170:  cecdcdce --> cecdcdc
+           171:  cedccdce --> cedccdc
+           172:  acdcdccdce --> acdcdccdc
+           173:  ccedabcc --> ef
+           174:  ceabecdce --> ceabecdc
+           175:  cebaecdce --> cebaecdc
+           176:  cebbecdce --> cebbecdc
+           177:  acddcdccdce --> acddcdccdc
+           178:  acccdccdce --> acccdccdc
+           179:  aaccdcccdce --> aaccdcccdc
+           180:  cecdccdce --> cecdccdc
+           181:  acdccdcdce --> acdccdcdc
+           182:  acdddcdccdce --> acdddcdccdc
+           183:  acdccdccdce --> acdccdccdc
+           184:  accddccdce --> accddccdc
+           185:  ceddccdce --> ceddccdc
+           186:  acdcddccdce --> acdcddccdc
+           187:  acddcddccdce --> acddcddccdc
+           188:  acddccdcdce --> acddccdcdc
+           189:  cceddaccdc --> ef
+           190:  acdddcddccdce --> acdddcddccdc
+           191:  acddccdccdce --> acddccdccdc
+           192:  abbcdcdcdd --> acdcdcdde
+           193:  acdcdddef --> abbbf
+           194:  abbacdcdd --> acdcddea
+           195:  abbcddcdcdd --> acddcdcdde
+           196:  abbbcdcdd --> acdcddeb
+           197:  cedcdde --> cdebcdd
+           198:  acdcddddef --> abbbbf
+           199:  abbcdddcdcdd --> acdddcdcdde
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        537 |          6 |      200 |     1.367 |     0.283 |     0.365 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>a.>b.>d                                *
+            *                 e.>f.>g.>h.>j                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  aaa --> f
+            11:  ab --> g
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  aaa --> f
+             7:  ab --> g
+             8:  eac --> ce
+             9:  cdace --> cdac
+            10:  fc --> f
+            11:  df --> f
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+               Precedence extended : f .> a
+       //////////////////////////////////////////////
+ 
+ 
+       //////////////////////////////////////////////
+               Precedence extended : g .> c
+       //////////////////////////////////////////////
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  aaa --> f
+             7:  ab --> g
+             8:  eac --> ce
+             9:  fc --> f
+            10:  df --> f
+            11:  cda --> acd
+            12:  acdce --> acdc
+            13:  cdb --> bcd
+            14:  eddb --> ded
+            15:  cf --> f
+            16:  fd --> f
+            17:  gc --> cg
+            18:  gd --> dg
+            19:  eaac --> cea
+            20:  ecg --> ceb
+            21:  dbf --> bf
+            22:  cdda --> acdd
+            23:  accdce --> accdc
+            24:  acdcde --> cdcdg
+            25:  fe --> f
+            26:  acdcce --> aacdcc
+            27:  cedce --> cedc
+            28:  acdcdce --> acdcdc
+            29:  cddb --> bcdd
+            30:  ecdg --> cde
+            31:  edddb --> dedd
+            32:  gac --> cga
+            33:  gbc --> cgb
+            34:  ceaa --> ef
+            35:  cedaa --> ef
+            36:  cedace --> cedac
+            37:  eccg --> cebc
+            38:  dbbf --> bbf
+            39:  ebf --> def
+            40:  dgbf --> gbf
+            41:  cddda --> acddd
+            42:  acddcdce --> acddcdc
+            43:  ceddaa --> ef
+            44:  acccdce --> acccdc
+            45:  accdcde --> ccdcdg
+            46:  accdcce --> aaccdcc
+            47:  cecdce --> cecdc
+            48:  acdccdce --> acdccdc
+            49:  acddccdce --> acddccdc
+            50:  cdcddgb --> acdcdde
+            51:  aacdcdg --> f
+            52:  cdcdcga --> acdcdc
+            53:  acdcdcde --> cdcdcdg
+            54:  cdcdddgb --> acdcdded
+            55:  cedacde --> cedcdg
+            56:  cdcdcgg --> cdcdcg
+            57:  acddcdcde --> cddcdcdg
+            58:  fb --> f
+            59:  aag --> f
+            60:  aacg --> f
+            61:  aacdg --> f
+            62:  aacddg --> f
+            63:  af --> f
+            64:  fa --> f
+            65:  cef --> ef
+            66:  fg --> f
+            67:  acdccde --> acdccdg
+            68:  acdccce --> f
+            69:  cedcce --> cedacc
+            70:  acdcdcce --> aacdcdcc
+            71:  cedacce --> ef
+            72:  aacdcccg --> f
+            73:  acddcdcce --> aacddcdcc
+            74:  cedcde --> cdecd
+            75:  ecdcdg --> cdecd
+            76:  ceedce --> ceedc
+            77:  cgedce --> cgedc
+            78:  ceaedce --> ceaedc
+            79:  accdcdce --> accdcdc
+            80:  cedcdce --> cedcdc
+            81:  acdcdcdce --> acdcdcdc
+            82:  acddcdcdce --> acddcdcdc
+            83:  cdddb --> bcddd
+            84:  ecddg --> cded
+            85:  ecdcg --> cdec
+            86:  accdccde --> accdccdg
+            87:  cdcdcdgg --> cdcdcdg
+            88:  aacdcccdg --> acdcccde
+            89:  cedccde --> cedccdg
+            90:  acdcdccde --> acdcdccdg
+            91:  eddddb --> deddd
+            92:  cdcddddgb --> acdcddedd
+            93:  gaac --> cgaa
+            94:  cdcgae --> cdcga
+            95:  cdcdgae --> cdcdgg
+            96:  cdccgae --> cdccgaa
+            97:  cgaedce --> cgaedc
+            98:  gbac --> cgba
+            99:  gbbc --> cgbb
+           100:  cgbf --> gbf
+           101:  cgbedce --> cgbedc
+           102:  ceag --> ef
+           103:  ff --> f
+           104:  ccedac --> ef
+           105:  cgeaa --> gef
+           106:  ccea --> ef
+           107:  cccedc --> ef
+           108:  ccedcdg --> ef
+           109:  cedef --> ef
+           110:  gf --> f
+           111:  cdef --> ef
+           112:  aef --> f
+           113:  ceaeaa --> ef
+           114:  ceeaa --> ef
+           115:  cgaeaa --> f
+           116:  cgbeaa --> gbef
+           117:  cedag --> ef
+           118:  ceedaa --> ef
+           119:  cgedaa --> gef
+           120:  ceaedaa --> ef
+           121:  cedacdcdg --> ef
+           122:  cgaedaa --> f
+           123:  cgbedaa --> gbef
+           124:  ceedace --> ceedac
+           125:  cgedace --> cgedac
+           126:  ceaedace --> ceaedac
+           127:  cedaccg --> ef
+           128:  cedaccde --> cedaccdg
+           129:  cgaedace --> cgaedac
+           130:  cgbedace --> cgbedac
+           131:  ecccg --> cebcc
+           132:  eccdg --> cebcd
+           133:  cdcdccgg --> cdcdccg
+           134:  aacdccccg --> f
+           135:  cedacccg --> ef
+           136:  dbbbf --> bbbf
+           137:  ebbf --> ddef
+           138:  dgbbf --> gbbf
+           139:  acdcddef --> gbf
+           140:  dagbf --> agbf
+           141:  dbgbf --> bgbf
+           142:  dggbf --> ggbf
+           143:  cdddda --> acdddd
+           144:  acdddcdce --> acdddcdc
+           145:  cedddaa --> ef
+           146:  acdddccdce --> acdddccdc
+           147:  acdddcdcde --> cdddcdcdg
+           148:  acdddcdcce --> aacdddcdcc
+           149:  acdddcdcdce --> acdddcdcdc
+           150:  accddcdce --> accddcdc
+           151:  ceddcdce --> ceddcdc
+           152:  acdcddcdce --> acdcddcdc
+           153:  acddcddcdce --> acddcddcdc
+           154:  acddcdccde --> acddcdccdg
+           155:  acddef --> f
+           156:  cceddacdc --> ef
+           157:  acdddcddcdce --> acdddcddcdc
+           158:  ceddag --> ef
+           159:  ceeddaa --> ef
+           160:  cgeddaa --> gef
+           161:  ceaeddaa --> ef
+           162:  ceddacdcdg --> ef
+           163:  cgaeddaa --> f
+           164:  cgbeddaa --> gbef
+           165:  accccdce --> accccdc
+           166:  acccdcde --> cccdcdg
+           167:  acccdcce --> aacccdcc
+           168:  ceccdce --> ceccdc
+           169:  acdcccdce --> acdcccdc
+           170:  acddcccdce --> acddcccdc
+           171:  acccdcdce --> acccdcdc
+           172:  acccdccde --> acccdccdg
+           173:  cccecdc --> ef
+           174:  acdddcccdce --> acdddcccdc
+           175:  aaccdcdg --> f
+           176:  eccdcdg --> cecdcde
+           177:  acdccdcde --> cdccdcdg
+           178:  acddccdcde --> cddccdcdg
+           179:  accdcdcde --> ccdcdcdg
+           180:  cccdecd --> ef
+           181:  cedaccdcdg --> ef
+           182:  accdcddef --> gbf
+           183:  acdddccdcde --> cdddccdcdg
+           184:  ceddaccdcdg --> ef
+           185:  accdccce --> f
+           186:  cecdcce --> ccedcc
+           187:  acdccdcce --> aacdccdcc
+           188:  aaccdcccg --> f
+           189:  acddccdcce --> aacddccdcc
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        454 |          9 |      200 |     1.284 |     0.215 |     0.286 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>e.>a.>b.>d.>f.>g.>h.>j.>k.>l           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  daaa --> aaa
+             7:  eac --> ce
+             8:  cdace --> cdac
+             9:  aaac --> aaa
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  daaa --> aaa
+             7:  eac --> ce
+             8:  aaac --> aaa
+             9:  cda --> acd
+            10:  acdce --> acdc
+            11:  cdb --> bcd
+            12:  eddb --> ded
+            13:  dbaaa --> baaa
+            14:  eaac --> cea
+            15:  eabc --> ceb
+            16:  cdda --> acdd
+            17:  accdce --> accdc
+            18:  acdcde --> abcdcd
+            19:  aaae --> aaa
+            20:  acdcce --> aacdcc
+            21:  cedce --> cedc
+            22:  acdcdce --> acdcdc
+            23:  cddb --> bcdd
+            24:  edddb --> dedd
+            25:  dbbaaa --> bbaaa
+            26:  ebaaa --> deaaa
+            27:  ceaa --> eaaa
+            28:  eaabc --> ceab
+            29:  cedaa --> eaaa
+            30:  cedace --> cedac
+            31:  eabac --> ceba
+            32:  eabbc --> cebb
+            33:  cddda --> acddd
+            34:  acddcdce --> acddcdc
+            35:  ceddaa --> eaaa
+            36:  acccdce --> acccdc
+            37:  accdcde --> abccdcd
+            38:  accdcce --> aaccdcc
+            39:  cecdce --> cecdc
+            40:  acdccdce --> acdccdc
+            41:  acddccdce --> acddccdc
+            42:  abbcdcdd --> acdcdde
+            43:  aaab --> aaa
+            44:  abacdcdc --> acdcdc
+            45:  cedcde --> cdecd
+            46:  acdcdcde --> abcdcdcd
+            47:  abaacdcdc --> aacdcdc
+            48:  cedacde --> cedabcd
+            49:  ababcdcdc --> abcdcdc
+            50:  acddcdcde --> abcddcdcd
+            51:  aaaa --> aaa
+            52:  aabcdccd --> acdccde
+            53:  acdccce --> aaa
+            54:  cedcce --> cedacc
+            55:  acdcdcce --> aacdcdcc
+            56:  cedacce --> eaaa
+            57:  acddcdcce --> aacddcdcc
+            58:  ceedce --> ceedc
+            59:  ceaedce --> ceaedc
+            60:  cebedce --> cebedc
+            61:  accdcdce --> accdcdc
+            62:  cedcdce --> cedcdc
+            63:  acdcdcdce --> acdcdcdc
+            64:  acddcdcdce --> acddcdcdc
+            65:  cdddb --> bcddd
+            66:  eddddb --> deddd
+            67:  abcdcddddb --> acdcddedd
+            68:  dabbaaa --> abbaaa
+            69:  dbbbaaa --> bbbaaa
+            70:  ebbaaa --> ddeaaa
+            71:  acdcddeaaa --> abbaaa
+            72:  eaeaaa --> ceeaa
+            73:  ccedac --> eaaa
+            74:  acdeaaa --> aaa
+            75:  ccea --> eaaa
+            76:  eaaeaaa --> ceaeaa
+            77:  eabeaaa --> cebeaa
+            78:  cccedc --> eaaa
+            79:  accdeaaa --> aaa
+            80:  cedeaaa --> eaaa
+            81:  abaaa --> aaa
+            82:  acdccdeaaa --> aaa
+            83:  eaabac --> ceaba
+            84:  eaabbc --> ceabb
+            85:  abaabcdcdc --> aabcdcdc
+            86:  ceabedce --> ceabedc
+            87:  eaabeaaa --> ceabeaa
+            88:  ceedaa --> ceeaa
+            89:  ceaedaa --> ceaeaa
+            90:  cebedaa --> cebeaa
+            91:  ceabedaa --> ceabeaa
+            92:  ceedace --> ceedac
+            93:  ceaedace --> ceaedac
+            94:  cebedace --> cebedac
+            95:  cedaeaaa --> eaaa
+            96:  ceabedace --> ceabedac
+            97:  eabaac --> cebaa
+            98:  eababc --> cebab
+            99:  cdcee --> cdce
+           100:  cdcede --> cdcde
+           101:  cdcece --> cdcce
+           102:  cebaedce --> cebaedc
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        317 |          0 |      100 |     0.400 |     0.099 |     0.152 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>e.>a.>b.>d.>f.>g.>h.>j.>k.>l           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  ab --> f
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  daaa --> aaa
+             7:  ab --> f
+             8:  eac --> ce
+             9:  cdace --> cdac
+            10:  aaac --> aaa
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  eac --> ce
+             8:  cda --> acd
+             9:  acdce --> acdc
+            10:  cdb --> bcd
+            11:  eddb --> ded
+            12:  cf --> fc
+            13:  df --> fd
+            14:  daaf --> aaf
+            15:  eaac --> cea
+            16:  ceb --> efc
+            17:  aafc --> aaf
+            18:  cdda --> acdd
+            19:  accdce --> accdc
+            20:  acdcde --> fcdcd
+            21:  acdcce --> aacdcc
+            22:  cedce --> cedc
+            23:  acdcdce --> acdcdc
+            24:  cddb --> bcdd
+            25:  efcd --> cde
+            26:  edddb --> dedd
+            27:  dbaaf --> baaf
+            28:  eafc --> cef
+            29:  afd --> daf
+            30:  bfd --> dbf
+            31:  cedace --> cedac
+            32:  ceaf --> eaaf
+            33:  eaefc --> ceeb
+            34:  acdefc --> fcdc
+            35:  eaaefc --> ceaeb
+            36:  aafac --> aafa
+            37:  cddda --> acddd
+            38:  acddcdce --> acddcdc
+            39:  acccdce --> acccdc
+            40:  accdcde --> fccdcd
+            41:  accdcce --> aaccdcc
+            42:  cecdce --> cecdc
+            43:  acdccdce --> acdccdc
+            44:  accdefc --> fccdc
+            45:  acddccdce --> acddccdc
+            46:  acdcdde --> fbcdcdd
+            47:  aaa --> aaf
+            48:  aafe --> aaf
+            49:  dbbaaf --> bbaaf
+            50:  ebaaf --> deaaf
+            51:  ceaa --> eaaf
+            52:  cedaa --> eaaf
+            53:  aaff --> aaf
+            54:  aafb --> aaf
+            55:  ceddaa --> eaaf
+            56:  facdcdc --> acdcdc
+            57:  cedcde --> cdecd
+            58:  acdcdcde --> fcdcdcd
+            59:  faacdcdc --> aacdcdc
+            60:  cedacde --> cefdcd
+            61:  acddcdcde --> fcddcdcd
+            62:  acdccde --> afcdccd
+            63:  acdccce --> aaf
+            64:  cedcce --> cedacc
+            65:  acdcdcce --> aacdcdcc
+            66:  cedacce --> eaaf
+            67:  acddcdcce --> aacddcdcc
+            68:  ceedce --> ceedc
+            69:  ceaedce --> ceaedc
+            70:  cedefc --> cdec
+            71:  accdcdce --> accdcdc
+            72:  cedcdce --> cedcdc
+            73:  acdcdcdce --> acdcdcdc
+            74:  ffcdcdc --> fcdcdc
+            75:  acddcdcdce --> acddcdcdc
+            76:  cdddb --> bcddd
+            77:  efacd --> cdea
+            78:  efbcd --> cdeb
+            79:  effcd --> cdef
+            80:  cdeaaf --> efaaf
+            81:  accdccde --> afccdccd
+            82:  acdcccde --> aaf
+            83:  cedccde --> cefdccd
+            84:  acdcdccde --> afcdcdccd
+            85:  eddddb --> deddd
+            86:  fcdcddddb --> fbcdcdddd
+            87:  cddeaaf --> efbaaf
+            88:  eafac --> cefa
+            89:  eafbc --> cefb
+            90:  eaffc --> ceff
+            91:  eafefc --> cefeb
+            92:  fafcdcdc --> afcdcdc
+            93:  cefedce --> cefedc
+            94:  affd --> daff
+            95:  dafaaf --> afaaf
+            96:  dafbaaf --> afbaaf
+            97:  bffd --> dbff
+            98:  dbfaaf --> bfaaf
+            99:  dbfbaaf --> bfbaaf
+           100:  ceedace --> ceedac
+           101:  eaafa --> eaaf
+           102:  ceaedace --> ceaedac
+           103:  cedaefc --> cefdc
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        219 |          0 |      100 |     0.333 |     0.033 |     0.134 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>e.>a.>b.>d.>f.>g.>h.>j.>k.>l           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  ab --> f
+            11:  aaa --> g
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  eac --> ce
+             9:  cdace --> cdac
+            10:  gc --> g
+            11:  dg --> g
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  eac --> ce
+             9:  gc --> g
+            10:  dg --> g
+            11:  cda --> acd
+            12:  acdce --> acdc
+            13:  cdb --> bcd
+            14:  eddb --> ded
+            15:  cf --> fc
+            16:  df --> fd
+            17:  cg --> g
+            18:  gd --> g
+            19:  eaac --> cea
+            20:  ceb --> efc
+            21:  dbg --> bg
+            22:  cdda --> acdd
+            23:  accdce --> accdc
+            24:  acdcde --> fcdcd
+            25:  ge --> g
+            26:  acdcce --> aacdcc
+            27:  cedce --> cedc
+            28:  acdcdce --> acdcdc
+            29:  cddb --> bcdd
+            30:  efcd --> cde
+            31:  edddb --> dedd
+            32:  eafc --> cef
+            33:  afd --> daf
+            34:  bfd --> dbf
+            35:  ceaa --> eg
+            36:  cedaa --> eg
+            37:  cedace --> cedac
+            38:  eaefc --> ceeb
+            39:  acdefc --> fcdc
+            40:  eaaefc --> ceaeb
+            41:  dbbg --> bbg
+            42:  ebg --> deg
+            43:  cddda --> acddd
+            44:  acddcdce --> acddcdc
+            45:  ceddaa --> eg
+            46:  acccdce --> acccdc
+            47:  accdcde --> fccdcd
+            48:  accdcce --> aaccdcc
+            49:  cecdce --> cecdc
+            50:  acdccdce --> acdccdc
+            51:  accdefc --> fccdc
+            52:  acddccdce --> acddccdc
+            53:  acdcdde --> fbcdcdd
+            54:  gf --> g
+            55:  gb --> g
+            56:  aaf --> g
+            57:  ceaf --> eg
+            58:  facdcdc --> acdcdc
+            59:  cedcde --> cdecd
+            60:  acdcdcde --> fcdcdcd
+            61:  faacdcdc --> aacdcdc
+            62:  cedacde --> cefdcd
+            63:  ga --> g
+            64:  ag --> g
+            65:  ceg --> eg
+            66:  acddcdcde --> fcddcdcd
+            67:  acdccde --> afcdccd
+            68:  acdccce --> g
+            69:  cedcce --> cedacc
+            70:  acdcdcce --> aacdcdcc
+            71:  cedacce --> eg
+            72:  acddcdcce --> aacddcdcc
+            73:  ceedce --> ceedc
+            74:  ceaedce --> ceaedc
+            75:  cedefc --> cdec
+            76:  accdcdce --> accdcdc
+            77:  cedcdce --> cedcdc
+            78:  acdcdcdce --> acdcdcdc
+            79:  ffcdcdc --> fcdcdc
+            80:  acddcdcdce --> acddcdcdc
+            81:  cdddb --> bcddd
+            82:  cdeg --> efg
+            83:  efacd --> cdea
+            84:  efbcd --> cdeb
+            85:  effcd --> cdef
+            86:  cddeg --> efbg
+            87:  accdccde --> afccdccd
+            88:  acdcccde --> g
+            89:  cedccde --> cefdccd
+            90:  acdcdccde --> afcdcdccd
+            91:  eddddb --> deddd
+            92:  fcdcddddb --> fbcdcdddd
+            93:  eafac --> cefa
+            94:  eafbc --> cefb
+            95:  eaffc --> ceff
+            96:  cefg --> eafg
+            97:  eafefc --> cefeb
+            98:  fafcdcdc --> afcdcdc
+            99:  cefedce --> cefedc
+           100:  dafg --> afg
+           101:  affd --> daff
+           102:  dafbg --> afbg
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        207 |          4 |      100 |     0.333 |     0.033 |     0.100 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>e.>a.>b.>d.>f.>g.>h.>j.>k.>l           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  ab --> f
+            11:  aaa --> g
+            12:  cdc --> j
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  cdc --> j
+             9:  eac --> ce
+            10:  cdace --> cdac
+            11:  gc --> g
+            12:  dg --> g
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  cdc --> j
+             9:  eac --> ce
+            10:  gc --> g
+            11:  dg --> g
+            12:  cda --> acd
+            13:  cdb --> bcd
+            14:  eddb --> ded
+            15:  cf --> fc
+            16:  df --> fd
+            17:  cg --> g
+            18:  gd --> g
+            19:  aaf --> gb
+            20:  ag --> ga
+            21:  aj --> ja
+            22:  jae --> ja
+            23:  bj --> jb
+            24:  cdj --> jdc
+            25:  eaac --> cea
+            26:  ceb --> efc
+            27:  cedc --> eja
+            28:  gac --> ga
+            29:  gbc --> gb
+            30:  gj --> g
+            31:  dbg --> bg
+            32:  cdda --> acdd
+            33:  cddb --> bcdd
+            34:  efcd --> cde
+            35:  edddb --> dedd
+            36:  fj --> jf
+            37:  eafc --> cef
+            38:  gfc --> gf
+            39:  afd --> daf
+            40:  bfd --> dbf
+            41:  jg --> g
+            42:  ceg --> ega
+            43:  gfd --> gf
+            44:  cja --> acj
+            45:  jdae --> jfd
+            46:  jace --> jaac
+            47:  jaae --> jaa
+            48:  cjb --> bcj
+            49:  edjb --> dej
+            50:  eddjb --> dedj
+            51:  jbae --> jba
+            52:  ejdac --> cedj
+            53:  jdace --> jdac
+            54:  ceaa --> eg
+            55:  cedac --> ejaa
+            56:  cedaa --> eg
+            57:  ceaf --> egb
+            58:  ejdaac --> cedja
+            59:  cdefc --> jeb
+            60:  eaefc --> ceeb
+            61:  gefc --> geb
+            62:  cejb --> efcj
+            63:  eaaefc --> ceaeb
+            64:  cdec --> ejf
+            65:  cdeja --> jedc
+            66:  ceedc --> eaeja
+            67:  gedc --> geja
+            68:  cefdc --> ejaf
+            69:  cedjdc --> ejdja
+            70:  ceaedc --> eaaeja
+            71:  cedefc --> ejf
+            72:  cedeja --> cedj
+            73:  gbac --> gba
+            74:  gbbc --> gbb
+            75:  gbfc --> gbf
+            76:  gbefc --> gbeb
+            77:  gbedc --> gbeja
+            78:  gae --> ga
+            79:  gaf --> gf
+            80:  gaa --> ga
+            81:  dbbg --> bbg
+            82:  ebg --> deg
+            83:  cddda --> acddd
+            84:  cddja --> acddj
+            85:  ceddaa --> eg
+            86:  cdddb --> bcddd
+            87:  cddjb --> bcddj
+            88:  cdeg --> efg
+            89:  efacd --> cdea
+            90:  efbcd --> cdeb
+            91:  effcd --> cdef
+            92:  jacde --> jafcd
+            93:  ejfdc --> cdej
+            94:  cddeg --> efbg
+            95:  eddddb --> deddd
+            96:  edddjb --> deddj
+            97:  cjf --> fcj
+            98:  djf --> fdj
+            99:  jfae --> jfa
+           100:  eafac --> cefa
+           101:  eafbc --> cefb
+           102:  eaffc --> ceff
+           103:  cefg --> eafg
+           104:  ejdafc --> cefdj
+           105:  eafefc --> cefeb
+           106:  cefedc --> eafeja
+           107:  gfac --> gfa
+           108:  gfbc --> gfb
+           109:  gffc --> gff
+           110:  gfefc --> gfeb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        202 |          6 |      100 |     0.350 |     0.033 |     0.168 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>e.>a.>b.>d.>f.>g.>h.>j.>k.>l           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  ab --> f
+            11:  aaa --> g
+            12:  cdc --> j
+            13:  feja --> l
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  cdc --> j
+             9:  feja --> l
+            10:  eac --> ce
+            11:  cdace --> cdac
+            12:  gc --> g
+            13:  dg --> g
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  cdc --> j
+             9:  feja --> l
+            10:  eac --> ce
+            11:  gc --> g
+            12:  dg --> g
+            13:  cda --> acd
+            14:  cdb --> bcd
+            15:  eddb --> ded
+            16:  cf --> fc
+            17:  df --> fd
+            18:  cg --> g
+            19:  gd --> g
+            20:  aaf --> gb
+            21:  ag --> ga
+            22:  aj --> ja
+            23:  jae --> ja
+            24:  bj --> jb
+            25:  cdj --> jdc
+            26:  fejda --> ld
+            27:  fejf --> lb
+            28:  eaac --> cea
+            29:  ceb --> efc
+            30:  cedc --> eja
+            31:  gac --> ga
+            32:  gbc --> gb
+            33:  gj --> g
+            34:  dbg --> bg
+            35:  cdda --> acdd
+            36:  cddb --> bcdd
+            37:  efcd --> cde
+            38:  edddb --> dedd
+            39:  fj --> jf
+            40:  fceja --> cl
+            41:  eafc --> cef
+            42:  gfc --> gf
+            43:  afd --> daf
+            44:  bfd --> dbf
+            45:  fdeja --> dl
+            46:  jg --> g
+            47:  feg --> laa
+            48:  ceg --> ega
+            49:  gfd --> gf
+            50:  gbeja --> aal
+            51:  cja --> acj
+            52:  fejja --> lj
+            53:  jdae --> jfd
+            54:  le --> l
+            55:  jace --> jaac
+            56:  jaae --> jaa
+            57:  cjb --> bcj
+            58:  edjb --> dej
+            59:  eddjb --> dedj
+            60:  jbae --> jba
+            61:  ejdac --> cedj
+            62:  jdace --> jdac
+            63:  fejdda --> ldd
+            64:  ldaa --> laa
+            65:  fcejda --> cld
+            66:  fdejda --> dld
+            67:  ldaf --> laf
+            68:  gbejda --> aald
+            69:  fejdja --> ldj
+            70:  lbeja --> fejl
+            71:  fcejf --> clb
+            72:  fdejf --> dlb
+            73:  gbejf --> aalb
+            74:  lbejda --> fejld
+            75:  fejlb --> lbejf
+            76:  ceaa --> eg
+            77:  cedac --> ejaa
+            78:  cedaa --> eg
+            79:  ceaf --> egb
+            80:  ejdaac --> cedja
+            81:  cdefc --> jeb
+            82:  eaefc --> ceeb
+            83:  gefc --> geb
+            84:  cejb --> efcj
+            85:  eaaefc --> ceaeb
+            86:  cdec --> ejf
+            87:  cdeja --> jedc
+            88:  ceedc --> eaeja
+            89:  gedc --> geja
+            90:  cefdc --> ejaf
+            91:  cedjdc --> ejdja
+            92:  ceaedc --> eaaeja
+            93:  cedefc --> ejf
+            94:  cedeja --> cedj
+            95:  gbac --> gba
+            96:  gbbc --> gbb
+            97:  gbfc --> gbf
+            98:  gbefc --> gbeb
+            99:  gbedc --> aal
+           100:  gae --> ga
+           101:  gaf --> gf
+           102:  gaa --> ga
+           103:  dbbg --> bbg
+           104:  ebg --> deg
+           105:  cddda --> acddd
+           106:  cddja --> acddj
+           107:  ceddaa --> eg
+           108:  cdddb --> bcddd
+           109:  cddjb --> bcddj
+           110:  cdeg --> efg
+           111:  efacd --> cdea
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        188 |          5 |      100 |     0.317 |     0.050 |     0.084 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>e.>a.>b.>d.>f.>g.>h.>j.>k.>l.>o.>p.>q.>*
+            *                 r.>s.>t                                   *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  ab --> f
+            11:  aaa --> g
+            12:  cdc --> j
+            13:  feja --> l
+            14:  ddd --> q
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  cdc --> j
+             9:  feja --> l
+            10:  ddd --> q
+            11:  eac --> ce
+            12:  cdace --> cdac
+            13:  gc --> g
+            14:  dg --> g
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  ad --> da
+             3:  cb --> bc
+             4:  bd --> db
+             5:  edb --> de
+             6:  ab --> f
+             7:  aaa --> g
+             8:  cdc --> j
+             9:  feja --> l
+            10:  ddd --> q
+            11:  eac --> ce
+            12:  gc --> g
+            13:  dg --> g
+            14:  cda --> acd
+            15:  cdb --> bcd
+            16:  eddb --> ded
+            17:  cf --> fc
+            18:  df --> fd
+            19:  cg --> g
+            20:  gd --> g
+            21:  aaf --> gb
+            22:  ag --> ga
+            23:  aj --> ja
+            24:  jae --> ja
+            25:  bj --> jb
+            26:  cdj --> jdc
+            27:  fejda --> ld
+            28:  fejf --> lb
+            29:  aq --> qa
+            30:  bq --> qb
+            31:  dq --> qd
+            32:  eaac --> cea
+            33:  ceb --> efc
+            34:  cedc --> eja
+            35:  gac --> ga
+            36:  gbc --> gb
+            37:  gj --> g
+            38:  dbg --> bg
+            39:  qg --> g
+            40:  cdda --> acdd
+            41:  cddb --> bcdd
+            42:  efcd --> cde
+            43:  dedd --> eqb
+            44:  fj --> jf
+            45:  fceja --> cl
+            46:  eafc --> cef
+            47:  gfc --> gf
+            48:  afd --> daf
+            49:  bfd --> dbf
+            50:  fdeja --> dl
+            51:  fq --> qf
+            52:  jg --> g
+            53:  feg --> laa
+            54:  ceg --> ega
+            55:  gq --> g
+            56:  gfd --> gf
+            57:  gbeja --> aal
+            58:  cja --> acj
+            59:  fejja --> lj
+            60:  jdae --> jfd
+            61:  le --> l
+            62:  jace --> jaac
+            63:  jaae --> jaa
+            64:  cjb --> bcj
+            65:  edjb --> dej
+            66:  eddjb --> dedj
+            67:  jbae --> jba
+            68:  ejdac --> cedj
+            69:  jdace --> jdac
+            70:  fejdda --> ldd
+            71:  ldaa --> laa
+            72:  fcejda --> cld
+            73:  fdejda --> dld
+            74:  ldaf --> laf
+            75:  gbejda --> aald
+            76:  fejdja --> ldj
+            77:  lbeja --> fejl
+            78:  fcejf --> clb
+            79:  fdejf --> dlb
+            80:  gbejf --> aalb
+            81:  lbejda --> fejld
+            82:  fejlb --> lbejf
+            83:  cqa --> acq
+            84:  fejqa --> lq
+            85:  cqda --> acqd
+            86:  fejqda --> lqd
+            87:  cqb --> bcq
+            88:  eqdb --> deq
+            89:  cqdb --> bcqd
+            90:  eqddb --> deqd
+            91:  ceaa --> eg
+            92:  cedac --> ejaa
+            93:  cedaa --> eg
+            94:  ceaf --> egb
+            95:  ejdaac --> cedja
+            96:  cdefc --> jeb
+            97:  eaefc --> ceeb
+            98:  gefc --> geb
+            99:  cejb --> efcj
+           100:  ceqb --> efcq
+           101:  eaaefc --> ceaeb
+           102:  cdec --> ejf
+           103:  cdeja --> jedc
+           104:  ceedc --> eaeja
+           105:  gedc --> geja
+           106:  cefdc --> ejaf
+           107:  cedjdc --> ejdja
+           108:  ceaedc --> eaaeja
+           109:  cedefc --> ejf
+           110:  cedeja --> cedj
+           111:  gaac --> gaa
+           112:  gafc --> gaf
+           113:  gaefc --> gaeb
+           114:  gaedc --> gaeja
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        158 |          3 |      100 |     0.316 |     0.000 |     0.116 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  dca --> j
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eac --> ce
+             6:  ebd --> de
+             7:  acdce --> acdc
+             8:  aaac --> aaa
+             9:  aaad --> aaa
+            10:  adc --> j
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eac --> ce
+             6:  ebd --> de
+             7:  aaac --> aaa
+             8:  aaad --> aaa
+             9:  adc --> j
+            10:  eaac --> cea
+            11:  eabc --> ceb
+            12:  ebad --> dea
+            13:  ebbd --> deb
+            14:  aaae --> aaa
+            15:  ja --> aj
+            16:  acdc --> cj
+            17:  cje --> cj
+            18:  cjce --> acjc
+            19:  addc --> dj
+            20:  abdc --> jb
+            21:  aaj --> aaa
+            22:  eaabc --> ceab
+            23:  eabac --> ceba
+            24:  eabbc --> cebb
+            25:  ebaad --> deaa
+            26:  ebabd --> deab
+            27:  ebj --> dce
+            28:  ebbad --> deba
+            29:  ebbbd --> debb
+            30:  acccdce --> acccdc
+            31:  jcdce --> jcdc
+            32:  cecdce --> cecdc
+            33:  ceedce --> ceedc
+            34:  jedce --> jedc
+            35:  ceaedce --> ceaedc
+            36:  cebedce --> cebedc
+            37:  aaaa --> aaa
+            38:  aaab --> aaa
+            39:  ajccdce --> ajccdc
+            40:  accdc --> ccj
+            41:  jdc --> dcj
+            42:  abcdc --> cjb
+            43:  cjde --> cjbd
+            44:  abccdcd --> ccjbd
+            45:  jbdcd --> dcjbd
+            46:  cedc --> ecj
+            47:  ecjbd --> cdecd
+            48:  aacj --> aaa
+            49:  ajcdc --> jcj
+            50:  ceje --> cej
+            51:  jje --> jj
+            52:  ceaje --> ceaj
+            53:  cdcee --> cdce
+            54:  cjcce --> aaa
+            55:  cejce --> ceajc
+            56:  acjbcd --> cjcde
+            57:  jjce --> ajjc
+            58:  acjbbcd --> cjcdeb
+            59:  acddc --> cdj
+            60:  adddc --> ddj
+            61:  abddc --> djb
+            62:  aadj --> aaa
+            63:  ajddc --> jdj
+            64:  jba --> abj
+            65:  aabcjcd --> cjcdea
+            66:  abbdc --> jbb
+            67:  ajbdc --> jjb
+            68:  jbje --> jbj
+            69:  jbjce --> abjjc
+            70:  ceaa --> ccea
+            71:  eaaa --> ccea
+            72:  ceajce --> cccea
+            73:  eaabac --> ceaba
+            74:  eaabbc --> ceabb
+            75:  ceabje --> ceabj
+            76:  ceabjce --> ceabajc
+            77:  eabaac --> cebaa
+            78:  eababc --> cebab
+            79:  eabbac --> cebba
+            80:  eabbbc --> cebbb
+            81:  cebbje --> cebbj
+            82:  cebbjce --> cebbajc
+            83:  ebaaa --> dccea
+            84:  ebaabd --> deaab
+            85:  ebaj --> dcea
+            86:  cdcece --> cdcce
+            87:  cdceae --> cdcea
+            88:  eabaaa --> cdccee
+            89:  aabacjcd --> cjcdeaa
+            90:  ebabad --> deaba
+            91:  ebabbd --> deabb
+            92:  aabcjbcd --> cjcdeab
+            93:  cjbj --> cdcj
+            94:  acjbcj --> cjcdc
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        173 |          0 |      100 |     0.284 |     0.034 |     0.116 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  eca --> ce
+             6:  edb --> de
+             7:  cdcae --> cdca
+             8:  caaa --> aaa
+             9:  daaa --> aaa
+            10:  dca --> j
+            11:  aba --> l
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  aba --> l
+             6:  eac --> ce
+             7:  ebd --> de
+             8:  acdce --> acdc
+             9:  aaac --> aaa
+            10:  aaad --> aaa
+            11:  adc --> j
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ca --> ac
+             2:  da --> ad
+             3:  cb --> bc
+             4:  db --> bd
+             5:  aba --> l
+             6:  eac --> ce
+             7:  ebd --> de
+             8:  aaac --> aaa
+             9:  aaad --> aaa
+            10:  adc --> j
+            11:  lc --> cl
+            12:  ld --> dl
+            13:  lba --> abl
+            14:  eaac --> cea
+            15:  eabc --> ceb
+            16:  ebad --> dea
+            17:  ebbd --> deb
+            18:  laac --> laa
+            19:  aaae --> aaa
+            20:  laad --> laa
+            21:  ja --> aj
+            22:  acdc --> cj
+            23:  cje --> cj
+            24:  cjce --> acjc
+            25:  addc --> dj
+            26:  abdc --> jb
+            27:  dcl --> abj
+            28:  aaj --> aaa
+            29:  lac --> cla
+            30:  lbc --> clb
+            31:  lad --> dla
+            32:  lbd --> dlb
+            33:  lbj --> jbl
+            34:  eaaa --> ceaa
+            35:  eaabc --> ceab
+            36:  ceba --> ecl
+            37:  eabbc --> cebb
+            38:  ebaad --> deaa
+            39:  ebabd --> deab
+            40:  ebj --> dce
+            41:  ebbad --> deba
+            42:  ebbbd --> debb
+            43:  acccdce --> acccdc
+            44:  jcdce --> jcdc
+            45:  cecdce --> cecdc
+            46:  ajbdcc --> jjbc
+            47:  ceedce --> ceedc
+            48:  jedce --> jedc
+            49:  cledce --> cledc
+            50:  ceaedce --> ceaedc
+            51:  cebedce --> cebedc
+            52:  aacl --> aal
+            53:  laabc --> laab
+            54:  laae --> laa
+            55:  aaaa --> aaa
+            56:  aaab --> aaa
+            57:  aadl --> aaa
+            58:  laabd --> laab
+            59:  laj --> laa
+            60:  ajccdce --> ajccdc
+            61:  accdc --> ccj
+            62:  jdc --> dcj
+            63:  abcdc --> cjb
+            64:  cjde --> cjbd
+            65:  abccdcd --> ccjbd
+            66:  jbdcd --> dcjbd
+            67:  cedc --> ecj
+            68:  ecjbd --> cdecd
+            69:  aacj --> aaa
+            70:  claa --> laa
+            71:  ajcdc --> jcj
+            72:  ceje --> cej
+            73:  jje --> jj
+            74:  clje --> clj
+            75:  ceaje --> ceaj
+            76:  cdcee --> cdce
+            77:  cjcce --> aaa
+            78:  cejce --> ceajc
+            79:  acjbcd --> cjcde
+            80:  jjce --> ajjc
+            81:  cljce --> laa
+            82:  ceajce --> cceaa
+            83:  cdcece --> ecljc
+            84:  acjbbcd --> cjcdeb
+            85:  acddc --> cdj
+            86:  adddc --> ddj
+            87:  abddc --> djb
+            88:  aadj --> aaa
+            89:  dlaa --> laa
+            90:  ajddc --> jdj
+            91:  jba --> abj
+            92:  aabj --> jl
+            93:  aabcjcd --> cjcdea
+            94:  abbdc --> jbb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        166 |          0 |      100 |     0.266 |     0.034 |     0.101 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aba --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  ba --> ab
+             2:  aab --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          3 |          0 |        1 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aba --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  ba --> ab
+             2:  aab --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          3 |          0 |        1 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aba --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  ba --> ab
+             2:  aab --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          3 |          0 |        1 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 a.>b.>c.>d                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> <eps>
+             2:  aa --> d
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  aba --> <eps>
+             2:  aa --> d
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  aa --> d
+             2:  ab --> ba
+             3:  bd --> <eps>
+             4:  ad --> da
+             5:  db --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          6 |          2 |        3 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  V
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 a.>b.>c.>d                                *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  aba --> <eps>
+             2:  ab --> c
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  ab --> c
+             2:  ca --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  ca --> <eps>
+             2:  b --> cc
+             3:  ac --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          2 |          2 |        2 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

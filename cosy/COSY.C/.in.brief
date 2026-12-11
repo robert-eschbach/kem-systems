@@ -1,0 +1,15 @@
+
+
+                   *          INTERRUPT         *
+
+                   COMMANDS:    IN             switches the IR on
+                               -IN             switches the IR off
+
+                                IS:<integer>   number of steps
+                                               between two breaks
+
+                                ST             stops the completion run
+                                CO             continuous the completion run
+
+                   DEFAULTS:    IN
+                                IS:10

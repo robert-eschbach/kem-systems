@@ -1,0 +1,19 @@
+
+
+                   *        NEW_ALPHABET        *
+
+
+                   It is possible to  use  a  predefined  alphabet
+                   that consists  of  digits  and  letters  or  to
+                   define a special alphabet using  any  character
+                   except ';' '\' '-' and '.'.
+
+                   COMMANDS :      NA:DL     <alphabet> : =      
+                                             {<digits>,<letters>}
+                                   NA:AS     <alphabet> : =      
+                                             {all ASCII-chars   }
+                                   NA:SP     reads a special
+                                             alphabet
+
+                   DEFAULT  :      NA:DL
+

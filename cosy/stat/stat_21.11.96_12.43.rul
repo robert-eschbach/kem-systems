@@ -1,0 +1,603 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +   1000    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 x.>a.>b.>c.>t.>y.>o.>l.>p                 *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 *|    r              0|    r              1|    r
+                 2|    r              3|    r              4|    r
+                 5|    r              6|    r              7|    r
+                 8|    r              9|    r              A|    r
+                 B|    r              C|    r              D|    r
+                 E|    r              F|    r              G|    r
+                 H|    r              I|    r              J|    r
+                 K|    r              L|    r              M|    r
+                 N|    r              O|    r              P|    r
+                 Q|    r              R|    r              S|    r
+                 T|    r              U|    r              V|    r
+                 W|    r              X|    r              Y|    r
+                 Z|    r              a|    r              b|    r
+                 c|    r              d|    r              e|    r
+                 f|    r              g|    r              h|    r
+                 i|    r              j|    r              k|    r
+                 l|    r              m|    r              n|    r
+                 o|    r              p|    r              q|    r
+                 r|    r              s|    r              t|    r
+                 u|    r              v|    r              w|    r
+                 x|    r              y|    r              z|    r
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  xa --> atx
+             2:  xt --> tx
+             3:  xb --> bx
+             4:  xy --> <eps>
+             5:  ab --> <eps>
+             6:  xaa --> o
+             7:  ob --> l
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  xa --> atx
+             2:  xt --> tx
+             3:  xb --> bx
+             4:  xy --> <eps>
+             5:  ab --> <eps>
+             6:  ob --> l
+             7:  atatx --> o
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many rules !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  ab --> <eps>
+             2:  ob --> l
+             3:  x --> lb
+             4:  lbt --> tlb
+             5:  blb --> lbb
+             6:  lby --> <eps>
+             7:  lba --> l
+             8:  albb --> lb
+             9:  olbb --> llb
+            10:  lbbt --> btlb
+            11:  bllbb --> llbbb
+            12:  at --> ly
+            13:  lyl --> o
+            14:  lyb --> <eps>
+            15:  lytlb --> lt
+            16:  lbby --> b
+            17:  lbba --> bl
+            18:  allbbb --> llbb
+            19:  ollbbb --> lllbb
+            20:  lbbbt --> bbtlb
+            21:  blllbbb --> lllbbbb
+            22:  alllbbbb --> lllbbb
+            23:  olllbbbb --> llllbbb
+            24:  bllllbbbb --> llllbbbbb
+            25:  la --> o
+            26:  lyo --> oyl
+            27:  oa --> oyl
+            28:  oylt --> oly
+            29:  oyb --> ly
+            30:  lyttlb --> ltt
+            31:  lytllbb --> ltlb
+            32:  lty --> lyt
+            33:  lta --> lytl
+            34:  lytlllbbb --> ltllbb
+            35:  lbbby --> bb
+            36:  lbbba --> bbl
+            37:  allllbbbbb --> llllbbbb
+            38:  ollllbbbbb --> lllllbbbb
+            39:  lbbbbt --> bbbtlb
+            40:  blllllbbbbb --> lllllbbbbbb
+            41:  lytllllbbbb --> ltlllbbb
+            42:  alllllbbbbbb --> lllllbbbbb
+            43:  olllllbbbbbb --> llllllbbbbb
+            44:  bllllllbbbbbb --> llllllbbbbbbb
+            45:  allllllbbbbbbb --> llllllbbbbbb
+            46:  ollllllbbbbbbb --> lllllllbbbbbb
+            47:  lytlllllbbbbb --> ltllllbbbb
+            48:  blllllllbbbbbbb --> lllllllbbbbbbbb
+            49:  alllllllbbbbbbbb --> lllllllbbbbbbb
+            50:  olllllllbbbbbbbb --> llllllllbbbbbbb
+            51:  bllllllllbbbbbbbb --> llllllllbbbbbbbbb
+            52:  lbo --> ltl
+            53:  lbl --> ltlb
+            54:  lbbo --> bltl
+            55:  ot --> lly
+            56:  oyt --> llyy
+            57:  llyylb --> lly
+            58:  llyytlb --> llyt
+            59:  llya --> llyyl
+            60:  llyyttlb --> llytt
+            61:  llyytllbb --> llt
+            62:  llyty --> llyyt
+            63:  llyta --> llyytl
+            64:  llyytlllbbb --> lltlb
+            65:  llyyb --> ly
+            66:  llyytllllbbbb --> lltllbb
+            67:  llyytlllllbbbbb --> lltlllbbb
+            68:  llyyllllbbbb --> llllbb
+            69:  llyylllllbbbbb --> lllllbbb
+            70:  llyyllbb --> ll
+            71:  llyylllbbb --> lllb
+            72:  oylb --> o
+            73:  oyllbb --> olb
+            74:  oylllbbb --> ollbb
+            75:  oyllllbbbb --> olllbbb
+            76:  lytttlb --> lttt
+            77:  lyttllbb --> lttlb
+            78:  ltty --> lytt
+            79:  ltta --> lyttl
+            80:  lyttbtlb --> lttbt
+            81:  lyttlllbbb --> lttllbb
+            82:  lttby --> lyttb
+            83:  lttba --> lyttbl
+            84:  lyttbbtlb --> lttbbt
+            85:  lyttllllbbbb --> lttlllbbb
+            86:  lyttlllllbbbbb --> lttllllbbbb
+            87:  lytllllllbbbbbb --> ltlllllbbbbb
+            88:  oylyt --> olyy
+            89:  lytlt --> ltly
+            90:  olya --> olyyl
+            91:  lytlllllllbbbbbbb --> ltllllllbbbbbb
+            92:  lbbbby --> bbb
+            93:  lttbby --> lyttbb
+            94:  olyyb --> oy
+            95:  lbbbba --> bbbl
+            96:  lbbbly --> bblt
+            97:  lttbba --> lyttbbl
+            98:  lyttblt --> lttbly
+            99:  allllllllbbbbbbbbb --> llllllllbbbbbbbb
+           100:  oylllllbbbbb --> ollllbbbb
+           101:  ollllllllbbbbbbbbb --> lllllllllbbbbbbbb
+           102:  lbbbbbt --> bbbbtlb
+           103:  lyttbbbtlb --> lttbbbt
+           104:  blllllllllbbbbbbbbb --> lllllllllbbbbbbbbbb
+           105:  lyttllllllbbbbbb --> lttlllllbbbbb
+           106:  lytllllllllbbbbbbbb --> ltlllllllbbbbbbb
+           107:  alllllllllbbbbbbbbbb --> lllllllllbbbbbbbbb
+           108:  olllllllllbbbbbbbbbb --> llllllllllbbbbbbbbb
+           109:  bllllllllllbbbbbbbbbb --> llllllllllbbbbbbbbbbb
+           110:  lytlllllllllbbbbbbbbb --> ltllllllllbbbbbbbb
+           111:  oyllllllbbbbbb --> olllllbbbbb
+           112:  allllllllllbbbbbbbbbbb --> llllllllllbbbbbbbbbb
+           113:  ollllllllllbbbbbbbbbbb --> lllllllllllbbbbbbbbbb
+           114:  lyttlllllllbbbbbbb --> lttllllllbbbbbb
+           115:  blllllllllllbbbbbbbbbbb --> lllllllllllbbbbbbbbbbbb
+           116:  lytllllllllllbbbbbbbbbb --> ltlllllllllbbbbbbbbb
+           117:  alllllllllllbbbbbbbbbbbb --> lllllllllllbbbbbbbbbbb
+           118:  olllllllllllbbbbbbbbbbbb --> llllllllllllbbbbbbbbbbb
+           119:  bllllllllllllbbbbbbbbbbbb --> llllllllllllbbbbbbbbbbbbb
+           120:  oylllllllbbbbbbb --> ollllllbbbbbb
+           121:  allllllllllllbbbbbbbbbbbbb --> llllllllllllbbbbbbbbbbbb
+           122:  ollllllllllllbbbbbbbbbbbbb --> lllllllllllllbbbbbbbbbbbb
+           123:  lytlllllllllllbbbbbbbbbbb --> ltllllllllllbbbbbbbbbb
+           124:  lyttllllllllbbbbbbbb --> lttlllllllbbbbbbb
+           125:  blllllllllllllbbbbbbbbbbbbb --> lllllllllllllbbbbbbbbbbbbbb
+           126:  alllllllllllllbbbbbbbbbbbbbb --> lllllllllllllbbbbbbbbbbbbb
+           127:  olllllllllllllbbbbbbbbbbbbbb --> llllllllllllllbbbbbbbbbbbbb
+           128:  lytllllllllllllbbbbbbbbbbbb --> ltlllllllllllbbbbbbbbbbb
+           129:  bllllllllllllllbbbbbbbbbbbbbb --> llllllllllllllbbbbbbbbbbbbbbb
+           130:  oyllllllllbbbbbbbb --> olllllllbbbbbbb
+           131:  allllllllllllllbbbbbbbbbbbbbbb --> llllllllllllllbbbbbbbbbbbbbb
+           132:  ollllllllllllllbbbbbbbbbbbbbbb --> lllllllllllllllbbbbbbbbbbbbbb
+           133:  lyttlllllllllbbbbbbbbb --> lttllllllllbbbbbbbb
+           134:  lytlllllllllllllbbbbbbbbbbbbb --> ltllllllllllllbbbbbbbbbbbb
+           135:  blllllllllllllllbbbbbbbbbbbbbbb --> lllllllllllllllbbbbbbbbbbbbbbbb
+           136:  alllllllllllllllbbbbbbbbbbbbbbbb --> lllllllllllllllbbbbbbbbbbbbbbb
+           137:  olllllllllllllllbbbbbbbbbbbbbbbb --> llllllllllllllllbbbbbbbbbbbbbbb
+           138:  bllllllllllllllllbbbbbbbbbbbbbbbb --> llllllllllllllllbbbbbbbbbbbbbbbbb
+           139:  ltlbb --> llbb
+           140:  lbbl --> bltlb
+           141:  ltb --> lb
+           142:  lytb --> <eps>
+           143:  llyytb --> ly
+           144:  ltllbbb --> lllbbb
+           145:  ltlllbbbb --> llllbbbb
+           146:  ltllllbbbbb --> lllllbbbbb
+           147:  ltlllllbbbbbb --> llllllbbbbbb
+           148:  ltllllllbbbbbbb --> lllllllbbbbbbb
+           149:  ltlllllllbbbbbbbb --> llllllllbbbbbbbb
+           150:  ltllllllllbbbbbbbbb --> lllllllllbbbbbbbbb
+           151:  lbbbo --> bbltl
+           152:  olyylb --> oly
+           153:  llyyllllllbbbbbb --> llllllbbbb
+           154:  llyylllllllbbbbbbb --> lllllllbbbbb
+           155:  llyyllllllllbbbbbbbb --> llllllllbbbbbb
+           156:  llyylllllllllbbbbbbbbb --> lllllllllbbbbbbb
+           157:  olyytlb --> olyt
+           158:  llyytllllllbbbbbb --> lltllllbbbb
+           159:  llyytlllllllbbbbbbb --> lltlllllbbbbb
+           160:  llyytllllllllbbbbbbbb --> lltllllllbbbbbb
+           161:  llyytlllllllllbbbbbbbbb --> lltlllllllbbbbbbb
+           162:  llyylt --> loy
+           163:  llyytttlb --> llyttt
+           164:  llyyttllbb --> lltt
+           165:  llytty --> llyytt
+           166:  llytta --> llyyttl
+           167:  llyyttbtlb --> llyttbt
+           168:  llyyttlllbbb --> llttlb
+           169:  olyyttlb --> olytt
+           170:  llyttby --> llyyttb
+           171:  llyttba --> llyyttbl
+           172:  llyyttbbtlb --> llyttbbt
+           173:  llyyttllllbbbb --> llttllbb
+           174:  llyyttlllllbbbbb --> llttlllbbb
+           175:  llyttbby --> llyyttbb
+           176:  llyttbba --> llyyttbbl
+           177:  llyyttbbbtlb --> llyttbbbt
+           178:  llyyttllllllbbbbbb --> llttllllbbbb
+           179:  llyyttlllllllbbbbbbb --> llttlllllbbbbb
+           180:  llyyttllllllllbbbbbbbb --> llttllllllbbbbbb
+           181:  llyyttlllllllllbbbbbbbbb --> llttlllllllbbbbbbb
+           182:  llyyttltl --> llytto
+           183:  llyyttbltl --> llyttbo
+           184:  olyytllbb --> olt
+           185:  llyytllllllllllbbbbbbbbbb --> lltllllllllbbbbbbbb
+           186:  olyty --> olyyt
+           187:  llyytlt --> llytly
+           188:  olyta --> olyytl
+           189:  olyytlllbbb --> oltlb
+           190:  llyytlllllllllllbbbbbbbbbbb --> lltlllllllllbbbbbbbbb
+           191:  olyytllllbbbb --> oltllbb
+           192:  llyytllllllllllllbbbbbbbbbbbb --> lltllllllllllbbbbbbbbbb
+           193:  olyytlllllbbbbb --> oltlllbbb
+           194:  llyytlllllllllllllbbbbbbbbbbbbb --> lltlllllllllllbbbbbbbbbbb
+           195:  olyyllllbbbb --> olllbb
+           196:  llyyllllllllllbbbbbbbbbb --> llllllllllbbbbbbbb
+           197:  llyylllllllllllbbbbbbbbbbb --> lllllllllllbbbbbbbbb
+           198:  llyyllllllllllllbbbbbbbbbbbb --> llllllllllllbbbbbbbbbb
+           199:  olyylllllbbbbb --> ollllbbb
+           200:  llyylllllllllllllbbbbbbbbbbbbb --> lllllllllllllbbbbbbbbbbb
+           201:  olyyllbb --> ol
+           202:  olyylllbbb --> ollb
+           203:  oylllllllllbbbbbbbbb --> ollllllllbbbbbbbb
+           204:  oyllllllllllbbbbbbbbbb --> olllllllllbbbbbbbbb
+           205:  oylllllllllllbbbbbbbbbbb --> ollllllllllbbbbbbbbbb
+           206:  oyllllllllllllbbbbbbbbbbbb --> olllllllllllbbbbbbbbbbb
+           207:  lyttttlb --> ltttt
+           208:  lytttllbb --> ltttlb
+           209:  lttty --> lyttt
+           210:  lttta --> lytttl
+           211:  lytttbtlb --> ltttbt
+           212:  lytttlllbbb --> ltttllbb
+           213:  ltttby --> lytttb
+           214:  ltttba --> lytttbl
+           215:  lytttbbtlb --> ltttbbt
+           216:  lytttllllbbbb --> ltttlllbbb
+           217:  lytttlllllbbbbb --> ltttllllbbbb
+           218:  ltttbby --> lytttbb
+           219:  ltttbba --> lytttbbl
+           220:  lytttbbbtlb --> ltttbbbt
+           221:  lytttllllllbbbbbb --> ltttlllllbbbbb
+           222:  lytttlllllllbbbbbbb --> ltttllllllbbbbbb
+           223:  lytttllllllllbbbbbbbb --> ltttlllllllbbbbbbb
+           224:  lytttlllllllllbbbbbbbbb --> ltttllllllllbbbbbbbb
+           225:  lytttltl --> lttto
+           226:  lytttbltl --> ltttbo
+           227:  lyttllllllllllbbbbbbbbbb --> lttlllllllllbbbbbbbbb
+           228:  lyttlt --> lttly
+           229:  lyttbttlb --> lttbtt
+           230:  lttbty --> lyttbt
+           231:  lttbta --> lyttbtl
+           232:  lyttbtbtlb --> lttbtbt
+           233:  lyttbtlllbbb --> lttbtllbb
+           234:  lttbtby --> lyttbtb
+           235:  lttbtba --> lyttbtbl
+           236:  lyttbtbbtlb --> lttbtbbt
+           237:  lyttbtllllbbbb --> lttbtlllbbb
+           238:  lyttbtlllllbbbbb --> lttbtllllbbbb
+           239:  lttbtbby --> lyttbtbb
+           240:  lttbtbba --> lyttbtbbl
+           241:  lyttbtbbbtlb --> lttbtbbbt
+           242:  lyttbtllllllbbbbbb --> lttbtlllllbbbbb
+           243:  lyttbtlllllllbbbbbbb --> lttbtllllllbbbbbb
+           244:  lyttbtllllllllbbbbbbbb --> lttbtlllllllbbbbbbb
+           245:  lyttbtlllllllllbbbbbbbbb --> lttbtllllllllbbbbbbbb
+           246:  lyttbtltl --> lttbto
+           247:  lyttbtbltl --> lttbtbo
+           248:  lyttlllllllllllbbbbbbbbbbb --> lttllllllllllbbbbbbbbbb
+           249:  olyytb --> oy
+           250:  lyttbbttlb --> lttbbtt
+           251:  lttbbty --> lyttbbt
+           252:  lttbbta --> lyttbbtl
+           253:  lyttbbtbtlb --> lttbbtbt
+           254:  lyttbbtlllbbb --> lttbbtllbb
+           255:  lttbbtby --> lyttbbtb
+           256:  lttbbtba --> lyttbbtbl
+           257:  lyttbbtbbtlb --> lttbbtbbt
+           258:  lyttbbtllllbbbb --> lttbbtlllbbb
+           259:  lyttbbtlllllbbbbb --> lttbbtllllbbbb
+           260:  lttbbtbby --> lyttbbtbb
+           261:  lttbbtbba --> lyttbbtbbl
+           262:  lyttbbtbbbtlb --> lttbbtbbbt
+           263:  lyttbbtllllllbbbbbb --> lttbbtlllllbbbbb
+           264:  lyttbbtlllllllbbbbbbb --> lttbbtllllllbbbbbb
+           265:  lyttbbtllllllllbbbbbbbb --> lttbbtlllllllbbbbbbb
+           266:  lyttbbtlllllllllbbbbbbbbb --> lttbbtllllllllbbbbbbbb
+           267:  lyttbbtltl --> lttbbto
+           268:  lyttbbtbltl --> lttbbtbo
+           269:  lyttllllllllllllbbbbbbbbbbbb --> lttlllllllllllbbbbbbbbbbb
+           270:  lyttlllllllllllllbbbbbbbbbbbbb --> lttllllllllllllbbbbbbbbbbbb
+           271:  lytllllllllllllllbbbbbbbbbbbbbb --> ltlllllllllllllbbbbbbbbbbbbb
+           272:  olyyllllllbbbbbb --> olllllbbbb
+           273:  lytlyt --> ltlyy
+           274:  ltlya --> ltlyyl
+           275:  ltlyty --> ltlyyt
+           276:  ltlyta --> ltlyytl
+           277:  ltlyytb --> lyt
+           278:  olyylt --> ooy
+           279:  olyylllllllbbbbbbb --> ollllllbbbbb
+           280:  olyyllllllllbbbbbbbb --> olllllllbbbbbb
+           281:  lytlllllllllllllllbbbbbbbbbbbbbbb --> ltllllllllllllllbbbbbbbbbbbbbb
+           282:  lbbbbby --> bbbb
+           283:  lttbbby --> lyttbbb
+           284:  llyttbbby --> llyyttbbb
+           285:  ltttbbby --> lytttbbb
+           286:  lttbtbbby --> lyttbtbbb
+           287:  lttbbtbbby --> lyttbbtbbb
+           288:  lbbbbba --> bbbbl
+           289:  lbbbbly --> bbblt
+           290:  lttbbba --> lyttbbbl
+           291:  llyttbbba --> llyyttbbbl
+           292:  ltttbbba --> lytttbbbl
+           293:  lttbtbbba --> lyttbtbbbl
+           294:  lttbbtbbba --> lyttbbtbbbl
+           295:  lbbblt --> bblttlb
+           296:  lyttbblt --> lttbbly
+           297:  llyyttbblt --> llyttbbly
+           298:  lytttbblt --> ltttbbly
+           299:  lyttbtbblt --> lttbtbbly
+           300:  lyttbbtbblt --> lttbbtbbly
+           301:  lyttblyt --> lttblyy
+           302:  lttblya --> lttblyyl
+           303:  lttblyty --> lttblyyt
+           304:  lttblyta --> lttblyytl
+           305:  lttblyytb --> lyttb
+           306:  lttbtlb --> tllbb
+           307:  lyttbtllbb --> tllbb
+           308:  allllllllllllllllbbbbbbbbbbbbbbbbb --> llllllllllllllllbbbbbbbbbbbbbbbb
+           309:  olyylllllllllbbbbbbbbb --> ollllllllbbbbbbb
+           310:  oylllllllllllllbbbbbbbbbbbbb --> ollllllllllllbbbbbbbbbbbb
+           311:  ollllllllllllllllbbbbbbbbbbbbbbbbb --> lllllllllllllllllbbbbbbbbbbbbbbbb
+           312:  lbbbbbbt --> bbbbbtlb
+           313:  lyttbbbbtlb --> lttbbbbt
+           314:  llyyttbbbbtlb --> llyttbbbbt
+           315:  lytttbbbbtlb --> ltttbbbbt
+           316:  lyttbtbbbbtlb --> lttbtbbbbt
+           317:  lyttbbtbbbbtlb --> lttbbtbbbbt
+           318:  lyttbbbttlb --> lttbbbtt
+           319:  lyttbbbtllbb --> lttbbbtlb
+           320:  lttbbbty --> lyttbbbt
+           321:  lttbbbta --> lyttbbbtl
+           322:  lyttbbbtbtlb --> lttbbbtbt
+           323:  lyttbbbtlllbbb --> lttbbbtllbb
+           324:  lttbbbtby --> lyttbbbtb
+           325:  lttbbbtba --> lyttbbbtbl
+           326:  lyttbbbtbbtlb --> lttbbbtbbt
+           327:  lyttbbbtllllbbbb --> lttbbbtlllbbb
+           328:  lyttbbbtlllllbbbbb --> lttbbbtllllbbbb
+           329:  lttbbbtbby --> lyttbbbtbb
+           330:  lttbbbtbba --> lyttbbbtbbl
+           331:  lyttbbbtbbbtlb --> lttbbbtbbbt
+           332:  lyttbbbtllllllbbbbbb --> lttbbbtlllllbbbbb
+           333:  lyttbbbtlllllllbbbbbbb --> lttbbbtllllllbbbbbb
+           334:  lyttbbbtllllllllbbbbbbbb --> lttbbbtlllllllbbbbbbb
+           335:  lyttbbbtlllllllllbbbbbbbbb --> lttbbbtllllllllbbbbbbbb
+           336:  lyttbbbtltl --> lttbbbto
+           337:  lyttbbbtbltl --> lttbbbtbo
+           338:  lttbbbtbbby --> lyttbbbtbbb
+           339:  lttbbbtbbba --> lyttbbbtbbbl
+           340:  lyttbbbtbblt --> lttbbbtbbly
+           341:  lyttbbbtbbbbtlb --> lttbbbtbbbbt
+           342:  lttbbtlb --> btllbb
+           343:  lyttbbtllbb --> btllbb
+           344:  ltlllllllllbbbbbbbbbb --> llllllllllbbbbbbbbbb
+           345:  blllllllllllllllllbbbbbbbbbbbbbbbbb --> lllllllllllllllllbbbbbbbbbbbbbbbbbb
+           346:  llyyttllllllllllbbbbbbbbbb --> llttllllllllbbbbbbbb
+           347:  llyytllllllllllllllbbbbbbbbbbbbbb --> lltllllllllllllbbbbbbbbbbbb
+           348:  llyyllllllllllllllbbbbbbbbbbbbbb --> llllllllllllllbbbbbbbbbbbb
+           349:  lytttllllllllllbbbbbbbbbb --> ltttlllllllllbbbbbbbbb
+           350:  lyttbtllllllllllbbbbbbbbbb --> lttbtlllllllllbbbbbbbbb
+           351:  lyttbbtllllllllllbbbbbbbbbb --> lttbbtlllllllllbbbbbbbbb
+           352:  lyttllllllllllllllbbbbbbbbbbbbbb --> lttlllllllllllllbbbbbbbbbbbbb
+           353:  lytllllllllllllllllbbbbbbbbbbbbbbbb --> ltlllllllllllllllbbbbbbbbbbbbbbb
+           354:  alllllllllllllllllbbbbbbbbbbbbbbbbbb --> lllllllllllllllllbbbbbbbbbbbbbbbbb
+           355:  oyllllllllllllllbbbbbbbbbbbbbb --> olllllllllllllbbbbbbbbbbbbb
+           356:  olllllllllllllllllbbbbbbbbbbbbbbbbbb --> llllllllllllllllllbbbbbbbbbbbbbbbbb
+           357:  lyttbbbtllllllllllbbbbbbbbbb --> lttbbbtlllllllllbbbbbbbbb
+           358:  bllllllllllllllllllbbbbbbbbbbbbbbbbbb --> llllllllllllllllllbbbbbbbbbbbbbbbbbbb
+           359:  olyytllllllbbbbbb --> oltllllbbbb
+           360:  lyttlllllllllllllllbbbbbbbbbbbbbbb --> lttllllllllllllllbbbbbbbbbbbbbb
+           361:  lytlllllllllllllllllbbbbbbbbbbbbbbbbb --> ltllllllllllllllllbbbbbbbbbbbbbbbb
+           362:  olyyllllllllllbbbbbbbbbb --> olllllllllbbbbbbbb
+           363:  allllllllllllllllllbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllbbbbbbbbbbbbbbbbbb
+           364:  ollllllllllllllllllbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllbbbbbbbbbbbbbbbbbb
+           365:  ltllllllllllbbbbbbbbbbb --> lllllllllllbbbbbbbbbbb
+           366:  llyyttlllllllllllbbbbbbbbbbb --> llttlllllllllbbbbbbbbb
+           367:  llyytlllllllllllllllbbbbbbbbbbbbbbb --> lltlllllllllllllbbbbbbbbbbbbb
+           368:  llyylllllllllllllllbbbbbbbbbbbbbbb --> lllllllllllllllbbbbbbbbbbbbb
+           369:  lytttlllllllllllbbbbbbbbbbb --> ltttllllllllllbbbbbbbbbb
+           370:  lyttbtlllllllllllbbbbbbbbbbb --> lttbtllllllllllbbbbbbbbbb
+           371:  lyttbbtlllllllllllbbbbbbbbbbb --> lttbbtllllllllllbbbbbbbbbb
+           372:  oylllllllllllllllbbbbbbbbbbbbbbb --> ollllllllllllllbbbbbbbbbbbbbb
+           373:  lyttbbbtlllllllllllbbbbbbbbbbb --> lttbbbtllllllllllbbbbbbbbbb
+           374:  blllllllllllllllllllbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllbbbbbbbbbbbbbbbbbbbb
+           375:  lyttllllllllllllllllbbbbbbbbbbbbbbbb --> lttlllllllllllllllbbbbbbbbbbbbbbb
+           376:  lytllllllllllllllllllbbbbbbbbbbbbbbbbbb --> ltlllllllllllllllllbbbbbbbbbbbbbbbbb
+           377:  alllllllllllllllllllbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllbbbbbbbbbbbbbbbbbbb
+           378:  olllllllllllllllllllbbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllllbbbbbbbbbbbbbbbbbbb
+           379:  bllllllllllllllllllllbbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb
+           380:  lytlllllllllllllllllllbbbbbbbbbbbbbbbbbbb --> ltllllllllllllllllllbbbbbbbbbbbbbbbbbb
+           381:  oyllllllllllllllllbbbbbbbbbbbbbbbb --> olllllllllllllllbbbbbbbbbbbbbbb
+           382:  olyylllllllllllbbbbbbbbbbb --> ollllllllllbbbbbbbbb
+           383:  allllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllllbbbbbbbbbbbbbbbbbbbb
+           384:  ollllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllllbbbbbbbbbbbbbbbbbbbb
+           385:  olyytlllllllbbbbbbb --> oltlllllbbbbb
+           386:  lyttlllllllllllllllllbbbbbbbbbbbbbbbbb --> lttllllllllllllllllbbbbbbbbbbbbbbbb
+           387:  ltlllllllllllbbbbbbbbbbbb --> llllllllllllbbbbbbbbbbbb
+           388:  llyyttllllllllllllbbbbbbbbbbbb --> llttllllllllllbbbbbbbbbb
+           389:  llyytllllllllllllllllbbbbbbbbbbbbbbbb --> lltllllllllllllllbbbbbbbbbbbbbb
+           390:  llyyllllllllllllllllbbbbbbbbbbbbbbbb --> llllllllllllllllbbbbbbbbbbbbbb
+           391:  lytttllllllllllllbbbbbbbbbbbb --> ltttlllllllllllbbbbbbbbbbb
+           392:  lyttbtllllllllllllbbbbbbbbbbbb --> lttbtlllllllllllbbbbbbbbbbb
+           393:  lyttbbtllllllllllllbbbbbbbbbbbb --> lttbbtlllllllllllbbbbbbbbbbb
+           394:  lyttbbbtllllllllllllbbbbbbbbbbbb --> lttbbbtlllllllllllbbbbbbbbbbb
+           395:  blllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb
+           396:  lytllllllllllllllllllllbbbbbbbbbbbbbbbbbbbb --> ltlllllllllllllllllllbbbbbbbbbbbbbbbbbbb
+           397:  oylllllllllllllllllbbbbbbbbbbbbbbbbb --> ollllllllllllllllbbbbbbbbbbbbbbbb
+           398:  alllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb
+           399:  olllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb
+           400:  lyttllllllllllllllllllbbbbbbbbbbbbbbbbbb --> lttlllllllllllllllllbbbbbbbbbbbbbbbbb
+           401:  bllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbb
+           402:  lytlllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb --> ltllllllllllllllllllllbbbbbbbbbbbbbbbbbbbb
+           403:  olyyllllllllllllbbbbbbbbbbbb --> olllllllllllbbbbbbbbbb
+           404:  allllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbb --> llllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb
+           405:  ollllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb
+           406:  ltllllllllllllbbbbbbbbbbbbb --> lllllllllllllbbbbbbbbbbbbb
+           407:  llyyttlllllllllllllbbbbbbbbbbbbb --> llttlllllllllllbbbbbbbbbbb
+           408:  llyytlllllllllllllllllbbbbbbbbbbbbbbbbb --> lltlllllllllllllllbbbbbbbbbbbbbbb
+           409:  llyylllllllllllllllllbbbbbbbbbbbbbbbbb --> lllllllllllllllllbbbbbbbbbbbbbbb
+           410:  lytttlllllllllllllbbbbbbbbbbbbb --> ltttllllllllllllbbbbbbbbbbbb
+           411:  lyttbtlllllllllllllbbbbbbbbbbbbb --> lttbtllllllllllllbbbbbbbbbbbb
+           412:  lyttbbtlllllllllllllbbbbbbbbbbbbb --> lttbbtllllllllllllbbbbbbbbbbbb
+           413:  lyttbbbtlllllllllllllbbbbbbbbbbbbb --> lttbbbtllllllllllllbbbbbbbbbbbb
+           414:  oyllllllllllllllllllbbbbbbbbbbbbbbbbbb --> olllllllllllllllllbbbbbbbbbbbbbbbbb
+           415:  lyttlllllllllllllllllllbbbbbbbbbbbbbbbbbbb --> lttllllllllllllllllllbbbbbbbbbbbbbbbbbb
+           416:  blllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbbb
+           417:  lytllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbb --> ltlllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbb
+           418:  alllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbbb --> lllllllllllllllllllllllbbbbbbbbbbbbbbbbbbbbbbb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1931 |          3 |      501 |    45.514 |    30.875 |     7.690 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (critical_pair)              *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *   3862  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  "unnecessarily" rules treated            *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *      3  pairs had been eliminated                *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (minimize)                   *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *      0  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (time)                       *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       * 45.514  sec for completion                       *
+       *                                                  *
+       * 30.875  sec for normalizing the crit. pairs      *
+       *                                                  *
+       *  7.690  sec for minimizing                       *
+       *                                                  *
+       *  0.000  sec for eliminating                      *
+       *                                                  *
+       *                                                  *
+       ****************************************************

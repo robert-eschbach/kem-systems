@@ -1,0 +1,5 @@
+> (scpa-parse *standard-input*)
+1+
+2
+(BLOCK NIL (+ 1 2))
+#S(TOKEN TYPE PROGRAM STRING "" VAL (BLOCK NIL (+ 1 2)))

@@ -1,0 +1,96 @@
+
+Nun zu WEAK : Dies Programm versucht ein monadisches WES, das eine Gruppe
+darstellt, zu einem schwach konfluenten WES zu vervollstaendigen.
+Die Eingabe kann entweder per Hand ohne per Datei erfolgen. Bei Datei-Eingabe
+ist beachten, dass die Datei im (abgespeckten) COSY-Format vorliegt, d.h.
+erste Zeile "nr: 4711;" und der Rest wie gehabt (mit Backslashes).
+Wird das Ausgangssystem per Hand eingegeben, so wird automatisch eine
+entsprechende Datei fuer dieses WES erstellt. 
+
+Zur naeheren Analyse wird nebenbei ein kleines Protokoll erstellt, dessen Name 
+spaeter bekannt gegeben wird. Es beinhaltet fuer jeden Test seine Eingabe, seine Auswirkung (Bildung neuer Regeln) und seine absolute Laufzeit in Sekunden.
+
+Zwischen einzelnen Testbloecken wird neben der aktuellen Laufgesamtzeit auch
+noch ein 7-tupel ausgegeben, das anzeigt wieviele "struct ?" allokiert wurden
+im Einzelnen sind dies
+
+   alphabet, automat (stets 7), kanten (k*20000), knoten (k*2000),
+   knotenebene, knotenkubus, knotenliste (k*2000), stack, wortpaar.
+
+Sie geben einen Einblick in die ungefaehre Groesse der betrachteten Automaten.
+Am Ende des Prokolls findet sich dann eine Angabe des fuer diese Strukturen
+benoetigten Speicherplatzes.
+
+Eine typische Weak-Sitzung sieht folgendermassen aus
+
+church[siemon] (58) : weak
+
+
+Dieses Programm stellt folgenden Tool zur Verfuegung :
+Ein endliches monadisches WES, das mit der durch ASCII induzierten laengenlexikographischen Ordnung vertraeglich ist, und dessen Monoid eine Gruppe ist, wird zu einem schwach konfluenten WES aequivalent erweitert. 
+Wenn das zu konstruierende System nicht endlich ist, so wird der zur Verfuegung stehende Speicherplatz nicht ausreichen. 
+
+ * bezeichnet das leere Wort 
+
+Soll das zu bearbeitende Regelsystem aus einem File gelesen werden ?
+Wenn ja, dann gebe bitte den Dateinamen an ( * sonst ) 
+ 
+   Datei : *
+
+Wieviele Regeln willst Du eingeben : 2
+
+   1. Regel linke Seite  : ab
+   1. Regel rechte Seite : *
+
+   2. Regel linke Seite  : bb
+   2. Regel rechte Seite : c
+
+Eingabe abgespeichert unter : weak_in_14.03.95_14.05.rul
+
+R0 : 
+   1:        ab --> *            2:        bb --> c         
+
+
+R1 : 
+   1:        ba --> *            2:        ab --> *         
+   3:        bb --> c         
+
+
+R2 : 
+   1:       aca --> *            2:       caa --> *         
+   3:        ba --> *            4:        ab --> *         
+   5:        bb --> c         
+
+
+R3 : 
+   1:       aac --> *            2:        ca --> b         
+   3:        ba --> *            4:        ab --> *         
+   5:        bb --> c         
+
+
+R4 : 
+   1:        ac --> b            2:        ca --> b         
+   3:        ba --> *            4:        ab --> *         
+   5:        bb --> c         
+
+Endergebnis : 
+
+   1:        ac --> b            2:        ca --> b         
+   3:        ba --> *            4:        ab --> *         
+   5:        bb --> c         
+
+
+Soll das Endergebnis in ein File geschrieben werden ?
+ Wenn ja, dann gebe bitte den Dateinamen an ( * sonst ) 
+ 
+   Datei : erg.rul
+
+Es wurde ein Protokoll erstellt. Es findet sich in : 
+
+   weak_proto_14.03.95_14.06.rul
+
+Dann dann wuensch ich Euch viel Spass beim testen/spielen/anwenden mit WEAK.
+Bei Rueckfragen wendet Euch an Fred oder an meinereiner.
+"siemon@theory.informatik.uni-kassel.de"
+
+                                              Achim

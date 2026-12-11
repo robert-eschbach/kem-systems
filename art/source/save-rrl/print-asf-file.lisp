@@ -1071,6 +1071,19 @@
 ;** return value  :                                                  **
 ;** edited        :  3.7.1991                                        **
 ;**********************************************************************
+(defun spec-directory-pathname (directory)
+  "Return DIRECTORY as a directory pathname, creating nothing."
+  (parse-namestring (concatenate 'string directory "/")))
+
+(defun spec-directory-exists-p (directory)
+  (probe-file (spec-directory-pathname directory)))
+
+(defun ensure-spec-directory (directory)
+  "Create DIRECTORY and its parents. Return true when it already existed."
+  (let ((dir (spec-directory-pathname directory)))
+    (cond ((probe-file dir) t)
+          (t (ensure-directories-exist dir) nil))))
+
 (defun create-directory (spec-name)
   (let* ((directory-prefix (directory-namestring spec-name))
          (last-directory (car (nreverse (cdr (pathname-directory spec-name)))))
@@ -1091,7 +1104,10 @@
                               )
                               ('TRUE
                                ; suche naechste freie impl-Nummer
-                               (do ((dl (directory directory-prefix) (cdr dl))
+                               (do ((dl (directory (merge-pathnames
+                                                     (make-pathname :name :wild :type :wild)
+                                                     directory-prefix))
+                                        (cdr dl))
                                     (spec_impl (concatenate 'string specification ".impl_"))
                                     (l '(0) (let ((name (file-namestring (car dl)))
                                                 )
@@ -1104,7 +1120,7 @@
                                            )
                                     )
                                    )
-                                   ((null dl) 
+                                   ((null dl)
                                     ; waehle naechst hoehere impl-Nummer
                                     (format nil "~A.impl_~D"
                                             specification
@@ -1117,11 +1133,7 @@
          (directory (concatenate 'string directory-prefix new-directory))
          (break nil)
         )
-        (unless (= 0
-		   ;; Eschbach Sun Feb  2 19:05:47 MET 1997
-		   #+:cmu ('unix:unix-mkdir directory)
-		   #+:lucid (system::shell (concatenate 'string "mkdir " directory))
-		   )
+        (when (ensure-spec-directory directory)
                 (format t "~%~% WARNING: directory already exist : ~A~%" directory)
                 (format t "Overwrite ? ")
                 (if (string= (string-upcase (read-line)) "N")

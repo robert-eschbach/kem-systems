@@ -1,0 +1,17 @@
+
+
+                   *         DELETE_RULES       *
+
+
+                   If  none  completion  run  is  interrupted  the
+                   current set of rules can be changed by deleting
+                   some of its elements.
+
+                   COMMAND :    DR:<list>     deletes those rules
+                                              whose  number is in
+                                              <list>
+
+                   <list> :     <integer>,<integer>,...,<integer>
+
+                   Notice that the  deletion  of some rules might
+                   change the numbering of the remaining rules.  

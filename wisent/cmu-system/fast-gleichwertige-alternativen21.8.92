@@ -1,0 +1,58 @@
+;@ from fast-p-run:
+
+(defun valuate-token (token token-fn-tab &optional ambigious-token-info actions-record &aux hv)    
+    (if (consp (token-type token))
+         ; changed 12.8.92 war listp
+      (if (setq hv (cdr (assoc (token-type token) token-fn-tab :test #'equal)))
+       (setf (token-val token) (funcall hv token))
+       ; genau auf den mehrdeutigen Token ausgerichtete Evaluierungsprozeduren werden in jedem Fall genommen
+       (let (is-ok token-kopie no-preserve)
+        (dolist (ai (token-type token))
+         (setq is-ok (assoc ai actions-record))
+         (when (setq hv (cdr (assoc ai token-fn-tab)))
+           (setq token-kopie (copy-token token))
+           (setf (token-val token) (funcall hv token))
+           (if (eq (token-type token) (token-type token-kopie))
+             (unless is-ok (setq token token-kopie))
+             (if (if (consp (token-type token))
+                      ; changed 12.8.92 war listp
+                   (some #'(lambda (ai) (assoc ai actions-record)) (token-type token))
+                   (assoc (token-type token) actions-record)
+                 )
+               (setq is-ok t)
+               (progn 
+                 (when is-ok (push ai no-preserve) (setq is-ok nil)) 
+                 (setq token token-kopie)
+               )
+             )
+           )
+           ; if-frame and then-part inserted 12.8.92
+         )
+         (when is-ok 
+           (when ambigious-token-info 
+             (format t "treating ambigious token ~a as token of type ~a.~% result-token is ~a.~%" 
+                     (or token-kopie token) ai token
+             )
+           )
+           (return)
+         )
+        )
+        (when (and (not is-ok) no-preserve)
+          (warn "The token-fns for the token-types ~a did not preserve these potentially acceptable token-types."
+                no-preserve
+          )
+          (warn "This leads to a parse-error.")
+        )
+       ) 
+      )
+      (when (setq hv (cdr (assoc (token-type token) token-fn-tab)))
+        (setf (token-val token) (funcall hv token))
+      )  
+    )    
+    token
+)
+; new version 17.5.1991 
+; stark gegenueber dem Original geaendert
+; was man evtl. "andern k"onnte: da"s in jedem entsprechenden Fall eine preserve-warning ausgegeben wird
+; aber: Zeitbedarf!
+; A21.8.92

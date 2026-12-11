@@ -1,0 +1,193 @@
+sohns@sayers (examples) [9] /usr/local/lisp-4-0/lisp-4-0-clx
+;;; Sun Common Lisp, Development Environment 4.0.1, 6 July 1990
+;;; Sun-4 Version for SunOS 4.0.x and sunOS 4.1
+;;;
+;;; Copyright (c) 1985, 1986, 1987, 1988, 1989, 1990
+;;;            by Sun Microsystems, Inc.,  All Rights Reserved
+;;; Copyright (c) 1985, 1986, 1987, 1988, 1989, 1990
+;;;            by Lucid, Inc., All Rights Reserved
+;;; This software product contains confidential and trade secret
+;;; information belonging to Sun Microsystems, Inc.  It may not be copied
+;;; for any reason other than for archival and backup purposes.
+;;;
+;;; Sun, Sun-4, and Sun Common Lisp are trademarks of Sun Microsystems Inc.
+
+> (load "../system/scpa-load")
+;;; Loading source file "../system/scpa-load.lisp"
+loading the general-input-interface (v4.1)...done
+loading the scanner-generator...done
+You are using the scanner-generator v3.0.1 from 92/08/16.
+loading files for fast-parse................done
+loading extensions...done
+You are using fast-parse v4.0.10 from 92/08/20.
+#P"/tools/local/parse-gen/system/scpa-load.lisp"
+;;
+;;  Testbeispiel (Grammatikdefinition laden)
+;;
+> (load "new-modified-prakt-grammar-def")
+;;; Loading source file "new-modified-prakt-grammar-def.lisp"
+;;; Loading source file "new-modified-prakt-grammar-scanner.lisp"
+Ok, read is next...200...400...reading done
+starting grammar transformation...
+There are 52 rules
+making rules with one single right side...done
+Now there are 65 rules
+transforming all special expressions...done
+After expansion: 168 rules
+merging rules with the same head...done
+After the merging: 109 rules
+sorting the right-sides...done
+trying to improve the grammar...done
+After improvement: 100 rules
+transformation done
+;;; Warning: Nonterminal KL-TERM-LIST isn't reachable from your start-sym. Delet
+ing corresponding rule!
+Trying to improve grammar...Your grammar seems to be improved.
+done
+starting translation of the rule-base into fast-rules...done
+starting calculation of states and actions...done
+starting calculation of deterministic states&actions-tab...done
+starting reduction of the state space...done
+starting expansion of reduce actions & conflict detection...done
+starting renaming of the states...done
+making parse-tab...done
+#P"/usr/users/sohns/parse-gen/examples/new-modified-prakt-grammar-def.lisp"
+;;
+;;  Parsebeispiel (mit der eben erstellten Grammatik)
+;;
+> (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+PARSE-ERROR
+> (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar)
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" VAL NIL)
+;;
+;;  Laufzeit feststellen
+;;
+> (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+Elapsed Real Time = 0.76 seconds
+Total Run Time    = 0.73 seconds
+User Run Time     = 0.72 seconds
+System Run Time   = 0.01 seconds
+Process Page Faults    =          4
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     79,296
+PARSE-ERROR
+> (time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Elapsed Real Time = 0.75 seconds
+Total Run Time    = 0.74 seconds
+User Run Time     = 0.73 seconds
+System Run Time   = 0.01 seconds
+Process Page Faults    =          0
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     87,112
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" VAL NIL)
+;;
+;;  Grammar compilieren
+;;
+> (compile-grammar *modified-prakt-grammar :local nil)
+;;; You are using the compiler in development mode (compilation-speed = 3)
+;;; If you want faster code at the expense of longer compile time,
+;;; you should use the production mode of the compiler, which can be obtained
+;;; by evaluating (proclaim '(optimize (compilation-speed 0)))
+;;; Generation of full safety checking code is enabled (safety = 3)
+;;; Optimization of tail calls is disabled (speed = 2)
+MODIFIED-PRAKT-GRAMMAR-SCAN
+;;
+;;  Laufzeit feststellen
+;;
+> (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (:= == --> OPERATOR) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (== OPERATOR) expected
+ instead of > ">"
+Elapsed Real Time = 0.26 seconds
+Total Run Time    = 0.25 seconds
+User Run Time     = 0.23 seconds
+System Run Time   = 0.02 seconds
+Process Page Faults    =         13
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     50,784
+PARSE-ERROR
+> (time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Elapsed Real Time = 0.24 seconds
+Total Run Time    = 0.24 seconds
+User Run Time     = 0.24 seconds
+System Run Time   = 0.00 seconds
+Process Page Faults    =         16
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     58,568
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" VAL NIL)
+
+
+
+;----------------------------------------------------------------- 4.1.1
+> (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (OPERATOR --> == :=) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (OPERATOR ==) expected
+ instead of > ">"
+Elapsed Real Time = 0.72 seconds
+Total Run Time    = 0.71 seconds
+User Run Time     = 0.68 seconds
+System Run Time   = 0.03 seconds
+Process Page Faults    =         16
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     77,928
+PARSE-ERROR
+> (time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Elapsed Real Time = 0.74 seconds
+Total Run Time    = 0.73 seconds
+User Run Time     = 0.73 seconds
+System Run Time   = 0.00 seconds
+Process Page Faults    =         39
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     85,808
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" VAL NIL)
+;--
+> (time (fast-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 12 : one of (OPERATOR --> == :=) expected
+ instead of > ">"
+parse-error in line nr. 23 :       n+m > n == true when n > 0 == true  ;
+ position 31 : one of (OPERATOR ==) expected
+ instead of > ">"
+Elapsed Real Time = 0.23 seconds
+Total Run Time    = 0.22 seconds
+User Run Time     = 0.20 seconds
+System Run Time   = 0.02 seconds
+Process Page Faults    =         16
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     49,416
+PARSE-ERROR
+> (time (scpa-parse #P"prakt-testspec" :grammar *modified-prakt-grammar))
+Elapsed Real Time = 0.22 seconds
+Total Run Time    = 0.22 seconds
+User Run Time     = 0.21 seconds
+System Run Time   = 0.01 seconds
+Process Page Faults    =         11
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =     57,264
+NIL
+#S(TOKEN TYPE SPECIFICATION-DEF STRING "" VAL NIL)
+
+
+

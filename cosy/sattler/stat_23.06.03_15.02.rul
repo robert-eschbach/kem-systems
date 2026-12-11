@@ -1,0 +1,2084 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>i.>f.>U.>B.>K.>C.>X.>b.>a.>e.>F.>S.>d.>*
+            *                 c.>r.>u.>o.>O                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  Bf --> fb
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  bCK --> Kb
+            13:  Ka --> aa
+            14:  bC --> Cb
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  irbc --> O
+            19:  cX --> bc
+            20:  OX --> O
+            21:  iob --> <eps>
+            22:  wb --> <eps>
+            23:  wa --> <eps>
+            24:  Oa --> <eps>
+            25:  Oob --> <eps>
+            26:  Od --> <eps>
+            27:  wS --> <eps>
+            28:  UX --> <eps>
+            29:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  Bf --> fb
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Ka --> aa
+            12:  bC --> Cb
+            13:  Ca --> ab
+            14:  wo --> o
+            15:  ubbabbbae --> o
+            16:  irbc --> O
+            17:  cX --> bc
+            18:  OX --> O
+            19:  iob --> <eps>
+            20:  wb --> <eps>
+            21:  wa --> <eps>
+            22:  Oa --> <eps>
+            23:  Oob --> <eps>
+            24:  Od --> <eps>
+            25:  wS --> <eps>
+            26:  UX --> <eps>
+            27:  ra --> <eps>
+            28:  fbab --> SabK
+            29:  CbK --> Kb
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  Bf --> fb
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Ka --> aa
+            12:  bC --> Cb
+            13:  Ca --> ab
+            14:  wo --> o
+            15:  ubbabbbae --> o
+            16:  irbc --> O
+            17:  cX --> bc
+            18:  OX --> O
+            19:  iob --> <eps>
+            20:  wb --> <eps>
+            21:  wa --> <eps>
+            22:  Oa --> <eps>
+            23:  Oob --> <eps>
+            24:  Od --> <eps>
+            25:  wS --> <eps>
+            26:  UX --> <eps>
+            27:  ra --> <eps>
+            28:  fbab --> SabK
+            29:  CbK --> Kb
+            30:  fbaae --> Fbbcd
+            31:  fbaab --> Sbbab
+            32:  fbaaa --> Sbbaa
+            33:  faaCb --> SbaCb
+            34:  UfaCb --> ubaC
+            35:  Cba --> bab
+            36:  irbbc --> O
+            37:  ioCb --> C
+            38:  wCb --> C
+            39:  OoCb --> C
+            40:  fbbab --> SbabK
+            41:  ubabKbbae --> o
+            42:  fbaCb --> SabKC
+            43:  Kba --> baba
+            44:  CbbK --> bKb
+            45:  fbbaae --> Fbbbcd
+            46:  fbbaab --> Sbbbab
+            47:  fbaaCb --> SbbaCb
+            48:  fbbaaa --> Sbbbaa
+            49:  faaCCb --> SbaCCb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         21 |          0 |       20 |     0.030 |     0.000 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>i.>f.>U.>B.>K.>C.>X.>b.>a.>e.>F.>S.>d.>*
+            *                 c.>r.>u.>o.>O                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  Bf --> fb
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  bCK --> Kb
+            13:  Ka --> aa
+            14:  bC --> Cb
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  irbc --> O
+            19:  cX --> bc
+            20:  OX --> O
+            21:  iob --> <eps>
+            22:  wb --> <eps>
+            23:  wa --> <eps>
+            24:  Oa --> <eps>
+            25:  Oob --> <eps>
+            26:  Od --> <eps>
+            27:  wS --> <eps>
+            28:  UX --> <eps>
+            29:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  Bf --> fb
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Ka --> aa
+            12:  bC --> Cb
+            13:  Ca --> ab
+            14:  wo --> o
+            15:  ubbabbbae --> o
+            16:  irbc --> O
+            17:  cX --> bc
+            18:  OX --> O
+            19:  iob --> <eps>
+            20:  wb --> <eps>
+            21:  wa --> <eps>
+            22:  Oa --> <eps>
+            23:  Oob --> <eps>
+            24:  Od --> <eps>
+            25:  wS --> <eps>
+            26:  UX --> <eps>
+            27:  ra --> <eps>
+            28:  fbab --> SabK
+            29:  CbK --> Kb
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  Bf --> fb
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Ka --> aa
+            12:  bC --> Cb
+            13:  Ca --> ab
+            14:  wo --> o
+            15:  ubbabbbae --> o
+            16:  irbc --> O
+            17:  cX --> bc
+            18:  OX --> O
+            19:  iob --> <eps>
+            20:  wb --> <eps>
+            21:  wa --> <eps>
+            22:  Oa --> <eps>
+            23:  Oob --> <eps>
+            24:  Od --> <eps>
+            25:  wS --> <eps>
+            26:  UX --> <eps>
+            27:  ra --> <eps>
+            28:  fbab --> SabK
+            29:  CbK --> Kb
+            30:  fbaae --> Fbbcd
+            31:  fbaab --> Sbbab
+            32:  fbaaa --> Sbbaa
+            33:  faaCb --> SbaCb
+            34:  UfaCb --> ubaC
+            35:  Cba --> bab
+            36:  irbbc --> O
+            37:  ioCb --> C
+            38:  wCb --> C
+            39:  OoCb --> C
+            40:  fbbab --> SbabK
+            41:  ubabKbbae --> o
+            42:  fbaCb --> SabKC
+            43:  Kba --> baba
+            44:  CbbK --> bKb
+            45:  fbbaae --> Fbbbcd
+            46:  fbbaab --> Sbbbab
+            47:  fbaaCb --> SbbaCb
+            48:  fbbaaa --> Sbbbaa
+            49:  faaCCb --> SbaCCb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         21 |          0 |       20 |     0.020 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>i.>f.>U.>B.>K.>C.>X.>b.>a.>e.>F.>S.>d.>*
+            *                 c.>r.>u.>o.>O                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  irbc --> O
+            19:  cX --> bc
+            20:  OX --> O
+            21:  iob --> <eps>
+            22:  wb --> <eps>
+            23:  wa --> <eps>
+            24:  Oa --> <eps>
+            25:  Oob --> <eps>
+            26:  Od --> <eps>
+            27:  wS --> <eps>
+            28:  UX --> <eps>
+            29:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  irbc --> O
+            19:  cX --> bc
+            20:  OX --> O
+            21:  iob --> <eps>
+            22:  wb --> <eps>
+            23:  wa --> <eps>
+            24:  Oa --> <eps>
+            25:  Oob --> <eps>
+            26:  Od --> <eps>
+            27:  wS --> <eps>
+            28:  UX --> <eps>
+            29:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  b --> <eps>
+             2:  w --> <eps>
+             3:  a --> <eps>
+             4:  O --> <eps>
+             5:  o --> <eps>
+             6:  d --> <eps>
+             7:  S --> <eps>
+             8:  r --> <eps>
+             9:  i --> <eps>
+            10:  c --> <eps>
+            11:  f --> <eps>
+            12:  B --> <eps>
+            13:  K --> <eps>
+            14:  C --> <eps>
+            15:  X --> <eps>
+            16:  u --> <eps>
+            17:  e --> <eps>
+            18:  F --> <eps>
+            19:  U --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       1051 |          0 |     1051 |    26.200 |     0.990 |     4.080 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  -    200 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>i.>f.>U.>B.>K.>C.>X.>b.>a.>e.>F.>S.>d.>*
+            *                 c.>r.>u.>o.>O                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  cX --> bc
+            19:  OX --> O
+            20:  iob --> <eps>
+            21:  wb --> <eps>
+            22:  wa --> <eps>
+            23:  Oa --> <eps>
+            24:  Oob --> <eps>
+            25:  Od --> <eps>
+            26:  wS --> <eps>
+            27:  UX --> <eps>
+            28:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  cX --> bc
+            19:  OX --> O
+            20:  iob --> <eps>
+            21:  wb --> <eps>
+            22:  wa --> <eps>
+            23:  Oa --> <eps>
+            24:  Oob --> <eps>
+            25:  Od --> <eps>
+            26:  wS --> <eps>
+            27:  UX --> <eps>
+            28:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  cX --> bc
+            19:  OX --> O
+            20:  iob --> <eps>
+            21:  wb --> <eps>
+            22:  wa --> <eps>
+            23:  Oa --> <eps>
+            24:  Oob --> <eps>
+            25:  Od --> <eps>
+            26:  wS --> <eps>
+            27:  UX --> <eps>
+            28:  ra --> <eps>
+            29:  ubabbbabbae --> o
+            30:  uabbbabbabbae --> o
+            31:  ubabbabbabbae --> o
+            32:  uabbababbabbae --> o
+            33:  ubabababbabbae --> o
+            34:  uabaababbabbae --> o
+            35:  ubaaababbabbae --> o
+            36:  ubbaababbabbae --> o
+            37:  ubbbababbabbae --> o
+            38:  ubbabaabbabbae --> o
+            39:  ubabaaabbabbae --> o
+            40:  uabaaaabbabbae --> o
+            41:  ubaaaaabbabbae --> o
+            42:  ubbaaaabbabbae --> o
+            43:  ubbbaaabbabbae --> o
+            44:  ubbbbaabbabbae --> o
+            45:  ubbbbbabbabbae --> o
+            46:  ubbbbabbababbae --> o
+            47:  ubbbabbabababbae --> o
+            48:  ubbabbababababbae --> o
+            49:  ubabbabababababbae --> o
+            50:  uabbababababababbae --> o
+            51:  ubabababababababbae --> o
+            52:  uabaababababababbae --> o
+            53:  ubaaababababababbae --> o
+            54:  ubbaababababababbae --> o
+            55:  ubbbababababababbae --> o
+            56:  ubbabaabababababbae --> o
+            57:  ubabaaabababababbae --> o
+            58:  uabaaaabababababbae --> o
+            59:  ubaaaaabababababbae --> o
+            60:  ubbaaaabababababbae --> o
+            61:  ubbbaaabababababbae --> o
+            62:  ubbbbaabababababbae --> o
+            63:  ubbbbbabababababbae --> o
+            64:  ubbbbabaababababbae --> o
+            65:  ubbbabaaababababbae --> o
+            66:  ubbabaaaababababbae --> o
+            67:  ubabaaaaababababbae --> o
+            68:  uabaaaaaababababbae --> o
+            69:  ubaaaaaaababababbae --> o
+            70:  ubbaaaaaababababbae --> o
+            71:  ubbbaaaaababababbae --> o
+            72:  ubbbbaaaababababbae --> o
+            73:  ubbbbbaaababababbae --> o
+            74:  ubbbbbbaababababbae --> o
+            75:  ubbbbbbbababababbae --> o
+            76:  ubbbbbbabaabababbae --> o
+            77:  ubbbbbabaaabababbae --> o
+            78:  ubbbbabaaaabababbae --> o
+            79:  ubbbabaaaaabababbae --> o
+            80:  ubbabaaaaaabababbae --> o
+            81:  ubabaaaaaaabababbae --> o
+            82:  uabaaaaaaaabababbae --> o
+            83:  ubaaaaaaaaabababbae --> o
+            84:  ubbaaaaaaaabababbae --> o
+            85:  ubbbaaaaaaabababbae --> o
+            86:  ubbbbaaaaaabababbae --> o
+            87:  ubbbbbaaaaabababbae --> o
+            88:  ubbbbbbaaaabababbae --> o
+            89:  ubbbbbbbaaabababbae --> o
+            90:  ubbbbbbbbaabababbae --> o
+            91:  ubbbbbbbbbabababbae --> o
+            92:  ubbbbbbbbabaababbae --> o
+            93:  ubbbbbbbabaaababbae --> o
+            94:  ubbbbbbabaaaababbae --> o
+            95:  ubbbbbabaaaaababbae --> o
+            96:  ubbbbabaaaaaababbae --> o
+            97:  ubbbabaaaaaaababbae --> o
+            98:  ubbabaaaaaaaababbae --> o
+            99:  ubabaaaaaaaaababbae --> o
+           100:  uabaaaaaaaaaababbae --> o
+           101:  ubaaaaaaaaaaababbae --> o
+           102:  ubbaaaaaaaaaababbae --> o
+           103:  ubbbaaaaaaaaababbae --> o
+           104:  ubbbbaaaaaaaababbae --> o
+           105:  ubbbbbaaaaaaababbae --> o
+           106:  ubbbbbbaaaaaababbae --> o
+           107:  ubbbbbbbaaaaababbae --> o
+           108:  ubbbbbbbbaaaababbae --> o
+           109:  ubbbbbbbbbaaababbae --> o
+           110:  ubbbbbbbbbbaababbae --> o
+           111:  ubbbbbbbbbbbababbae --> o
+           112:  ubbbbbbbbbbabaabbae --> o
+           113:  ubbbbbbbbbabaaabbae --> o
+           114:  ubbbbbbbbabaaaabbae --> o
+           115:  ubbbbbbbabaaaaabbae --> o
+           116:  ubbbbbbabaaaaaabbae --> o
+           117:  ubbbbbabaaaaaaabbae --> o
+           118:  ubbbbabaaaaaaaabbae --> o
+           119:  ubbbabaaaaaaaaabbae --> o
+           120:  ubbabaaaaaaaaaabbae --> o
+           121:  ubabaaaaaaaaaaabbae --> o
+           122:  uabaaaaaaaaaaaabbae --> o
+           123:  ubaaaaaaaaaaaaabbae --> o
+           124:  ubbaaaaaaaaaaaabbae --> o
+           125:  ubbbaaaaaaaaaaabbae --> o
+           126:  ubbbbaaaaaaaaaabbae --> o
+           127:  ubbbbbaaaaaaaaabbae --> o
+           128:  ubbbbbbaaaaaaaabbae --> o
+           129:  ubbbbbbbaaaaaaabbae --> o
+           130:  ubbbbbbbbaaaaaabbae --> o
+           131:  ubbbbbbbbbaaaaabbae --> o
+           132:  ubbbbbbbbbbaaaabbae --> o
+           133:  ubbbbbbbbbbbaaabbae --> o
+           134:  ubbbbbbbbbbbbaabbae --> o
+           135:  ubbbbbbbbbbbbbabbae --> o
+           136:  ubbbbbbbbbbbbabbabae --> o
+           137:  ubbbbbbbbbbbabbababae --> o
+           138:  ubbbbbbbbbbabbabababae --> o
+           139:  ubbbbbbbbbabbababababae --> o
+           140:  ubbbbbbbbabbabababababae --> o
+           141:  ubbbbbbbabbababababababae --> o
+           142:  ubbbbbbabbabababababababae --> o
+           143:  ubbbbbabbababababababababae --> o
+           144:  ubbbbabbabababababababababae --> o
+           145:  ubbbabbababababababababababae --> o
+           146:  ubbabbabababababababababababae --> o
+           147:  ubabbababababababababababababae --> o
+           148:  uabbabababababababababababababae --> o
+           149:  ubababababababababababababababae --> o
+           150:  uabaabababababababababababababae --> o
+           151:  ubaaabababababababababababababae --> o
+           152:  ubbaabababababababababababababae --> o
+           153:  ubbbabababababababababababababae --> o
+           154:  ubbabaababababababababababababae --> o
+           155:  ubabaaababababababababababababae --> o
+           156:  uabaaaababababababababababababae --> o
+           157:  ubaaaaababababababababababababae --> o
+           158:  ubbaaaababababababababababababae --> o
+           159:  ubbbaaababababababababababababae --> o
+           160:  ubbbbaababababababababababababae --> o
+           161:  ubbbbbababababababababababababae --> o
+           162:  ubbbbabaabababababababababababae --> o
+           163:  ubbbabaaabababababababababababae --> o
+           164:  ubbabaaaabababababababababababae --> o
+           165:  ubabaaaaabababababababababababae --> o
+           166:  uabaaaaaabababababababababababae --> o
+           167:  ubaaaaaaabababababababababababae --> o
+           168:  ubbaaaaaabababababababababababae --> o
+           169:  ubbbaaaaabababababababababababae --> o
+           170:  ubbbbaaaabababababababababababae --> o
+           171:  ubbbbbaaabababababababababababae --> o
+           172:  ubbbbbbaabababababababababababae --> o
+           173:  ubbbbbbbabababababababababababae --> o
+           174:  ubbbbbbabaababababababababababae --> o
+           175:  ubbbbbabaaababababababababababae --> o
+           176:  ubbbbabaaaababababababababababae --> o
+           177:  ubbbabaaaaababababababababababae --> o
+           178:  ubbabaaaaaababababababababababae --> o
+           179:  ubabaaaaaaababababababababababae --> o
+           180:  uabaaaaaaaababababababababababae --> o
+           181:  ubaaaaaaaaababababababababababae --> o
+           182:  ubbaaaaaaaababababababababababae --> o
+           183:  ubbbaaaaaaababababababababababae --> o
+           184:  ubbbbaaaaaababababababababababae --> o
+           185:  ubbbbbaaaaababababababababababae --> o
+           186:  ubbbbbbaaaababababababababababae --> o
+           187:  ubbbbbbbaaababababababababababae --> o
+           188:  ubbbbbbbbaababababababababababae --> o
+           189:  ubbbbbbbbbababababababababababae --> o
+           190:  ubbbbbbbbabaabababababababababae --> o
+           191:  ubbbbbbbabaaabababababababababae --> o
+           192:  ubbbbbbabaaaabababababababababae --> o
+           193:  ubbbbbabaaaaabababababababababae --> o
+           194:  ubbbbabaaaaaabababababababababae --> o
+           195:  ubbbabaaaaaaabababababababababae --> o
+           196:  ubbabaaaaaaaabababababababababae --> o
+           197:  ubabaaaaaaaaabababababababababae --> o
+           198:  uabaaaaaaaaaabababababababababae --> o
+           199:  ubaaaaaaaaaaabababababababababae --> o
+           200:  ubbaaaaaaaaaabababababababababae --> o
+           201:  ubbbaaaaaaaaabababababababababae --> o
+           202:  ubbbbaaaaaaaabababababababababae --> o
+           203:  ubbbbbaaaaaaabababababababababae --> o
+           204:  ubbbbbbaaaaaabababababababababae --> o
+           205:  ubbbbbbbaaaaabababababababababae --> o
+           206:  ubbbbbbbbaaaabababababababababae --> o
+           207:  ubbbbbbbbbaaabababababababababae --> o
+           208:  ubbbbbbbbbbaabababababababababae --> o
+           209:  ubbbbbbbbbbbabababababababababae --> o
+           210:  ubbbbbbbbbbabaababababababababae --> o
+           211:  ubbbbbbbbbabaaababababababababae --> o
+           212:  ubbbbbbbbabaaaababababababababae --> o
+           213:  ubbbbbbbabaaaaababababababababae --> o
+           214:  ubbbbbbabaaaaaababababababababae --> o
+           215:  ubbbbbabaaaaaaababababababababae --> o
+           216:  ubbbbabaaaaaaaababababababababae --> o
+           217:  ubbbabaaaaaaaaababababababababae --> o
+           218:  ubbabaaaaaaaaaababababababababae --> o
+           219:  ubabaaaaaaaaaaababababababababae --> o
+           220:  uabaaaaaaaaaaaababababababababae --> o
+           221:  ubaaaaaaaaaaaaababababababababae --> o
+           222:  ubbaaaaaaaaaaaababababababababae --> o
+           223:  ubbbaaaaaaaaaaababababababababae --> o
+           224:  ubbbbaaaaaaaaaababababababababae --> o
+           225:  ubbbbbaaaaaaaaababababababababae --> o
+           226:  ubbbbbbaaaaaaaababababababababae --> o
+           227:  ubbbbbbbaaaaaaababababababababae --> o
+           228:  ubbbbbbbbaaaaaababababababababae --> o
+           229:  ubbbbbbbbbaaaaababababababababae --> o
+           230:  ubbbbbbbbbbaaaababababababababae --> o
+           231:  ubbbbbbbbbbbaaababababababababae --> o
+           232:  ubbbbbbbbbbbbaababababababababae --> o
+           233:  ubbbbbbbbbbbbbababababababababae --> o
+           234:  ubbbbbbbbbbbbabaabababababababae --> o
+           235:  ubbbbbbbbbbbabaaabababababababae --> o
+           236:  ubbbbbbbbbbabaaaabababababababae --> o
+           237:  ubbbbbbbbbabaaaaabababababababae --> o
+           238:  ubbbbbbbbabaaaaaabababababababae --> o
+           239:  ubbbbbbbabaaaaaaabababababababae --> o
+           240:  ubbbbbbabaaaaaaaabababababababae --> o
+           241:  ubbbbbabaaaaaaaaabababababababae --> o
+           242:  ubbbbabaaaaaaaaaabababababababae --> o
+           243:  ubbbabaaaaaaaaaaabababababababae --> o
+           244:  ubbabaaaaaaaaaaaabababababababae --> o
+           245:  ubabaaaaaaaaaaaaabababababababae --> o
+           246:  uabaaaaaaaaaaaaaabababababababae --> o
+           247:  ubaaaaaaaaaaaaaaabababababababae --> o
+           248:  ubbaaaaaaaaaaaaaabababababababae --> o
+           249:  ubbbaaaaaaaaaaaaabababababababae --> o
+           250:  ubbbbaaaaaaaaaaaabababababababae --> o
+           251:  ubbbbbaaaaaaaaaaabababababababae --> o
+           252:  ubbbbbbaaaaaaaaaabababababababae --> o
+           253:  ubbbbbbbaaaaaaaaabababababababae --> o
+           254:  ubbbbbbbbaaaaaaaabababababababae --> o
+           255:  ubbbbbbbbbaaaaaaabababababababae --> o
+           256:  ubbbbbbbbbbaaaaaabababababababae --> o
+           257:  ubbbbbbbbbbbaaaaabababababababae --> o
+           258:  ubbbbbbbbbbbbaaaabababababababae --> o
+           259:  ubbbbbbbbbbbbbaaabababababababae --> o
+           260:  ubbbbbbbbbbbbbbaabababababababae --> o
+           261:  ubbbbbbbbbbbbbbbabababababababae --> o
+           262:  ubbbbbbbbbbbbbbabaababababababae --> o
+           263:  ubbbbbbbbbbbbbabaaababababababae --> o
+           264:  ubbbbbbbbbbbbabaaaababababababae --> o
+           265:  ubbbbbbbbbbbabaaaaababababababae --> o
+           266:  ubbbbbbbbbbabaaaaaababababababae --> o
+           267:  ubbbbbbbbbabaaaaaaababababababae --> o
+           268:  ubbbbbbbbabaaaaaaaababababababae --> o
+           269:  ubbbbbbbabaaaaaaaaababababababae --> o
+           270:  ubbbbbbabaaaaaaaaaababababababae --> o
+           271:  ubbbbbabaaaaaaaaaaababababababae --> o
+           272:  ubbbbabaaaaaaaaaaaababababababae --> o
+           273:  ubbbabaaaaaaaaaaaaababababababae --> o
+           274:  ubbabaaaaaaaaaaaaaababababababae --> o
+           275:  ubabaaaaaaaaaaaaaaababababababae --> o
+           276:  uabaaaaaaaaaaaaaaaababababababae --> o
+           277:  ubaaaaaaaaaaaaaaaaababababababae --> o
+           278:  ubbaaaaaaaaaaaaaaaababababababae --> o
+           279:  ubbbaaaaaaaaaaaaaaababababababae --> o
+           280:  ubbbbaaaaaaaaaaaaaababababababae --> o
+           281:  ubbbbbaaaaaaaaaaaaababababababae --> o
+           282:  ubbbbbbaaaaaaaaaaaababababababae --> o
+           283:  ubbbbbbbaaaaaaaaaaababababababae --> o
+           284:  ubbbbbbbbaaaaaaaaaababababababae --> o
+           285:  ubbbbbbbbbaaaaaaaaababababababae --> o
+           286:  ubbbbbbbbbbaaaaaaaababababababae --> o
+           287:  ubbbbbbbbbbbaaaaaaababababababae --> o
+           288:  ubbbbbbbbbbbbaaaaaababababababae --> o
+           289:  ubbbbbbbbbbbbbaaaaababababababae --> o
+           290:  ubbbbbbbbbbbbbbaaaababababababae --> o
+           291:  ubbbbbbbbbbbbbbbaaababababababae --> o
+           292:  ubbbbbbbbbbbbbbbbaababababababae --> o
+           293:  ubbbbbbbbbbbbbbbbbababababababae --> o
+           294:  ubbbbbbbbbbbbbbbbabaabababababae --> o
+           295:  ubbbbbbbbbbbbbbbabaaabababababae --> o
+           296:  ubbbbbbbbbbbbbbabaaaabababababae --> o
+           297:  ubbbbbbbbbbbbbabaaaaabababababae --> o
+           298:  ubbbbbbbbbbbbabaaaaaabababababae --> o
+           299:  ubbbbbbbbbbbabaaaaaaabababababae --> o
+           300:  ubbbbbbbbbbabaaaaaaaabababababae --> o
+           301:  ubbbbbbbbbabaaaaaaaaabababababae --> o
+           302:  ubbbbbbbbabaaaaaaaaaabababababae --> o
+           303:  ubbbbbbbabaaaaaaaaaaabababababae --> o
+           304:  ubbbbbbabaaaaaaaaaaaabababababae --> o
+           305:  ubbbbbabaaaaaaaaaaaaabababababae --> o
+           306:  ubbbbabaaaaaaaaaaaaaabababababae --> o
+           307:  ubbbabaaaaaaaaaaaaaaabababababae --> o
+           308:  ubbabaaaaaaaaaaaaaaaabababababae --> o
+           309:  ubabaaaaaaaaaaaaaaaaabababababae --> o
+           310:  uabaaaaaaaaaaaaaaaaaabababababae --> o
+           311:  ubaaaaaaaaaaaaaaaaaaabababababae --> o
+           312:  ubbaaaaaaaaaaaaaaaaaabababababae --> o
+           313:  ubbbaaaaaaaaaaaaaaaaabababababae --> o
+           314:  ubbbbaaaaaaaaaaaaaaaabababababae --> o
+           315:  ubbbbbaaaaaaaaaaaaaaabababababae --> o
+           316:  ubbbbbbaaaaaaaaaaaaaabababababae --> o
+           317:  ubbbbbbbaaaaaaaaaaaaabababababae --> o
+           318:  ubbbbbbbbaaaaaaaaaaaabababababae --> o
+           319:  ubbbbbbbbbaaaaaaaaaaabababababae --> o
+           320:  ubbbbbbbbbbaaaaaaaaaabababababae --> o
+           321:  ubbbbbbbbbbbaaaaaaaaabababababae --> o
+           322:  ubbbbbbbbbbbbaaaaaaaabababababae --> o
+           323:  ubbbbbbbbbbbbbaaaaaaabababababae --> o
+           324:  ubbbbbbbbbbbbbbaaaaaabababababae --> o
+           325:  ubbbbbbbbbbbbbbbaaaaabababababae --> o
+           326:  ubbbbbbbbbbbbbbbbaaaabababababae --> o
+           327:  ubbbbbbbbbbbbbbbbbaaabababababae --> o
+           328:  ubbbbbbbbbbbbbbbbbbaabababababae --> o
+           329:  ubbbbbbbbbbbbbbbbbbbabababababae --> o
+           330:  ubbbbbbbbbbbbbbbbbbabaababababae --> o
+           331:  ubbbbbbbbbbbbbbbbbabaaababababae --> o
+           332:  ubbbbbbbbbbbbbbbbabaaaababababae --> o
+           333:  ubbbbbbbbbbbbbbbabaaaaababababae --> o
+           334:  ubbbbbbbbbbbbbbabaaaaaababababae --> o
+           335:  ubbbbbbbbbbbbbabaaaaaaababababae --> o
+           336:  ubbbbbbbbbbbbabaaaaaaaababababae --> o
+           337:  ubbbbbbbbbbbabaaaaaaaaababababae --> o
+           338:  ubbbbbbbbbbabaaaaaaaaaababababae --> o
+           339:  ubbbbbbbbbabaaaaaaaaaaababababae --> o
+           340:  ubbbbbbbbabaaaaaaaaaaaababababae --> o
+           341:  ubbbbbbbabaaaaaaaaaaaaababababae --> o
+           342:  ubbbbbbabaaaaaaaaaaaaaababababae --> o
+           343:  ubbbbbabaaaaaaaaaaaaaaababababae --> o
+           344:  ubbbbabaaaaaaaaaaaaaaaababababae --> o
+           345:  ubbbabaaaaaaaaaaaaaaaaababababae --> o
+           346:  ubbabaaaaaaaaaaaaaaaaaababababae --> o
+           347:  ubabaaaaaaaaaaaaaaaaaaababababae --> o
+           348:  uabaaaaaaaaaaaaaaaaaaaababababae --> o
+           349:  ubaaaaaaaaaaaaaaaaaaaaababababae --> o
+           350:  ubbaaaaaaaaaaaaaaaaaaaababababae --> o
+           351:  ubbbaaaaaaaaaaaaaaaaaaababababae --> o
+           352:  ubbbbaaaaaaaaaaaaaaaaaababababae --> o
+           353:  ubbbbbaaaaaaaaaaaaaaaaababababae --> o
+           354:  ubbbbbbaaaaaaaaaaaaaaaababababae --> o
+           355:  ubbbbbbbaaaaaaaaaaaaaaababababae --> o
+           356:  ubbbbbbbbaaaaaaaaaaaaaababababae --> o
+           357:  ubbbbbbbbbaaaaaaaaaaaaababababae --> o
+           358:  ubbbbbbbbbbaaaaaaaaaaaababababae --> o
+           359:  ubbbbbbbbbbbaaaaaaaaaaababababae --> o
+           360:  ubbbbbbbbbbbbaaaaaaaaaababababae --> o
+           361:  ubbbbbbbbbbbbbaaaaaaaaababababae --> o
+           362:  ubbbbbbbbbbbbbbaaaaaaaababababae --> o
+           363:  ubbbbbbbbbbbbbbbaaaaaaababababae --> o
+           364:  ubbbbbbbbbbbbbbbbaaaaaababababae --> o
+           365:  ubbbbbbbbbbbbbbbbbaaaaababababae --> o
+           366:  ubbbbbbbbbbbbbbbbbbaaaababababae --> o
+           367:  ubbbbbbbbbbbbbbbbbbbaaababababae --> o
+           368:  ubbbbbbbbbbbbbbbbbbbbaababababae --> o
+           369:  ubbbbbbbbbbbbbbbbbbbbbababababae --> o
+           370:  ubbbbbbbbbbbbbbbbbbbbabaabababae --> o
+           371:  ubbbbbbbbbbbbbbbbbbbabaaabababae --> o
+           372:  ubbbbbbbbbbbbbbbbbbabaaaabababae --> o
+           373:  ubbbbbbbbbbbbbbbbbabaaaaabababae --> o
+           374:  ubbbbbbbbbbbbbbbbabaaaaaabababae --> o
+           375:  ubbbbbbbbbbbbbbbabaaaaaaabababae --> o
+           376:  ubbbbbbbbbbbbbbabaaaaaaaabababae --> o
+           377:  ubbbbbbbbbbbbbabaaaaaaaaabababae --> o
+           378:  ubbbbbbbbbbbbabaaaaaaaaaabababae --> o
+           379:  ubbbbbbbbbbbabaaaaaaaaaaabababae --> o
+           380:  ubbbbbbbbbbabaaaaaaaaaaaabababae --> o
+           381:  ubbbbbbbbbabaaaaaaaaaaaaabababae --> o
+           382:  ubbbbbbbbabaaaaaaaaaaaaaabababae --> o
+           383:  ubbbbbbbabaaaaaaaaaaaaaaabababae --> o
+           384:  ubbbbbbabaaaaaaaaaaaaaaaabababae --> o
+           385:  ubbbbbabaaaaaaaaaaaaaaaaabababae --> o
+           386:  ubbbbabaaaaaaaaaaaaaaaaaabababae --> o
+           387:  ubbbabaaaaaaaaaaaaaaaaaaabababae --> o
+           388:  ubbabaaaaaaaaaaaaaaaaaaaabababae --> o
+           389:  ubabaaaaaaaaaaaaaaaaaaaaabababae --> o
+           390:  uabaaaaaaaaaaaaaaaaaaaaaabababae --> o
+           391:  ubaaaaaaaaaaaaaaaaaaaaaaabababae --> o
+           392:  ubbaaaaaaaaaaaaaaaaaaaaaabababae --> o
+           393:  ubbbaaaaaaaaaaaaaaaaaaaaabababae --> o
+           394:  ubbbbaaaaaaaaaaaaaaaaaaaabababae --> o
+           395:  ubbbbbaaaaaaaaaaaaaaaaaaabababae --> o
+           396:  ubbbbbbaaaaaaaaaaaaaaaaaabababae --> o
+           397:  ubbbbbbbaaaaaaaaaaaaaaaaabababae --> o
+           398:  ubbbbbbbbaaaaaaaaaaaaaaaabababae --> o
+           399:  ubbbbbbbbbaaaaaaaaaaaaaaabababae --> o
+           400:  ubbbbbbbbbbaaaaaaaaaaaaaabababae --> o
+           401:  ubbbbbbbbbbbaaaaaaaaaaaaabababae --> o
+           402:  ubbbbbbbbbbbbaaaaaaaaaaaabababae --> o
+           403:  ubbbbbbbbbbbbbaaaaaaaaaaabababae --> o
+           404:  ubbbbbbbbbbbbbbaaaaaaaaaabababae --> o
+           405:  ubbbbbbbbbbbbbbbaaaaaaaaabababae --> o
+           406:  ubbbbbbbbbbbbbbbbaaaaaaaabababae --> o
+           407:  ubbbbbbbbbbbbbbbbbaaaaaaabababae --> o
+           408:  ubbbbbbbbbbbbbbbbbbaaaaaabababae --> o
+           409:  ubbbbbbbbbbbbbbbbbbbaaaaabababae --> o
+           410:  ubbbbbbbbbbbbbbbbbbbbaaaabababae --> o
+           411:  ubbbbbbbbbbbbbbbbbbbbbaaabababae --> o
+           412:  ubbbbbbbbbbbbbbbbbbbbbbaabababae --> o
+           413:  ubbbbbbbbbbbbbbbbbbbbbbbabababae --> o
+           414:  ubbbbbbbbbbbbbbbbbbbbbbabaababae --> o
+           415:  ubbbbbbbbbbbbbbbbbbbbbabaaababae --> o
+           416:  ubbbbbbbbbbbbbbbbbbbbabaaaababae --> o
+           417:  ubbbbbbbbbbbbbbbbbbbabaaaaababae --> o
+           418:  ubbbbbbbbbbbbbbbbbbabaaaaaababae --> o
+           419:  ubbbbbbbbbbbbbbbbbabaaaaaaababae --> o
+           420:  ubbbbbbbbbbbbbbbbabaaaaaaaababae --> o
+           421:  ubbbbbbbbbbbbbbbabaaaaaaaaababae --> o
+           422:  ubbbbbbbbbbbbbbabaaaaaaaaaababae --> o
+           423:  ubbbbbbbbbbbbbabaaaaaaaaaaababae --> o
+           424:  ubbbbbbbbbbbbabaaaaaaaaaaaababae --> o
+           425:  ubbbbbbbbbbbabaaaaaaaaaaaaababae --> o
+           426:  ubbbbbbbbbbabaaaaaaaaaaaaaababae --> o
+           427:  ubbbbbbbbbabaaaaaaaaaaaaaaababae --> o
+           428:  ubbbbbbbbabaaaaaaaaaaaaaaaababae --> o
+           429:  ubbbbbbbabaaaaaaaaaaaaaaaaababae --> o
+           430:  ubbbbbbabaaaaaaaaaaaaaaaaaababae --> o
+           431:  ubbbbbabaaaaaaaaaaaaaaaaaaababae --> o
+           432:  ubbbbabaaaaaaaaaaaaaaaaaaaababae --> o
+           433:  ubbbabaaaaaaaaaaaaaaaaaaaaababae --> o
+           434:  ubbabaaaaaaaaaaaaaaaaaaaaaababae --> o
+           435:  ubabaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           436:  uabaaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           437:  ubaaaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           438:  ubbaaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           439:  ubbbaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           440:  ubbbbaaaaaaaaaaaaaaaaaaaaaababae --> o
+           441:  ubbbbbaaaaaaaaaaaaaaaaaaaaababae --> o
+           442:  ubbbbbbaaaaaaaaaaaaaaaaaaaababae --> o
+           443:  ubbbbbbbaaaaaaaaaaaaaaaaaaababae --> o
+           444:  ubbbbbbbbaaaaaaaaaaaaaaaaaababae --> o
+           445:  ubbbbbbbbbaaaaaaaaaaaaaaaaababae --> o
+           446:  ubbbbbbbbbbaaaaaaaaaaaaaaaababae --> o
+           447:  ubbbbbbbbbbbaaaaaaaaaaaaaaababae --> o
+           448:  ubbbbbbbbbbbbaaaaaaaaaaaaaababae --> o
+           449:  ubbbbbbbbbbbbbaaaaaaaaaaaaababae --> o
+           450:  ubbbbbbbbbbbbbbaaaaaaaaaaaababae --> o
+           451:  ubbbbbbbbbbbbbbbaaaaaaaaaaababae --> o
+           452:  ubbbbbbbbbbbbbbbbaaaaaaaaaababae --> o
+           453:  ubbbbbbbbbbbbbbbbbaaaaaaaaababae --> o
+           454:  ubbbbbbbbbbbbbbbbbbaaaaaaaababae --> o
+           455:  ubbbbbbbbbbbbbbbbbbbaaaaaaababae --> o
+           456:  ubbbbbbbbbbbbbbbbbbbbaaaaaababae --> o
+           457:  ubbbbbbbbbbbbbbbbbbbbbaaaaababae --> o
+           458:  ubbbbbbbbbbbbbbbbbbbbbbaaaababae --> o
+           459:  ubbbbbbbbbbbbbbbbbbbbbbbaaababae --> o
+           460:  ubbbbbbbbbbbbbbbbbbbbbbbbaababae --> o
+           461:  ubbbbbbbbbbbbbbbbbbbbbbbbbababae --> o
+           462:  ubbbbbbbbbbbbbbbbbbbbbbbbabaabae --> o
+           463:  ubbbbbbbbbbbbbbbbbbbbbbbabaaabae --> o
+           464:  ubbbbbbbbbbbbbbbbbbbbbbabaaaabae --> o
+           465:  ubbbbbbbbbbbbbbbbbbbbbabaaaaabae --> o
+           466:  ubbbbbbbbbbbbbbbbbbbbabaaaaaabae --> o
+           467:  ubbbbbbbbbbbbbbbbbbbabaaaaaaabae --> o
+           468:  ubbbbbbbbbbbbbbbbbbabaaaaaaaabae --> o
+           469:  ubbbbbbbbbbbbbbbbbabaaaaaaaaabae --> o
+           470:  ubbbbbbbbbbbbbbbbabaaaaaaaaaabae --> o
+           471:  ubbbbbbbbbbbbbbbabaaaaaaaaaaabae --> o
+           472:  ubbbbbbbbbbbbbbabaaaaaaaaaaaabae --> o
+           473:  ubbbbbbbbbbbbbabaaaaaaaaaaaaabae --> o
+           474:  ubbbbbbbbbbbbabaaaaaaaaaaaaaabae --> o
+           475:  ubbbbbbbbbbbabaaaaaaaaaaaaaaabae --> o
+           476:  ubbbbbbbbbbabaaaaaaaaaaaaaaaabae --> o
+           477:  ubbbbbbbbbabaaaaaaaaaaaaaaaaabae --> o
+           478:  ubbbbbbbbabaaaaaaaaaaaaaaaaaabae --> o
+           479:  ubbbbbbbabaaaaaaaaaaaaaaaaaaabae --> o
+           480:  ubbbbbbabaaaaaaaaaaaaaaaaaaaabae --> o
+           481:  ubbbbbabaaaaaaaaaaaaaaaaaaaaabae --> o
+           482:  ubbbbabaaaaaaaaaaaaaaaaaaaaaabae --> o
+           483:  ubbbabaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           484:  ubbabaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           485:  ubabaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           486:  uabaaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           487:  ubaaaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           488:  ubbaaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           489:  ubbbaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           490:  ubbbbaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           491:  ubbbbbaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           492:  ubbbbbbaaaaaaaaaaaaaaaaaaaaaabae --> o
+           493:  ubbbbbbbaaaaaaaaaaaaaaaaaaaaabae --> o
+           494:  ubbbbbbbbaaaaaaaaaaaaaaaaaaaabae --> o
+           495:  ubbbbbbbbbaaaaaaaaaaaaaaaaaaabae --> o
+           496:  ubbbbbbbbbbaaaaaaaaaaaaaaaaaabae --> o
+           497:  ubbbbbbbbbbbaaaaaaaaaaaaaaaaabae --> o
+           498:  ubbbbbbbbbbbbaaaaaaaaaaaaaaaabae --> o
+           499:  ubbbbbbbbbbbbbaaaaaaaaaaaaaaabae --> o
+           500:  ubbbbbbbbbbbbbbaaaaaaaaaaaaaabae --> o
+           501:  ubbbbbbbbbbbbbbbaaaaaaaaaaaaabae --> o
+           502:  ubbbbbbbbbbbbbbbbaaaaaaaaaaaabae --> o
+           503:  ubbbbbbbbbbbbbbbbbaaaaaaaaaaabae --> o
+           504:  ubbbbbbbbbbbbbbbbbbaaaaaaaaaabae --> o
+           505:  ubbbbbbbbbbbbbbbbbbbaaaaaaaaabae --> o
+           506:  ubbbbbbbbbbbbbbbbbbbbaaaaaaaabae --> o
+           507:  ubbbbbbbbbbbbbbbbbbbbbaaaaaaabae --> o
+           508:  ubbbbbbbbbbbbbbbbbbbbbbaaaaaabae --> o
+           509:  ubbbbbbbbbbbbbbbbbbbbbbbaaaaabae --> o
+           510:  ubbbbbbbbbbbbbbbbbbbbbbbbaaaabae --> o
+           511:  ubbbbbbbbbbbbbbbbbbbbbbbbbaaabae --> o
+           512:  ubbbbbbbbbbbbbbbbbbbbbbbbbbaabae --> o
+           513:  ubbbbbbbbbbbbbbbbbbbbbbbbbbbabae --> o
+           514:  ubbbbbbbbbbbbbbbbbbbbbbbbbbabaae --> o
+           515:  ubbbbbbbbbbbbbbbbbbbbbbbbbabaaae --> o
+           516:  ubbbbbbbbbbbbbbbbbbbbbbbbabaaaae --> o
+           517:  ubbbbbbbbbbbbbbbbbbbbbbbabaaaaae --> o
+           518:  ubbbbbbbbbbbbbbbbbbbbbbabaaaaaae --> o
+           519:  ubbbbbbbbbbbbbbbbbbbbbabaaaaaaae --> o
+           520:  ubbbbbbbbbbbbbbbbbbbbabaaaaaaaae --> o
+           521:  ubbbbbbbbbbbbbbbbbbbabaaaaaaaaae --> o
+           522:  ubbbbbbbbbbbbbbbbbbabaaaaaaaaaae --> o
+           523:  ubbbbbbbbbbbbbbbbbabaaaaaaaaaaae --> o
+           524:  ubbbbbbbbbbbbbbbbabaaaaaaaaaaaae --> o
+           525:  ubbbbbbbbbbbbbbbabaaaaaaaaaaaaae --> o
+           526:  ubbbbbbbbbbbbbbabaaaaaaaaaaaaaae --> o
+           527:  ubbbbbbbbbbbbbabaaaaaaaaaaaaaaae --> o
+           528:  ubbbbbbbbbbbbabaaaaaaaaaaaaaaaae --> o
+           529:  ubbbbbbbbbbbabaaaaaaaaaaaaaaaaae --> o
+           530:  ubbbbbbbbbbabaaaaaaaaaaaaaaaaaae --> o
+           531:  ubbbbbbbbbabaaaaaaaaaaaaaaaaaaae --> o
+           532:  ubbbbbbbbabaaaaaaaaaaaaaaaaaaaae --> o
+           533:  ubbbbbbbabaaaaaaaaaaaaaaaaaaaaae --> o
+           534:  ubbbbbbabaaaaaaaaaaaaaaaaaaaaaae --> o
+           535:  ubbbbbabaaaaaaaaaaaaaaaaaaaaaaae --> o
+           536:  ubbbbabaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           537:  ubbbabaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           538:  ubbabaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           539:  ubabaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           540:  uabaaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           541:  ubaaaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           542:  ubbaaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           543:  ubbbaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           544:  ubbbbaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           545:  ubbbbbaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           546:  ubbbbbbaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           547:  ubbbbbbbaaaaaaaaaaaaaaaaaaaaaaae --> o
+           548:  ubbbbbbbbaaaaaaaaaaaaaaaaaaaaaae --> o
+           549:  ubbbbbbbbbaaaaaaaaaaaaaaaaaaaaae --> o
+           550:  ubbbbbbbbbbaaaaaaaaaaaaaaaaaaaae --> o
+           551:  ubbbbbbbbbbbaaaaaaaaaaaaaaaaaaae --> o
+           552:  ubbbbbbbbbbbbaaaaaaaaaaaaaaaaaae --> o
+           553:  ubbbbbbbbbbbbbaaaaaaaaaaaaaaaaae --> o
+           554:  ubbbbbbbbbbbbbbaaaaaaaaaaaaaaaae --> o
+           555:  ubbbbbbbbbbbbbbbaaaaaaaaaaaaaaae --> o
+           556:  ubbbbbbbbbbbbbbbbaaaaaaaaaaaaaae --> o
+           557:  ubbbbbbbbbbbbbbbbbaaaaaaaaaaaaae --> o
+           558:  ubbbbbbbbbbbbbbbbbbaaaaaaaaaaaae --> o
+           559:  ubbbbbbbbbbbbbbbbbbbaaaaaaaaaaae --> o
+           560:  ubbbbbbbbbbbbbbbbbbbbaaaaaaaaaae --> o
+           561:  ubbbbbbbbbbbbbbbbbbbbbaaaaaaaaae --> o
+           562:  ubbbbbbbbbbbbbbbbbbbbbbaaaaaaaae --> o
+           563:  ubbbbbbbbbbbbbbbbbbbbbbbaaaaaaae --> o
+           564:  ubbbbbbbbbbbbbbbbbbbbbbbbaaaaaae --> o
+           565:  ubbbbbbbbbbbbbbbbbbbbbbbbbaaaaae --> o
+           566:  ubbbbbbbbbbbbbbbbbbbbbbbbbbaaaae --> o
+           567:  ubbbbbbbbbbbbbbbbbbbbbbbbbbbaaae --> o
+           568:  ubbbbbbbbbbbbbbbbbbbbbbbbbbbbaae --> o
+           569:  rbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcd --> o
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        541 |          0 |      541 |     7.350 |     0.060 |     1.040 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  -    200 100000 100000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>i.>f.>U.>B.>K.>C.>X.>b.>a.>e.>F.>S.>d.>*
+            *                 c.>r.>u.>o.>O                             *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  cX --> bc
+            19:  OX --> O
+            20:  iob --> <eps>
+            21:  wb --> <eps>
+            22:  wa --> <eps>
+            23:  Oa --> <eps>
+            24:  Oob --> <eps>
+            25:  Od --> <eps>
+            26:  wS --> <eps>
+            27:  UX --> <eps>
+            28:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  cX --> bc
+            19:  OX --> O
+            20:  iob --> <eps>
+            21:  wb --> <eps>
+            22:  wa --> <eps>
+            23:  Oa --> <eps>
+            24:  Oob --> <eps>
+            25:  Od --> <eps>
+            26:  wS --> <eps>
+            27:  UX --> <eps>
+            28:  ra --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  wu --> Uf
+             2:  fb --> Bf
+             3:  faae --> Fbcd
+             4:  BF --> Fb
+             5:  UF --> r
+             6:  faab --> Sbab
+             7:  faaa --> Sbaa
+             8:  BS --> Sb
+             9:  US --> u
+            10:  Ufab --> uba
+            11:  Bfab --> SabK
+            12:  Kb --> bCK
+            13:  Ka --> aa
+            14:  Cb --> bC
+            15:  Ca --> ab
+            16:  wo --> o
+            17:  ubbabbbae --> o
+            18:  cX --> bc
+            19:  OX --> O
+            20:  iob --> <eps>
+            21:  wb --> <eps>
+            22:  wa --> <eps>
+            23:  Oa --> <eps>
+            24:  Oob --> <eps>
+            25:  Od --> <eps>
+            26:  wS --> <eps>
+            27:  UX --> <eps>
+            28:  ra --> <eps>
+            29:  ubabbbabbae --> o
+            30:  uabbbabbabbae --> o
+            31:  ubabbabbabbae --> o
+            32:  uabbababbabbae --> o
+            33:  ubabababbabbae --> o
+            34:  uabaababbabbae --> o
+            35:  ubaaababbabbae --> o
+            36:  ubbaababbabbae --> o
+            37:  ubbbababbabbae --> o
+            38:  ubbabaabbabbae --> o
+            39:  ubabaaabbabbae --> o
+            40:  uabaaaabbabbae --> o
+            41:  ubaaaaabbabbae --> o
+            42:  ubbaaaabbabbae --> o
+            43:  ubbbaaabbabbae --> o
+            44:  ubbbbaabbabbae --> o
+            45:  ubbbbbabbabbae --> o
+            46:  ubbbbabbababbae --> o
+            47:  ubbbabbabababbae --> o
+            48:  ubbabbababababbae --> o
+            49:  ubabbabababababbae --> o
+            50:  uabbababababababbae --> o
+            51:  ubabababababababbae --> o
+            52:  uabaababababababbae --> o
+            53:  ubaaababababababbae --> o
+            54:  ubbaababababababbae --> o
+            55:  ubbbababababababbae --> o
+            56:  ubbabaabababababbae --> o
+            57:  ubabaaabababababbae --> o
+            58:  uabaaaabababababbae --> o
+            59:  ubaaaaabababababbae --> o
+            60:  ubbaaaabababababbae --> o
+            61:  ubbbaaabababababbae --> o
+            62:  ubbbbaabababababbae --> o
+            63:  ubbbbbabababababbae --> o
+            64:  ubbbbabaababababbae --> o
+            65:  ubbbabaaababababbae --> o
+            66:  ubbabaaaababababbae --> o
+            67:  ubabaaaaababababbae --> o
+            68:  uabaaaaaababababbae --> o
+            69:  ubaaaaaaababababbae --> o
+            70:  ubbaaaaaababababbae --> o
+            71:  ubbbaaaaababababbae --> o
+            72:  ubbbbaaaababababbae --> o
+            73:  ubbbbbaaababababbae --> o
+            74:  ubbbbbbaababababbae --> o
+            75:  ubbbbbbbababababbae --> o
+            76:  ubbbbbbabaabababbae --> o
+            77:  ubbbbbabaaabababbae --> o
+            78:  ubbbbabaaaabababbae --> o
+            79:  ubbbabaaaaabababbae --> o
+            80:  ubbabaaaaaabababbae --> o
+            81:  ubabaaaaaaabababbae --> o
+            82:  uabaaaaaaaabababbae --> o
+            83:  ubaaaaaaaaabababbae --> o
+            84:  ubbaaaaaaaabababbae --> o
+            85:  ubbbaaaaaaabababbae --> o
+            86:  ubbbbaaaaaabababbae --> o
+            87:  ubbbbbaaaaabababbae --> o
+            88:  ubbbbbbaaaabababbae --> o
+            89:  ubbbbbbbaaabababbae --> o
+            90:  ubbbbbbbbaabababbae --> o
+            91:  ubbbbbbbbbabababbae --> o
+            92:  ubbbbbbbbabaababbae --> o
+            93:  ubbbbbbbabaaababbae --> o
+            94:  ubbbbbbabaaaababbae --> o
+            95:  ubbbbbabaaaaababbae --> o
+            96:  ubbbbabaaaaaababbae --> o
+            97:  ubbbabaaaaaaababbae --> o
+            98:  ubbabaaaaaaaababbae --> o
+            99:  ubabaaaaaaaaababbae --> o
+           100:  uabaaaaaaaaaababbae --> o
+           101:  ubaaaaaaaaaaababbae --> o
+           102:  ubbaaaaaaaaaababbae --> o
+           103:  ubbbaaaaaaaaababbae --> o
+           104:  ubbbbaaaaaaaababbae --> o
+           105:  ubbbbbaaaaaaababbae --> o
+           106:  ubbbbbbaaaaaababbae --> o
+           107:  ubbbbbbbaaaaababbae --> o
+           108:  ubbbbbbbbaaaababbae --> o
+           109:  ubbbbbbbbbaaababbae --> o
+           110:  ubbbbbbbbbbaababbae --> o
+           111:  ubbbbbbbbbbbababbae --> o
+           112:  ubbbbbbbbbbabaabbae --> o
+           113:  ubbbbbbbbbabaaabbae --> o
+           114:  ubbbbbbbbabaaaabbae --> o
+           115:  ubbbbbbbabaaaaabbae --> o
+           116:  ubbbbbbabaaaaaabbae --> o
+           117:  ubbbbbabaaaaaaabbae --> o
+           118:  ubbbbabaaaaaaaabbae --> o
+           119:  ubbbabaaaaaaaaabbae --> o
+           120:  ubbabaaaaaaaaaabbae --> o
+           121:  ubabaaaaaaaaaaabbae --> o
+           122:  uabaaaaaaaaaaaabbae --> o
+           123:  ubaaaaaaaaaaaaabbae --> o
+           124:  ubbaaaaaaaaaaaabbae --> o
+           125:  ubbbaaaaaaaaaaabbae --> o
+           126:  ubbbbaaaaaaaaaabbae --> o
+           127:  ubbbbbaaaaaaaaabbae --> o
+           128:  ubbbbbbaaaaaaaabbae --> o
+           129:  ubbbbbbbaaaaaaabbae --> o
+           130:  ubbbbbbbbaaaaaabbae --> o
+           131:  ubbbbbbbbbaaaaabbae --> o
+           132:  ubbbbbbbbbbaaaabbae --> o
+           133:  ubbbbbbbbbbbaaabbae --> o
+           134:  ubbbbbbbbbbbbaabbae --> o
+           135:  ubbbbbbbbbbbbbabbae --> o
+           136:  ubbbbbbbbbbbbabbabae --> o
+           137:  ubbbbbbbbbbbabbababae --> o
+           138:  ubbbbbbbbbbabbabababae --> o
+           139:  ubbbbbbbbbabbababababae --> o
+           140:  ubbbbbbbbabbabababababae --> o
+           141:  ubbbbbbbabbababababababae --> o
+           142:  ubbbbbbabbabababababababae --> o
+           143:  ubbbbbabbababababababababae --> o
+           144:  ubbbbabbabababababababababae --> o
+           145:  ubbbabbababababababababababae --> o
+           146:  ubbabbabababababababababababae --> o
+           147:  ubabbababababababababababababae --> o
+           148:  uabbabababababababababababababae --> o
+           149:  ubababababababababababababababae --> o
+           150:  uabaabababababababababababababae --> o
+           151:  ubaaabababababababababababababae --> o
+           152:  ubbaabababababababababababababae --> o
+           153:  ubbbabababababababababababababae --> o
+           154:  ubbabaababababababababababababae --> o
+           155:  ubabaaababababababababababababae --> o
+           156:  uabaaaababababababababababababae --> o
+           157:  ubaaaaababababababababababababae --> o
+           158:  ubbaaaababababababababababababae --> o
+           159:  ubbbaaababababababababababababae --> o
+           160:  ubbbbaababababababababababababae --> o
+           161:  ubbbbbababababababababababababae --> o
+           162:  ubbbbabaabababababababababababae --> o
+           163:  ubbbabaaabababababababababababae --> o
+           164:  ubbabaaaabababababababababababae --> o
+           165:  ubabaaaaabababababababababababae --> o
+           166:  uabaaaaaabababababababababababae --> o
+           167:  ubaaaaaaabababababababababababae --> o
+           168:  ubbaaaaaabababababababababababae --> o
+           169:  ubbbaaaaabababababababababababae --> o
+           170:  ubbbbaaaabababababababababababae --> o
+           171:  ubbbbbaaabababababababababababae --> o
+           172:  ubbbbbbaabababababababababababae --> o
+           173:  ubbbbbbbabababababababababababae --> o
+           174:  ubbbbbbabaababababababababababae --> o
+           175:  ubbbbbabaaababababababababababae --> o
+           176:  ubbbbabaaaababababababababababae --> o
+           177:  ubbbabaaaaababababababababababae --> o
+           178:  ubbabaaaaaababababababababababae --> o
+           179:  ubabaaaaaaababababababababababae --> o
+           180:  uabaaaaaaaababababababababababae --> o
+           181:  ubaaaaaaaaababababababababababae --> o
+           182:  ubbaaaaaaaababababababababababae --> o
+           183:  ubbbaaaaaaababababababababababae --> o
+           184:  ubbbbaaaaaababababababababababae --> o
+           185:  ubbbbbaaaaababababababababababae --> o
+           186:  ubbbbbbaaaababababababababababae --> o
+           187:  ubbbbbbbaaababababababababababae --> o
+           188:  ubbbbbbbbaababababababababababae --> o
+           189:  ubbbbbbbbbababababababababababae --> o
+           190:  ubbbbbbbbabaabababababababababae --> o
+           191:  ubbbbbbbabaaabababababababababae --> o
+           192:  ubbbbbbabaaaabababababababababae --> o
+           193:  ubbbbbabaaaaabababababababababae --> o
+           194:  ubbbbabaaaaaabababababababababae --> o
+           195:  ubbbabaaaaaaabababababababababae --> o
+           196:  ubbabaaaaaaaabababababababababae --> o
+           197:  ubabaaaaaaaaabababababababababae --> o
+           198:  uabaaaaaaaaaabababababababababae --> o
+           199:  ubaaaaaaaaaaabababababababababae --> o
+           200:  ubbaaaaaaaaaabababababababababae --> o
+           201:  ubbbaaaaaaaaabababababababababae --> o
+           202:  ubbbbaaaaaaaabababababababababae --> o
+           203:  ubbbbbaaaaaaabababababababababae --> o
+           204:  ubbbbbbaaaaaabababababababababae --> o
+           205:  ubbbbbbbaaaaabababababababababae --> o
+           206:  ubbbbbbbbaaaabababababababababae --> o
+           207:  ubbbbbbbbbaaabababababababababae --> o
+           208:  ubbbbbbbbbbaabababababababababae --> o
+           209:  ubbbbbbbbbbbabababababababababae --> o
+           210:  ubbbbbbbbbbabaababababababababae --> o
+           211:  ubbbbbbbbbabaaababababababababae --> o
+           212:  ubbbbbbbbabaaaababababababababae --> o
+           213:  ubbbbbbbabaaaaababababababababae --> o
+           214:  ubbbbbbabaaaaaababababababababae --> o
+           215:  ubbbbbabaaaaaaababababababababae --> o
+           216:  ubbbbabaaaaaaaababababababababae --> o
+           217:  ubbbabaaaaaaaaababababababababae --> o
+           218:  ubbabaaaaaaaaaababababababababae --> o
+           219:  ubabaaaaaaaaaaababababababababae --> o
+           220:  uabaaaaaaaaaaaababababababababae --> o
+           221:  ubaaaaaaaaaaaaababababababababae --> o
+           222:  ubbaaaaaaaaaaaababababababababae --> o
+           223:  ubbbaaaaaaaaaaababababababababae --> o
+           224:  ubbbbaaaaaaaaaababababababababae --> o
+           225:  ubbbbbaaaaaaaaababababababababae --> o
+           226:  ubbbbbbaaaaaaaababababababababae --> o
+           227:  ubbbbbbbaaaaaaababababababababae --> o
+           228:  ubbbbbbbbaaaaaababababababababae --> o
+           229:  ubbbbbbbbbaaaaababababababababae --> o
+           230:  ubbbbbbbbbbaaaababababababababae --> o
+           231:  ubbbbbbbbbbbaaababababababababae --> o
+           232:  ubbbbbbbbbbbbaababababababababae --> o
+           233:  ubbbbbbbbbbbbbababababababababae --> o
+           234:  ubbbbbbbbbbbbabaabababababababae --> o
+           235:  ubbbbbbbbbbbabaaabababababababae --> o
+           236:  ubbbbbbbbbbabaaaabababababababae --> o
+           237:  ubbbbbbbbbabaaaaabababababababae --> o
+           238:  ubbbbbbbbabaaaaaabababababababae --> o
+           239:  ubbbbbbbabaaaaaaabababababababae --> o
+           240:  ubbbbbbabaaaaaaaabababababababae --> o
+           241:  ubbbbbabaaaaaaaaabababababababae --> o
+           242:  ubbbbabaaaaaaaaaabababababababae --> o
+           243:  ubbbabaaaaaaaaaaabababababababae --> o
+           244:  ubbabaaaaaaaaaaaabababababababae --> o
+           245:  ubabaaaaaaaaaaaaabababababababae --> o
+           246:  uabaaaaaaaaaaaaaabababababababae --> o
+           247:  ubaaaaaaaaaaaaaaabababababababae --> o
+           248:  ubbaaaaaaaaaaaaaabababababababae --> o
+           249:  ubbbaaaaaaaaaaaaabababababababae --> o
+           250:  ubbbbaaaaaaaaaaaabababababababae --> o
+           251:  ubbbbbaaaaaaaaaaabababababababae --> o
+           252:  ubbbbbbaaaaaaaaaabababababababae --> o
+           253:  ubbbbbbbaaaaaaaaabababababababae --> o
+           254:  ubbbbbbbbaaaaaaaabababababababae --> o
+           255:  ubbbbbbbbbaaaaaaabababababababae --> o
+           256:  ubbbbbbbbbbaaaaaabababababababae --> o
+           257:  ubbbbbbbbbbbaaaaabababababababae --> o
+           258:  ubbbbbbbbbbbbaaaabababababababae --> o
+           259:  ubbbbbbbbbbbbbaaabababababababae --> o
+           260:  ubbbbbbbbbbbbbbaabababababababae --> o
+           261:  ubbbbbbbbbbbbbbbabababababababae --> o
+           262:  ubbbbbbbbbbbbbbabaababababababae --> o
+           263:  ubbbbbbbbbbbbbabaaababababababae --> o
+           264:  ubbbbbbbbbbbbabaaaababababababae --> o
+           265:  ubbbbbbbbbbbabaaaaababababababae --> o
+           266:  ubbbbbbbbbbabaaaaaababababababae --> o
+           267:  ubbbbbbbbbabaaaaaaababababababae --> o
+           268:  ubbbbbbbbabaaaaaaaababababababae --> o
+           269:  ubbbbbbbabaaaaaaaaababababababae --> o
+           270:  ubbbbbbabaaaaaaaaaababababababae --> o
+           271:  ubbbbbabaaaaaaaaaaababababababae --> o
+           272:  ubbbbabaaaaaaaaaaaababababababae --> o
+           273:  ubbbabaaaaaaaaaaaaababababababae --> o
+           274:  ubbabaaaaaaaaaaaaaababababababae --> o
+           275:  ubabaaaaaaaaaaaaaaababababababae --> o
+           276:  uabaaaaaaaaaaaaaaaababababababae --> o
+           277:  ubaaaaaaaaaaaaaaaaababababababae --> o
+           278:  ubbaaaaaaaaaaaaaaaababababababae --> o
+           279:  ubbbaaaaaaaaaaaaaaababababababae --> o
+           280:  ubbbbaaaaaaaaaaaaaababababababae --> o
+           281:  ubbbbbaaaaaaaaaaaaababababababae --> o
+           282:  ubbbbbbaaaaaaaaaaaababababababae --> o
+           283:  ubbbbbbbaaaaaaaaaaababababababae --> o
+           284:  ubbbbbbbbaaaaaaaaaababababababae --> o
+           285:  ubbbbbbbbbaaaaaaaaababababababae --> o
+           286:  ubbbbbbbbbbaaaaaaaababababababae --> o
+           287:  ubbbbbbbbbbbaaaaaaababababababae --> o
+           288:  ubbbbbbbbbbbbaaaaaababababababae --> o
+           289:  ubbbbbbbbbbbbbaaaaababababababae --> o
+           290:  ubbbbbbbbbbbbbbaaaababababababae --> o
+           291:  ubbbbbbbbbbbbbbbaaababababababae --> o
+           292:  ubbbbbbbbbbbbbbbbaababababababae --> o
+           293:  ubbbbbbbbbbbbbbbbbababababababae --> o
+           294:  ubbbbbbbbbbbbbbbbabaabababababae --> o
+           295:  ubbbbbbbbbbbbbbbabaaabababababae --> o
+           296:  ubbbbbbbbbbbbbbabaaaabababababae --> o
+           297:  ubbbbbbbbbbbbbabaaaaabababababae --> o
+           298:  ubbbbbbbbbbbbabaaaaaabababababae --> o
+           299:  ubbbbbbbbbbbabaaaaaaabababababae --> o
+           300:  ubbbbbbbbbbabaaaaaaaabababababae --> o
+           301:  ubbbbbbbbbabaaaaaaaaabababababae --> o
+           302:  ubbbbbbbbabaaaaaaaaaabababababae --> o
+           303:  ubbbbbbbabaaaaaaaaaaabababababae --> o
+           304:  ubbbbbbabaaaaaaaaaaaabababababae --> o
+           305:  ubbbbbabaaaaaaaaaaaaabababababae --> o
+           306:  ubbbbabaaaaaaaaaaaaaabababababae --> o
+           307:  ubbbabaaaaaaaaaaaaaaabababababae --> o
+           308:  ubbabaaaaaaaaaaaaaaaabababababae --> o
+           309:  ubabaaaaaaaaaaaaaaaaabababababae --> o
+           310:  uabaaaaaaaaaaaaaaaaaabababababae --> o
+           311:  ubaaaaaaaaaaaaaaaaaaabababababae --> o
+           312:  ubbaaaaaaaaaaaaaaaaaabababababae --> o
+           313:  ubbbaaaaaaaaaaaaaaaaabababababae --> o
+           314:  ubbbbaaaaaaaaaaaaaaaabababababae --> o
+           315:  ubbbbbaaaaaaaaaaaaaaabababababae --> o
+           316:  ubbbbbbaaaaaaaaaaaaaabababababae --> o
+           317:  ubbbbbbbaaaaaaaaaaaaabababababae --> o
+           318:  ubbbbbbbbaaaaaaaaaaaabababababae --> o
+           319:  ubbbbbbbbbaaaaaaaaaaabababababae --> o
+           320:  ubbbbbbbbbbaaaaaaaaaabababababae --> o
+           321:  ubbbbbbbbbbbaaaaaaaaabababababae --> o
+           322:  ubbbbbbbbbbbbaaaaaaaabababababae --> o
+           323:  ubbbbbbbbbbbbbaaaaaaabababababae --> o
+           324:  ubbbbbbbbbbbbbbaaaaaabababababae --> o
+           325:  ubbbbbbbbbbbbbbbaaaaabababababae --> o
+           326:  ubbbbbbbbbbbbbbbbaaaabababababae --> o
+           327:  ubbbbbbbbbbbbbbbbbaaabababababae --> o
+           328:  ubbbbbbbbbbbbbbbbbbaabababababae --> o
+           329:  ubbbbbbbbbbbbbbbbbbbabababababae --> o
+           330:  ubbbbbbbbbbbbbbbbbbabaababababae --> o
+           331:  ubbbbbbbbbbbbbbbbbabaaababababae --> o
+           332:  ubbbbbbbbbbbbbbbbabaaaababababae --> o
+           333:  ubbbbbbbbbbbbbbbabaaaaababababae --> o
+           334:  ubbbbbbbbbbbbbbabaaaaaababababae --> o
+           335:  ubbbbbbbbbbbbbabaaaaaaababababae --> o
+           336:  ubbbbbbbbbbbbabaaaaaaaababababae --> o
+           337:  ubbbbbbbbbbbabaaaaaaaaababababae --> o
+           338:  ubbbbbbbbbbabaaaaaaaaaababababae --> o
+           339:  ubbbbbbbbbabaaaaaaaaaaababababae --> o
+           340:  ubbbbbbbbabaaaaaaaaaaaababababae --> o
+           341:  ubbbbbbbabaaaaaaaaaaaaababababae --> o
+           342:  ubbbbbbabaaaaaaaaaaaaaababababae --> o
+           343:  ubbbbbabaaaaaaaaaaaaaaababababae --> o
+           344:  ubbbbabaaaaaaaaaaaaaaaababababae --> o
+           345:  ubbbabaaaaaaaaaaaaaaaaababababae --> o
+           346:  ubbabaaaaaaaaaaaaaaaaaababababae --> o
+           347:  ubabaaaaaaaaaaaaaaaaaaababababae --> o
+           348:  uabaaaaaaaaaaaaaaaaaaaababababae --> o
+           349:  ubaaaaaaaaaaaaaaaaaaaaababababae --> o
+           350:  ubbaaaaaaaaaaaaaaaaaaaababababae --> o
+           351:  ubbbaaaaaaaaaaaaaaaaaaababababae --> o
+           352:  ubbbbaaaaaaaaaaaaaaaaaababababae --> o
+           353:  ubbbbbaaaaaaaaaaaaaaaaababababae --> o
+           354:  ubbbbbbaaaaaaaaaaaaaaaababababae --> o
+           355:  ubbbbbbbaaaaaaaaaaaaaaababababae --> o
+           356:  ubbbbbbbbaaaaaaaaaaaaaababababae --> o
+           357:  ubbbbbbbbbaaaaaaaaaaaaababababae --> o
+           358:  ubbbbbbbbbbaaaaaaaaaaaababababae --> o
+           359:  ubbbbbbbbbbbaaaaaaaaaaababababae --> o
+           360:  ubbbbbbbbbbbbaaaaaaaaaababababae --> o
+           361:  ubbbbbbbbbbbbbaaaaaaaaababababae --> o
+           362:  ubbbbbbbbbbbbbbaaaaaaaababababae --> o
+           363:  ubbbbbbbbbbbbbbbaaaaaaababababae --> o
+           364:  ubbbbbbbbbbbbbbbbaaaaaababababae --> o
+           365:  ubbbbbbbbbbbbbbbbbaaaaababababae --> o
+           366:  ubbbbbbbbbbbbbbbbbbaaaababababae --> o
+           367:  ubbbbbbbbbbbbbbbbbbbaaababababae --> o
+           368:  ubbbbbbbbbbbbbbbbbbbbaababababae --> o
+           369:  ubbbbbbbbbbbbbbbbbbbbbababababae --> o
+           370:  ubbbbbbbbbbbbbbbbbbbbabaabababae --> o
+           371:  ubbbbbbbbbbbbbbbbbbbabaaabababae --> o
+           372:  ubbbbbbbbbbbbbbbbbbabaaaabababae --> o
+           373:  ubbbbbbbbbbbbbbbbbabaaaaabababae --> o
+           374:  ubbbbbbbbbbbbbbbbabaaaaaabababae --> o
+           375:  ubbbbbbbbbbbbbbbabaaaaaaabababae --> o
+           376:  ubbbbbbbbbbbbbbabaaaaaaaabababae --> o
+           377:  ubbbbbbbbbbbbbabaaaaaaaaabababae --> o
+           378:  ubbbbbbbbbbbbabaaaaaaaaaabababae --> o
+           379:  ubbbbbbbbbbbabaaaaaaaaaaabababae --> o
+           380:  ubbbbbbbbbbabaaaaaaaaaaaabababae --> o
+           381:  ubbbbbbbbbabaaaaaaaaaaaaabababae --> o
+           382:  ubbbbbbbbabaaaaaaaaaaaaaabababae --> o
+           383:  ubbbbbbbabaaaaaaaaaaaaaaabababae --> o
+           384:  ubbbbbbabaaaaaaaaaaaaaaaabababae --> o
+           385:  ubbbbbabaaaaaaaaaaaaaaaaabababae --> o
+           386:  ubbbbabaaaaaaaaaaaaaaaaaabababae --> o
+           387:  ubbbabaaaaaaaaaaaaaaaaaaabababae --> o
+           388:  ubbabaaaaaaaaaaaaaaaaaaaabababae --> o
+           389:  ubabaaaaaaaaaaaaaaaaaaaaabababae --> o
+           390:  uabaaaaaaaaaaaaaaaaaaaaaabababae --> o
+           391:  ubaaaaaaaaaaaaaaaaaaaaaaabababae --> o
+           392:  ubbaaaaaaaaaaaaaaaaaaaaaabababae --> o
+           393:  ubbbaaaaaaaaaaaaaaaaaaaaabababae --> o
+           394:  ubbbbaaaaaaaaaaaaaaaaaaaabababae --> o
+           395:  ubbbbbaaaaaaaaaaaaaaaaaaabababae --> o
+           396:  ubbbbbbaaaaaaaaaaaaaaaaaabababae --> o
+           397:  ubbbbbbbaaaaaaaaaaaaaaaaabababae --> o
+           398:  ubbbbbbbbaaaaaaaaaaaaaaaabababae --> o
+           399:  ubbbbbbbbbaaaaaaaaaaaaaaabababae --> o
+           400:  ubbbbbbbbbbaaaaaaaaaaaaaabababae --> o
+           401:  ubbbbbbbbbbbaaaaaaaaaaaaabababae --> o
+           402:  ubbbbbbbbbbbbaaaaaaaaaaaabababae --> o
+           403:  ubbbbbbbbbbbbbaaaaaaaaaaabababae --> o
+           404:  ubbbbbbbbbbbbbbaaaaaaaaaabababae --> o
+           405:  ubbbbbbbbbbbbbbbaaaaaaaaabababae --> o
+           406:  ubbbbbbbbbbbbbbbbaaaaaaaabababae --> o
+           407:  ubbbbbbbbbbbbbbbbbaaaaaaabababae --> o
+           408:  ubbbbbbbbbbbbbbbbbbaaaaaabababae --> o
+           409:  ubbbbbbbbbbbbbbbbbbbaaaaabababae --> o
+           410:  ubbbbbbbbbbbbbbbbbbbbaaaabababae --> o
+           411:  ubbbbbbbbbbbbbbbbbbbbbaaabababae --> o
+           412:  ubbbbbbbbbbbbbbbbbbbbbbaabababae --> o
+           413:  ubbbbbbbbbbbbbbbbbbbbbbbabababae --> o
+           414:  ubbbbbbbbbbbbbbbbbbbbbbabaababae --> o
+           415:  ubbbbbbbbbbbbbbbbbbbbbabaaababae --> o
+           416:  ubbbbbbbbbbbbbbbbbbbbabaaaababae --> o
+           417:  ubbbbbbbbbbbbbbbbbbbabaaaaababae --> o
+           418:  ubbbbbbbbbbbbbbbbbbabaaaaaababae --> o
+           419:  ubbbbbbbbbbbbbbbbbabaaaaaaababae --> o
+           420:  ubbbbbbbbbbbbbbbbabaaaaaaaababae --> o
+           421:  ubbbbbbbbbbbbbbbabaaaaaaaaababae --> o
+           422:  ubbbbbbbbbbbbbbabaaaaaaaaaababae --> o
+           423:  ubbbbbbbbbbbbbabaaaaaaaaaaababae --> o
+           424:  ubbbbbbbbbbbbabaaaaaaaaaaaababae --> o
+           425:  ubbbbbbbbbbbabaaaaaaaaaaaaababae --> o
+           426:  ubbbbbbbbbbabaaaaaaaaaaaaaababae --> o
+           427:  ubbbbbbbbbabaaaaaaaaaaaaaaababae --> o
+           428:  ubbbbbbbbabaaaaaaaaaaaaaaaababae --> o
+           429:  ubbbbbbbabaaaaaaaaaaaaaaaaababae --> o
+           430:  ubbbbbbabaaaaaaaaaaaaaaaaaababae --> o
+           431:  ubbbbbabaaaaaaaaaaaaaaaaaaababae --> o
+           432:  ubbbbabaaaaaaaaaaaaaaaaaaaababae --> o
+           433:  ubbbabaaaaaaaaaaaaaaaaaaaaababae --> o
+           434:  ubbabaaaaaaaaaaaaaaaaaaaaaababae --> o
+           435:  ubabaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           436:  uabaaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           437:  ubaaaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           438:  ubbaaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           439:  ubbbaaaaaaaaaaaaaaaaaaaaaaababae --> o
+           440:  ubbbbaaaaaaaaaaaaaaaaaaaaaababae --> o
+           441:  ubbbbbaaaaaaaaaaaaaaaaaaaaababae --> o
+           442:  ubbbbbbaaaaaaaaaaaaaaaaaaaababae --> o
+           443:  ubbbbbbbaaaaaaaaaaaaaaaaaaababae --> o
+           444:  ubbbbbbbbaaaaaaaaaaaaaaaaaababae --> o
+           445:  ubbbbbbbbbaaaaaaaaaaaaaaaaababae --> o
+           446:  ubbbbbbbbbbaaaaaaaaaaaaaaaababae --> o
+           447:  ubbbbbbbbbbbaaaaaaaaaaaaaaababae --> o
+           448:  ubbbbbbbbbbbbaaaaaaaaaaaaaababae --> o
+           449:  ubbbbbbbbbbbbbaaaaaaaaaaaaababae --> o
+           450:  ubbbbbbbbbbbbbbaaaaaaaaaaaababae --> o
+           451:  ubbbbbbbbbbbbbbbaaaaaaaaaaababae --> o
+           452:  ubbbbbbbbbbbbbbbbaaaaaaaaaababae --> o
+           453:  ubbbbbbbbbbbbbbbbbaaaaaaaaababae --> o
+           454:  ubbbbbbbbbbbbbbbbbbaaaaaaaababae --> o
+           455:  ubbbbbbbbbbbbbbbbbbbaaaaaaababae --> o
+           456:  ubbbbbbbbbbbbbbbbbbbbaaaaaababae --> o
+           457:  ubbbbbbbbbbbbbbbbbbbbbaaaaababae --> o
+           458:  ubbbbbbbbbbbbbbbbbbbbbbaaaababae --> o
+           459:  ubbbbbbbbbbbbbbbbbbbbbbbaaababae --> o
+           460:  ubbbbbbbbbbbbbbbbbbbbbbbbaababae --> o
+           461:  ubbbbbbbbbbbbbbbbbbbbbbbbbababae --> o
+           462:  ubbbbbbbbbbbbbbbbbbbbbbbbabaabae --> o
+           463:  ubbbbbbbbbbbbbbbbbbbbbbbabaaabae --> o
+           464:  ubbbbbbbbbbbbbbbbbbbbbbabaaaabae --> o
+           465:  ubbbbbbbbbbbbbbbbbbbbbabaaaaabae --> o
+           466:  ubbbbbbbbbbbbbbbbbbbbabaaaaaabae --> o
+           467:  ubbbbbbbbbbbbbbbbbbbabaaaaaaabae --> o
+           468:  ubbbbbbbbbbbbbbbbbbabaaaaaaaabae --> o
+           469:  ubbbbbbbbbbbbbbbbbabaaaaaaaaabae --> o
+           470:  ubbbbbbbbbbbbbbbbabaaaaaaaaaabae --> o
+           471:  ubbbbbbbbbbbbbbbabaaaaaaaaaaabae --> o
+           472:  ubbbbbbbbbbbbbbabaaaaaaaaaaaabae --> o
+           473:  ubbbbbbbbbbbbbabaaaaaaaaaaaaabae --> o
+           474:  ubbbbbbbbbbbbabaaaaaaaaaaaaaabae --> o
+           475:  ubbbbbbbbbbbabaaaaaaaaaaaaaaabae --> o
+           476:  ubbbbbbbbbbabaaaaaaaaaaaaaaaabae --> o
+           477:  ubbbbbbbbbabaaaaaaaaaaaaaaaaabae --> o
+           478:  ubbbbbbbbabaaaaaaaaaaaaaaaaaabae --> o
+           479:  ubbbbbbbabaaaaaaaaaaaaaaaaaaabae --> o
+           480:  ubbbbbbabaaaaaaaaaaaaaaaaaaaabae --> o
+           481:  ubbbbbabaaaaaaaaaaaaaaaaaaaaabae --> o
+           482:  ubbbbabaaaaaaaaaaaaaaaaaaaaaabae --> o
+           483:  ubbbabaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           484:  ubbabaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           485:  ubabaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           486:  uabaaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           487:  ubaaaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           488:  ubbaaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           489:  ubbbaaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           490:  ubbbbaaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           491:  ubbbbbaaaaaaaaaaaaaaaaaaaaaaabae --> o
+           492:  ubbbbbbaaaaaaaaaaaaaaaaaaaaaabae --> o
+           493:  ubbbbbbbaaaaaaaaaaaaaaaaaaaaabae --> o
+           494:  ubbbbbbbbaaaaaaaaaaaaaaaaaaaabae --> o
+           495:  ubbbbbbbbbaaaaaaaaaaaaaaaaaaabae --> o
+           496:  ubbbbbbbbbbaaaaaaaaaaaaaaaaaabae --> o
+           497:  ubbbbbbbbbbbaaaaaaaaaaaaaaaaabae --> o
+           498:  ubbbbbbbbbbbbaaaaaaaaaaaaaaaabae --> o
+           499:  ubbbbbbbbbbbbbaaaaaaaaaaaaaaabae --> o
+           500:  ubbbbbbbbbbbbbbaaaaaaaaaaaaaabae --> o
+           501:  ubbbbbbbbbbbbbbbaaaaaaaaaaaaabae --> o
+           502:  ubbbbbbbbbbbbbbbbaaaaaaaaaaaabae --> o
+           503:  ubbbbbbbbbbbbbbbbbaaaaaaaaaaabae --> o
+           504:  ubbbbbbbbbbbbbbbbbbaaaaaaaaaabae --> o
+           505:  ubbbbbbbbbbbbbbbbbbbaaaaaaaaabae --> o
+           506:  ubbbbbbbbbbbbbbbbbbbbaaaaaaaabae --> o
+           507:  ubbbbbbbbbbbbbbbbbbbbbaaaaaaabae --> o
+           508:  ubbbbbbbbbbbbbbbbbbbbbbaaaaaabae --> o
+           509:  ubbbbbbbbbbbbbbbbbbbbbbbaaaaabae --> o
+           510:  ubbbbbbbbbbbbbbbbbbbbbbbbaaaabae --> o
+           511:  ubbbbbbbbbbbbbbbbbbbbbbbbbaaabae --> o
+           512:  ubbbbbbbbbbbbbbbbbbbbbbbbbbaabae --> o
+           513:  ubbbbbbbbbbbbbbbbbbbbbbbbbbbabae --> o
+           514:  ubbbbbbbbbbbbbbbbbbbbbbbbbbabaae --> o
+           515:  ubbbbbbbbbbbbbbbbbbbbbbbbbabaaae --> o
+           516:  ubbbbbbbbbbbbbbbbbbbbbbbbabaaaae --> o
+           517:  ubbbbbbbbbbbbbbbbbbbbbbbabaaaaae --> o
+           518:  ubbbbbbbbbbbbbbbbbbbbbbabaaaaaae --> o
+           519:  ubbbbbbbbbbbbbbbbbbbbbabaaaaaaae --> o
+           520:  ubbbbbbbbbbbbbbbbbbbbabaaaaaaaae --> o
+           521:  ubbbbbbbbbbbbbbbbbbbabaaaaaaaaae --> o
+           522:  ubbbbbbbbbbbbbbbbbbabaaaaaaaaaae --> o
+           523:  ubbbbbbbbbbbbbbbbbabaaaaaaaaaaae --> o
+           524:  ubbbbbbbbbbbbbbbbabaaaaaaaaaaaae --> o
+           525:  ubbbbbbbbbbbbbbbabaaaaaaaaaaaaae --> o
+           526:  ubbbbbbbbbbbbbbabaaaaaaaaaaaaaae --> o
+           527:  ubbbbbbbbbbbbbabaaaaaaaaaaaaaaae --> o
+           528:  ubbbbbbbbbbbbabaaaaaaaaaaaaaaaae --> o
+           529:  ubbbbbbbbbbbabaaaaaaaaaaaaaaaaae --> o
+           530:  ubbbbbbbbbbabaaaaaaaaaaaaaaaaaae --> o
+           531:  ubbbbbbbbbabaaaaaaaaaaaaaaaaaaae --> o
+           532:  ubbbbbbbbabaaaaaaaaaaaaaaaaaaaae --> o
+           533:  ubbbbbbbabaaaaaaaaaaaaaaaaaaaaae --> o
+           534:  ubbbbbbabaaaaaaaaaaaaaaaaaaaaaae --> o
+           535:  ubbbbbabaaaaaaaaaaaaaaaaaaaaaaae --> o
+           536:  ubbbbabaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           537:  ubbbabaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           538:  ubbabaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           539:  ubabaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           540:  uabaaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           541:  ubaaaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           542:  ubbaaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           543:  ubbbaaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           544:  ubbbbaaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           545:  ubbbbbaaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           546:  ubbbbbbaaaaaaaaaaaaaaaaaaaaaaaae --> o
+           547:  ubbbbbbbaaaaaaaaaaaaaaaaaaaaaaae --> o
+           548:  ubbbbbbbbaaaaaaaaaaaaaaaaaaaaaae --> o
+           549:  ubbbbbbbbbaaaaaaaaaaaaaaaaaaaaae --> o
+           550:  ubbbbbbbbbbaaaaaaaaaaaaaaaaaaaae --> o
+           551:  ubbbbbbbbbbbaaaaaaaaaaaaaaaaaaae --> o
+           552:  ubbbbbbbbbbbbaaaaaaaaaaaaaaaaaae --> o
+           553:  ubbbbbbbbbbbbbaaaaaaaaaaaaaaaaae --> o
+           554:  ubbbbbbbbbbbbbbaaaaaaaaaaaaaaaae --> o
+           555:  ubbbbbbbbbbbbbbbaaaaaaaaaaaaaaae --> o
+           556:  ubbbbbbbbbbbbbbbbaaaaaaaaaaaaaae --> o
+           557:  ubbbbbbbbbbbbbbbbbaaaaaaaaaaaaae --> o
+           558:  ubbbbbbbbbbbbbbbbbbaaaaaaaaaaaae --> o
+           559:  ubbbbbbbbbbbbbbbbbbbaaaaaaaaaaae --> o
+           560:  ubbbbbbbbbbbbbbbbbbbbaaaaaaaaaae --> o
+           561:  ubbbbbbbbbbbbbbbbbbbbbaaaaaaaaae --> o
+           562:  ubbbbbbbbbbbbbbbbbbbbbbaaaaaaaae --> o
+           563:  ubbbbbbbbbbbbbbbbbbbbbbbaaaaaaae --> o
+           564:  ubbbbbbbbbbbbbbbbbbbbbbbbaaaaaae --> o
+           565:  ubbbbbbbbbbbbbbbbbbbbbbbbbaaaaae --> o
+           566:  ubbbbbbbbbbbbbbbbbbbbbbbbbbaaaae --> o
+           567:  ubbbbbbbbbbbbbbbbbbbbbbbbbbbaaae --> o
+           568:  ubbbbbbbbbbbbbbbbbbbbbbbbbbbbaae --> o
+           569:  rbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcd --> o
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |        541 |          0 |      541 |     2.680 |     0.070 |     0.820 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (critical_pair)              *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *   4350  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  "unnecessarily" rules treated            *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *      0  pairs had been eliminated                *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (minimize)                   *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *      0  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (time)                       *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       * 36.280  sec for completion                       *
+       *                                                  *
+       *  1.120  sec for normalizing the crit. pairs      *
+       *                                                  *
+       *  5.950  sec for minimizing                       *
+       *                                                  *
+       *  0.000  sec for eliminating                      *
+       *                                                  *
+       *                                                  *
+       ****************************************************

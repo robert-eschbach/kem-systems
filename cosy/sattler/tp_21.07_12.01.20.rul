@@ -1,0 +1,459 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  +  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    400 10000000 100000000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 A.>a.>B.>b.>C.>c.>D.>d.>E.>e.>F.>f.>G.>g.>*
+            *                 H.>h.>I.>i.>J.>j.>K.>k.>L.>l.>M.>m.>N.>n.>*
+            *                 O.>o.>P.>p.>Q.>q.>R.>r.>S.>s.>T.>t.>U.>u.>*
+            *                 V.>v.>W.>w.>X.>x.>Y.>y.>Z.>z.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  dddddddddddddddddddddddddddddddddd --> a
+             2:  ddddddddddddddddddddddddddddddddddd --> C
+             3:  ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd --> b
+             4:  ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd --> B
+             5:  ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd --> c
+             6:  dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd --> A
+             7:  dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd --> <eps>
+             8:  ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd --> D
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  dddddddddddddddddddddddddddddddddd --> a
+             2:  ad --> C
+             3:  aC --> b
+             4:  bdddddddddddddd --> B
+             5:  aB --> c
+             6:  cd --> A
+             7:  aA --> <eps>
+             8:  ac --> D
+       **********************************************
+
+
+       **********************************************
+       Sorted set of rules :
+       **********************************************
+             1:  aA --> <eps>
+             2:  ac --> D
+             3:  cd --> A
+             4:  aB --> c
+             5:  aC --> b
+             6:  ad --> C
+             7:  bdddddddddddddd --> B
+             8:  dddddddddddddddddddddddddddddddddd --> a
+       **********************************************
+
+         *
+          *
+           *
+            *
+             *
+              *
+               *
+                *
+                 *
+                  *
+                   *
+                    *
+                     *
+                      *
+                       *
+                        *
+                         *
+                         *
+              *
+               *
+                *
+                 *
+                  *
+                   *
+                    *
+                     *
+                      *
+                       *
+                        *
+                         *
+                          *
+                           *
+                           *
+                           *
+                            *
+                             *
+                              *
+                               *
+                                *
+                                 *
+                                  *
+                                  *
+                                  *
+                                  *
+                                  *
+                                   *
+                                    *
+                                     *
+                                      *
+                                       *
+                                       *
+                                      *
+                                       *
+                                        *
+                                         *
+                                        *
+                                         *
+                                          *
+                                           *
+                                            *
+                                             *
+                                              *
+                                               *
+                                               *
+                                                *
+                                                 *
+                                                 *
+                                               *
+                                                *
+                                              *
+                                               *
+                                                *
+                                                 *
+                                                  *
+                                                   *
+                                                    *
+                                                     *
+                                                     *
+                                                      *
+                                                       *
+                                                        *
+                                                       *
+                                                        *
+                                                        *
+                                                         *
+                                                          *
+                                                           *
+                                                            *
+                                                             *
+                                                              *
+                                                               *
+                                                                *
+                                                              *
+                                                               *
+                                                                *
+                                                                 *
+                                                                 *
+                                                                 *
+                                                                  *
+                                                                  *
+                                                                 *
+                                                                 *
+                                                                  *
+                                                                   *
+                                                                   *
+                                                                   *
+                                                                    *
+                                                                     *
+                                                                      *
+                                                                       *
+                                                                        *
+                                                                         *
+                                                                       *
+                                                                        *
+                                                                         *
+                                                                        *
+                                                                         *
+                                                                        *
+                                                                      *
+                                                                     *
+                                                                      *
+                                                                       *
+                                                                        *
+                                                                         *
+                                                                          *
+                                                                           *
+                                                                           *
+                                                                            *
+                                                                             *
+                                                                             *
+                                                                   *
+                                                                    *
+                                                                   *
+                                                           *
+                                                            *
+                                                             *
+                                                           *
+                                                            *
+                                                             *
+                                                              *
+                                                             *
+                                                              *
+                                                               *
+                                                             *
+                                                              *
+                                                               *
+                                                                *
+                                                                 *
+                                                                  *
+                                                                   *
+                                                                    *
+                                                                     *
+                                                                      *
+                                                                       *
+                                                                        *
+                                                                      *
+                                                                *
+                                                                *
+                                                                *
+                                                                *
+                                                                 *
+                                                                  *
+                                                                 *
+                                                                  *
+                                                                  *
+                                                                  *
+                                                                   *
+                                                                    *
+                                                                     *
+                                                                    *
+                                                                    *
+                                                                     *
+                                                                     *
+                                                                     *
+                                                                      *
+                                                                       *
+                                                                        *
+                                                                         *
+                                                                          *
+                                                                        *
+                                                                        *
+                                                                        *
+                                                                         *
+                                                                          *
+                                                                           *
+                                                                            *
+                                                                             *
+                                                                              *
+                                                                               *
+                                                                                *
+                                                                                 *
+                                                                                  *
+                                                                                   *
+                                                                                    *
+                                                                                     *
+                                                                                     *
+            86
+            87
+            88
+            89
+            90
+            91
+            92
+            92
+            92
+            93
+            94
+            95
+            96
+            97
+            98
+            99
+           100
+           100
+            99
+            99
+           100
+           101
+           102
+           103
+           104
+           104
+           104
+           105
+           106
+           106
+           106
+           107
+           108
+           109
+           110
+           111
+           112
+           113
+           114
+           115
+           109
+           110
+           111
+           112
+           113
+           114
+           113
+           114
+           115
+           116
+           117
+           118
+           116
+           117
+           116
+           117
+           114
+           112
+           113
+           114
+           115
+           116
+           111
+           111
+           108
+           107
+
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  aA --> <eps>
+             2:  ac --> D
+             3:  cd --> A
+             4:  aB --> c
+             5:  aC --> b
+             6:  ad --> C
+             7:  Dd --> <eps>
+             8:  da --> C
+             9:  Cd --> dC
+            10:  DC --> a
+            11:  aa --> Db
+            12:  CA --> d
+            13:  CC --> db
+            14:  Ca --> b
+            15:  bd --> db
+            16:  AD --> c
+            17:  bA --> C
+            18:  bC --> Cb
+            19:  ab --> ba
+            20:  dba --> Cb
+            21:  Ba --> c
+            22:  aD --> Da
+            23:  Cba --> bb
+            24:  dbba --> Cbb
+            25:  cA --> B
+            26:  Bc --> cB
+            27:  ca --> D
+            28:  BC --> A
+            29:  Cbba --> bbb
+            30:  dbbba --> Cbbb
+            31:  DA --> c
+            32:  cD --> Dc
+            33:  cc --> DB
+            34:  BD --> DB
+            35:  cBA --> BB
+            36:  cb --> a
+            37:  cC --> <eps>
+            38:  Aa --> <eps>
+            39:  Bb --> <eps>
+            40:  Ab --> C
+            41:  dc --> A
+            42:  CB --> A
+            43:  AB --> BA
+            44:  bD --> Db
+            45:  dD --> <eps>
+            46:  Cc --> <eps>
+            47:  bB --> <eps>
+            48:  CD --> a
+            49:  Ac --> B
+            50:  bc --> a
+            51:  Cbbba --> bbbb
+            52:  dbbbba --> Cbbbb
+            53:  DBA --> cB
+            54:  cBBA --> BBB
+            55:  DBBA --> cBB
+            56:  AC --> d
+            57:  Ad --> dA
+            58:  Bd --> dB
+            59:  AA --> dB
+            60:  Cbbbba --> bbbbb
+            61:  cBBBA --> BBBB
+            62:  DBBBA --> cBBB
+            63:  cBBBBA --> BBBBB
+            64:  DBBBBA --> cBBBB
+            65:  DDDbbb --> dddBA
+            66:  DBBBBBA --> cBBBBB
+            67:  DDDDbb --> ddBBA
+            68:  ddddBA --> DDbbb
+            69:  ddddBB --> DDbba
+            70:  DDbbba --> ddddB
+            71:  DDDbba --> dddBB
+            72:  dddBBA --> DDDbb
+            73:  dddBBB --> DDDba
+            74:  DDDDba --> ddBBB
+            75:  ddBBBA --> DDDDb
+            76:  ddddbbbb --> DDDcBB
+            77:  DDDDcBB --> dddbbbb
+            78:  dddddB --> Dbbba
+            79:  DDbbbb --> ddddA
+            80:  DDDcBBB --> ddddbbb
+            81:  dddddbbb --> DDcBBB
+            82:  DDDBBBB --> ddddCbb
+            83:  dddddCbb --> DDBBBB
+            84:  dddCbbbb --> DDDDBB
+            85:  DDcBBBB --> dddddbb
+            86:  DDDDDb --> dBBBA
+            87:  ddBBBB --> DDDDa
+            88:  ddddCbbb --> DDDBBB
+            89:  DDDDBBB --> dddCbbb
+            90:  DDDDDBB --> ddCbbbb
+            91:  dddbbbbb --> DDDDcB
+            92:  dddddA --> Dbbbb
+            93:  Dbbbba --> ddddd
+            94:  DDBBBBB --> dddddCb
+            95:  DDDDDa --> dBBBB
+            96:  dBBBBA --> DDDDD
+            97:  DDDDDD --> BBBBA
+            98:  dBBBBBA --> DDDDDB
+            99:  DDDDDc --> dBBBBB
+           100:  bbbbbb --> DBBBBB
+           101:  dddddd --> bbbba
+           102:  Dbbbbb --> dddddC
+           103:  DcBBBBB --> bbbbba
+           104:  BBBBBB --> dbbbbb
+           105:  cBBBBBA --> dbbbbb
+           106:  Cbbbbb --> cBBBBB
+           107:  dbbbbba --> cBBBBB
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2323 |         11 |      262 |     0.320 |     0.090 |     0.100 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+

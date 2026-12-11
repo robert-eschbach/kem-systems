@@ -1,0 +1,33 @@
+
+
+                   *          INTERRUPT         *
+
+
+                   The interrupt_flag (IN) enables the user to get
+                   some breaks during a completion-run.
+                   The distance between two breaks depends  on the
+                   actual completion_strategy (CS):
+
+                     -  If CS:KBS is chosen then there will  be  a
+                        break after each iteration step.
+                     -  If CS:KBM is chosen then there will  be  a
+                        break if a  special  number  (IS)  of  new 
+                        rules has been  produced  since  the  last
+                        break.
+
+                   COMMANDS:    IN             switches the IR on
+                               -IN             switches the IR off
+
+                                IS:<integer>   number of steps
+                                               between two breaks
+
+                                ST             stops the completion run
+                                CO             continuous the completion run
+                   DEFAULTS:    IN
+                                IS:10
+
+                   If there is a break then it is  also  possible
+                   to change the strategies,
+                             the flags (FL),
+                             the well-founded_ordering (WO) and
+                             the bounds (BO).

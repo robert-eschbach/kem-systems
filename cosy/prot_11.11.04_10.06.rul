@@ -1,0 +1,237 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 3.>d.>4.>b.>1.>2                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  d --> 12
+             2:  d --> 21
+             3:  d --> b2
+             4:  d --> 2b
+             5:  d1 --> d
+             6:  d2 --> d
+             7:  1d --> d
+             8:  2d --> d
+             9:  31 --> d
+            10:  d --> 42
+            11:  d --> 14
+            12:  23 --> d
+            13:  b1 --> 1b
+            14:  132 --> b3
+            15:  d3 --> d
+            16:  d4 --> d
+            17:  db --> d
+            18:  dd --> d
+            19:  3d --> d
+            20:  4d --> d
+            21:  bd --> d
+            22:  d --> 41
+            23:  d --> 4b
+            24:  d --> b4
+            25:  33 --> d
+            26:  d --> 44
+            27:  34 --> d
+            28:  43 --> d
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  b1 --> 1b
+             2:  132 --> b3
+             3:  12 --> 21
+             4:  b2 --> 21
+             5:  2b --> 21
+             6:  42 --> 21
+             7:  211 --> 21
+             8:  221 --> 21
+             9:  31 --> 21
+            10:  14 --> 21
+            11:  41 --> 21
+            12:  23 --> 21
+            13:  213 --> 21
+            14:  21b --> 21
+            15:  4b --> 21
+            16:  b4 --> 21
+            17:  44 --> 21
+            18:  33 --> 21
+            19:  d --> 21
+            20:  34 --> 21
+            21:  43 --> 21
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  b1 --> 1b
+             2:  132 --> b3
+             3:  12 --> 21
+             4:  b2 --> 21
+             5:  2b --> 21
+             6:  42 --> 21
+             7:  211 --> 21
+             8:  221 --> 21
+             9:  31 --> 21
+            10:  14 --> 21
+            11:  41 --> 21
+            12:  23 --> 21
+            13:  213 --> 21
+            14:  21b --> 21
+            15:  4b --> 21
+            16:  b4 --> 21
+            17:  44 --> 21
+            18:  33 --> 21
+            19:  d --> 21
+            20:  34 --> 21
+            21:  43 --> 21
+            22:  1b32 --> bb3
+            23:  b3b --> 21
+            24:  3b3 --> 21
+            25:  321 --> 21
+            26:  1bb32 --> bbb3
+            27:  3bb3 --> 21
+            28:  1bbb32 --> bbbb3
+            29:  3bbb3 --> 21
+            30:  1bbbb32 --> bbbbb3
+            31:  3bbbb3 --> 21
+            32:  1bbbbb32 --> bbbbbb3
+            33:  3bbbbb3 --> 21
+            34:  1bbbbbb32 --> bbbbbbb3
+            35:  3bbbbbb3 --> 21
+            36:  1bbbbbbb32 --> bbbbbbbb3
+            37:  3bbbbbbb3 --> 21
+            38:  1bbbbbbbb32 --> bbbbbbbbb3
+            39:  3bbbbbbbb3 --> 21
+            40:  1bbbbbbbbb32 --> bbbbbbbbbb3
+            41:  3bbbbbbbbb3 --> 21
+            42:  1bbbbbbbbbb32 --> bbbbbbbbbbb3
+            43:  3bbbbbbbbbb3 --> 21
+            44:  1bbbbbbbbbbb32 --> bbbbbbbbbbbb3
+            45:  3bbbbbbbbbbb3 --> 21
+            46:  1bbbbbbbbbbbb32 --> bbbbbbbbbbbbb3
+            47:  3bbbbbbbbbbbb3 --> 21
+            48:  1bbbbbbbbbbbbb32 --> bbbbbbbbbbbbbb3
+            49:  3bbbbbbbbbbbbb3 --> 21
+            50:  1bbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbb3
+            51:  3bbbbbbbbbbbbbb3 --> 21
+            52:  1bbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbb3
+            53:  3bbbbbbbbbbbbbbb3 --> 21
+            54:  1bbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbb3
+            55:  3bbbbbbbbbbbbbbbb3 --> 21
+            56:  1bbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbb3
+            57:  3bbbbbbbbbbbbbbbbb3 --> 21
+            58:  1bbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbb3
+            59:  3bbbbbbbbbbbbbbbbbb3 --> 21
+            60:  1bbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbb3
+            61:  3bbbbbbbbbbbbbbbbbbb3 --> 21
+            62:  1bbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbb3
+            63:  3bbbbbbbbbbbbbbbbbbbb3 --> 21
+            64:  1bbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbb3
+            65:  3bbbbbbbbbbbbbbbbbbbbb3 --> 21
+            66:  1bbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbb3
+            67:  3bbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            68:  1bbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbb3
+            69:  3bbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            70:  1bbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbb3
+            71:  3bbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            72:  1bbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbb3
+            73:  3bbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            74:  1bbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            75:  3bbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            76:  1bbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            77:  3bbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            78:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            79:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            80:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            81:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            82:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            83:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            84:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            85:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            86:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            87:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            88:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            89:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            90:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            91:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+            92:  1bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb32 --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3
+            93:  3bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb3 --> 21
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          1 |       73 |     0.330 |     0.220 |     0.020 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

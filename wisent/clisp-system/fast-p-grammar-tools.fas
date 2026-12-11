@@ -1,0 +1,71 @@
+(SYSTEM::VERSION '(SYSTEM::CLISP3 9. LISP:T 101293.))
+#Y(#:TOP-LEVEL-FORM-1 #15Y(00 00 00 00 00 00 00 01 D8 37 02 30 E1 19 01)
+   FAST-PARSER
+  )
+#Y(#:TOP-LEVEL-FORM-2 #13Y(00 00 00 00 00 00 00 01 D8 2E 01 19 01)
+   "fast-p-grammar-tools" PROVIDE
+  )
+#Y(#:TOP-LEVEL-FORM-3 #15Y(00 00 00 00 00 00 00 01 D8 37 01 30 D8 19 01)
+   (SOLVE-PARSE-TAB VIEW-PARSE-TAB)
+  )
+#Y(#:TOP-LEVEL-FORM-4
+   #24Y(00 00 00 00 00 00 00 01 D8 2E 01 D8 DA DB 2C 03 04 D8 DD 31 78 C3 19 01
+       )
+   VIEW-PARSE-TAB SYSTEM::REMOVE-OLD-DEFINITIONS FUNCTION
+   "view a grammar-parse-tab" SYSTEM::%SET-DOCUMENTATION
+   #Y(VIEW-PARSE-TAB
+      #141Y(00 00 00 00 00 01 80 20 00 03 00 00 3A 04 03 0E 03 FA 3C 03 3C 02
+            3C 01 AE 6E 04 92 00 80 68 14 8E 22 80 60 91 02 1F 92 04 2B 91 03
+            04 AA 80 45 03 DD AB 71 45 1A 80 43 AC 60 01 F8 92 03 0E 91 04 6F
+            C8 FA 1A 6B 14 8D 06 6E 91 03 72 91 04 5D C9 F9 FA 1A 5C C8 FA 92
+            03 53 1A 55 AB B1 90 01 32 06 AB B0 8F 01 31 07 AB AF 37 03 8C B5
+            0A 63 DF AD AF A0 5E 14 2C 04 08 84 01 AB AB 90 01 32 5B 00 19 08
+            CC 1A 01 CE 14 2E 0A 19 06
+           )
+      :FROM :TO :STATES *DEFAULT-GRAMMAR GRAMMAR-PARSE-TAB 0. -1.
+      "state ~a: ~a~%" FORMAT "parse-tab is of wrong type. No output." WARN
+      "There is no parse-tab yet in your grammar"
+  )  )
+#Y(#:TOP-LEVEL-FORM-5
+   #18Y(00 00 00 00 00 00 00 01 D8 2E 01 D8 DA 31 78 C3 19 01)
+   SILENT-DESCRIBE-ACTION-ACTIONS SYSTEM::REMOVE-OLD-DEFINITIONS
+   #Y(SILENT-DESCRIBE-ACTION-ACTIONS
+      #48Y(00 00 00 01 00 00 00 02 AB 71 45 AA 23 00 08 AA 23 03 0E DD 32 00 1E
+           62 D9 9F 5B 77 2C 03 02 19 03 62 DC 9F 5B 77 A0 5B 5B 5B 77 2C 04 02
+           19 03
+          )
+      2. "shift and go to state ~a" FORMAT 4. "reduce to ~s <~a>"
+      "silent-describe-action-actions>> internal error"
+  )  )
+#Y(#:TOP-LEVEL-FORM-6
+   #18Y(00 00 00 00 00 00 00 01 D8 2E 01 D8 DA 31 78 C3 19 01) CHOOSE-ACTION
+   SYSTEM::REMOVE-OLD-DEFINITIONS
+   #Y(CHOOSE-ACTION
+      #51Y(00 00 00 02 00 00 00 03 62 D8 98 01 9F 5B 5B 77 32 00 17 79 62 DA B0
+           93 06 A2 5B 77 6D 05 03 2F 04 F6 14 8D 88 0A 96 00 9E 5B 5B 77 30 96
+           19 04 9D 19 04
+          )
+      "hold dynamic action" SILENT-DESCRIBE-ACTION-ACTIONS
+      "Choose action (state ~s, next sym ~s, ~s on the stack)" FORMAT
+      N_MENUE-AUSWAHL
+  )  )
+#Y(#:TOP-LEVEL-FORM-7
+   #24Y(00 00 00 00 00 00 00 01 D8 2E 01 D8 DA DB 2C 03 04 D8 DD 31 78 C3 19 01
+       )
+   SOLVE-PARSE-TAB SYSTEM::REMOVE-OLD-DEFINITIONS FUNCTION
+   "solve conflicts in a grammar-parse-tab by action-choose"
+   SYSTEM::%SET-DOCUMENTATION
+   #Y(SOLVE-PARSE-TAB
+      #160Y(00 00 00 00 00 01 80 20 00 03 00 00 3A 04 03 0E 03 FA 3C 03 3C 02
+            3C 01 AE 6E 04 62 92 01 80 7A 14 8E 22 80 72 91 03 1F 92 05 2B 91
+            04 04 AB 80 45 04 DD AC 71 45 1A 80 55 AD 60 01 F9 92 04 0E 91 05
+            6F C8 FB 1A 6B 14 8D 06 6E 91 04 72 91 05 5D C9 FA FB 1A 5C C8 FB
+            92 04 53 1A 55 AB B2 90 01 32 06 AB B1 8F 01 31 07 AB B0 37 03 8C
+            B5 1C AD 9D 5E 1A 13 93 02 71 45 DF 90 01 2D 08 AC AC 93 04 6F 08
+            30 AA 9D 5B F8 91 02 69 84 01 AB AB 90 01 32 49 00 19 09 CC 1A 01
+            CE 14 2E 0A 19 07
+           )
+      :FROM :TO :STATES *DEFAULT-GRAMMAR GRAMMAR-PARSE-TAB 0. -1. 3.
+      CHOOSE-ACTION "parse-tab is of wrong type. No output." WARN
+      "There is no parse-tab yet in your grammar"
+  )  )

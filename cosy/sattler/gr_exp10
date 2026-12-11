@@ -1,0 +1,51 @@
+cs:kbm; -mr; -sr; 
+
+da;   # delete all rules
+
+na:sp;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+wo:           4;
+
+np:sp;
+cCabAB-;
+
+xx:lr;
+
+ss:sp;
+;
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz;
+
+ns:oo;-cn; cp:sf;tr:no;
+
+rs:bf;
+
+-pr; -pl; -nl; -ms; -os; -rt; -hi; 
+
+mn:       500; mp:      2000; 
+
+nr:         9\cr
+aA\
+;
+Aa\
+;
+bB\
+;
+Bb\
+;
+cC\
+;
+Cc\
+;
+ca\
+Abc;
+cb\
+aac;
+CA\
+bbC;
+nr:         2\rt
+cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\
+;
+cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba\
+;
+

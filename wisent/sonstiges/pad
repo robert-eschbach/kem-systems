@@ -1,0 +1,14 @@
+;(unless (fboundp 'cd)
+;  (warn "found no cd function. Generating Pseudo cd function.")
+;  (defun cd (str)
+;    (setq *default-pathname-defaults*
+;      (typecase str
+;        (string (pathname str))
+;        (symbol (pathname (symbol-name str)))
+;        (pathname str)
+;        (t (error "~a is not of type (OR PATHNAME STRING SYMBOL)" str))
+;      )
+;    )
+;  )
+;)
+; inserted 16.8.92

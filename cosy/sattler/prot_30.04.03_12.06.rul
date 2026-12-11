@@ -1,0 +1,691 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 c.>f.>C.>b.>a.>A.>F.>G.>g.>y.>o.>D.>u.>h.>*
+            *                 e                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> aFC
+             3:  aF --> FA
+             4:  ay --> yA
+             5:  yG --> g
+             6:  of --> o
+             7:  ycG --> cg
+             8:  aaf --> aDa
+             9:  aaD --> aDa
+            10:  baD --> abh
+            11:  Ca --> aC
+            12:  bh --> hC
+            13:  hF --> y
+            14:  fFcGe --> gefff
+            15:  uabaaaaccccge --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  aF --> FA
+             3:  ay --> yA
+             4:  yG --> g
+             5:  of --> o
+             6:  ycG --> cg
+             7:  aaf --> aDa
+             8:  aaD --> aDa
+             9:  Ca --> aC
+            10:  bh --> hC
+            11:  hF --> y
+            12:  fFcGe --> gefff
+            13:  uabaaaaccccge --> o
+            14:  baf --> FAC
+            15:  baD --> ahC
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  aF --> FA
+             3:  ay --> yA
+             4:  yG --> g
+             5:  of --> o
+             6:  ycG --> cg
+             7:  aaf --> aDa
+             8:  aaD --> aDa
+             9:  Ca --> aC
+            10:  bh --> hC
+            11:  hF --> y
+            12:  fFcGe --> gefff
+            13:  uabaaaaccccge --> o
+            14:  baf --> FAC
+            15:  baD --> ahC
+            16:  yAG --> ag
+            17:  yAcG --> acg
+            18:  CFA --> aCF
+            19:  CyA --> aCy
+            20:  aaCf --> aaCD
+            21:  aCDa --> aaCD
+            22:  hCF --> by
+            23:  cgefff --> fCFcGe
+            24:  ogefff --> oFcGe
+            25:  aagefff --> aDFAcGe
+            26:  bagefff --> FACFcGe
+            27:  yAAG --> aag
+            28:  yAAcG --> aacg
+            29:  aaCCf --> aaCCD
+            30:  aaCgefff --> aaCDFcGe
+            31:  aCDFA --> aaCDF
+            32:  aCDyA --> aaCDy
+            33:  aaaCDf --> aaaCDD
+            34:  aaCDDa --> aaaCDD
+            35:  aCCDa --> aaCCD
+            36:  aaaCDCf --> aaaCDCD
+            37:  aaCDCDa --> aaaCDCD
+            38:  hCCF --> bby
+            39:  haCF --> byA
+            40:  cgeffgefff --> fCFcGeFcGe
+            41:  uaahaaaCCCCCFcGe --> o
+            42:  ogeffgefff --> oFcGeFcGe
+            43:  aageffgefff --> aDFAcGeFcGe
+            44:  aaCDDFAcGe --> aaaCDgefff
+            45:  bageffgefff --> FACFcGeFcGe
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         33 |          0 |       30 |     0.010 |     0.000 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 c.>f.>C.>b.>a.>A.>F.>G.>g.>y.>o.>D.>u.>h.>*
+            *                 e                                         *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  baf --> aFC
+             3:  aF --> FA
+             4:  ay --> yA
+             5:  yG --> g
+             6:  of --> o
+             7:  ycG --> cg
+             8:  aaf --> aDa
+             9:  aDa --> aaD
+            10:  abh --> baD
+            11:  aC --> Ca
+            12:  hC --> bh
+            13:  hF --> y
+            14:  fFcGe --> gefff
+            15:  uabaaaaccccge --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  aF --> FA
+             3:  ay --> yA
+             4:  yG --> g
+             5:  of --> o
+             6:  ycG --> cg
+             7:  aDa --> aaD
+             8:  abh --> baD
+             9:  aC --> Ca
+            10:  hC --> bh
+            11:  hF --> y
+            12:  fFcGe --> gefff
+            13:  uabaaaaccccge --> o
+            14:  baf --> FAC
+            15:  aaf --> aaD
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cf --> fC
+             2:  aF --> FA
+             3:  ay --> yA
+             4:  yG --> g
+             5:  of --> o
+             6:  ycG --> cg
+             7:  aDa --> aaD
+             8:  abh --> baD
+             9:  aC --> Ca
+            10:  hC --> bh
+            11:  hF --> y
+            12:  fFcGe --> gefff
+            13:  uabaaaaccccge --> o
+            14:  baf --> FAC
+            15:  aaf --> aaD
+            16:  ag --> yAG
+            17:  acg --> yAcG
+            18:  aaDF --> aDFA
+            19:  aaDy --> aDyA
+            20:  aaDDa --> aaaDD
+            21:  aaDbh --> aDbaD
+            22:  aaDC --> aDCa
+            23:  baDC --> abbh
+            24:  aby --> baDF
+            25:  fCFcGe --> cgefff
+            26:  oFcGe --> ogefff
+            27:  FACFcGe --> byAGefff
+            28:  aaaDf --> aaaDD
+            29:  aDFAcGe --> yAAGefff
+            30:  aaDg --> aDyAG
+            31:  aaDcg --> aDyAcG
+            32:  aaaDDF --> aaDDFA
+            33:  aaaDDy --> aaDDyA
+            34:  aaaDDDa --> aaaaDDD
+            35:  aaaDDbh --> aaDDbaD
+            36:  aaaDDC --> aaDDCa
+            37:  aaaaDDf --> aaaaDDD
+            38:  aaaDDg --> aaDDyAG
+            39:  aaaDDcg --> aaDDyAcG
+            40:  aaaaDDDF --> aaaDDDFA
+            41:  aaaaDDDy --> aaaDDDyA
+            42:  aaaaDDDDa --> aaaaaDDDD
+            43:  aaDby --> aDbaDF
+            44:  aaaaDDDbh --> aaaDDDbaD
+            45:  aaaaDDDC --> aaaDDDCa
+            46:  abg --> baDFG
+            47:  abcg --> baDFcG
+            48:  aaaDDby --> aaDDbaDF
+            49:  ccgefff --> fCCFcGe
+            50:  oCFcGe --> ocgefff
+            51:  FACCFcGe --> byAcGefff
+            52:  aDCFAcGe --> yAAcGefff
+            53:  FAACFcGe --> baDFAGefff
+            54:  yACFcGe --> hbyAGefff
+            55:  aaDDFAcGe --> aDyAAGefff
+            56:  aaaaaDDDf --> aaaaaDDDD
+            57:  aaDDCFAcGe --> aDyAAcGefff
+            58:  aDFAAcGe --> yAAAGefff
+            59:  aaaDDDFAcGe --> aaDDyAAGefff
+            60:  aaaaDDDg --> aaaDDDyAG
+            61:  aaaaDDDcg --> aaaDDDyAcG
+            62:  aaaaaDDDDF --> aaaaDDDDFA
+            63:  aaaaaDDDDy --> aaaaDDDDyA
+            64:  aaaaaDDDDDa --> aaaaaaDDDDD
+            65:  aaaaaDDDDbh --> aaaaDDDDbaD
+            66:  aaaaaDDDDC --> aaaaDDDDCa
+            67:  aaaaDDDby --> aaaDDDbaDF
+            68:  aaaaaaDDDDf --> aaaaaaDDDDD
+            69:  aaaaDDDDFAcGe --> aaaDDDyAAGefff
+            70:  aaaaaDDDDg --> aaaaDDDDyAG
+            71:  aaaaaDDDDcg --> aaaaDDDDyAcG
+            72:  aaaaaaDDDDDF --> aaaaaDDDDDFA
+            73:  aaaaaaDDDDDy --> aaaaaDDDDDyA
+            74:  aaaaaaDDDDDDa --> aaaaaaaDDDDDD
+            75:  aaaaaaDDDDDbh --> aaaaaDDDDDbaD
+            76:  aaaaaaDDDDDC --> aaaaaDDDDDCa
+            77:  aaaDDDCFAcGe --> aaDDyAAcGefff
+            78:  aaaaaaaDDDDDf --> aaaaaaaDDDDDD
+            79:  aaaaaaDDDDDg --> aaaaaDDDDDyAG
+            80:  aaaaaaDDDDDcg --> aaaaaDDDDDyAcG
+            81:  aaaaaaaDDDDDDF --> aaaaaaDDDDDDFA
+            82:  aaaaaaaDDDDDDy --> aaaaaaDDDDDDyA
+            83:  aaaaaDDDDby --> aaaaDDDDbaDF
+            84:  aaaaaDDDDDFAcGe --> aaaaDDDDyAAGefff
+            85:  aaaaaaaDDDDDDDa --> aaaaaaaaDDDDDDD
+            86:  aaaaaaaDDDDDDbh --> aaaaaaDDDDDDbaD
+            87:  aaaaaaaDDDDDDC --> aaaaaaDDDDDDCa
+            88:  aaaaaaaaDDDDDDf --> aaaaaaaaDDDDDDD
+            89:  aaaaaaaDDDDDDg --> aaaaaaDDDDDDyAG
+            90:  aaaaaaaDDDDDDcg --> aaaaaaDDDDDDyAcG
+            91:  aaaaaaaaDDDDDDDF --> aaaaaaaDDDDDDDFA
+            92:  aaaaaaaaDDDDDDDy --> aaaaaaaDDDDDDDyA
+            93:  aaaaaaaaDDDDDDDDa --> aaaaaaaaaDDDDDDDD
+            94:  aaDbg --> aDbaDFG
+            95:  aaDbcg --> aDbaDFcG
+            96:  aaaaaaDDDDDby --> aaaaaDDDDDbaDF
+            97:  aaaaaaaaDDDDDDDbh --> aaaaaaaDDDDDDDbaD
+            98:  aaaaaaaaDDDDDDDC --> aaaaaaaDDDDDDDCa
+            99:  aaaDDbg --> aaDDbaDFG
+           100:  aaaaDDDbg --> aaaDDDbaDFG
+           101:  aaaaaDDDDbg --> aaaaDDDDbaDFG
+           102:  aaaDDbcg --> aaDDbaDFcG
+           103:  aaaaDDDbcg --> aaaDDDbaDFcG
+           104:  aaaaaDDDDbcg --> aaaaDDDDbaDFcG
+           105:  aaaaaaaDDDDDDby --> aaaaaaDDDDDDbaDF
+           106:  fCCFcGeFcGe --> ccgeffgefff
+           107:  uaabbbbbyAAAcGe --> o
+           108:  ccgeffcgefff --> fCCFcGeCFcGe
+           109:  FAACCFcGe --> byAAGeffffff
+           110:  yACCFcGe --> hbyAcGefff
+           111:  aDCFAAcGe --> yAAAcGefff
+           112:  abbyAcGe --> byAAcGefff
+           113:  aaaaDDDDCFAcGe --> aaaDDDyAAcGefff
+           114:  aaaaaDDDDDCFAcGe --> aaaaDDDDyAAcGefff
+           115:  FAAACFcGe --> abaDFAGefff
+           116:  yAACFcGe --> hbaDFAGefff
+           117:  ahbyAGefff --> hbaDFAGefff
+           118:  aaDhbyAGefff --> aDhbaDFAGefff
+           119:  aaaDDhbyAGefff --> aaDDhbaDFAGefff
+           120:  aaaaDDDhbyAGefff --> aaaDDDhbaDFAGefff
+           121:  aaDDFAAcGe --> aDyAAAGefff
+           122:  aaaaaaDDDDDDFAcGe --> aaaaaDDDDDyAAGefff
+           123:  aaaaaaaaaDDDDDDDf --> aaaaaaaaaDDDDDDDD
+           124:  aaDDCFAAcGe --> aDyAAAcGefff
+           125:  aaaaaaDDDDDDCFAcGe --> aaaaaDDDDDyAAcGefff
+           126:  aDFAAAcGe --> yAAAAGefff
+           127:  aaaDDDFAAcGe --> aaDDyAAAGefff
+           128:  aaaaDDDDFAAcGe --> aaaDDDyAAAGefff
+           129:  aaaaaDDDDDFAAcGe --> aaaaDDDDyAAAGefff
+           130:  aaaaaaaDDDDDDDFAcGe --> aaaaaaDDDDDDyAAGefff
+           131:  aaaaaaaaDDDDDDDg --> aaaaaaaDDDDDDDyAG
+           132:  aaaaaaaaDDDDDDDcg --> aaaaaaaDDDDDDDyAcG
+           133:  aaaaaaaaaDDDDDDDDF --> aaaaaaaaDDDDDDDDFA
+           134:  aaaaaaaaaDDDDDDDDy --> aaaaaaaaDDDDDDDDyA
+           135:  aaaaaDDDDhbyAGefff --> aaaaDDDDhbaDFAGefff
+           136:  aaaaaaaaaDDDDDDDDDa --> aaaaaaaaaaDDDDDDDDD
+           137:  aaaaaaaaaDDDDDDDDbh --> aaaaaaaaDDDDDDDDbaD
+           138:  aaaaaaaaaDDDDDDDDC --> aaaaaaaaDDDDDDDDCa
+           139:  aaaaaaDDDDDbg --> aaaaaDDDDDbaDFG
+           140:  aaaaaaDDDDDbcg --> aaaaaDDDDDbaDFcG
+           141:  aaaaaaaaDDDDDDDby --> aaaaaaaDDDDDDDbaDF
+           142:  aaaaaaaaaaDDDDDDDDf --> aaaaaaaaaaDDDDDDDDD
+           143:  aaaaaaaDDDDDDDCFAcGe --> aaaaaaDDDDDDyAAcGefff
+           144:  aaaaaaDDDDDDFAAcGe --> aaaaaDDDDDyAAAGefff
+           145:  aaaaaaaaDDDDDDDDFAcGe --> aaaaaaaDDDDDDDyAAGefff
+           146:  aaaaaaaaaDDDDDDDDg --> aaaaaaaaDDDDDDDDyAG
+           147:  aaaaaaaaaDDDDDDDDcg --> aaaaaaaaDDDDDDDDyAcG
+           148:  aaaaaaaaaaDDDDDDDDDF --> aaaaaaaaaDDDDDDDDDFA
+           149:  aaaaaaaaaaDDDDDDDDDy --> aaaaaaaaaDDDDDDDDDyA
+           150:  aaaaaaaaaaDDDDDDDDDDa --> aaaaaaaaaaaDDDDDDDDDD
+           151:  aaaaaaaaaaDDDDDDDDDbh --> aaaaaaaaaDDDDDDDDDbaD
+           152:  aaaaaaaaaaDDDDDDDDDC --> aaaaaaaaaDDDDDDDDDCa
+           153:  aaaaaaaaaDDDDDDDDby --> aaaaaaaaDDDDDDDDbaDF
+           154:  aaaaaaaaaaaDDDDDDDDDf --> aaaaaaaaaaaDDDDDDDDDD
+           155:  aaaaaaaaaDDDDDDDDDFAcGe --> aaaaaaaaDDDDDDDDyAAGefff
+           156:  aaaaaaaaaaDDDDDDDDDg --> aaaaaaaaaDDDDDDDDDyAG
+           157:  aaaaaaaaaaDDDDDDDDDcg --> aaaaaaaaaDDDDDDDDDyAcG
+           158:  aaaaaaaaaaaDDDDDDDDDDF --> aaaaaaaaaaDDDDDDDDDDFA
+           159:  aaaaaaDDDDDhbyAGefff --> aaaaaDDDDDhbaDFAGefff
+           160:  aaaaaaaaaaaDDDDDDDDDDy --> aaaaaaaaaaDDDDDDDDDDyA
+           161:  aaaaaaaDDDDDDbg --> aaaaaaDDDDDDbaDFG
+           162:  aaaaaaaDDDDDDbcg --> aaaaaaDDDDDDbaDFcG
+           163:  aaaaaaaaDDDDDDDDCFAcGe --> aaaaaaaDDDDDDDyAAcGefff
+           164:  aaaaaaaDDDDDDDFAAcGe --> aaaaaaDDDDDDyAAAGefff
+           165:  aaaaaaaaaaaDDDDDDDDDDDa --> aaaaaaaaaaaaDDDDDDDDDDD
+           166:  aaaaaaaaaaaDDDDDDDDDDbh --> aaaaaaaaaaDDDDDDDDDDbaD
+           167:  aaaaaaaaaaaDDDDDDDDDDC --> aaaaaaaaaaDDDDDDDDDDCa
+           168:  aaaaaaaaaaDDDDDDDDDby --> aaaaaaaaaDDDDDDDDDbaDF
+           169:  aaaaaaaaaaaaDDDDDDDDDDf --> aaaaaaaaaaaaDDDDDDDDDDD
+           170:  aaaaaaaaaaDDDDDDDDDDFAcGe --> aaaaaaaaaDDDDDDDDDyAAGefff
+           171:  aaaaaaaaaaaDDDDDDDDDDg --> aaaaaaaaaaDDDDDDDDDDyAG
+           172:  aaaaaaaaaaaDDDDDDDDDDcg --> aaaaaaaaaaDDDDDDDDDDyAcG
+           173:  aaaaaaaaaaaaDDDDDDDDDDDF --> aaaaaaaaaaaDDDDDDDDDDDFA
+           174:  aaaaaaaaaaaaDDDDDDDDDDDy --> aaaaaaaaaaaDDDDDDDDDDDyA
+           175:  aaaaaaaaaaaaDDDDDDDDDDDDa --> aaaaaaaaaaaaaDDDDDDDDDDDD
+           176:  aaaaaaaaaaaaDDDDDDDDDDDbh --> aaaaaaaaaaaDDDDDDDDDDDbaD
+           177:  aaaaaaaaaaaaDDDDDDDDDDDC --> aaaaaaaaaaaDDDDDDDDDDDCa
+           178:  aaaDDDCFAAcGe --> aaDDyAAAcGefff
+           179:  aaaaaaaaaDDDDDDDDDCFAcGe --> aaaaaaaaDDDDDDDDyAAcGefff
+           180:  aaaaaaaaaaaaaDDDDDDDDDDDf --> aaaaaaaaaaaaaDDDDDDDDDDDD
+           181:  aaaaaaaaaaaaDDDDDDDDDDDg --> aaaaaaaaaaaDDDDDDDDDDDyAG
+           182:  aaaaaaaaaaaaDDDDDDDDDDDcg --> aaaaaaaaaaaDDDDDDDDDDDyAcG
+           183:  aaaaaaaaaaaaaDDDDDDDDDDDDF --> aaaaaaaaaaaaDDDDDDDDDDDDFA
+           184:  aaaaaaaDDDDDDhbyAGefff --> aaaaaaDDDDDDhbaDFAGefff
+           185:  aaaaaaaaaaaaaDDDDDDDDDDDDy --> aaaaaaaaaaaaDDDDDDDDDDDDyA
+           186:  aaaaaaaaaaaDDDDDDDDDDby --> aaaaaaaaaaDDDDDDDDDDbaDF
+           187:  aaaaaaaaaaaDDDDDDDDDDDFAcGe --> aaaaaaaaaaDDDDDDDDDDyAAGefff
+           188:  aaaaaaaaDDDDDDDbg --> aaaaaaaDDDDDDDbaDFG
+           189:  aaaaaaaaDDDDDDDbcg --> aaaaaaaDDDDDDDbaDFcG
+           190:  aaaaaaaaDDDDDDDDFAAcGe --> aaaaaaaDDDDDDDyAAAGefff
+           191:  aaaaaaaaaaaaaDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaDDDDDDDDDDDDD
+           192:  aaaaaaaaaaaaaDDDDDDDDDDDDbh --> aaaaaaaaaaaaDDDDDDDDDDDDbaD
+           193:  aaaaaaaaaaaaaDDDDDDDDDDDDC --> aaaaaaaaaaaaDDDDDDDDDDDDCa
+           194:  aaaaaaaaaaDDDDDDDDDDCFAcGe --> aaaaaaaaaDDDDDDDDDyAAcGefff
+           195:  aaaaaaaaaaaaaaDDDDDDDDDDDDf --> aaaaaaaaaaaaaaDDDDDDDDDDDDD
+           196:  aaaaaaaaaaaaaDDDDDDDDDDDDg --> aaaaaaaaaaaaDDDDDDDDDDDDyAG
+           197:  aaaaaaaaaaaaaDDDDDDDDDDDDcg --> aaaaaaaaaaaaDDDDDDDDDDDDyAcG
+           198:  aaaaaaaaaaaaaaDDDDDDDDDDDDDF --> aaaaaaaaaaaaaDDDDDDDDDDDDDFA
+           199:  aaaaaaaaaaaaaaDDDDDDDDDDDDDy --> aaaaaaaaaaaaaDDDDDDDDDDDDDyA
+           200:  aaaaaaaaaaaaDDDDDDDDDDDby --> aaaaaaaaaaaDDDDDDDDDDDbaDF
+           201:  aaaaaaaaaaaaDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaDDDDDDDDDDDyAAGefff
+           202:  aaaaaaaaaaaaaaDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDD
+           203:  aaaaaaaaaaaaaaDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaDDDDDDDDDDDDDbaD
+           204:  aaaaaaaaaaaaaaDDDDDDDDDDDDDC --> aaaaaaaaaaaaaDDDDDDDDDDDDDCa
+           205:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDD
+           206:  aaaaaaaaaaaaaaDDDDDDDDDDDDDg --> aaaaaaaaaaaaaDDDDDDDDDDDDDyAG
+           207:  aaaaaaaaaaaaaaDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaDDDDDDDDDDDDDyAcG
+           208:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDFA
+           209:  aaaaaaaaDDDDDDDhbyAGefff --> aaaaaaaDDDDDDDhbaDFAGefff
+           210:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDyA
+           211:  aaaaaaaaaDDDDDDDDbg --> aaaaaaaaDDDDDDDDbaDFG
+           212:  aaaaaaaaaDDDDDDDDbcg --> aaaaaaaaDDDDDDDDbaDFcG
+           213:  aaaaaaaaaDDDDDDDDDFAAcGe --> aaaaaaaaDDDDDDDDyAAAGefff
+           214:  aaaaaaaaaaaDDDDDDDDDDDCFAcGe --> aaaaaaaaaaDDDDDDDDDDyAAcGefff
+           215:  aaaaaaaaaaaaaDDDDDDDDDDDDby --> aaaaaaaaaaaaDDDDDDDDDDDDbaDF
+           216:  aaaaaaaaaaaaaDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaDDDDDDDDDDDDyAAGefff
+           217:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDD
+           218:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDbaD
+           219:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDCa
+           220:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDD
+           221:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDyAG
+           222:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDyAcG
+           223:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDFA
+           224:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDyA
+           225:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDD
+           226:  aaaaaaaaaaDDDDDDDDDbg --> aaaaaaaaaDDDDDDDDDbaDFG
+           227:  aaaaaaaaaaDDDDDDDDDbcg --> aaaaaaaaaDDDDDDDDDbaDFcG
+           228:  aaaaaaaaaaaaaaDDDDDDDDDDDDDby --> aaaaaaaaaaaaaDDDDDDDDDDDDDbaDF
+           229:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbaD
+           230:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDCa
+           231:  aaaaaaaaaaaDDDDDDDDDDbg --> aaaaaaaaaaDDDDDDDDDDbaDFG
+           232:  aaaaaaaaaaaaDDDDDDDDDDDbg --> aaaaaaaaaaaDDDDDDDDDDDbaDFG
+           233:  aaaaaaaaaaaaaDDDDDDDDDDDDbg --> aaaaaaaaaaaaDDDDDDDDDDDDbaDFG
+           234:  aaaaaaaaaaaDDDDDDDDDDbcg --> aaaaaaaaaaDDDDDDDDDDbaDFcG
+           235:  aaaaaaaaaaaaDDDDDDDDDDDbcg --> aaaaaaaaaaaDDDDDDDDDDDbaDFcG
+           236:  aaaaaaaaaaaaaDDDDDDDDDDDDbcg --> aaaaaaaaaaaaDDDDDDDDDDDDbaDFcG
+           237:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDbaDF
+           238:  cccgeffgefff --> fCCCFcGeFcGe
+           239:  oCCFcGeFcGe --> occgeffgefff
+           240:  FACCCFcGeFcGe --> baccgeffgefff
+           241:  aDCCFAcGeFcGe --> aaccgeffgefff
+           242:  aaDDCCFAcGeFcGe --> aaaDccgeffgefff
+           243:  aaaDDDCCFAcGeFcGe --> aaaaDDccgeffgefff
+           244:  ccgeffccgeffgefff --> fCCFcGeCCFcGeFcGe
+           245:  aaaaDDDDCCFAcGeFcGe --> aaaaaDDDccgeffgefff
+           246:  aaaaaDDDDDCCFAcGeFcGe --> aaaaaaDDDDccgeffgefff
+           247:  aaaaaaDDDDDDCCFAcGeFcGe --> aaaaaaaDDDDDccgeffgefff
+           248:  aaaaaaaDDDDDDDCCFAcGeFcGe --> aaaaaaaaDDDDDDccgeffgefff
+           249:  fCCFcGeCFcGeFcGe --> ccgeffcgeffgefff
+           250:  ccgeffcgeffcgefff --> fCCFcGeCFcGeCFcGe
+           251:  ccgeffcgeffccgeffgefff --> fCCFcGeCFcGeCCFcGeFcGe
+           252:  FAAACCFcGe --> baDFAAGeffffff
+           253:  yAACCFcGe --> hbyAAGeffffff
+           254:  ahbyAcGefff --> hbyAAGeffffff
+           255:  aaDhbyAcGefff --> aDhbyAAGeffffff
+           256:  aaaDDhbyAcGefff --> aaDDhbyAAGeffffff
+           257:  aaaaDDDhbyAcGefff --> aaaDDDhbyAAGeffffff
+           258:  aaaaaDDDDhbyAcGefff --> aaaaDDDDhbyAAGeffffff
+           259:  aaaaaaDDDDDhbyAcGefff --> aaaaaDDDDDhbyAAGeffffff
+           260:  aaaaaaaDDDDDDhbyAcGefff --> aaaaaaDDDDDDhbyAAGeffffff
+           261:  aaaaaaaaDDDDDDDhbyAcGefff --> aaaaaaaDDDDDDDhbyAAGeffffff
+           262:  aDCFAAAcGe --> yAAAAcGefff
+           263:  abbyAAcGe --> byAAAcGefff
+           264:  aaaaDDDDCFAAcGe --> aaaDDDyAAAcGefff
+           265:  aaaaaDDDDDCFAAcGe --> aaaaDDDDyAAAcGefff
+           266:  aaaaaaDDDDDDCFAAcGe --> aaaaaDDDDDyAAAcGefff
+           267:  aaaaaaaDDDDDDDCFAAcGe --> aaaaaaDDDDDDyAAAcGefff
+           268:  aaaaaaaaDDDDDDDDCFAAcGe --> aaaaaaaDDDDDDDyAAAcGefff
+           269:  aaaaaaaaaDDDDDDDDDCFAAcGe --> aaaaaaaaDDDDDDDDyAAAcGefff
+           270:  aaDbbyAcGe --> aDbyAAcGefff
+           271:  aaaDDbbyAcGe --> aaDDbyAAcGefff
+           272:  aaaaDDDbbyAcGe --> aaaDDDbyAAcGefff
+           273:  aaaaaDDDDbbyAcGe --> aaaaDDDDbyAAcGefff
+           274:  aaaaaaDDDDDbbyAcGe --> aaaaaDDDDDbyAAcGefff
+           275:  aaaaaaaDDDDDDbbyAcGe --> aaaaaaDDDDDDbyAAcGefff
+           276:  aaaaaaaaDDDDDDDbbyAcGe --> aaaaaaaDDDDDDDbyAAcGefff
+           277:  aaaaaaaaaDDDDDDDDbbyAcGe --> aaaaaaaaDDDDDDDDbyAAcGefff
+           278:  aaaaaaaaaaaaDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaDDDDDDDDDDDyAAcGefff
+           279:  aaaaaaaaaaaaaDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaDDDDDDDDDDDDyAAcGefff
+           280:  FAAAACFcGe --> aabaDFAGefff
+           281:  habaDFAGefff --> ahbaDFAGefff
+           282:  yAAACFcGe --> ahbaDFAGefff
+           283:  ahbyAGeffgefff --> hbaDFAGeffgefff
+           284:  ahbyAGeffcgefff --> hbaDFAGeffcgefff
+           285:  aaaaaaaaaDDDDDDDDhbyAGefff --> aaaaaaaaDDDDDDDDhbaDFAGefff
+           286:  ahbyAGeffccgeffgefff --> hbaDFAGeffccgeffgefff
+           287:  aaDhbyAGeffgefff --> aDhbaDFAGeffgefff
+           288:  aaDhbyAGeffcgefff --> aDhbaDFAGeffcgefff
+           289:  aaaaaaaaaaDDDDDDDDDhbyAGefff --> aaaaaaaaaDDDDDDDDDhbaDFAGefff
+           290:  aaDhbyAGeffccgeffgefff --> aDhbaDFAGeffccgeffgefff
+           291:  aaaDDhbyAGeffgefff --> aaDDhbaDFAGeffgefff
+           292:  aaaDDhbyAGeffcgefff --> aaDDhbaDFAGeffcgefff
+           293:  aaaaaaaaaaaDDDDDDDDDDhbyAGefff --> aaaaaaaaaaDDDDDDDDDDhbaDFAGefff
+           294:  aaaDDhbyAGeffccgeffgefff --> aaDDhbaDFAGeffccgeffgefff
+           295:  aaaaDDDhbyAGeffgefff --> aaaDDDhbaDFAGeffgefff
+           296:  aaaaDDDhbyAGeffcgefff --> aaaDDDhbaDFAGeffcgefff
+           297:  aaaaaaaaaaaaDDDDDDDDDDDhbyAGefff --> aaaaaaaaaaaDDDDDDDDDDDhbaDFAGefff
+           298:  aaaaDDDhbyAGeffccgeffgefff --> aaaDDDhbaDFAGeffccgeffgefff
+           299:  aaDDFAAAcGe --> aDyAAAAGefff
+           300:  aaaaaaaaaaDDDDDDDDDDFAAcGe --> aaaaaaaaaDDDDDDDDDyAAAGefff
+           301:  aaaaaaaaaaaaaaDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaDDDDDDDDDDDDDyAAGefff
+           302:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDD
+           303:  aaaaaaaaDDDDDDDDCCFAcGeFcGe --> aaaaaaaaaDDDDDDDccgeffgefff
+           304:  aaDDCFAAAcGe --> aDyAAAAcGefff
+           305:  aaaaaaaaaaDDDDDDDDDDCFAAcGe --> aaaaaaaaaDDDDDDDDDyAAAcGefff
+           306:  aaaaaaaaaaaaaaDDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaaDDDDDDDDDDDDDyAAcGefff
+           307:  aDFAAAAcGe --> yAAAAAGefff
+           308:  aaaDDDFAAAcGe --> aaDDyAAAAGefff
+           309:  aaaaDDDDFAAAcGe --> aaaDDDyAAAAGefff
+           310:  aaaaaDDDDDFAAAcGe --> aaaaDDDDyAAAAGefff
+           311:  aaaaaaDDDDDDFAAAcGe --> aaaaaDDDDDyAAAAGefff
+           312:  aaaaaaaDDDDDDDFAAAcGe --> aaaaaaDDDDDDyAAAAGefff
+           313:  aaaaaaaaDDDDDDDDFAAAcGe --> aaaaaaaDDDDDDDyAAAAGefff
+           314:  aaaaaaaaaDDDDDDDDDFAAAcGe --> aaaaaaaaDDDDDDDDyAAAAGefff
+           315:  aaaaaaaaaaaDDDDDDDDDDDFAAcGe --> aaaaaaaaaaDDDDDDDDDDyAAAGefff
+           316:  aaaaaaaaaaaaDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaDDDDDDDDDDDyAAAGefff
+           317:  aaaaaaaaaaaaaDDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaaDDDDDDDDDDDDyAAAGefff
+           318:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDyAAGefff
+           319:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDyAG
+           320:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDyAcG
+           321:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDFA
+           322:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDyA
+           323:  aaaaaaaaaDDDDDDDDhbyAcGefff --> aaaaaaaaDDDDDDDDhbyAAGeffffff
+           324:  aaaaaDDDDhbyAGeffgefff --> aaaaDDDDhbaDFAGeffgefff
+           325:  aaaaaDDDDhbyAGeffcgefff --> aaaaDDDDhbaDFAGeffcgefff
+           326:  aaaaaaaaaaaaaDDDDDDDDDDDDhbyAGefff --> aaaaaaaaaaaaDDDDDDDDDDDDhbaDFAGefff
+           327:  aaaaaDDDDhbyAGeffccgeffgefff --> aaaaDDDDhbaDFAGeffccgeffgefff
+           328:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDD
+           329:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbaD
+           330:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDCa
+           331:  aaaaaaaaaaaaaaDDDDDDDDDDDDDbg --> aaaaaaaaaaaaaDDDDDDDDDDDDDbaDFG
+           332:  aaaaaaaaaaaaaaDDDDDDDDDDDDDbcg --> aaaaaaaaaaaaaDDDDDDDDDDDDDbaDFcG
+           333:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbaDF
+           334:  aaaaaaaaaaDDDDDDDDDbbyAcGe --> aaaaaaaaaDDDDDDDDDbyAAcGefff
+           335:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDD
+           336:  aaaaaaaaaaaDDDDDDDDDDDCFAAcGe --> aaaaaaaaaaDDDDDDDDDDyAAAcGefff
+           337:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDyAAcGefff
+           338:  aaaaaaaaaaDDDDDDDDDDFAAAcGe --> aaaaaaaaaDDDDDDDDDyAAAAGefff
+           339:  aaaaaaaaaaaaaaDDDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaaaDDDDDDDDDDDDDyAAAGefff
+           340:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDyAAGefff
+           341:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDyAG
+           342:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDyAcG
+           343:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDFA
+           344:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDyA
+           345:  aaaaaaaaaaaaaaDDDDDDDDDDDDDhbyAGefff --> aaaaaaaaaaaaaDDDDDDDDDDDDDhbaDFAGefff
+           346:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDD
+           347:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbaD
+           348:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDCa
+           349:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDbg --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDbaDFG
+           350:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDbcg --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDbaDFcG
+           351:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbaDF
+           352:  aaaaaaaaaDDDDDDDDDCCFAcGeFcGe --> aaaaaaaaaaDDDDDDDDccgeffgefff
+           353:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDD
+           354:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDyAAcGefff
+           355:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDyAAAGefff
+           356:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDyAAGefff
+           357:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDyAG
+           358:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDyAcG
+           359:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDFA
+           360:  aaaaaaaaaaDDDDDDDDDhbyAcGefff --> aaaaaaaaaDDDDDDDDDhbyAAGeffffff
+           361:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDyA
+           362:  aaaaaaaaaaaDDDDDDDDDDbbyAcGe --> aaaaaaaaaaDDDDDDDDDDbyAAcGefff
+           363:  aaaaaaaaaaaaDDDDDDDDDDDDCFAAcGe --> aaaaaaaaaaaDDDDDDDDDDDyAAAcGefff
+           364:  aaaaaaaaaaaDDDDDDDDDDDFAAAcGe --> aaaaaaaaaaDDDDDDDDDDyAAAAGefff
+           365:  aaaaaaaaaaaaaaaDDDDDDDDDDDDDDhbyAGefff --> aaaaaaaaaaaaaaDDDDDDDDDDDDDDhbaDFAGefff
+           366:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDD
+           367:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDbaD
+           368:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDCa
+           369:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbg --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbaDFG
+           370:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbcg --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDbaDFcG
+           371:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbaDF
+           372:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDD
+           373:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDyAAcGefff
+           374:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDyAAAGefff
+           375:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDyAAGefff
+           376:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDyAG
+           377:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDyAcG
+           378:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDFA
+           379:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDyA
+           380:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDD
+           381:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDbaD
+           382:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDCa
+           383:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDbaDF
+           384:  aaaaaaaaaaDDDDDDDDDDCCFAcGeFcGe --> aaaaaaaaaaaDDDDDDDDDccgeffgefff
+           385:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDD
+           386:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDyAAGefff
+           387:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDyAG
+           388:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDyAcG
+           389:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDFA
+           390:  aaaaaaDDDDDhbyAGeffgefff --> aaaaaDDDDDhbaDFAGeffgefff
+           391:  aaaaaaDDDDDhbyAGeffcgefff --> aaaaaDDDDDhbaDFAGeffcgefff
+           392:  aaaaaaDDDDDhbyAGeffccgeffgefff --> aaaaaDDDDDhbaDFAGeffccgeffgefff
+           393:  aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDhbyAGefff --> aaaaaaaaaaaaaaaDDDDDDDDDDDDDDDhbaDFAGefff
+           394:  aaaaaaaaaaaDDDDDDDDDDhbyAcGefff --> aaaaaaaaaaDDDDDDDDDDhbyAAGeffffff
+           395:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDyA
+           396:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbg --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbaDFG
+           397:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbcg --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDbaDFcG
+           398:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDyAAcGefff
+           399:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDyAAAGefff
+           400:  aaaaaaaaaaaaDDDDDDDDDDDbbyAcGe --> aaaaaaaaaaaDDDDDDDDDDDbyAAcGefff
+           401:  aaaaaaaaaaaaaDDDDDDDDDDDDDCFAAcGe --> aaaaaaaaaaaaDDDDDDDDDDDDyAAAcGefff
+           402:  aaaaaaaaaaaaDDDDDDDDDDDDFAAAcGe --> aaaaaaaaaaaDDDDDDDDDDDyAAAAGefff
+           403:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDD
+           404:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDbaD
+           405:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDCa
+           406:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDbaDF
+           407:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDD
+           408:  aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDyAAGefff
+           409:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDyAG
+           410:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDyAcG
+           411:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDFA
+           412:  aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDhbyAGefff --> aaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDhbaDFAGefff
+           413:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDyA
+           414:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbg --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbaDFG
+           415:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbcg --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDbaDFcG
+           416:  aaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDCFAcGe --> aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDyAAcGefff
+           417:  aaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDFAAcGe --> aaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDyAAAGefff
+           418:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDDa --> aaaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDD
+           419:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDbh --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDbaD
+           420:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDC --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDCa
+           421:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDby --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDbaDF
+           422:  aaaaaaaaaaaDDDDDDDDDDDCCFAcGeFcGe --> aaaaaaaaaaaaDDDDDDDDDDccgeffgefff
+           423:  aaaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDf --> aaaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDD
+           424:  aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDFAcGe --> aaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDyAAGefff
+           425:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDg --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDyAG
+           426:  aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDcg --> aaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDyAcG
+           427:  aaaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDDF --> aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDDFA
+           428:  aaaaaaaaaaaaDDDDDDDDDDDhbyAcGefff --> aaaaaaaaaaaDDDDDDDDDDDhbyAAGeffffff
+           429:  aaaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDDy --> aaaaaaaaaaaaaaaaaaaaaaDDDDDDDDDDDDDDDDDDDDDDyA
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          0 |      414 |     2.000 |     1.140 |     0.460 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

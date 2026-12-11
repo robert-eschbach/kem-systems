@@ -1,0 +1,36 @@
+
+
+                   *        PAIR_STRATEGY       *
+
+
+                   The  pair_strategy  determines  which  critical
+                   pairs are treated first.                       
+
+                   The following pair_strategies are available:   
+                                                                  
+                       FC      (first_come_first_served)          
+                               The  superpositions  are  built  by
+                               passing through the  list of  rules
+                               and comparing each rule with all of
+                               its predecessors.  A  new  rule  is
+                               always added  at  the  end  of  the
+                               list.
+                                                                  
+                       SO      (smallest_overlap)                 
+                               Among  all superpositions that have
+                               not  been  treated yet one of those
+                               whose  critical string is  smallest
+                               with  respect  to  the  wellfounded
+                               ordering chosen is chosen next.
+
+                   The pair-strategy  smallest_overlap (SO) cannot
+                   be used if the ordering of type 4 (2) is chosen
+                   scince  it  may  be an  unfair strategy in this
+                   case.
+
+                   COMMANDS :      PS:<ps_name>
+
+                   <ps_name>:      FC       first_come_first_served
+                                   SO       smallest_overlap
+
+                   DEFAULTS :      PS:FC

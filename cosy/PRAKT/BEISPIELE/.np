@@ -1,0 +1,12 @@
+
+
+                   *        NEW_PRECEDENCE        *
+
+
+                   COMMANDS :      NP:<np-name>     
+
+                   <np-name>:      AS
+                                   AL
+                                   SP
+
+                   DEFAULT  :      NP:AL

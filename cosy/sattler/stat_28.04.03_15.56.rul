@@ -1,0 +1,853 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 d.>e.>c.>b.>a.>f.>g.>h.>i.>j.>k.>l.>o.>p  *
+            *                                                           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bde --> <eps>
+             2:  deb --> <eps>
+             3:  ebd --> <eps>
+             4:  d --> cab
+             5:  abebc --> <eps>
+             6:  be --> f
+             7:  af --> j
+             8:  cj --> h
+             9:  ca --> k
+            10:  bc --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  be --> f
+             2:  af --> j
+             3:  cj --> h
+             4:  ca --> k
+             5:  bc --> o
+             6:  bh --> <eps>
+             7:  hb --> <eps>
+             8:  ebkb --> <eps>
+             9:  d --> kb
+            10:  jo --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  af --> j
+             2:  bh --> <eps>
+             3:  hb --> <eps>
+             4:  d --> kb
+             5:  jo --> <eps>
+             6:  kf --> h
+             7:  oj --> <eps>
+             8:  bk --> oa
+             9:  e --> hf
+            10:  c --> ho
+            11:  hoa --> k
+            12:  foa --> <eps>
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         15 |          4 |        7 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>e.>c.>b.>a.>f.>g.>h.>i.>j.>k.>l.>o.>p  *
+            *                                                           *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bde --> <eps>
+             2:  deb --> <eps>
+             3:  ebd --> <eps>
+             4:  cab --> d
+             5:  abebc --> <eps>
+             6:  be --> f
+             7:  af --> j
+             8:  cj --> h
+             9:  ca --> k
+            10:  bc --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bde --> <eps>
+             2:  deb --> <eps>
+             3:  ebd --> <eps>
+             4:  be --> f
+             5:  af --> j
+             6:  cj --> h
+             7:  ca --> k
+             8:  bc --> o
+             9:  kb --> d
+            10:  jo --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  ebd --> <eps>
+             2:  be --> f
+             3:  af --> j
+             4:  cj --> h
+             5:  ca --> k
+             6:  bc --> o
+             7:  kb --> d
+             8:  jo --> <eps>
+             9:  fbd --> b
+            10:  kf --> h
+            11:  bk --> oa
+            12:  de --> h
+            13:  oj --> <eps>
+            14:  hb --> <eps>
+            15:  hf --> e
+            16:  ho --> c
+            17:  bh --> <eps>
+            18:  dh --> k
+            19:  dc --> ko
+            20:  jbd --> ab
+            21:  oab --> bd
+            22:  koa --> dk
+            23:  eoa --> h
+            24:  foa --> <eps>
+            25:  oaoa --> bdk
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         66 |         10 |       15 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> d
+             4:  babc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> d
+             4:  babc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> d
+             4:  abc --> d
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          3 |          2 |        1 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> d
+             4:  babc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> d
+             4:  babc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Completed and normed system :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> d
+             4:  abc --> d
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          3 |          2 |        1 |     0.000 |     0.000 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> <eps>
+             4:  abc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> <eps>
+             4:  abc --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  abc --> <eps>
+             4:  ba --> ab
+             5:  abbc --> b
+             6:  ca --> d
+             7:  da --> ad
+             8:  abbbc --> bb
+             9:  cb --> bc
+            10:  ac --> d
+            11:  abbbbc --> bbb
+            12:  bcd --> c
+            13:  dc --> cd
+            14:  abbbbbc --> bbbb
+            15:  bccd --> cc
+            16:  abbbbbbc --> bbbbb
+            17:  bcccd --> ccc
+            18:  abbbbbbbc --> bbbbbb
+            19:  bccccd --> cccc
+            20:  abbbbbbbbc --> bbbbbbb
+            21:  bcccccd --> ccccc
+            22:  abbbbbbbbbc --> bbbbbbbb
+            23:  bccccccd --> cccccc
+            24:  abbbbbbbbbbc --> bbbbbbbbb
+            25:  bcccccccd --> ccccccc
+            26:  abbbbbbbbbbbc --> bbbbbbbbbb
+            27:  bccccccccd --> cccccccc
+            28:  abbbbbbbbbbbbc --> bbbbbbbbbbb
+            29:  bcccccccccd --> ccccccccc
+            30:  abbbbbbbbbbbbbc --> bbbbbbbbbbbb
+            31:  bccccccccccd --> cccccccccc
+            32:  abbbbbbbbbbbbbbc --> bbbbbbbbbbbbb
+            33:  bcccccccccccd --> ccccccccccc
+            34:  abbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbb
+            35:  bccccccccccccd --> cccccccccccc
+            36:  abbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbb
+            37:  bcccccccccccccd --> ccccccccccccc
+            38:  abbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbb
+            39:  bccccccccccccccd --> cccccccccccccc
+            40:  abbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbb
+            41:  bcccccccccccccccd --> ccccccccccccccc
+            42:  abbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbb
+            43:  bccccccccccccccccd --> cccccccccccccccc
+            44:  abbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbb
+            45:  bcccccccccccccccccd --> ccccccccccccccccc
+            46:  abbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbb
+            47:  bccccccccccccccccccd --> cccccccccccccccccc
+            48:  abbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbb
+            49:  bcccccccccccccccccccd --> ccccccccccccccccccc
+            50:  abbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbb
+            51:  bccccccccccccccccccccd --> cccccccccccccccccccc
+            52:  abbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbb
+            53:  bcccccccccccccccccccccd --> ccccccccccccccccccccc
+            54:  abbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbb
+            55:  bccccccccccccccccccccccd --> cccccccccccccccccccccc
+            56:  abbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbb
+            57:  bcccccccccccccccccccccccd --> ccccccccccccccccccccccc
+            58:  abbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbb
+            59:  bccccccccccccccccccccccccd --> cccccccccccccccccccccccc
+            60:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbb
+            61:  bcccccccccccccccccccccccccd --> ccccccccccccccccccccccccc
+            62:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            63:  bccccccccccccccccccccccccccd --> cccccccccccccccccccccccccc
+            64:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            65:  bcccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccc
+            66:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            67:  bccccccccccccccccccccccccccccd --> cccccccccccccccccccccccccccc
+            68:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            69:  bcccccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccccc
+            70:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            71:  bccccccccccccccccccccccccccccccd --> cccccccccccccccccccccccccccccc
+            72:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            73:  bcccccccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccccccc
+            74:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            75:  bccccccccccccccccccccccccccccccccd --> cccccccccccccccccccccccccccccccc
+            76:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            77:  bcccccccccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccccccccc
+            78:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            79:  bccccccccccccccccccccccccccccccccccd --> cccccccccccccccccccccccccccccccccc
+            80:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            81:  bcccccccccccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccccccccccc
+            82:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            83:  bccccccccccccccccccccccccccccccccccccd --> cccccccccccccccccccccccccccccccccccc
+            84:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            85:  bcccccccccccccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccccccccccccc
+            86:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            87:  bccccccccccccccccccccccccccccccccccccccd --> cccccccccccccccccccccccccccccccccccccc
+            88:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            89:  bcccccccccccccccccccccccccccccccccccccccd --> ccccccccccccccccccccccccccccccccccccccc
+            90:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          2 |       88 |     0.480 |     0.170 |     0.010 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +    100    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 Empty precedence                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> <eps>
+             4:  abc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> <eps>
+             4:  abc --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! too many pairs !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  ba --> ab
+             4:  dab --> a
+             5:  ca --> d
+             6:  ad --> da
+             7:  ac --> d
+             8:  daab --> aa
+             9:  bc --> cb
+            10:  cda --> dd
+            11:  dc --> cd
+            12:  daaab --> aaa
+            13:  cdda --> ddd
+            14:  daaaab --> aaaa
+            15:  cddda --> dddd
+            16:  daaaaab --> aaaaa
+            17:  cdddda --> ddddd
+            18:  daaaaaab --> aaaaaa
+            19:  cddddda --> dddddd
+            20:  daaaaaaab --> aaaaaaa
+            21:  cdddddda --> ddddddd
+            22:  daaaaaaaab --> aaaaaaaa
+            23:  cddddddda --> dddddddd
+            24:  daaaaaaaaab --> aaaaaaaaa
+            25:  cdddddddda --> ddddddddd
+            26:  daaaaaaaaaab --> aaaaaaaaaa
+            27:  cddddddddda --> dddddddddd
+            28:  daaaaaaaaaaab --> aaaaaaaaaaa
+            29:  cdddddddddda --> ddddddddddd
+            30:  daaaaaaaaaaaab --> aaaaaaaaaaaa
+            31:  cddddddddddda --> dddddddddddd
+            32:  daaaaaaaaaaaaab --> aaaaaaaaaaaaa
+            33:  cdddddddddddda --> ddddddddddddd
+            34:  daaaaaaaaaaaaaab --> aaaaaaaaaaaaaa
+            35:  cddddddddddddda --> dddddddddddddd
+            36:  daaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaa
+            37:  cdddddddddddddda --> ddddddddddddddd
+            38:  daaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaa
+            39:  cddddddddddddddda --> dddddddddddddddd
+            40:  daaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaa
+            41:  cdddddddddddddddda --> ddddddddddddddddd
+            42:  daaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaa
+            43:  cddddddddddddddddda --> dddddddddddddddddd
+            44:  daaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaa
+            45:  cdddddddddddddddddda --> ddddddddddddddddddd
+            46:  daaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaa
+            47:  cddddddddddddddddddda --> dddddddddddddddddddd
+            48:  daaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaa
+            49:  cdddddddddddddddddddda --> ddddddddddddddddddddd
+            50:  daaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaa
+            51:  cddddddddddddddddddddda --> dddddddddddddddddddddd
+            52:  daaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaa
+            53:  cdddddddddddddddddddddda --> ddddddddddddddddddddddd
+            54:  daaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaa
+            55:  cddddddddddddddddddddddda --> dddddddddddddddddddddddd
+            56:  daaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaa
+            57:  cdddddddddddddddddddddddda --> ddddddddddddddddddddddddd
+            58:  daaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaa
+            59:  cddddddddddddddddddddddddda --> dddddddddddddddddddddddddd
+            60:  daaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaa
+            61:  cdddddddddddddddddddddddddda --> ddddddddddddddddddddddddddd
+            62:  daaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            63:  cddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddd
+            64:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            65:  cdddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddd
+            66:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            67:  cddddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddddd
+            68:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            69:  cdddddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddddd
+            70:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            71:  cddddddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddddddd
+            72:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            73:  cdddddddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddddddd
+            74:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            75:  cddddddddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddddddddd
+            76:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            77:  cdddddddddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddddddddd
+            78:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            79:  cddddddddddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddddddddddd
+            80:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            81:  cdddddddddddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddddddddddd
+            82:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            83:  cddddddddddddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddddddddddddd
+            84:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            85:  cdddddddddddddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddddddddddddd
+            86:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            87:  cddddddddddddddddddddddddddddddddddddddda --> dddddddddddddddddddddddddddddddddddddddd
+            88:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            89:  cdddddddddddddddddddddddddddddddddddddddda --> ddddddddddddddddddddddddddddddddddddddddd
+            90:  daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab --> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |       2001 |          2 |       90 |     0.500 |     0.160 |     0.020 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     20    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 Empty precedence                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> <eps>
+             4:  abc --> <eps>
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  cba --> <eps>
+             4:  abc --> <eps>
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  bd --> <eps>
+             2:  db --> <eps>
+             3:  ba --> ab
+             4:  dab --> a
+             5:  ca --> d
+             6:  ad --> da
+             7:  ac --> d
+             8:  daab --> aa
+             9:  bc --> cb
+            10:  cda --> dd
+            11:  dc --> cd
+            12:  daaab --> aaa
+            13:  cdda --> ddd
+            14:  daaaab --> aaaa
+            15:  cddda --> dddd
+            16:  daaaaab --> aaaaa
+            17:  cdddda --> ddddd
+            18:  daaaaaab --> aaaaaa
+            19:  cddddda --> dddddd
+            20:  daaaaaaab --> aaaaaaa
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         89 |          2 |       20 |     0.050 |     0.010 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (critical_pair)              *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *   8356  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  "unnecessarily" rules treated            *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *     24  pairs had been eliminated                *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (minimize)                   *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *      0  words had been reduced                   *
+       *                                                  *
+       *      0  words had 2 normal forms                 *
+       *                                                  *
+       *      0  words had more than 2 normal forms       *
+       *                                                  *
+       *      0  rules "unnecessarily" inserted           *
+       *                                                  *
+       *      0  rules "accidentaly" not inserted         *
+       *                                                  *
+       *                                                  *
+       ****************************************************
+
+
+
+
+
+
+       ****************************************************
+       *                                                  *
+       *     KBM_STATISTIC   (time)                       *
+       *                                                  *
+       ****************************************************
+       *                                                  *
+       *                                                  *
+       *  1.030  sec for completion                       *
+       *                                                  *
+       *  0.340  sec for normalizing the crit. pairs      *
+       *                                                  *
+       *  0.030  sec for minimizing                       *
+       *                                                  *
+       *  0.000  sec for eliminating                      *
+       *                                                  *
+       *                                                  *
+       ****************************************************

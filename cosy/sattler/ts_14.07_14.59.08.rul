@@ -1,0 +1,396 @@
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +    400 1000000 1000000 |
+       -------------------------------------------------------------------------------------
+
+
+
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 z.>y.>x.>w.>v.>u.>t.>s.>r.>q.>p.>o.>n.>m.>*
+            *                 l.>k.>j.>i.>h.>g.>f.>e.>d.>c.>b.>a.>Z.>Y.>*
+            *                 X.>W.>V.>U.>T.>S.>R.>Q.>P.>O.>N.>M.>L.>K.>*
+            *                 J.>I.>H.>G.>F.>E.>D.>C.>B.>A.>9.>8.>7.>6.>*
+            *                 5.>4.>3.>2.>1.>0                          *
+            *                                                           *
+            *************************************************************
+
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bcdaa --> ab
+             4:  bbbbab --> aa
+       **********************************************
+
+
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  abbcda --> cbaaa
+             2:  cdaa --> cb
+             3:  bbbbab --> aa
+             4:  bcb --> ab
+       **********************************************
+
+
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cdaa --> cb
+             2:  bbbbab --> aa
+             3:  bcb --> ab
+             4:  bcaa --> aaa
+             5:  bbbbaab --> aacb
+             6:  bcab --> aab
+             7:  aaaaa --> abab
+             8:  abacab --> aaaab
+             9:  ababcda --> abab
+            10:  abbbcda --> aaaab
+            11:  cbbbbcda --> aaaab
+            12:  ababbb --> caa
+            13:  aacab --> aaaa
+            14:  abbcda --> aaaa
+            15:  cbbbcda --> aaaa
+            16:  cbacab --> aaaa
+            17:  cdacaa --> caa
+            18:  caab --> aaa
+            19:  aacbcda --> aaa
+            20:  abbbbbcda --> cba
+            21:  acba --> aaa
+            22:  cbacb --> aaa
+            23:  cabcda --> cba
+            24:  ccba --> caa
+            25:  cbacda --> cba
+            26:  aaacda --> aaa
+            27:  cdcba --> ccaa
+            28:  aaabbb --> ccaa
+            29:  accaa --> cba
+            30:  aaba --> aaab
+            31:  caacda --> caa
+            32:  cbaa --> aaa
+            33:  cacaa --> cba
+            34:  cbab --> aba
+            35:  aaaabb --> cccaa
+            36:  abaa --> aaab
+            37:  abacda --> aba
+            38:  aabcda --> aba
+            39:  abbbbcda --> cccaa
+            40:  aacaa --> aba
+            41:  cbbbbbcda --> cccaa
+            42:  caba --> aaa
+            43:  caaa --> acaa
+            44:  cbbcda --> acaa
+            45:  caacb --> acaa
+            46:  bccaa --> acaa
+            47:  baba --> abab
+            48:  ccccaa --> ababb
+            49:  cdcaa --> cccaa
+            50:  aaacb --> aaaa
+            51:  baaa --> aaab
+            52:  abacb --> aaab
+            53:  cbbbbbbcda --> cba
+            54:  acccaa --> caa
+            55:  cbba --> aba
+            56:  cdccaa --> ababb
+            57:  bcccaa --> cba
+            58:  bacaa --> aaaa
+            59:  cdaba --> acaa
+            60:  cdcccaa --> aaabb
+            61:  abbbbbbcda --> aba
+            62:  abba --> abab
+            63:  cbbbbbbbcda --> aba
+            64:  cbbba --> abab
+            65:  abbbbbbbcda --> abab
+            66:  abbba --> ababb
+            67:  cbbbbbbbbcda --> abab
+            68:  cbbbba --> ababb
+            69:  abbbbbbbbcda --> ababb
+            70:  abbbba --> caa
+            71:  cbbbbbbbbbcda --> ababb
+            72:  cbbbbba --> caa
+            73:  abbbbbbbbbcda --> caa
+            74:  abbbbba --> aaa
+            75:  cbbbbbbbbbbcda --> caa
+            76:  cbbbbbba --> aaa
+            77:  abbbbbbbbbbcda --> aaa
+            78:  abbbbbba --> aaab
+            79:  cbbbbbbbbbbbcda --> aaa
+            80:  cbbbbbbba --> aaab
+            81:  abbbbbbbbbbbcda --> aaab
+            82:  abbbbbbba --> aaabb
+            83:  cbbbbbbbbbbbbcda --> aaab
+            84:  cbbbbbbbba --> aaabb
+            85:  abbbbbbbbbbbbcda --> aaabb
+            86:  abbbbbbbba --> ccaa
+            87:  cbbbbbbbbbbbbbcda --> aaabb
+            88:  cbbbbbbbbba --> ccaa
+            89:  abbbbbbbbbbbbbcda --> ccaa
+            90:  abbbbbbbbba --> acaa
+            91:  cbbbbbbbbbbbbbbcda --> ccaa
+            92:  cbbbbbbbbbba --> acaa
+            93:  abbbbbbbbbbbbbbcda --> acaa
+            94:  abbbbbbbbbba --> aaaa
+            95:  cbbbbbbbbbbbbbbbcda --> acaa
+            96:  cbbbbbbbbbbba --> aaaa
+            97:  abbbbbbbbbbbbbbbcda --> aaaa
+            98:  abbbbbbbbbbba --> aaaab
+            99:  cbbbbbbbbbbbbbbbbcda --> aaaa
+           100:  cbbbbbbbbbbbba --> aaaab
+           101:  abbbbbbbbbbbbbbbbcda --> aaaab
+           102:  abbbbbbbbbbbba --> cccaa
+           103:  cbbbbbbbbbbbbbbbbbcda --> aaaab
+           104:  cbbbbbbbbbbbbba --> cccaa
+           105:  abbbbbbbbbbbbbbbbbcda --> cccaa
+           106:  abbbbbbbbbbbbba --> cba
+           107:  cbbbbbbbbbbbbbbbbbbcda --> cccaa
+           108:  cbbbbbbbbbbbbbba --> cba
+           109:  abbbbbbbbbbbbbbbbbbcda --> cba
+           110:  abbbbbbbbbbbbbba --> aba
+           111:  cbbbbbbbbbbbbbbbbbbbcda --> cba
+           112:  cbbbbbbbbbbbbbbba --> aba
+           113:  abbbbbbbbbbbbbbbbbbbcda --> aba
+           114:  abbbbbbbbbbbbbbba --> abab
+           115:  cbbbbbbbbbbbbbbbbbbbbcda --> aba
+           116:  cbbbbbbbbbbbbbbbba --> abab
+           117:  abbbbbbbbbbbbbbbbbbbbcda --> abab
+           118:  abbbbbbbbbbbbbbbba --> ababb
+           119:  cbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           120:  cbbbbbbbbbbbbbbbbba --> ababb
+           121:  abbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           122:  abbbbbbbbbbbbbbbbba --> caa
+           123:  cbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           124:  cbbbbbbbbbbbbbbbbbba --> caa
+           125:  abbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           126:  abbbbbbbbbbbbbbbbbba --> aaa
+           127:  cbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           128:  cbbbbbbbbbbbbbbbbbbba --> aaa
+           129:  abbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           130:  abbbbbbbbbbbbbbbbbbba --> aaab
+           131:  cbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           132:  cbbbbbbbbbbbbbbbbbbbba --> aaab
+           133:  abbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           134:  abbbbbbbbbbbbbbbbbbbba --> aaabb
+           135:  cbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           136:  cbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           137:  abbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           138:  abbbbbbbbbbbbbbbbbbbbba --> ccaa
+           139:  cbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           140:  cbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           141:  abbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           142:  abbbbbbbbbbbbbbbbbbbbbba --> acaa
+           143:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           144:  cbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           145:  abbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           146:  abbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           147:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           148:  cbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           149:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           150:  abbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           151:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           152:  cbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           153:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           154:  abbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           155:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           156:  cbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           157:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           158:  abbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           159:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           160:  cbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           161:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cba
+           162:  abbbbbbbbbbbbbbbbbbbbbbbbbbba --> aba
+           163:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cba
+           164:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aba
+           165:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aba
+           166:  abbbbbbbbbbbbbbbbbbbbbbbbbbbba --> abab
+           167:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aba
+           168:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> abab
+           169:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           170:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ababb
+           171:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           172:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ababb
+           173:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           174:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> caa
+           175:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           176:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> caa
+           177:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           178:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaa
+           179:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           180:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaa
+           181:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           182:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaab
+           183:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           184:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaab
+           185:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           186:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           187:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           188:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           189:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           190:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           191:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           192:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           193:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           194:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           195:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           196:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           197:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           198:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           199:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           200:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           201:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           202:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           203:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           204:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           205:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           206:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           207:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           208:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           209:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           210:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           211:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           212:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           213:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cba
+           214:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aba
+           215:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cba
+           216:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aba
+           217:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aba
+           218:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> abab
+           219:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aba
+           220:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> abab
+           221:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           222:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ababb
+           223:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           224:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ababb
+           225:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           226:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> caa
+           227:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           228:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> caa
+           229:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           230:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaa
+           231:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           232:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaa
+           233:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           234:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaab
+           235:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           236:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaab
+           237:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           238:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           239:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           240:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           241:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           242:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           243:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           244:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           245:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           246:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           247:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           248:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           249:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           250:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           251:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           252:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           253:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           254:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           255:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           256:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           257:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           258:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           259:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           260:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           261:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           262:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           263:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           264:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           265:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cba
+           266:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aba
+           267:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cba
+           268:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aba
+           269:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aba
+           270:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> abab
+           271:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aba
+           272:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> abab
+           273:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           274:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ababb
+           275:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> abab
+           276:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ababb
+           277:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           278:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> caa
+           279:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ababb
+           280:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> caa
+           281:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           282:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaa
+           283:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> caa
+           284:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaa
+           285:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           286:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaab
+           287:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaa
+           288:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaab
+           289:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           290:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           291:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaab
+           292:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaabb
+           293:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           294:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           295:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaabb
+           296:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> ccaa
+           297:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           298:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           299:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> ccaa
+           300:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> acaa
+           301:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           302:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           303:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> acaa
+           304:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaa
+           305:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           306:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           307:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaa
+           308:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> aaaab
+           309:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           310:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           311:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacab --> aaaab
+           312:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacbcda --> aaab
+           313:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> aaaab
+           314:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cccaa
+           315:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacab --> aaaab
+           316:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacbcda --> aaab
+           317:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           318:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           319:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacab --> cccaa
+           320:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacbcdacda --> cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacbcda
+           321:  abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacbcda --> aaabb
+           322:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcda --> cccaa
+           323:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba --> cba
+           324:  cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbacab --> cccaa
+       **********************************************
+
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |     139516 |        144 |     3601 |   127.020 |    94.100 |    26.890 |    0.000 |
+       -------------------------------------------------------------------------------------
+
+
+
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+

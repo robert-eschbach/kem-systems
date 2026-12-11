@@ -1,0 +1,1034 @@
+;@ in fast-p-grammar-support:
+
+(defun get-rle-base (grammar &aux reachable-syms)  
+  (let ((rle-base (grammar-rle-base grammar)))
+    (unless rle-base
+      (error "Can't find any rules in your grammar. Maybe you already compiled it.")
+    )
+    ; reformatted 14.8.92
+    (if (eq rle-base (grammar-rle-base (grammar-checked grammar))) rle-base
+      (progn
+        ; (unless rle-base (warn "There are no rules in your grammar"))
+        (get-terminals grammar t)
+        (setq reachable-syms (reachable-non-terminals (get-start-sym grammar) grammar))
+        ; testet die Regeln ob jede nur Terminale und Nichtterminale enth"alt
+        (dolist (ai rle-base)
+          (if (member (car ai) reachable-syms) 
+            (progn
+              (unless (symbolp (car ai)) 
+                (error
+                  "The head ~a of an intern rule in the rule base a isn't a symbol"
+                  (car ai)
+                )
+                ; reformatted 14.8.92
+              )
+              (dolist (aj (cdr ai))   
+                (when (and (integerp (car aj))
+                           (not (get-fn-from-index (car aj) (get-fn-tab grammar) nil))
+                      )
+                  (warn "There is no semantic-action for index ~s in the semantic-action-tab!" (car aj))
+                )
+              )  
+            )
+            (progn
+              (warn "Nonterminal ~a isn't reachable from your start-sym. Deleting corresponding rule!" (car ai)) 
+              (setf (grammar-rle-base grammar) (delete ai (grammar-rle-base grammar)))
+            )  
+          )
+        ) 
+        (setf (grammar-rle-base (grammar-checked grammar)) rle-base)
+      ) 
+    ) 
+  )
+)
+; A21.8.92
+; new version 13.8.92
+; new version 8.4.1991
+
+(defun reachable-non-terminals (sym grammar &optional (erg nil) &aux hv)  
+  (loop ; Pseudo-Loop     
+    (when (terminal? sym (grammar-terminals grammar))
+          ; Ist das Symbol ein Terminal? Dann ...
+      (return nil)
+      ; ... ist kein Nichtterminal von ihm aus erreichbar.
+      ; Angenommen wird, da"s die grammar-terminals wirklich Terminale sind,
+      ; was (get-terminals grammar t) garantiert.
+    )
+    ; Ist das Symbol ein Terminal
+    (if (setq hv (get-rle1-list sym (grammar-rle-base grammar)))
+        ; Ist aber sym wirklich ein Nichtterminal?
+      (push sym erg)
+      ; Wenn ja, f"ugen wir es dem Set hinzu.
+      (if (symbolp sym)
+          ; Andernfalls, ist es "uberhaupt ein Symbol?
+        ; Wenn ja, kann es der Benutzer den Terminalen hinzuf"ugen:
+        (if (y-or-n-p
+              (format nil "There are no rules for sym ~a. Do you want to add this sym to the terminals-set?" sym)
+            )
+          (progn (push sym (grammar-terminals grammar)) (return nil))
+          (error "abort")
+        )
+        (error
+"The element ~a on the right side of an intern rule is neither a correct terminal
+nor a nonterminal with a definition rule" 
+        )
+      ) 
+    )
+    (dolist (ai hv)
+      (dolist (aj (if (integerp (car ai)) (cdr ai) ai))
+        (unless (member aj erg) 
+          (setq erg (union (reachable-non-terminals aj grammar erg) erg))
+        ) 
+      ) 
+    ) 
+    (return erg)
+  )
+)
+; A21.8.92
+; name changed: reachable-syms -> reachable-non-terminals
+; new version 13.8.92 
+; new 8.4.1991
+
+(defun get-fn-from-index (index fn-tab &optional (with-error t))
+  (let ((hv (cdr (or (assoc index fn-tab) (assoc index +sys-fn-tab)))))  
+    (if hv hv 
+      (if with-error (error "Sorry, no function for index ~s in fn-tab" index) nil)
+    )
+  )
+) 
+; moved here from fast-p-run 10.4.1991
+; new version 14.7.92
+; A21.8.92
+
+(defun compile-grammar (&optional (grammar *default-grammar)
+                        &key (precompile nil) (local nil)
+                       )                             ; changed 30.7.92 war t
+  (unless precompile
+    (get-parse-tab grammar) 
+    (setf (grammar-rle-base grammar) nil)
+    (setf (grammar-rle-base (grammar-checked grammar)) nil)
+    ; inserted 23.7.92
+  )   
+  (dolist (ai (get-token-fn-tab grammar)) (compile-in-place (cdr ai) local)) 
+  (dolist (ai (get-mark-fn-tab grammar))
+    (dolist (aj (cdr ai)) (compile-in-place (cdr aj) local))
+  )  
+  (dolist (ai (get-fn-tab grammar)) (compile-in-place (cdr ai) local))
+  (compile-in-place (grammar-scanner grammar) local)
+)
+; new version 8. & 14. & 15.7.92
+; A21.8.92
+
+(defmacro simple-semantic-action (&body body) 
+  `#'(lambda (token-st) (declare (ignore token-st)) ,@body)
+)
+; new 13.7.92
+; A21.8.92 
+
+(defmacro semantic-action (&body body) 
+  `#'(lambda (token-st) ,@body)
+)
+; A21.8.92
+
+(defmacro compiled-semantic-action (&rest body) 
+  (compile nil `(lambda (token-st) ,@body)) 
+)
+; new version 8. & 13.7.92
+; A21.8.92
+
+(defmacro compiled-simple-semantic-action (&rest body) 
+  (compile nil `(lambda (token-st) (declare (ignore token-st)) ,@body)) 
+)
+; new 13.7.92
+; A21.8.92
+
+(defun fast-parse (inp-object &key (grammar (opt-val *default-grammar (make-grammar))) 
+                                   (parse-tab (get-parse-tab grammar)) 
+                                   (start-sym (get-start-sym grammar))
+                                   (ignore-val (get-ignore-val grammar))
+                                   (trace-mode nil) (raw-mode nil) 
+                                   (token-fn-tab (get-token-fn-tab grammar))
+                                   (mark-fn-tab (get-mark-fn-tab grammar))
+                                   (fn-tab (get-fn-tab grammar)) (scanner (get-scanner grammar))
+                                   (semantic-error-tab (get-semantic-error-tab grammar))
+                                   ; inserted 6.4.1991
+                                   talk                (token-info-step 200)  token-info 
+                                   ; inserted 8.4.1991 ; inserted 8.4.1991    ; inserted 17.4.1991 
+                                   (spy nil)           (spy-mode nil)
+                                   ; inserted 8.5.1991 ; inserted 8.5.1991 ; rechanged 17.5.1991
+                              &aux inp-state act-token old-token action parse-error 
+                                   state-stack token-stack overread  (token-count 0)     dummy-t-type  
+                                                                                  ; changed 8.5.1991 war 0 rechanged 17.5.1991
+                                   ; semantic-error removed 6.4.1991 ; inserted 8.4.1991 ; inserted 9.4.1991
+                                   (lexical-error nil) hv
+                  )                ; inserted 2.5.1991 ; inserted 8.5.1991
+ "parst das Inputobjekt inp-object gemaess angegebenen parse-tab und start-sym"  
+ ; (declare (special semantic-error)) removed 6.4.1991 
+ (if (symbolp spy) 
+   (setq spy (list spy)) 
+   (unless (listp spy)
+     (error "fast-parse>> spy should be a list, not ~s" spy)
+   )
+ )   
+ ; inserted 8.5.1991
+ ; rechange to '' 17.5.1991 
+ (unless spy-mode (setq spy-mode trace-mode))  
+ ; inserted 8.5.1991
+ (setq *semantic-error nil *semantic-warning nil) 
+ ; inserted 2.5.1991       inserted 6.7.92
+ (when (and raw-mode (eq ignore-val 'ignore))  (setq ignore-val nil))
+ ; korrekt ?
+ (init-parse-state) 
+ (with-input-from (inp-state inp-object)
+  (loop 
+   (multiple-value-setq (act-token inp-state lexical-error)
+     (if raw-mode                            ; inserted 2.5.1991
+         (get-next-primitive-token inp-state ignore-val)
+         (cc-get-next-token inp-state ignore-val scanner) 
+     )                                          
+   )    
+   (when lexical-error (setq parse-error t)) 
+   ; inserted 2.5.1991
+   (setq act-token
+   ; inserted 17.5.1991
+     (valuate-token act-token token-fn-tab token-info           (svref parse-tab (first state-stack))) 
+                                           ; inserted 17.4.1991 ; inserted 16.5.1991 (to treat ambigious tokens) 
+   )
+   ; inserted 17.5.1991
+   (when talk 
+     (incf token-count)
+     ; inserted 8.4.1991 moved here 17.5.1991
+     (when (zerop (mod token-count token-info-step))
+       (when parse-error (terpri))  (format t "~a..." token-count)
+     )
+   )
+   ; inserted 8.4.1991 changed 17.5.1991
+   (if trace-mode (print-token act-token trace-mode))
+   (setq old-token nil)
+   (loop   
+     (when (and (eq (token-type act-token) start-sym)
+                old-token  
+                ; inserted 6.4.1991 old-token = nil ergibt Fehler
+                (eq (token-type old-token) nil)  ; nil steht fuer eof oder eoi
+                (not (cdr state-stack)) 
+                (eq (first state-stack) 0) (not token-stack)
+           )    
+       (push act-token token-stack)  
+       (if trace-mode (print-parse-state trace-mode state-stack token-stack))
+       (return-from fast-parse       
+         (if parse-error 'parse-error (values (token-val act-token) act-token))
+       )
+     )  
+     (when trace-mode (setq dummy-t-type (token-type act-token))) 
+     ; inserted 9.4.1991
+     (multiple-value-setq (action overread) 
+       (fast-get-parse-action 
+         (first state-stack) (token-type act-token) 
+         parse-tab inp-state act-token overread
+       )
+     )     
+     (when trace-mode 
+       (unless (eq (token-type act-token) dummy-t-type)
+         (format t "token-type changed: ") 
+         (print-token act-token trace-mode)
+       )
+     )
+     ; inserted 9.4.1991  
+     (unless action
+       (setq parse-error t) 
+       (unless (token-type act-token) (return-from fast-parse 'parse-error))
+       (return); Bedeutung eof oder eoi erreicht   
+     )          
+     (when (= (length action) 3)  
+       (setq action 
+         (funcall (get-fn-from-mark-type (second action) (first action) mark-fn-tab) 
+           token-stack action act-token                                 
+         )
+       )
+     )  
+     (if (= (length action) 2) 
+       (progn (push (second action) state-stack) 
+              (push act-token token-stack)  
+              (if (setq hv (member (token-type act-token) spy :key #'ext-car))
+                (print-spys spy-mode state-stack token-stack hv)  
+                (if trace-mode (print-parse-state trace-mode state-stack token-stack)) 
+                ; moved herein 8.5.1991
+              )
+              ; changed 8.5.1991 
+              (if old-token                                
+                 (progn (setq act-token old-token) (setq old-token nil))
+                 (return) 
+              )
+       )  
+       (if (= (length action) 4) 
+         (progn  
+           (unless old-token (setq old-token act-token))
+           (setq act-token 
+             (make-token :type (second action)
+                         :val (when (fourth action) 
+                                (funcall (get-fn-from-index (fourth action) fn-tab) token-stack)
+                              )
+             )   
+           )
+           (when *semantic-error 
+                 ; changed 6.4.1991 war semantic-error
+             (setq parse-error t) 
+             (print-semantic-error-message "error"            inp-state          *semantic-error     semantic-error-tab  token-stack)
+             (setq *semantic-error nil)    ; inserted 6.7.92  ; changed 6.4.1991 ; inserted 6.4.1991 ; inserted 9.4.1991
+           )       ; changed 6.4.1991 war semantic-error
+           (when *semantic-warning
+             (print-semantic-error-message "warning" inp-state *semantic-warning semantic-error-tab  token-stack)
+             (setq *semantic-warning nil)                      ; corrected 14.8.92
+           )
+           ; inserted 6.7.92
+           (dotimes (ai (third action))
+             (pop state-stack) (pop token-stack)
+           )
+           ;(if trace-mode (print-parse-state trace-mode state-stack token-stack))
+         )                                    
+         (error "unknown action type")
+       )                           
+     )
+   )
+  ) 
+ )
+)  
+; new version 5.4.1991
+; A21.8.92
+
+(defun get-terminals (grammar &optional (intern nil))
+                             ; inserted 13.8.92
+  (let ((hv (grammar-terminals grammar)) ; hv1
+       )                                 ; inserted 12.8.92 vorerst als Kommentar
+   (if (and (eq hv (grammar-terminals (grammar-checked grammar)))
+            ; (eq (grammar-keywords grammar)
+            ;     (grammar-keywords (grammar-checked grammar))
+            ; )
+            ; reformatted 14.8.92
+            ; inserted 12.8.92 vorerst als Kommentar
+            (not intern)
+            (eq (grammar-rle-base grammar) (grammar-rle-base (grammar-checked grammar)))
+       )
+    hv
+    (prog (rle-base)
+      (if intern
+        (setq rle-base (grammar-rle-base grammar))
+        (progn
+          (setq rle-base (get-rle-base grammar))
+          (when (eq (grammar-terminals grammar)
+                    (grammar-terminals (grammar-checked grammar))
+                )
+                ; reformatted 14.8.92
+            (return (grammar-terminals grammar))
+          )
+        )
+      )
+      (setq hv (grammar-terminals grammar))         
+      (if (and (not hv)
+               ; (or (grammar-keywords grammar)  
+                     (y-or-n-p "You've got an empty list of terminals. Shall I calculate such a list?")
+               ; )
+               ; or-frame inserted 12.8.92 vorerst als Kommentar
+          )
+       (progn 
+        (dolist (ai rle-base)
+         (dolist (aj (cdr ai))   
+           (dolist (ak (if (integerp (car aj)) (cdr aj) aj))
+             (unless (terminal? ak (grammar-terminals grammar)) 
+               (unless (get-rle1-list ak rle-base)  
+                 (if (symbolp ak)
+                   (push ak (grammar-terminals grammar))
+                   (error "Found ~a. It's neither a terminal nor a nonterminal, not even a symbol" ak ) 
+                 )
+               )
+             )  
+           ) 
+         ) 
+        )
+        (push nil (grammar-terminals grammar))
+        ;(when (setq hv1 (set-difference (get-keywords grammar)
+        ;                                 ; war grammar-keywords
+        ;                                (grammar-terminals grammar)
+        ;                )
+        ;      )
+        ;  (warn "The following keywords are not known as terminals: ~a~%" hv1)
+        ;)
+        ; reformatted 14.8.92
+        ; inserted 12.8.92 vorerst als Kommentar
+       )
+       ;(progn (get-keywords grammar)
+              ; inserted 13.7.92 vorerst als Kommentar ; moved here 12.8.92
+        (dolist (ai hv)
+         (when (get-rle1-list ai rle-base)
+           (when (y-or-n-p       ; changed 13.8.92 war (grammar-rle-base grammar)
+                   (format nil "Found rules for 'terminal' ~a in the grammar-rule-base. Do you want to abort?" ai)
+                 )  
+             (error "abort")
+           ) 
+           (format t "I will delete ~a from the set of terminals.~%" ai)
+                                                                     ; corrected 16.8.92
+           (setf (grammar-terminals grammar) (delete ai (grammar-terminals grammar)))
+         ) 
+        )
+       ;)
+       ; progn-frame inserted 13.7.92 vorerst als Kommentar 
+      )
+      (setf (grammar-terminals (grammar-checked grammar)) (grammar-terminals grammar))
+    ) 
+   )
+  )
+)
+; new version 13.8.92 
+; changed 6.4.1991
+; A21.8.92
+
+(defun fast-parse (inp-object &key (grammar (opt-val *default-grammar (make-grammar))) 
+                                   (parse-tab (get-parse-tab grammar)) 
+                                   (start-sym (get-start-sym grammar))
+                                   (ignore-val (get-ignore-val grammar))
+                                   (trace-mode nil) (raw-mode nil) 
+                                   (token-fn-tab (get-token-fn-tab grammar))
+                                   (mark-fn-tab (get-mark-fn-tab grammar))
+                                   (fn-tab (get-fn-tab grammar)) (scanner (get-scanner grammar))
+                                   (semantic-error-tab (get-semantic-error-tab grammar))
+                                   talk (token-info-step 200) token-info (spy nil) (spy-mode nil)
+                                   (environment nil)
+                                   ; +
+                              &aux inp-state act-token old-token action parse-error 
+                                   state-stack token-stack overread (token-count 0) dummy-t-type  
+                                   (lexical-error nil) hv hv1
+                  )                                       ; +
+ "parst das Inputobjekt inp-object gemaess angegebenen parse-tab und start-sym"  
+ (if (symbolp spy) 
+   (setq spy (list spy)) 
+   (unless (listp spy) (error "fast-parse>> spy should be a list, not ~s" spy))
+ )   
+ (unless spy-mode (setq spy-mode trace-mode))  
+ (setq *semantic-error nil *semantic-warning nil) 
+ (when (and raw-mode (eq ignore-val 'ignore))  (setq ignore-val nil))
+ ; korrekt ?
+ (init-parse-state) 
+ (with-input-from (inp-state inp-object)
+  (loop 
+   (multiple-value-setq (act-token inp-state lexical-error)
+     (if raw-mode
+         (get-next-primitive-token inp-state ignore-val)
+         (cc-get-next-token inp-state ignore-val scanner) 
+     )                                          
+   )    
+   (when lexical-error (setq parse-error t)) 
+   (setq act-token
+     (valuate-token act-token token-fn-tab token-info (svref parse-tab (first state-stack))) 
+   )
+   (when talk 
+     (incf token-count)
+     (when (zerop (mod token-count token-info-step))
+       (when parse-error (terpri)) (format t "~a..." token-count)
+     )
+   )
+   (if trace-mode (print-token act-token trace-mode))
+   (setq old-token nil)
+   (loop   
+     (when (and (eq (token-type act-token) start-sym)
+                old-token  
+                ; inserted 6.4.1991 old-token = nil ergibt Fehler
+                (eq (token-type old-token) nil)  ; nil steht fuer eof oder eoi
+                (not (cdr state-stack)) 
+                (eq (first state-stack) 0) (not token-stack)
+           )    
+       (push act-token token-stack)  
+       (if trace-mode (print-parse-state trace-mode state-stack token-stack))
+       (return-from fast-parse       
+         (if parse-error 'parse-error 
+           (if environment
+             (values (token-val act-token) act-token environment)
+             (values (token-val act-token) act-token)
+           )
+         ) ; +*
+       )
+     )  
+     (when trace-mode (setq dummy-t-type (token-type act-token))) 
+     (multiple-value-setq (action overread) 
+       (fast-get-parse-action 
+         (first state-stack) (token-type act-token) 
+         parse-tab inp-state act-token overread
+       )
+     )     
+     (when trace-mode 
+       (unless (eq (token-type act-token) dummy-t-type)
+         (format t "token-type changed: ") 
+         (print-token act-token trace-mode)
+       )
+     )
+     (unless action
+       (unless (token-type act-token) (return-from fast-parse 'parse-error))
+               ; Bedeutung eof oder eoi erreicht
+       ; moved here 19.8.92 from direct after (setq parse-error t)
+       (setq parse-error t)
+       (return)
+     )          
+     (when (= (length action) 3)  
+       (setq action 
+         (funcall (get-fn-from-mark-type (second action) (first action) mark-fn-tab) 
+           token-stack action act-token                                 
+         )
+       )
+     )  
+     (case (length action) 
+       (2  (push (second action) state-stack) 
+           (push act-token token-stack)  
+           (if (setq hv (member (token-type act-token) spy :key #'ext-car))
+             (print-spys spy-mode state-stack token-stack hv)  
+             (if trace-mode (print-parse-state trace-mode state-stack token-stack)) 
+           )
+           (if old-token                                
+             (progn (setq act-token old-token) (setq old-token nil))
+             (return) 
+           )
+       )  
+       (4  (unless old-token (setq old-token act-token))
+           (setq act-token 
+             (make-token :type (second action)
+                         :val (when (fourth action)
+                                (multiple-value-setq (hv1 environment)
+                                  (if environment
+                                    (funcall (get-fn-from-index (fourth action) fn-tab) token-stack environment) 
+                                    (funcall (get-fn-from-index (fourth action) fn-tab) token-stack)
+                                  )
+                                )
+                              )
+                              ; +*
+             )   
+           )
+           (when *semantic-error 
+             (setq parse-error t) 
+             (print-semantic-error-message "error"   inp-state *semantic-error semantic-error-tab token-stack)
+             (setq *semantic-error nil)
+           )
+           (when *semantic-warning
+             (print-semantic-error-message "warning" inp-state *semantic-warning semantic-error-tab token-stack)
+             (setq *semantic-warning nil)                      ; corrected 14.8.92
+           )
+           (dotimes (ai (third action))
+             (pop state-stack) (pop token-stack)
+           )
+           ;(if trace-mode (print-parse-state trace-mode state-stack token-stack))
+       )                                    
+       (t  (error "unknown action type"))                           
+     )
+   )
+  ) 
+ )
+)
+; new version 31.7.92 moved here from environ-patch replacing A21.8.92  
+; new version 5.4.1991
+; B21.8.92
+
+(defun fast-parse (inp-object &key (grammar (opt-val *default-grammar (make-grammar))) 
+                                   (parse-tab (get-parse-tab grammar)) 
+                                   (start-sym (get-start-sym grammar))
+                                   (ignore-val (get-ignore-val grammar))
+                                   (trace-mode nil) (raw-mode nil) 
+                                   (token-fn-tab (get-token-fn-tab grammar))
+                                   (mark-fn-tab (get-mark-fn-tab grammar))
+                                   (fn-tab (get-fn-tab grammar)) (scanner (get-scanner grammar))
+                                   (semantic-error-tab (get-semantic-error-tab grammar))
+                                   talk (token-info-step 200) token-info (spy nil) (spy-mode nil)
+                                   (environment nil)
+                                   ; +
+                              &aux inp-state act-token old-token action parse-error 
+                                   state-stack token-stack overread (token-count 0) dummy-t-type  
+                                   (lexical-error nil) hv hv1 (stream-p-flag (streamp inp-object))
+                  )                                       ; + ; on*
+ "parst das Inputobjekt inp-object gemaess angegebenen parse-tab und start-sym"  
+ (if (symbolp spy) 
+   (setq spy (list spy)) 
+   (unless (listp spy) (error "fast-parse>> spy should be a list, not ~s" spy))
+ )   
+ (unless spy-mode (setq spy-mode trace-mode))  
+ (setq *semantic-error nil *semantic-warning nil) 
+ (when (and raw-mode (eq ignore-val 'ignore))  (setq ignore-val nil))
+ ; korrekt ?
+ (init-parse-state) 
+ (with-input-from (inp-state inp-object)
+  (loop 
+   (multiple-value-setq (act-token inp-state lexical-error)
+     (if raw-mode
+         (get-next-primitive-token inp-state ignore-val)
+         (cc-get-next-token inp-state ignore-val scanner) 
+     )                                          
+   )    
+   (when lexical-error (setq parse-error t)) 
+   (setq act-token
+     (valuate-token act-token token-fn-tab token-info (svref parse-tab (first state-stack))) 
+   )
+   (when talk 
+     (incf token-count)
+     (when (zerop (mod token-count token-info-step))
+       (when parse-error (terpri)) (format t "~a..." token-count)
+     )
+   )
+   (if trace-mode (print-token act-token trace-mode))
+   (setq old-token nil)
+   (loop   
+     (when (and (eq (token-type act-token) start-sym)
+                old-token  
+                ; inserted 6.4.1991 old-token = nil ergibt Fehler
+                (eq (token-type old-token) nil)  ; nil steht fuer eof oder eoi
+                (not (cdr state-stack)) 
+                (eq (first state-stack) 0) (not token-stack)
+           )    
+       (push act-token token-stack)  
+       (if trace-mode (print-parse-state trace-mode state-stack token-stack))
+       (return-from fast-parse       
+         (if parse-error 'parse-error 
+           (if environment
+             (values (token-val act-token) act-token environment)
+             (values (token-val act-token) act-token)
+           )
+         ) ; +*
+       )
+     )  
+     (when trace-mode (setq dummy-t-type (token-type act-token))) 
+     (multiple-value-setq (action overread) 
+       (fast-get-parse-action 
+         (first state-stack) (token-type act-token) 
+         parse-tab inp-state act-token overread stream-p-flag
+       )                                        ;on*
+     )     
+     (when trace-mode 
+       (unless (eq (token-type act-token) dummy-t-type)
+         (format t "token-type changed: ") 
+         (print-token act-token trace-mode)
+       )
+     )
+     (unless action
+       (if (and stream-p-flag (not (token-type act-token)))
+         (if (or parse-error (not (peek-char nil inp-object nil nil)))
+           (progn (fast-get-parse-action 
+                    (first state-stack) (token-type act-token) 
+                    parse-tab inp-state act-token overread nil
+                  ) 
+                  (return-from fast-parse 'parse-error)
+           )
+           (return)
+         )
+         (progn
+           (unless (token-type act-token) (return-from fast-parse 'parse-error))
+                   ; Bedeutung eof oder eoi erreicht
+           (setq parse-error t)
+           (return)
+         )
+       )
+     )
+     ; on* war:    
+     ;(unless action
+     ;  (unless (token-type act-token) (return-from fast-parse 'parse-error))
+     ;          ; Bedeutung eof oder eoi erreicht
+     ;  ; moved here 19.8.92
+     ;  (setq parse-error t)
+     ;  (return)
+     ;)          
+     (when (= (length action) 3)  
+       (setq action 
+         (funcall (get-fn-from-mark-type (second action) (first action) mark-fn-tab) 
+           token-stack action act-token                                 
+         )
+       )
+     )  
+     (case (length action) 
+       (2  (push (second action) state-stack) 
+           (push act-token token-stack)  
+           (if (setq hv (member (token-type act-token) spy :key #'ext-car))
+             (print-spys spy-mode state-stack token-stack hv)  
+             (if trace-mode (print-parse-state trace-mode state-stack token-stack)) 
+           )
+           (if old-token                                
+             (progn (setq act-token old-token) (setq old-token nil))
+             (return) 
+           )
+       )  
+       (4  (unless old-token (setq old-token act-token))
+           (setq act-token 
+             (make-token :type (second action)
+                         :val (when (fourth action)
+                                (multiple-value-setq (hv1 environment)
+                                  (if environment
+                                    (funcall (get-fn-from-index (fourth action) fn-tab) token-stack environment) 
+                                    (funcall (get-fn-from-index (fourth action) fn-tab) token-stack)
+                                  )
+                                )
+                              )
+                              ; +*
+             )   
+           )
+           (when *semantic-error 
+             (setq parse-error t) 
+             (print-semantic-error-message "error"   inp-state *semantic-error semantic-error-tab token-stack)
+             (setq *semantic-error nil)
+           )
+           (when *semantic-warning
+             (print-semantic-error-message "warning" inp-state *semantic-warning semantic-error-tab token-stack)
+             (setq *semantic-warning nil)                      ; corrected 14.8.92
+           )
+           (dotimes (ai (third action))
+             (pop state-stack) (pop token-stack)
+           )
+           ;(if trace-mode (print-parse-state trace-mode state-stack token-stack))
+       )                                    
+       (t  (error "unknown action type"))                           
+     )
+   )
+  ) 
+ )
+)
+; new version 20.8.92 moved here from on-line-patch replacing B21.8.92   
+; new version 31.7.92 moved here from environ-patch replacing A21.8.92  
+; new version 5.4.1991
+; C21.8.92
+
+
+;@ in fast-p:
+(defun simple-zust-reducer (action-tab &aux hv tp ai mp nr-alt nr-neu) 
+  "versucht die Zahl der Zustaende in der action-tab zu minimieren"
+  (setq hv action-tab)  
+  (setq tp hv)
+  (loop (unless tp (return hv))
+        (setq ai (pop tp))
+        (setq mp (member (cdr ai) tp :key #'cdr :test #'equal)) 
+        (when mp
+          (setq nr-alt (caar mp) nr-neu (car ai)) 
+          (setq hv (delete (car mp) hv :count 1))
+          ; changed 23.3.91 war (setq hv (delete (car mp) hv :test #'equal))
+          (dolist (aj hv) 
+            (dolist (ak (cdr aj))  
+              ;(when (and (eq (second ak) nr-alt)  
+              ;           (= (length ak) 2)
+              ;      )
+              ;  (setf (second ak) nr-neu) 
+              ;)
+              (case (length ak) 
+                (2 (when (eq (second ak) nr-alt) (setf (second ak) nr-neu)))
+                (3 (when (and (eq (second (first (third ak))) nr-alt)
+                              (= (length (first (third ak))) 2)
+                         )
+                     (setf (second (first (third ak))) nr-neu)
+                   )
+                   ; ge"andert 5.7.92 damit simple-zust-reducer mit den neuen
+                   ; Formen dynamischer Aktionen korrekt umgeht
+                   ; war (when (eq (second (first (third ak))) nr-alt) 
+                   ;       (setf (second (first (third ak))) nr-neu)
+                   ;     )
+                   ; ACHTUNG: maximal eine shift-action pro dymischer Aktion
+                   ; und die an der ersten Stelle wird vorausgesetzt !
+                   ; comment reformatted 15.7.92
+                )    
+              ) 
+            ) 
+          ) 
+          (setq tp hv)
+        ) 
+  ) 
+)
+; Vorsicht destruktiv
+; A21.8.92
+
+(defun simple-state-rename (action-tab &aux (state-count 0) (tr-tab (make-hash-table :test #'equal)))
+  "benennt states mit natuerlichen Zahlen"                                           ; evtl. unnoetig
+  (setf (gethash 0 tr-tab) 0)
+  (dolist (ai action-tab) 
+    (unless (and (integerp (car ai)) (zerop (car ai)))
+      (setf (gethash (car ai) tr-tab) (incf state-count))
+    )
+  )
+  (mapcar
+    #'(lambda (ai)
+        (cons (gethash (car ai) tr-tab)
+          (mapcar #'(lambda (ak) 
+                      (case (length ak)  
+                        (2 (setf (second ak) (gethash (second ak) tr-tab)))
+                        (3 (dolist (aj (third ak))
+                             (when (= (length aj) 2)
+                               (setf (second aj) (gethash (second aj) tr-tab))
+                             )
+                           )
+                        )
+                      )
+                      ak
+                    )
+                  (cdr ai)
+          )
+        )
+      )
+    action-tab
+  )
+)
+; Vorsicht destruktiv
+; new version 30.7.92
+; A21.8.92
+
+(defun calc-determin-st+ac-list (st+ac-list)  
+  "berechnen der deterministischen st+ac-list ausgehend von state 0"
+  (let ((act-state 0) state-stack act-st+ac action-tab 
+        states-bisher 
+       ) 
+   (loop  
+    (push act-state states-bisher)
+    (push (setq act-st+ac (calc-compact-st+ac (get-st+ac act-state st+ac-list)))
+          action-tab
+    )
+    (dolist (ai (states-in act-st+ac)) 
+      (unless (member ai states-bisher :test #'equal)  
+        (pushnew ai state-stack :test #'equal)
+      )
+    ) 
+    (unless state-stack (return (nreverse action-tab)))
+    (setq act-state (pop state-stack))
+   )
+  ) 
+)
+; A21.8.92
+
+(defun states-in (st+ac &aux erg)
+  "alle Zustaende in st+ac"
+  (dolist (ai (cdr st+ac) erg)
+    (if (= (length ai) 2)
+      (pushnew (second ai) erg :test #'equal)
+    ) 
+  ) 
+) 
+; A21.8.92
+
+;@ in for-vector-fn-tab:
+
+; In dieser Datei finden sich die Konvertierungsfunktionen f"ur die fn-tab
+
+; get-from-index moved to general-tools 15.7.92
+
+; multi-do moved to general-tools 15.7.92
+
+;@ in environ-patch:
+
+; implementiert semantic-actions mit environment
+
+;@ in scpa-run:
+
+(defun scpa-parse (inp-object &key (grammar (opt-val *default-grammar (make-grammar))) 
+                                   (parse-tab (get-parse-tab grammar t)) 
+                                   (start-sym (get-start-sym grammar))
+                                   (ignore-val (get-ignore-val grammar))
+                                   (trace-mode nil) (raw-mode nil) 
+                                   (token-fn-tab (get-token-fn-tab grammar))
+                                   (mark-fn-tab (get-mark-fn-tab grammar))
+                                   (fn-tab (get-fn-tab grammar)) (scanner (get-scanner grammar))
+                                   (semantic-error-tab (get-semantic-error-tab grammar))
+                                   talk (token-info-step 200) (spy nil) (spy-mode nil)
+                                   (environment nil) (backtrack-mode nil) (environ-copy-fn #'identity)
+                              &aux inp-state act-token old-token action parse-error 
+                                   state-stack token-stack overread (token-count 0) dummy-t-type  
+                                   (lexical-error nil) hv hv1 act-token-list parser-bt-states (erg nil)
+                                   pos semantic-warnings
+                  )                    ; inserted 14.8.92
+ "parst das Inputobjekt inp-object gemaess angegebenen parse-tab und start-sym"  
+ (if (symbolp spy) 
+   (setq spy (list spy)) 
+   (unless (listp spy) (error "scpa-parse>> spy should be a list, not ~s" spy))
+ )   
+ (unless spy-mode (setq spy-mode trace-mode))  
+ (setq *semantic-error nil *semantic-warning nil) 
+ (when (and raw-mode (eq ignore-val 'ignore))  (setq ignore-val nil))
+ ; korrekt ?
+ (init-parse-state) 
+ (with-input-from (inp-state inp-object)
+  (prog ()
+   loop1-begin
+   (multiple-value-setq (act-token inp-state lexical-error)
+     (if raw-mode
+         (get-next-primitive-token inp-state ignore-val)
+         (cc-get-next-token inp-state ignore-val scanner) 
+     )                                          
+   )    
+   (when lexical-error (setq parse-error t))
+   (setq act-token-list
+     (get-all-acceptable-token act-token token-fn-tab (svref parse-tab (first state-stack))) 
+   )
+   (dolist (ai (cdr act-token-list))
+     (push (make-parser-bt-state :set-back-val (get-input-set-back-val inp-state)
+                                 :pos 1 :act-token ai :old-token old-token :action nil
+                                 :parse-error parse-error :semantic-warnings semantic-warnings
+                                                         ; inserted 14.8.92
+                                 :state-stack state-stack :token-stack token-stack
+                                 ; :token-count token-count
+                                 :environment (if environment (funcall environ-copy-fn environment) nil)
+           )
+           parser-bt-states
+     )
+   )
+   (if act-token-list
+     (setq act-token (car act-token-list))
+     (treat-parse-error)
+   )
+   backtrack-einstieg1 
+   (when talk 
+     (incf token-count)
+     (when (zerop (mod token-count token-info-step))
+       (when parse-error (terpri)) (format t "~a..." token-count)
+     )
+   )
+   (when trace-mode (print-token act-token trace-mode))
+   (setq old-token nil)
+   loop2-begin
+     (when (and (eq (token-type act-token) start-sym)
+                old-token  
+                ; inserted 6.4.1991 old-token = nil ergibt Fehler
+                (eq (token-type old-token) nil)  ; nil steht fuer eof oder eoi
+                (not (cdr state-stack)) 
+                (eq (first state-stack) 0) (not token-stack)
+           )    
+       (push act-token token-stack)  
+       (when trace-mode (print-parse-state trace-mode state-stack token-stack))
+       (when parse-error
+         (treat-parse-error)
+       )
+       (if backtrack-mode
+         (progn
+           (unless parse-error
+             (when semantic-warnings
+               (dolist (ai semantic-warnings)
+                 (apply #'print-semantic-error-message ai)
+               )
+               (setq semantic-warnings nil)
+               (when parser-bt-states (format t "searching for next solution~%"))
+             )
+             ; inserted 14.8.92
+             (push
+               (if environment
+                 (list (token-val act-token) act-token environment)
+                 (list (token-val act-token) act-token)
+               )
+               erg
+             )
+           )
+           (when parser-bt-states (treat-parse-error))
+           (when semantic-warnings
+             (dolist (ai semantic-warnings)
+               (apply #'print-semantic-error-message ai)
+             )
+             ; (setq semantic-warnings nil)
+           )
+           ; inserted 14.8.92
+           (return-from scpa-parse (if erg erg 'parse-error))
+         )
+         (return-from scpa-parse
+           (if parse-error 'parse-error
+             (if environment
+               (values (token-val act-token) act-token environment)
+               (values (token-val act-token) act-token)
+             )
+           )
+         )
+       )
+     )  
+     (when trace-mode (setq dummy-t-type (token-type act-token))) 
+     (multiple-value-setq (action overread) 
+       (fast-get-parse-action 
+         (first state-stack) (token-type act-token) 
+         parse-tab inp-state act-token (or overread parser-bt-states)
+       )                               ; corrected 13.8.92
+     )     
+     (when trace-mode 
+       (unless (eq (token-type act-token) dummy-t-type)
+         (format t "token-type changed: ") 
+         (print-token act-token trace-mode)
+       )
+     )
+     (unless action
+       (treat-parse-error)
+       (unless (token-type act-token) (return-from scpa-parse 'parse-error))
+       (go loop1-begin); Bedeutung eof oder eoi erreicht   
+     )          
+     backtrack-einstieg2   
+     (case (length action) 
+       (2  (push (second action) state-stack) 
+           (push act-token token-stack)  
+           (if (setq hv (member (token-type act-token) spy :key #'ext-car))
+             (print-spys spy-mode state-stack token-stack hv)  
+             (when trace-mode (print-parse-state trace-mode state-stack token-stack)) 
+           )
+           (if old-token                                
+             (progn (setq act-token old-token) (setq old-token nil))
+             (go loop1-begin) 
+           )
+       )
+       (3  (if (get-fn-from-mark-type (second action) (first action) mark-fn-tab nil) 
+             (setq action 
+               (funcall (get-fn-from-mark-type (second action) (first action) mark-fn-tab) 
+                        token-stack action act-token                                 
+               )
+             )
+             (progn
+               (dolist (ai (cdr (third action)))
+                 (push (make-parser-bt-state :set-back-val (get-input-set-back-val inp-state)
+                                             :pos 2 :act-token act-token :old-token old-token
+                                             :action ai :parse-error parse-error :semantic-warnings semantic-warnings
+                                                                                 ; inserted 14.8.92
+                                             :state-stack state-stack :token-stack token-stack
+                                             ; :token-count token-count
+                                             :environment (if environment (funcall environ-copy-fn environment) nil)
+                       )
+                       parser-bt-states
+                 )
+               )
+               (unless (setq action (car (third action)))
+                 (treat-parse-error)
+                 (go loop2-begin)
+               )
+             )
+           )
+           (go backtrack-einstieg2)
+       )  
+       (4  (unless old-token (setq old-token act-token))
+           (setq act-token 
+             (make-token :type (second action)
+                         :val (when (fourth action)
+                                (multiple-value-setq (hv1 environment)
+                                  (if environment
+                                    (funcall (get-fn-from-index (fourth action) fn-tab) token-stack environment) 
+                                    (funcall (get-fn-from-index (fourth action) fn-tab) token-stack)
+                                  )
+                                )
+                              )
+             )   
+           )
+           (when *semantic-error 
+             (treat-parse-error)
+             (print-semantic-error-message "error"   inp-state *semantic-error semantic-error-tab token-stack)
+             (setq *semantic-error nil)
+           )
+           (when *semantic-warning
+             (when parser-bt-states
+               (push (list "warning" inp-state *semantic-warning semantic-error-tab token-stack) semantic-warnings)
+               (print-semantic-error-message "warning" inp-state *semantic-warning semantic-error-tab token-stack)
+             )                                                   ; corrected 14.8.92
+             ; changed 14.8.92 war (print-semantic-error-message "warning" inp-state *semantic-warning semantic-error-tab token-stack)
+             (setq *semantic-warning nil)
+           )
+           (setq state-stack (nthcdr (third action) state-stack)
+                 token-stack (nthcdr (third action) token-stack)
+           )
+           ;(when trace-mode (print-parse-state trace-mode state-stack token-stack))
+       )                                    
+       (t  (error "unknown action type"))                           
+     )
+     (go loop2-begin)
+  )
+ )
+)
+; new 25.7.92
+; new version 11. & 12.8.92 
+; A21.8.92
+
+
+
+
+

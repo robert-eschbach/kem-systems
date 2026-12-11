@@ -1,0 +1,34 @@
+sohns@sayers (sources) 4:38pm [49] diff scpa-on-line-parser.lisp.old scpa-on-li
+ne-patch.lisp
+8d7
+< ; inserted 15.7.92
+11d9
+< ; inserted 5.4.1991
+14d11
+< ; inserted 10.4.1991 (wegen get-parse-tab)
+20,22d16
+< (export '(scpa-parse))
+< ; inserted 12.8.92
+<
+164,171c158,164
+<          (progn
+<            (if parse-error
+<              (progn (treat-parse-error)
+<                     (return-from scpa-parse 'parse-error)
+<              )
+<              (progn (unread-char (read-char inp-object))
+<                     (go loop1-begin)
+<              )
+---
+>          (if (or parse-error (not (peek-char nil inp-object nil nil)))
+>            (progn (treat-parse-error)
+>                   (fast-get-parse-action
+>                     (first state-stack) (token-type act-token)
+>                     parse-tab inp-state act-token (or overread parser-bt-state
+s) nil
+>                   )
+>                   (return-from scpa-parse 'parse-error)
+172a166
+>            (go loop1-begin)
+sohns@sayers (sources) 4:38pm [51] date
+Thu Aug 20 16:39:42 MET DST 1992

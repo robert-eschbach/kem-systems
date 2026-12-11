@@ -1,0 +1,134 @@
+
+R0 : 
+   1:        aa --> c            2:        bb --> a         
+   3:        cc --> b            4:       abc --> *         
+
+     0.183 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+
+   1:       cab --> *            2:       cba --> *         
+   3:       bac --> *         
+
+     0.000 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:    bacacb --> *            2:       acb --> *         
+
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+
+   1:     acaca --> *            2:       bca --> *         
+
+
+
+verbrauchte CPU-Zeit :      0.183
+Anzahl der Daten     : 3  7  20000  2000  6  1  2000  7  19  
+
+     0.000 :: Test 2.4.9 mit c-Invers=ab
+     0.017 :: Test 2.4.9 mit b-Invers=ca
+     0.000 :: Test 2.4.9 mit a-Invers=bc
+
+   1:       cbc --> a            2:    cbacbc --> a         
+
+
+
+verbrauchte CPU-Zeit :      0.200
+Anzahl der Daten     : 3  7  20000  2000  11  2  2000  9  22  
+
+
+R1 : 
+   1:       bac --> *            2:       cba --> *         
+   3:       cab --> *            4:       acb --> *         
+   5:       bca --> *            6:     acaca --> *         
+   7:       cbc --> a            8:       abc --> *         
+   9:        aa --> c           10:        bb --> a         
+  11:        cc --> b         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+
+   1:     babab --> *         
+
+     0.017 :: Test 2.4.8.1 mit Buchstabe a
+
+
+verbrauchte CPU-Zeit :      0.233
+Anzahl der Daten     : 3  7  20000  2000  13  2  2000  12  26  
+
+     0.000 :: Test 2.4.9 mit c-Invers=ab
+
+   1:       bab --> c         
+
+     0.017 :: Test 2.4.9 mit b-Invers=ca
+
+   1:     ababa --> b            2:       aca --> b         
+
+     0.017 :: Test 2.4.9 mit a-Invers=bc
+
+   1:    bababa --> a            2:     cacac --> a         
+
+
+
+verbrauchte CPU-Zeit :      0.267
+Anzahl der Daten     : 3  7  20000  2000  29  2  2000  13  31  
+
+
+R2 : 
+   1:       bab --> c            2:       aca --> b         
+   3:       bac --> *            4:       cba --> *         
+   5:       cab --> *            6:       acb --> *         
+   7:       bca --> *            8:       cbc --> a         
+   9:       abc --> *           10:        aa --> c         
+  11:        bb --> a           12:        cc --> b         
+
+     0.000 :: CPU-Zeit fuer Vorlauf
+     0.000 :: Test 2.4.8.1 mit Buchstabe c
+     0.017 :: Test 2.4.8.1 mit Buchstabe b
+     0.000 :: Test 2.4.8.1 mit Buchstabe a
+
+
+verbrauchte CPU-Zeit :      0.283
+Anzahl der Daten     : 3  7  20000  2000  29  2  2000  13  31  
+
+     0.017 :: Test 2.4.9 mit c-Invers=ab
+     0.000 :: Test 2.4.9 mit b-Invers=ca
+     0.017 :: Test 2.4.9 mit a-Invers=bc
+
+
+verbrauchte CPU-Zeit :      0.317
+Anzahl der Daten     : 3  7  20000  2000  29  2  2000  13  31  
+
+
+IDUCP(R2) : 
+
+   1:        ba --> ab           2:        ca --> ac        
+   3:        cb --> bc           4:       aba --> cb        
+   5:       aba --> bc           6:       bcb --> ca        
+   7:       bcb --> ac           8:       cac --> ba        
+   9:       cac --> ab        
+
+     0.067 :: iducp-Test    1 mit (         ba ,         ab )
+     0.083 :: iducp-Test    2 mit (         ca ,         ac )
+     0.067 :: iducp-Test    3 mit (         cb ,         bc )
+     0.150 :: iducp-Test    4 mit (        aba ,         cb )
+     0.167 :: iducp-Test    5 mit (        aba ,         bc )
+     0.167 :: iducp-Test    6 mit (        bcb ,         ca )
+     0.167 :: iducp-Test    7 mit (        bcb ,         ac )
+     0.167 :: iducp-Test    8 mit (        cac ,         ba )
+     0.150 :: iducp-Test    9 mit (        cac ,         ab )
+
+
+verbrauchte CPU-Zeit :      1.500
+Anzahl der Daten     : 3  7  20000  2000  36  3  2000  13  41  
+
+
+verbrauchte CPU-Zeit total    : 1.499940 
+verbrauchter Speicherplatz    : 44628 
+Endergebnis : 
+
+   1:        aa --> c            2:        bb --> a         
+   3:        cc --> b            4:       abc --> *         
+   5:       aca --> b            6:       acb --> *         
+   7:       bab --> c            8:       bac --> *         
+   9:       bca --> *           10:       cab --> *         
+  11:       cba --> *           12:       cbc --> a         
+

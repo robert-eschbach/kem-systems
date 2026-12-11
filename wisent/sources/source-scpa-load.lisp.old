@@ -1,0 +1,75 @@
+(in-package 'user)
+
+(dolist (ai '("*" "+" "?" "AND" "ERG1" "FN" "EVERY" "RANGE" "SET" "NOT-SET"))
+  (intern ai 'user)
+)
+; vorlaeufig
+
+; moved some things here to anpassungen 17.8.92
+
+(unless (find-package 'scanner-generator)
+  (make-package 'scanner-generator)
+)
+; inserted 17.8.92
+
+(unless (find-package 'fast-parser)
+  (make-package 'fast-parser)
+)
+; inserted 17.8.92
+
+; eigentlich sollte hier
+; #+cmu
+; (setq EXT:*LOAD-IF-SOURCE-NEWER* :QUERY)
+; stehen, aber das funktiniert nicht wie in der Dokumentation angegeben.
+; Daher steht hier zun"achst mal
+#+cmu
+(setq EXT:*LOAD-IF-SOURCE-NEWER* :COMPILE)
+; inserted 17.8.92
+#+lucid
+(compiler-options :tail-merge t)
+; inserted 17.8.92
+
+(let ((*default-pathname-defaults* 
+         #+(and sun (not sparc) lucid (not lcl3.0))
+          (pathname "/usr/local/parse-gen/system2/")
+         #+(and sun (not sparc) lcl3.0)
+          (pathname "/usr/local/parse-gen/system1/")
+         #+(and sparc lucid)
+          (pathname "/home/sohns/parse-gen/sources/")
+         #+apollo
+          (pathname "/madlener/rrl/dok-sys/other-things/parser/")
+         #+(and sun (not sparc) kcl)
+          (pathname "/usr/local/parse-gen/kcl-system/")
+         #+(and sparc kcl)
+          (pathname "/home/sohns/parse-gen/sources/")
+         #+(and (not sparc) cmu)
+          (error "no directory prepared")
+         #+(and sparc cmu)
+          (pathname "/home/sohns/parse-gen/sources/")
+         #+(not (or apollo lucid kcl lcl3.0 cmu))
+         (progn
+           (warn "There is no scpa-version prepared for your common-lisp.
+If you try to load the system you are on your own.")
+           (if (y-or-n-p "Do you want to try it anyway ?")
+             *default-pathname-defaults*
+             (error "abort")
+           )
+         )     
+      )
+     )
+  #+(or kcl cmu) (load "anpassungen" :verbose nil)
+  ; inserted 17.8.92
+  (provide "scpa-load")
+   #+kcl (terpri)
+  ; inserted 23.8.92
+  (format t "loading the general-input-interface (v4.1)...")
+  (load "gii4_1" :verbose nil)                    ; changed 20.8.92 war v3.0.1
+        ; changed 20.8.92 war "gii3"
+  (format t "done~%")
+  (use-package 'gii)
+  ; Gewaehrleistung der Rueckwaertskompatibilitaet
+  (load "scan-load1" :verbose nil)
+  (load "load-fast-p" :verbose nil)  
+)
+
+; new file version 15.8.92

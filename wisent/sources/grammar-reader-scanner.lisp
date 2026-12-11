@@ -1,0 +1,357 @@
+(IN-PACKAGE 'FAST-PARSER)
+(PROVIDE "grammar-reader-scanner")
+
+(PROGN
+  (SETF (GET 'GRAMMAR-READER-SCANNER 'SCANNER-GENERATOR::SCAN-TAB-AR)
+        (MAKE-ARRAY '(34) :INITIAL-CONTENTS
+            (LIST #(NIL NIL NIL NIL NIL NIL NIL NIL NIL 1 3 NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL 1 5 7 5 5 9 11 14 15 16 17 18
+                    NIL 20 5 NIL 21 22 22 22 22 22 22 22 22 22 25 26 27
+                    5 28 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+                    5 5 5 5 5 29 NIL 30 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+                    5 5 5 5 5 5 5 5 5 5 5 5 5 31 32 33 5 NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL 1 1 NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL 1 NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL 26 NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL)
+                  '(3)
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL 3 2 NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL 3 NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL 26 NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL)
+                  '(5)
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL 5 NIL 5 5 5 5 NIL NIL
+                    NIL NIL NIL NIL 4 5 NIL 5 5 5 5 5 5 5 5 5 5 4 NIL
+                    NIL 5 NIL 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+                    5 5 5 5 5 5 5 NIL NIL NIL 5 5 5 5 5 5 5 5 5 5 5 5 5
+                    5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 NIL NIL NIL 5 NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  #(6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 12 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6)
+                  #(6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 NIL 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+                    6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6)
+                  NIL
+                  #(9 9 9 9 9 9 9 9 9 9 8 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9
+                    9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9)
+                  '(11)
+                  #(10 10 10 10 10 10 10 10 10 NIL NIL 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 NIL
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+                    10 10)
+                  NIL
+                  #(13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 12 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13)
+                  #(13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 NIL 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+                    13)
+                  NIL NIL NIL NIL
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL 23 NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL 19 NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  NIL
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL 22 22 22 22 22
+                    22 22 22 22 22 NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL)
+                  NIL
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL 23 NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL 24 NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  #(NIL NIL NIL NIL NIL NIL NIL NIL NIL 26 26 NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL 26 NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL
+                    NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+                  NIL NIL NIL NIL NIL NIL NIL)))
+  (LET ((SCANNER-GENERATOR::TAB-AR
+            (GET 'GRAMMAR-READER-SCANNER
+                 'SCANNER-GENERATOR::SCAN-TAB-AR))
+        SCANNER-GENERATOR::ENTRY)
+    (DOTIMES (SCANNER-GENERATOR::AI (LENGTH SCANNER-GENERATOR::TAB-AR))
+      (WHEN (CONSP (SETQ SCANNER-GENERATOR::ENTRY
+                         (SVREF SCANNER-GENERATOR::TAB-AR
+                                SCANNER-GENERATOR::AI)))
+        (SETF (SVREF SCANNER-GENERATOR::TAB-AR SCANNER-GENERATOR::AI)
+              (SVREF SCANNER-GENERATOR::TAB-AR
+                     (CAR SCANNER-GENERATOR::ENTRY))))))
+  (DEFUN GRAMMAR-READER-SCANNER
+         (SCANNER-GENERATOR::INPUT &AUX SCANNER-GENERATOR::NEXT-STATE
+             (SCANNER-GENERATOR::HV NIL)
+             (SCANNER-GENERATOR::LAST-SUCCESS-STATE-T NIL)
+             SCANNER-GENERATOR::SET-BACK-VAL
+             (SCANNER-GENERATOR::TAB-AR
+                 (GET 'GRAMMAR-READER-SCANNER
+                      'SCANNER-GENERATOR::SCAN-TAB-AR)))
+    (SETQ SCANNER-GENERATOR::NEXT-STATE 0)
+    (LOOP
+      (WHEN (SETQ SCANNER-GENERATOR::HV
+                  (SVREF #(NIL IGNORE (#\; IGNORE) IGNORE NIL
+                           NONTERMINAL NIL NIL IGNORE NIL
+                           SPECIAL-NONTERMINAL NIL TERMINAL NIL NIL
+                           KL-AUF KL-ZU STERN PLUS NIL NIL NUMBER
+                           NUMBER --> NIL NIL #\; < > EKL-AUF EKL-ZU
+                           MKL-AUF #\| MKL-ZU)
+                         SCANNER-GENERATOR::NEXT-STATE))
+        (SETQ SCANNER-GENERATOR::LAST-SUCCESS-STATE-T
+              SCANNER-GENERATOR::HV SCANNER-GENERATOR::SET-BACK-VAL
+              (GET-INPUT-SET-BACK-VAL SCANNER-GENERATOR::INPUT)))
+      (UNLESS (INPUT-LEFT1 SCANNER-GENERATOR::INPUT)
+        (RETURN
+          (IF SCANNER-GENERATOR::HV
+              (VALUES SCANNER-GENERATOR::HV
+                      (GET-INPUT-ACT-STR SCANNER-GENERATOR::INPUT)
+                      SCANNER-GENERATOR::INPUT)
+              (IF SCANNER-GENERATOR::LAST-SUCCESS-STATE-T
+                  (PROGN
+                    (SET-INPUT-BACK SCANNER-GENERATOR::INPUT
+                        SCANNER-GENERATOR::SET-BACK-VAL)
+                    (VALUES SCANNER-GENERATOR::LAST-SUCCESS-STATE-T
+                            (GET-INPUT-ACT-STR
+                                SCANNER-GENERATOR::INPUT)
+                            SCANNER-GENERATOR::INPUT))
+                  (VALUES NIL
+                          (GET-INPUT-ACT-STR SCANNER-GENERATOR::INPUT)
+                          SCANNER-GENERATOR::INPUT
+                          'SCANNER-GENERATOR::NO-TERM-NODE-FAIL)))))
+      (IF (VECTORP (SETQ SCANNER-GENERATOR::NEXT-STATE
+                         (SVREF SCANNER-GENERATOR::TAB-AR
+                                SCANNER-GENERATOR::NEXT-STATE)))
+          (SETQ SCANNER-GENERATOR::NEXT-STATE
+                (SVREF SCANNER-GENERATOR::NEXT-STATE
+                       (CHAR-CODE
+                           (INPUT-POP1 SCANNER-GENERATOR::INPUT))))
+          (INPUT-POP1 SCANNER-GENERATOR::INPUT))
+      (UNLESS SCANNER-GENERATOR::NEXT-STATE
+        (RETURN
+          (IF SCANNER-GENERATOR::LAST-SUCCESS-STATE-T
+              (PROGN
+                (SET-INPUT-BACK SCANNER-GENERATOR::INPUT
+                    SCANNER-GENERATOR::SET-BACK-VAL)
+                (VALUES SCANNER-GENERATOR::LAST-SUCCESS-STATE-T
+                        (GET-INPUT-ACT-STR SCANNER-GENERATOR::INPUT)
+                        SCANNER-GENERATOR::INPUT))
+              (VALUES NIL (GET-INPUT-ACT-STR SCANNER-GENERATOR::INPUT)
+                      SCANNER-GENERATOR::INPUT
+                      'SCANNER-GENERATOR::NO-SUCCESOR-NODE)))))))

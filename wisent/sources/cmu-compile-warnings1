@@ -1,0 +1,86 @@
+* (load "prod-mode-compile-fast-p")
+...
+File: /tools/local/parse-gen/sources/nn-scan-calc-extras.lisp
+
+In: DEFUN GENERAL-SCAN
+  'C-GET-NEXT-TOKEN
+Warning: This is not a BASE-STRING:
+  C-GET-NEXT-TOKEN
+...
+File: /tools/local/parse-gen/sources/general-tools.lisp
+
+In: DEFUN COMPILE-OBJECT
+  (IF NIL
+      OBJECT
+      (LET ()
+        (IF # # #)))
+==>
+  OBJECT
+Note: Deleting unreachable code.
+
+  (IF NIL OBJECT (IF LOCAL (IF # # #) (PROGN # OBJECT)))
+==>
+  OBJECT
+Note: Deleting unreachable code.
+...
+File: /tools/local/parse-gen/sources/fast-p-grammar-trans.lisp
+
+In: DEFCONSTANT +SYS-FN-TAB
+  (DEFCONSTANT +SYS-FN-TAB
+    `((,10000 ,@#'#) (,10001 ,@#'#) (,10002 ,@#'#) (,10003 ,@#'#)))
+--> C::%DEFCONSTANT
+==>
+  (C::%DEFCONSTANT '+SYS-FN-TAB
+                   `((,10000 ,@#'#) (,10001 ,@#'#) (,10002 ,@#'#)
+                     (,10003 ,@#'#))
+                   'NIL)
+Warning: Redefining constant +SYS-FN-TAB as:
+  ((10000 . #<Interpreted Function (LAMBDA # # NIL) {B1C5B71}>)
+   (10001 . #<Interpreted Function (LAMBDA # #) {B1C5BC1}>)
+   (10002 . #<Interpreted Function (LAMBDA # #) {B1C5C11}>)
+   (10003 . #<Interpreted Function (LAMBDA # #) {B1C5C61}>))
+...
+File: /tools/local/parse-gen/sources/fast-p-grammar-support.lisp
+
+In: DEFUN GET-START-SYM
+  (ERROR "Incorrect grammar ! Your grammar start-sym ~s isn't a symbol" HV)
+Note: Deleting unreachable code.
+
+In: DEFUN GET-IGNORE-VAL
+  (ERROR "The ignore-val should be a symbol instead of ~a" HV)
+Note: Deleting unreachable code.
+...
+File: /tools/local/parse-gen/sources/fast-p.lisp
+
+In: DEFUN STATES-IN
+  (DEFUN STATES-IN (ST+AC &AUX ERG (ERG-TAB #))
+    "alle Zustaende in st+ac"
+    (DOLIST (AI #) (IF # #))
+    ...)
+Warning: Definition has no optional args, but the previous definition did.
+...
+File: /tools/local/parse-gen/sources/fast-p-little-patch.lisp
+
+In: DEFUN CALC-DETERMIN-ST+AC-LIST
+  (STATES-IN ACT-ST+AC ERG-TAB)
+Warning: Function called with two arguments, but wants exactly one.
+
+In: DEFUN STATES-IN
+  (DEFUN STATES-IN (ST+AC &OPTIONAL (ERG-TAB #) &AUX ERG)
+    "alle Zustaende in st+ac"
+    (CLRHASH ERG-TAB)
+    ...)
+Warning: Definition has one optional arg, but previous definition has zero.
+...
+File: /tools/local/parse-gen/sources/fast-p-grammar-tools.lisp
+
+In: DEFUN VIEW-PARSE-TAB
+  (WARN "parse-tab is of wrong type. No output.")
+Note: Deleting unreachable code.
+
+In: DEFUN SOLVE-PARSE-TAB
+  (WARN "parse-tab is of wrong type. No output.")
+Note: Deleting unreachable code.
+...
+
+

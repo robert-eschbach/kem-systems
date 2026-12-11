@@ -3,9 +3,11 @@
 (defconstant *lisp-type* ".lsp")
 
 (defconstant *bin-type*
-  #+kcl ".o"
-  #+sparc ".sparcf"
-  #-sparc ".lbin"
+  ;; SBCL writes .fasl. The old SPARC CMU CL fasls (.sparcf) must not be loaded.
+  #+sbcl ".fasl"
+  #+(and kcl (not sbcl)) ".o"
+  #+(and sparc (not sbcl) (not kcl)) ".sparcf"
+  #-(or sbcl kcl sparc) ".lbin"
   )
 
 (defun file-date (file)
@@ -65,7 +67,8 @@
       (format t "************* File does not exist: ~s ~%" 
 	      (source-name subdir file))))
 
-(bload "sloop")
+;; Interpret sloop on first load. Compiling the whole tree is crrl, after lrrl works.
+(fload "sloop")
 (use-package "SLOOP")
 
 (defconstant $rrl-files

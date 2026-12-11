@@ -1,0 +1,10 @@
+
+
+                   *       SRTUCTURE_EQUIVALENCE       *
+
+
+                   COMMANDS :     SE:<first>,<list>
+
+                   <first>  :     integer
+                   <list>   :     <comp>,<list>
+                   <comp>   :     integer or integer-integer

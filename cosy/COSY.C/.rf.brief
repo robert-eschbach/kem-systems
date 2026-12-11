@@ -1,0 +1,16 @@
+
+
+                   *          READ_FILE         *
+
+
+                   COMMANDS :  RF:<file_name>      reads the  input from
+                                                   <file_name> until 'EN(D)'
+                                                   or <eof> is recognized
+
+                               RF:<file_name>\AL   same as RF:<file_name>
+
+                               RF:<file_name>\CR   reads the 'current_rules' 
+                                                   from <file_name>
+
+                               RF:<file_name>\RT   reads the 'rules_to_reduce' 
+                                                   from <file_name>

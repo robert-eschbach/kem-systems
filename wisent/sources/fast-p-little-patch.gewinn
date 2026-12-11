@@ -1,0 +1,43 @@
+; v4.1 (prod-mode) unter lucid 4.0.1 auf Sparc SLC
+> (time (load "kleine-sprache-grammar-def")) ; neue Version
+...
+Elapsed Real Time = 2.74 seconds
+Total Run Time    = 2.35 seconds
+User Run Time     = 2.07 seconds
+System Run Time   = 0.28 seconds
+Process Page Faults    =        634
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =    599,816
+
+;patch:
+> (time (load "kleine-sprache-grammar-def"))
+...
+Elapsed Real Time = 2.42 seconds
+Total Run Time    = 2.02 seconds
+User Run Time     = 1.86 seconds
+System Run Time   = 0.16 seconds
+Process Page Faults    =         57
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =    483,680
+There was 1 ephemeral GC
+#P"/tools/local/parse-gen/.parser-doku/kleine-sprache-grammar-def.lisp"
+
+;patch1:
+> (time (load "kleine-sprache-grammar-def"))
+...
+Elapsed Real Time = 1.93 seconds
+Total Run Time    = 1.79 seconds
+User Run Time     = 1.62 seconds
+System Run Time   = 0.17 seconds
+Process Page Faults    =        414
+Dynamic Bytes Consed   =          0
+Ephemeral Bytes Consed =    448,080
+
+patch2:
+reduce-L"osung:
+Ephemeral Bytes Consed =    445,984
+apply-L"osung:
+Ephemeral Bytes Consed =    446,480
+dolist-L"osung:
+Ephemeral Bytes Consed =    447,336
+

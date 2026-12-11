@@ -1,0 +1,13 @@
+
+
+                   *        INCOMPARIBLE_PAIRS       *
+
+
+                   COMMANDS :      IP:<ip_name>
+
+                   <ip_name>:     PE        automatic precedence extension
+                                  US        precedence extension by user
+                                  ST        stop
+                                  PP        postponing
+
+                   DEFAULTS :     IP:PE

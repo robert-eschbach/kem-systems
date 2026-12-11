@@ -1,0 +1,35 @@
+
+
+                   *        PAIR_CRITERIA       *
+
+
+                   Pair-criteria  characterize  redundant critical
+                   pairs.  They  are  based on the concept of sub-
+                   connectedness:  According  to  the  generalized
+                   Newman Lemma  it  suffices  to  guarentee  that
+                   every  critical pair is  subconnected below its
+                   common    predecessor   in   order   to   prove
+                   confluence.
+
+                   In COSY, the criteria proposed by Winkler&Buch-
+                   berger (WB) , Kapur (KA)  and Kuechlin (KU) are
+                   available.
+
+                   Furthermore,   another  criterion which is in a
+                   certain sense  stronger than those  can also be
+                   chosen:   This  'optimal' criterion  eliminates
+                   at  least as  many critical pairs  as the other
+                   criteria if the  superpositions of a  fixed STS
+                   are considered.
+
+                   COMMANDS :     PC:<pc_name>
+
+                   <pc_name>:     WB    Winkler&Buchberger
+                                  KA    Kapur
+                                  KU    Kuechlin
+                                  NO    no
+                                  OP    'optimal' 
+                                  NO    no
+                                  AL    all available criteria
+
+                   DEFAULT :      PC:NO

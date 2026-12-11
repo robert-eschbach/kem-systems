@@ -1,0 +1,45 @@
+In diesem Systemdirectory findet sich ein neuer Scannergenerator, n"amlich Version
+3.0.3 vom 23.8.92. Dieser Scannergenerator stellt eine wesentliche "Uberarbeitung
+und Erg"anzung der Versionen 2.* dar. Die wesentlichen highlights sind:
+
+ * Der neue Scannergenerator ist etwa 6 mal so schnell wie seine Vorg"anger. (3.0)
+
+ * Der erzeugte Scanner ist bei ungef"ahr gleicher Geschwindigkeit erheblich kompakter.
+   Dadurch sollten auch die mi"slichen Probleme mit pprint praktisch nicht mehr
+   auftreten. (3.0)
+
+ * Das Fehlerchecking wurde erheblich verbessert. (3.0)
+
+ * An der Schnittstelle hat sich im Prinzip nichts ge"andert, au"ser da"s es jetzt
+   wieder m"oglich sein sollte, Scanner direkt aus dem Package 'user zu erzeugen. (3.0)
+
+ * Die komfortablere Schnittstelle zum Scannergenerator ist jetzt voll integriert und
+   sogar noch etwas bequemer geworden (Ein einzelnes #\a auf toplevel der Beschreibung
+   wird z.B. als (#\a . #\a) interpretiert, was einige Schreibarbeit spart). (3.0)
+
+ * Das Fehlerchecking wurde erheblich verbessert. (3.0)
+
+ * Es gibt eine Erweiterung, die es erlaubt, direkt mit den als Zwischenergebnissen
+   erzeugten Neas und Deas zu scannen. Diese Erweiterung wird mit
+   (load-scan-calc-extras) geladen. Es stehen dann die neuen Scannetzwerktester
+
+ 	+ nea-scan f"ur NEAs,
+
+ 	+ dea-scan f"ur DEAs,
+
+   und	+ general-scan f"ur vom Scannergenerator berechnete Lispscannerfunktionen
+
+   zur Verf"ugung. Die Schnittstelle dieser Funktionen ist der von fast-parse
+   vergleichbar.
+
+   Mit make-opt-scan-net erh"alt man die Netzwerke. Der keyword-Parameter :return kann
+   dazu mit :nea, :epss-nea, :dea und :opt-dea belegt werden, je nach dem welcher
+   Netzwerktyp gew"unscht wird (s. hierzu auch nn-extra-patch.bsp). (3.0)
+
+ * Einige bugs, sowohl in der Scannergenerierung als auch im Scanner selbst, sind
+   beseitigt.
+
+Falls es noch Fragen gibt oder bugs auftreten:
+  email an sohns@thue (lokal) oder sohns@informatik.uni-kl.de (global)
+
+(Stand 23.8.92)

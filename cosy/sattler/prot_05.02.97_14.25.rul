@@ -1,0 +1,5321 @@
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  1  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ1: X < Y <==> | X | < | Y | or                          *
+            *                 ( | X | = | Y | and X <. Y )              *
+            *            with:                                          *
+            *                 d.>c.>f.>b.>a.>o                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cd --> fc
+             2:  od --> o
+             3:  fbb --> bf
+             4:  ba --> af
+             5:  aabbc --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cd --> fc
+             2:  od --> o
+             3:  fbb --> bf
+             4:  ba --> af
+             5:  aabbc --> o
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cd --> fc
+             2:  od --> o
+             3:  fbb --> bf
+             4:  ba --> af
+             5:  aabbc --> o
+             6:  faff --> bfa
+             7:  aabbfc --> o
+             8:  afabbc --> bo
+             9:  fafbf --> bfabb
+            10:  aabbffc --> o
+            11:  afabbfc --> bo
+            12:  affabbc --> bbo
+            13:  bfabbbb --> fabff
+            14:  bfaaffff --> fabffa
+            15:  bfaafffbf --> fabffabb
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         13 |          0 |       10 |     0.066 |     0.000 |     0.032 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 d.>c.>f.>b.>a.>o                          *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    l              1|    l              2|    l
+                 3|    l              4|    l              5|    l
+                 6|    l              7|    l              8|    l
+                 9|    l              A|    l              B|    l
+                 C|    l              D|    l              E|    l
+                 F|    l              G|    l              H|    l
+                 I|    l              J|    l              K|    l
+                 L|    l              M|    l              N|    l
+                 O|    l              P|    l              Q|    l
+                 R|    l              S|    l              T|    l
+                 U|    l              V|    l              W|    l
+                 X|    l              Y|    l              Z|    l
+                 a|    l              b|    l              c|    l
+                 d|    l              e|    l              f|    l
+                 g|    l              h|    l              i|    l
+                 j|    l              k|    l              l|    l
+                 m|    l              n|    l              o|    l
+                 p|    l              q|    l              r|    l
+                 s|    l              t|    l              u|    l
+                 v|    l              w|    l              x|    l
+                 y|    l              z|    l
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cd --> fc
+             2:  od --> o
+             3:  bf --> fbb
+             4:  af --> ba
+             5:  aabbc --> o
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  cd --> fc
+             2:  od --> o
+             3:  bf --> fbb
+             4:  af --> ba
+             5:  aabbc --> o
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  cd --> fc
+             2:  od --> o
+             3:  bf --> fbb
+             4:  af --> ba
+             5:  aabbc --> o
+             6:  ababbbbc --> o
+             7:  abbabbbbbbbbc --> o
+             8:  abbbabbbbbbbbbbbbbbbbc --> o
+             9:  abbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> o
+            10:  abbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> o
+            11:  abbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> o
+            12:  abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc --> o
+            13:  abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbfc --> o
+            14:  abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbffc --> o
+            15:  abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbfffc --> o
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         10 |          0 |       10 |     0.683 |     0.582 |     0.000 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>9.>8.>7.>1.>2.>3.>l.>a.>b.>g.>c.>v.>e  *
+            *                                                           *
+            *                 w.>9.>8.>7.>1.>f.>a.>b.>g.>c.>v.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fbaaage --> aaagccve
+            19:  fabaage --> abaagccve
+            20:  fbaaage --> baaagccve
+            21:  faabage --> aabagccve
+            22:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+            38:  baabbagccve --> aabbagccve
+            39:  bababagccve --> ababagccve
+            40:  babbaagccve --> abbaagccve
+            41:  1aabbbage --> aabbbage
+            42:  1ababbage --> ababbage
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         30 |          3 |       20 |     0.333 |     0.000 |     0.050 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  -  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>9.>8.>7.>1.>2.>3.>l.>a.>b.>g.>c.>v.>e  *
+            *                                                           *
+            *                 w.>9.>8.>7.>1.>f.>a.>b.>g.>c.>v.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fbaaage --> aaagccve
+            19:  fabaage --> abaagccve
+            20:  fbaaage --> baaagccve
+            21:  faabage --> aabagccve
+            22:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aabage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbaage --> abbaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1babaage --> babaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.016 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2abaage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1baaage --> baaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbaaage --> bbaaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1baaage --> baaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2baaage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              9b --> b9
+              baabagccve --> aabagccve
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  baabbagccve --> aabbagccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+            38:  baabbagccve --> aabbagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              8b --> b8
+              baabagccve --> aabagccve
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  bababagccve --> ababagccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+            38:  baabbagccve --> aabbagccve
+            39:  bababagccve --> ababagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              8b --> b8
+              babaagccve --> abaagccve
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  babbaagccve --> abbaagccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+            38:  baabbagccve --> aabbagccve
+            39:  bababagccve --> ababagccve
+            40:  babbaagccve --> abbaagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aabbage --> aabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabbbage --> aabbbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+            38:  baabbagccve --> aabbagccve
+            39:  bababagccve --> ababagccve
+            40:  babbaagccve --> abbaagccve
+            41:  1aabbbage --> aabbbage
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+            38:  baabbagccve --> aabbagccve
+            39:  bababagccve --> ababagccve
+            40:  babbaagccve --> abbaagccve
+            41:  1aabbbage --> aabbbage
+            42:  1ababbage --> ababbage
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         30 |          3 |       20 |     0.500 |     0.000 |     0.033 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>9.>8.>7.>1.>2.>3.>l.>a.>b.>g.>c.>v.>e  *
+            *                                                           *
+            *                 w.>9.>8.>7.>1.>f.>a.>b.>g.>c.>v.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fbaaage --> aaagccve
+            19:  fabaage --> abaagccve
+            20:  fbaaage --> baaagccve
+            21:  faabage --> aabagccve
+            22:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabage --> aabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.016 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abaage --> abaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baaage --> baaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aaage --> 3cve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              9b --> b9
+              baaagccve --> aaagccve
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  baabagccve --> aabagccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              8b --> b8
+              baaagccve --> aaagccve
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  babaagccve --> abaagccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabbage --> aabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1ababage --> ababage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baabage --> baabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aabage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbaage --> abbaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1babaage --> babaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2abaage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1baaage --> baaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbaaage --> bbaaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.016 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+            28:  babaagccve --> abaagccve
+            29:  1aabbage --> aabbage
+            30:  1ababage --> ababage
+            31:  1baabage --> baabage
+            32:  2aabage --> 3ccve
+            33:  1abbaage --> abbaage
+            34:  1babaage --> babaage
+            35:  2abaage --> 3ccve
+            36:  1bbaaage --> bbaaage
+            37:  2baaage --> 3ccve
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         20 |          1 |       15 |     0.467 |     0.017 |     0.083 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +      5    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>9.>8.>7.>1.>2.>3.>l.>a.>b.>g.>c.>v.>e  *
+            *                                                           *
+            *                 w.>9.>8.>7.>1.>f.>a.>b.>g.>c.>v.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fbaaage --> aaagccve
+            19:  fabaage --> abaagccve
+            20:  fbaaage --> baaagccve
+            21:  faabage --> aabagccve
+            22:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabage --> aabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abaage --> abaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baaage --> baaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aaage --> 3cve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+            24:  1abaage --> abaage
+            25:  1baaage --> baaage
+            26:  2aaage --> 3cve
+            27:  baabagccve --> aabagccve
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          5 |          0 |        5 |     0.184 |     0.000 |     0.017 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +      1    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>9.>8.>7.>1.>2.>3.>l.>a.>b.>g.>c.>v.>e  *
+            *                                                           *
+            *                 w.>9.>8.>7.>1.>f.>a.>b.>g.>c.>v.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fbaaage --> aaagccve
+            19:  fabaage --> abaagccve
+            20:  fbaaage --> baaagccve
+            21:  faabage --> aabagccve
+            22:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  faabage --> aabagccve
+            20:  fbababage --> bababagccccve
+            21:  baaagccve --> aaagccve
+            22:  fbaaage --> aaagccve
+            23:  1aabage --> aabage
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |          1 |          0 |        1 |     0.050 |     0.000 |     0.017 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  V
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       ++++++++++++++++++++++++++++ KNUTH_BENDIX_MODIFIED ++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 
+       ------------------------------------STATUS:------------------------------------------
+       | CS  WO SR MR NS CN CP TR RS RT PS PC IP TH OS MS NL PL PR IN   IS    MN     MP    |
+       | kbm  4  -  - oo  - sf no bf  - fc no pe au  -  -  -  -  +  +     10    500   2000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+            **** ORDERING : *********************************************
+            *                                                           *
+            *Typ4: syllable-ordering                                    *
+            *      X < Y <==> | X |max < |Y|max or                      *
+            *                 ( | X |max = | Y |max = k  ;              *
+            *                         X = w1 max w2 max ... wk max wk+1 *
+            *                         Y = v1 max v2 max ... vk max vk+1 *
+            *                   and there exists a j:     0 < j < k+2   *
+            *                   so that:   wi = vi        0 < i < j     *
+            *                              wj < vj                     )*
+            *           with: max is the largest element of XY with     *
+            *                 respect to the precedence                 *
+            *                 w.>9.>8.>7.>1.>2.>3.>l.>a.>b.>g.>c.>v.>e  *
+            *                                                           *
+            *                 w.>9.>8.>7.>1.>f.>a.>b.>g.>c.>v.>e        *
+            *                                                           *
+            *************************************************************
+ 
+ 
+            Status:
+            =======
+ 
+ 
+                 A| Status(A)         A| Status(A)         A| Status(A)
+            ------|----------      ----|----------      ----|----------
+                 0|    r              1|    r              2|    r
+                 3|    r              4|    r              5|    r
+                 6|    r              7|    r              8|    r
+                 9|    r              A|    r              B|    r
+                 C|    r              D|    r              E|    r
+                 F|    r              G|    r              H|    r
+                 I|    r              J|    r              K|    r
+                 L|    r              M|    r              N|    r
+                 O|    r              P|    r              Q|    r
+                 R|    r              S|    r              T|    r
+                 U|    r              V|    r              W|    r
+                 X|    r              Y|    r              Z|    r
+                 a|    r              b|    r              c|    r
+                 d|    r              e|    r              f|    r
+                 g|    r              h|    r              i|    r
+                 j|    r              k|    r              l|    r
+                 m|    r              n|    r              o|    r
+                 p|    r              q|    r              r|    r
+                 s|    r              t|    r              u|    r
+                 v|    r              w|    r              x|    r
+                 y|    r              z|    r
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabage --> aabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abaage --> abaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baaage --> baaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aaage --> aaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aaage --> 3cve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabbage --> aabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1ababage --> ababage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baabage --> baabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aabage --> aabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aabage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbaage --> abbaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1babaage --> babaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1abaage --> abaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2abaage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1baaage --> baaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbaaage --> bbaaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1baaage --> baaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2baaage --> 3ccve
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aabbage --> aabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabbbage --> aabbbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aabbage --> aabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1ababbage --> ababbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aabbage --> aabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baabbage --> baabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                     Incomparible pair
+       //////////////////////////////////////////////
+                        2  3lf
+       //////////////////////////////////////////////
+ 
+ 
+       //////////////////////////////////////////////
+               Precedence extended : 2 .> f
+       //////////////////////////////////////////////
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aabbage --> aabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aabbage --> 3lfaabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1ababage --> ababage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbabage --> abbabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1ababage --> ababage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bababage --> bababage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1ababage --> ababage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2ababage --> 3lfababage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1baabage --> baabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbaabage --> bbaabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1baabage --> baabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2baabage --> 3lfbaabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1abbaage --> abbaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbbaage --> abbbaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1abbaage --> abbaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1babbaage --> babbaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1abbaage --> abbaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2abbaage --> 3lfabbaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1babaage --> babaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbabaage --> bbabaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1babaage --> babaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2babaage --> 3lfbabaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.016 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1bbaaage --> bbaaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbbaaage --> bbbaaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1bbaaage --> bbaaage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2bbaaage --> 3lfbbaaage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              91 --> 19
+              1aabbbage --> aabbbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1aabbbbage --> aabbbbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1aabbbage --> aabbbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1ababbbage --> ababbbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1aabbbage --> aabbbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1baabbbage --> baabbbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1aabbbage --> aabbbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2aabbbage --> 3lfaabbbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1ababbage --> ababbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbabbage --> abbabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1ababbage --> ababbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bababbage --> bababbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.016 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+            56:  1bababbage --> bababbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1ababbage --> ababbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2ababbage --> 3lfababbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+            56:  1bababbage --> bababbage
+            57:  2ababbage --> 3lfababbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              71 --> 17
+              1baabbage --> baabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1bbaabbage --> bbaabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+            56:  1bababbage --> bababbage
+            57:  2ababbage --> 3lfababbage
+            58:  1bbaabbage --> bbaabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              w1 --> 3lf
+              1baabbage --> baabbage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  2baabbage --> 3lfbaabbage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.017 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+            56:  1bababbage --> bababbage
+            57:  2ababbage --> 3lfababbage
+            58:  1bbaabbage --> bbaabbage
+            59:  2baabbage --> 3lfbaabbage
+       **********************************************
+ 
+ 
+       //////////////////////////////////////////////
+                           OVERLAP
+       //////////////////////////////////////////////
+              81 --> 18
+              1abbabage --> abbabage
+       //////////////////////////////////////////////
+ 
+       **********************************************
+       New rule :
+       **********************************************
+             1:  1abbbabage --> abbbabage
+       **********************************************
+ 
+ 
+       *** CPU_time elapsed in MINIMIZE:      0.000 sec.
+ 
+ 
+       **********************************************
+       Minimized set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+            56:  1bababbage --> bababbage
+            57:  2ababbage --> 3lfababbage
+            58:  1bbaabbage --> bbaabbage
+            59:  2baabbage --> 3lfbaabbage
+            60:  1abbbabage --> abbbabage
+       **********************************************
+ 
+ 
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! STOPPED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! by the user !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ 
+ 
+       **********************************************
+       Set of rules :
+       **********************************************
+             1:  1aaage --> aaage
+             2:  91 --> 19
+             3:  81 --> 18
+             4:  71 --> 17
+             5:  9b --> b9
+             6:  8b --> b8
+             7:  7b --> b7
+             8:  9a --> a8
+             9:  8a --> a7
+            10:  7a --> ba
+            11:  w1 --> 3lf
+            12:  wb --> 2b
+            13:  wa --> 2a
+            14:  la --> l
+            15:  lb --> l
+            16:  lg --> <eps>
+            17:  faaage --> aaagcve
+            18:  fabaage --> abaagccve
+            19:  fbaaage --> baaagccve
+            20:  faabage --> aabagccve
+            21:  fbababage --> bababagccccve
+            22:  1aabage --> aabage
+            23:  1abaage --> abaage
+            24:  1baaage --> baaage
+            25:  2aaage --> 3cve
+            26:  1aabbage --> aabbage
+            27:  1ababage --> ababage
+            28:  1baabage --> baabage
+            29:  2aabage --> 3ccve
+            30:  1abbaage --> abbaage
+            31:  1babaage --> babaage
+            32:  2abaage --> 3ccve
+            33:  1bbaaage --> bbaaage
+            34:  2baaage --> 3ccve
+            35:  1aabbbage --> aabbbage
+            36:  1ababbage --> ababbage
+            37:  1baabbage --> baabbage
+            38:  2aabbage --> 3lfaabbage
+            39:  1abbabage --> abbabage
+            40:  1bababage --> bababage
+            41:  2ababage --> 3lfababage
+            42:  1bbaabage --> bbaabage
+            43:  2baabage --> 3lfbaabage
+            44:  1abbbaage --> abbbaage
+            45:  1babbaage --> babbaage
+            46:  2abbaage --> 3lfabbaage
+            47:  1bbabaage --> bbabaage
+            48:  2babaage --> 3lfbabaage
+            49:  1bbbaaage --> bbbaaage
+            50:  2bbaaage --> 3lfbbaaage
+            51:  1aabbbbage --> aabbbbage
+            52:  1ababbbage --> ababbbage
+            53:  1baabbbage --> baabbbage
+            54:  2aabbbage --> 3lfaabbbage
+            55:  1abbabbage --> abbabbage
+            56:  1bababbage --> bababbage
+            57:  2ababbage --> 3lfababbage
+            58:  1bbaabbage --> bbaabbage
+            59:  2baabbage --> 3lfbaabbage
+            60:  1abbbabage --> abbbabage
+            61:  1babbabage --> babbabage
+       **********************************************
+ 
+       -------------------------------------------------------------------------------------
+       |   crit.    |   pairs    |   new    |  total    |  norm     |  min      | elim     |
+       |   pairs    |   elim.    |   rules  |  time sec |  time sec |  time sec | time sec |
+       -------------------------------------------------------------------------------------
+       |         55 |          0 |       40 |     1.783 |     0.050 |     0.134 |    0.000 |
+       -------------------------------------------------------------------------------------
+ 
+ 
+ 
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+ 

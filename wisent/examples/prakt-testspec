@@ -1,0 +1,55 @@
+specification myspec 
+  % this is a purely nonsense testspec
+  begin
+   exports
+    begin
+     sorts s1,s2
+     functions f1 : s1 # s2 # s1 -> s1 # s1
+               + _ : nat -> nat
+               _ + _ : nat # nat -> nat
+    end
+   imports
+    nat-defs,bool-defs
+   sorts s3
+   functions  intern-fn : s2 # s3 -> s3
+   variables
+     v1,v11 : -> s1
+     v2 : -> s2
+     v3 : -> s3 
+      n : -> nat
+   equations
+      n+ 0 --> n  ;
+      n+s(m) --> s(n+m)  ;
+      n+m > n == true when n > 0 == true  ;
+   properties
+    begin
+     constructors s
+     ac-operators +  
+    end
+  end
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            
+

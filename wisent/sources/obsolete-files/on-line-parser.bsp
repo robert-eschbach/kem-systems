@@ -1,0 +1,11 @@
+> (on-line-parse)
+def fak (a)
+if a>0 then fak(a-1)*a else 1 endif
+enddef
+(BLOCK NIL (DEFUN FAK (A) (BLOCK NIL (IF (> A 0) (* (FAK (- A 1)) A) 1))))
+#S(TOKEN TYPE PROGRAM STRING "" VAL (BLOCK NIL (DEFUN FAK (A) (BLOCK NIL (IF (> A 0) (* (FAK (- A 1)) A) 1)))))
+> (on-line-parse)
+a+
+b
+(BLOCK NIL (+ A B))
+#S(TOKEN TYPE PROGRAM STRING "" VAL (BLOCK NIL (+ A B)))

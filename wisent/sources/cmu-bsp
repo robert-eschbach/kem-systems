@@ -1,0 +1,12 @@
+0] (merge-pathnames "/abc/def/" "ghi/jkl/")
+
+#p"/abc/def/"
+0] (merge-pathnames "abc/def/" "ghi/jkl/")
+
+#p"ghi/jkl/abc/def/"
+0] (merge-pathnames "abc/def/" "/ghi/jkl/")
+
+#p"/ghi/jkl/abc/def/"
+0] (merge-pathnames "/abc/def/" "/ghi/jkl/")
+
+#p"/abc/def/"
