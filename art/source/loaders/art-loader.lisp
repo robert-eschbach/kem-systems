@@ -10,8 +10,15 @@
 ;; speed of the object code extremely important
 (proclaim '(optimize (compilation-speed 0) (speed 3)))
 
-(defparameter *scapa-path*  #P"/home/systeme/wisent/system/")
-(defparameter *art-path*    #P"/home/systeme/art/")
+;; art-loader.lisp lives in art/source/loaders/. The ScaPa entry point is
+;; the sibling tree wisent/system/scpa-load.lisp.
+(defparameter *art-path*
+  (make-pathname :defaults *load-truename*
+                 :name nil :type nil
+                 :directory (butlast (pathname-directory *load-truename*) 2)))
+(defparameter *scapa-path*
+  (merge-pathnames (make-pathname :directory '(:relative :up "wisent" "system"))
+                   *art-path*))
 
 (defparameter *source-path* (merge-pathnames "source/" *art-path*))
 

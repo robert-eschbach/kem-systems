@@ -1,8 +1,8 @@
 (in-package "COMMON-LISP-USER")
 
-(defpackage "FAST-PARSER")
-(defpackage "SCANNER-GENERATOR")
-(defpackage "GII")
+(defpackage "FAST-PARSER" (:use "COMMON-LISP"))
+(defpackage "SCANNER-GENERATOR" (:use "COMMON-LISP"))
+(defpackage "GII" (:use "COMMON-LISP"))
 
 (defpackage "COMPILE-ASF"
   (:export "COMPILE-ASF" "XRRL" "MODID2SPECIDENT" "RENAMING" "PARSE" "XVI" "EMACS"

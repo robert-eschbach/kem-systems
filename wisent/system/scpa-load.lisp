@@ -1,3 +1,27 @@
+;; SBCL 2.x has no USER package and does not accept (in-package 'name).
+;; ScaPa's sources use both. This file is the entry point art-loader calls.
+(unless (find-package "USER")
+  (defpackage "USER" (:use "COMMON-LISP")))
+
+#+sbcl
+(sb-ext:without-package-locks
+  (let ((common-lisp (find-package "COMMON-LISP")))
+    (unless (find-package "LISP")
+      (rename-package common-lisp (package-name common-lisp)
+                      (adjoin "LISP" (package-nicknames common-lisp)
+                              :test #'string=))))
+  (defmacro in-package (designator)
+    (let ((name (typecase designator
+                  (string designator)
+                  (symbol (symbol-name designator))
+                  (cons (if (and (eq (car designator) 'quote)
+                                 (symbolp (cadr designator)))
+                            (symbol-name (cadr designator))
+                            (error "Bad package designator ~S" designator)))
+                  (t (error "Bad package designator ~S" designator)))))
+      `(eval-when (:compile-toplevel :load-toplevel :execute)
+         (setq *package* (sb-int:find-undeleted-package-or-lose ,name))))))
+
 (in-package "USER")
 
 (dolist (ai '("*" "+" "?" "AND" "ERG1" "FN" "EVERY" "RANGE" "SET" "NOT-SET"))
@@ -30,7 +54,9 @@
        (pathname "/home/systeme/wisent/cmu-system/")
        #+clisp
        (pathname "/home/systeme/wisent/clisp-system/")
-       #-(or apollo lucid kcl lcl3.0 clisp (and sparc cmu))
+       #+sbcl
+       (merge-pathnames #P"../sources/" *load-truename*)
+       #-(or sbcl apollo lucid kcl lcl3.0 clisp (and sparc cmu))
          (progn
            (warn "There is no ScaPa-version prepared for your lisp.
 If you try to load the system you are on your own.")
